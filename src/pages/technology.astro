@@ -1,0 +1,99 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import CTA from '../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Technology"
+  description="The architecture and research foundations behind Autonomy's three-tier AI, stochastic planning, and digital twin capabilities."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl text-center">
+        <h1 class="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">Technology</h1>
+        <p class="mt-6 text-lg text-gray-600">
+          Built on peer-reviewed research, enterprise data standards, and a decade of
+          supply chain optimization practice.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>Powell SDAM Framework</h2>
+      <p>
+        Warren B. Powell's Sequential Decision Analytics and Modeling (SDAM) provides
+        the unified theoretical foundation for Autonomy's decision architecture.
+        The framework defines five core elements — State, Decision, Exogenous Information,
+        Transition Function, Objective — and four policy classes that map directly
+        to our three-tier AI:
+      </p>
+      <ul>
+        <li><strong>PFA (Policy Function Approximation)</strong> — Direct state-to-action mapping. The deterministic engine's base-stock rules.</li>
+        <li><strong>CFA (Cost Function Approximation)</strong> — Parameterized optimization. S&OP GraphSAGE computes policy parameters &theta;.</li>
+        <li><strong>VFA (Value Function Approximation)</strong> — Q-learning and TD learning. TRM agents learn state values from outcomes.</li>
+        <li><strong>DLA (Direct Lookahead)</strong> — Model predictive control. Monte Carlo simulation for scenario evaluation.</li>
+      </ul>
+
+      <h2>Tiny Recursive Models (TRM)</h2>
+      <p>
+        Based on Samsung SAIL Montreal's research (arxiv:2510.04871), TRMs use a
+        2-layer transformer with 3-step recursive refinement. At 7M parameters, they
+        achieve 90-95% of optimal policy performance while running at &lt;10ms per decision.
+      </p>
+      <p>
+        The key insight: recursion multiplies compute without multiplying parameters.
+        Rather than scaling model size (which leads to memorization), recursion
+        forces the model to learn generalizable rules. A 7M-parameter recursive
+        model outperforms 671B-parameter LLMs on structured reasoning.
+      </p>
+
+      <h2>Conformal Prediction</h2>
+      <p>
+        Every AI decision carries a distribution-free confidence guarantee via
+        Conformal Decision Theory (CDT). Unlike heuristic confidence scores,
+        conformal prediction provides mathematically calibrated coverage:
+        "P(loss &gt; threshold) &le; &alpha;" with guaranteed validity.
+      </p>
+      <p>
+        CDT calibration runs hourly from historical decision-outcome pairs.
+        When confidence drops below the escalation threshold, decisions automatically
+        route to higher reasoning tiers.
+      </p>
+
+      <h2>Agentic Authorization Protocol</h2>
+      <p>
+        When an agent needs to take an action outside its authority boundary
+        (cross-functional trade-offs, resource sharing, priority overrides),
+        the Agentic Authorization Protocol (AAP) provides machine-speed
+        negotiation. Each agent evaluates the full balanced scorecard impact
+        of proposed actions, then requests authorization from affected agents.
+      </p>
+
+      <h2>AWS Supply Chain Data Model</h2>
+      <p>
+        100% compliance with 35 AWS Supply Chain entities. This ensures
+        interoperability with enterprise ERP systems (SAP S/4HANA, APO, ECC)
+        via RFC, OData, and CSV integration. No proprietary data formats —
+        your data stays portable.
+      </p>
+
+      <h2>Escalation Arbiter</h2>
+      <p>
+        Inspired by Kahneman's dual-process theory and Boyd's OODA loop, the
+        Escalation Arbiter monitors TRM decision quality over time. When persistent
+        drift is detected (not one-off outliers, but sustained performance
+        degradation), it routes to operational replanning (tGNN) or strategic
+        replanning (S&OP GraphSAGE) automatically.
+      </p>
+    </div>
+  </section>
+
+  <CTA
+    title="Dive deeper"
+    description="Talk to our team about the technical architecture behind Autonomy."
+    secondaryLabel="Read our learn articles"
+    secondaryHref="/learn"
+  />
+</PageLayout>

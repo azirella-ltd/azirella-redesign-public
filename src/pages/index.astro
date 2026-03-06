@@ -1,0 +1,128 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import Hero from '../components/sections/Hero.astro';
+import Pillars from '../components/sections/Pillars.astro';
+import HowItWorks from '../components/sections/HowItWorks.astro';
+import Features from '../components/sections/Features.astro';
+import Stats from '../components/sections/Stats.astro';
+import CTA from '../components/sections/CTA.astro';
+
+const differentiators = [
+  {
+    title: 'Continuous, Not Periodic',
+    description: 'Events trigger replanning in minutes, not days. No more waiting for the Monday MPS run while Tuesday\'s disruption erodes service levels.',
+    icon: '⚡',
+  },
+  {
+    title: 'Decisions, Not Forecasts',
+    description: 'The unit of output is a decision measured in dollars saved, not a forecast measured in accuracy percentage. Every recommendation has an expected economic impact.',
+    icon: '🎯',
+  },
+  {
+    title: 'Compounding Knowledge',
+    description: 'Every decision, override, and outcome trains the system. Your team\'s judgment becomes institutional memory that compounds over time.',
+    icon: '📈',
+  },
+  {
+    title: 'Full Explainability',
+    description: 'Every AI decision comes with reasoning grounded in specific data: this order, this inventory level, this lead time. Not a black box.',
+    icon: '🔍',
+  },
+  {
+    title: 'Guardrail Governance',
+    description: 'Set business rules — max order value, min service level, cost ceiling. The system acts within bounds automatically and escalates what exceeds them.',
+    icon: '🛡️',
+  },
+  {
+    title: 'AWS SC Compatible',
+    description: 'Built on the AWS Supply Chain data model (35 entities). Integrates with SAP S/4HANA, ECC, and APO. No proprietary data formats.',
+    icon: '🔗',
+  },
+];
+
+const stats = [
+  { value: '11', label: 'Autonomous TRM Agents' },
+  { value: '20+', label: 'Distribution Types' },
+  { value: '<10ms', label: 'Decision Latency' },
+  { value: '35', label: 'AWS SC Entities' },
+];
+---
+
+<PageLayout title="Autonomous Supply Chain Planning">
+  <Hero />
+
+  <Pillars />
+
+  <HowItWorks />
+
+  <Features
+    title="Why Autonomy Is Different"
+    subtitle="Not another planning tool. A fundamentally different operating model."
+    features={differentiators}
+  />
+
+  <Stats stats={stats} title="Built for Enterprise Scale" />
+
+  <!-- Social Proof / Methodology -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl text-center">
+        <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
+          Grounded in Research
+        </h2>
+        <p class="mt-4 text-lg text-gray-600">
+          Autonomy's architecture draws from peer-reviewed research and proven frameworks.
+        </p>
+      </div>
+
+      <div class="mx-auto mt-12 grid max-w-4xl gap-6 sm:grid-cols-2">
+        <div class="rounded-xl border border-gray-100 bg-gray-50 p-6">
+          <h3 class="font-semibold text-gray-900">Warren B. Powell</h3>
+          <p class="mt-1 text-sm font-medium text-primary-600">Sequential Decision Analytics</p>
+          <p class="mt-2 text-sm text-gray-600">
+            The unified framework for decision-making under uncertainty.
+            Four policy classes (PFA, CFA, VFA, DLA) structure our three-tier
+            AI architecture.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-gray-100 bg-gray-50 p-6">
+          <h3 class="font-semibold text-gray-900">Samsung SAIL Montreal</h3>
+          <p class="mt-1 text-sm font-medium text-primary-600">Tiny Recursive Models</p>
+          <p class="mt-2 text-sm text-gray-600">
+            Research showing a 7M-parameter recursive network outperforms
+            671B-parameter LLMs on structured reasoning. The foundation
+            for our TRM agents.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-gray-100 bg-gray-50 p-6">
+          <h3 class="font-semibold text-gray-900">Conformal Prediction</h3>
+          <p class="mt-1 text-sm font-medium text-primary-600">Distribution-Free Guarantees</p>
+          <p class="mt-2 text-sm text-gray-600">
+            Every agent decision carries a calibrated confidence interval.
+            When confidence is low, decisions route to higher-tier
+            reasoning automatically.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-gray-100 bg-gray-50 p-6">
+          <h3 class="font-semibold text-gray-900">AWS Supply Chain</h3>
+          <p class="mt-1 text-sm font-medium text-primary-600">Enterprise Data Model</p>
+          <p class="mt-2 text-sm text-gray-600">
+            100% compliance with the AWS Supply Chain data model
+            (35/35 entities). SAP integration via RFC, OData, and CSV
+            for enterprise deployment.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <CTA
+    title="Ready to see Autonomy in action?"
+    description="See how autonomous AI agents transform supply chain planning from reactive firefighting to proactive governance."
+    secondaryLabel="Learn more about our approach"
+    secondaryHref="/learn"
+  />
+</PageLayout>

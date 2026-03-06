@@ -1,0 +1,73 @@
+---
+import { footerNav } from '../../data/navigation';
+
+const year = new Date().getFullYear();
+---
+
+<footer class="border-t border-gray-200 bg-gray-50">
+  <div class="container-wide py-12 lg:py-16">
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
+      <!-- Brand -->
+      <div class="lg:col-span-2">
+        <a href="/" class="flex items-center gap-2">
+          <div class="flex h-8 w-8 items-center justify-center rounded-lg bg-primary-600">
+            <span class="text-sm font-bold text-white">A</span>
+          </div>
+          <span class="text-xl font-bold text-gray-900">Azirella</span>
+        </a>
+        <p class="mt-4 max-w-sm text-sm text-gray-600">
+          Autonomous supply chain planning. AI agents that make decisions, not just recommendations.
+        </p>
+      </div>
+
+      <!-- Product -->
+      <div>
+        <h3 class="text-sm font-semibold text-gray-900">Product</h3>
+        <ul class="mt-4 space-y-2">
+          {footerNav.product.map((item) => (
+            <li>
+              <a href={item.href} class="text-sm text-gray-600 transition-colors hover:text-primary-600">
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Resources -->
+      <div>
+        <h3 class="text-sm font-semibold text-gray-900">Resources</h3>
+        <ul class="mt-4 space-y-2">
+          {footerNav.resources.map((item) => (
+            <li>
+              <a href={item.href} class="text-sm text-gray-600 transition-colors hover:text-primary-600">
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+
+      <!-- Company -->
+      <div>
+        <h3 class="text-sm font-semibold text-gray-900">Company</h3>
+        <ul class="mt-4 space-y-2">
+          {footerNav.company.map((item) => (
+            <li>
+              <a href={item.href} class="text-sm text-gray-600 transition-colors hover:text-primary-600">
+                {item.label}
+              </a>
+            </li>
+          ))}
+        </ul>
+      </div>
+    </div>
+
+    <!-- Bottom -->
+    <div class="mt-12 border-t border-gray-200 pt-8">
+      <p class="text-center text-sm text-gray-500">
+        &copy; {year} Azirella Ltd. All rights reserved. Cyprus.
+      </p>
+    </div>
+  </div>
+</footer>

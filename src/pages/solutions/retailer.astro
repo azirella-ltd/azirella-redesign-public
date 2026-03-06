@@ -1,0 +1,71 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Retail Solutions"
+  description="Autonomous planning for multi-channel retailers. Channel allocation, promotional planning, seasonal management, and omnichannel fulfillment."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/solutions" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Solutions</a>
+        <h1 class="mt-4 text-4xl font-bold tracking-tight text-gray-900">Retail</h1>
+        <p class="mt-4 text-lg text-gray-600">
+          Multi-channel allocation, promotional demand management, seasonal pre-build,
+          and omnichannel fulfillment with autonomous AI agents.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>The Retail Challenge</h2>
+      <p>
+        Retailers face the most volatile demand patterns in supply chain: promotions,
+        seasonality, fashion trends, and channel shifting create planning complexity
+        that traditional systems struggle to handle. Add omnichannel fulfillment
+        (ship-from-store, BOPIS, marketplace) and the allocation problem becomes
+        combinatorial.
+      </p>
+
+      <h2>How Autonomy Helps</h2>
+
+      <h3>Multi-Channel Allocation</h3>
+      <p>
+        When supply is constrained, how do you split inventory between stores,
+        e-commerce, and marketplace channels? The Agentic Authorization Protocol
+        enables channel agents to negotiate allocation based on margin contribution,
+        service commitments, and demand urgency — at machine speed.
+      </p>
+
+      <h3>Promotional Planning</h3>
+      <p>
+        Promotions create demand spikes that amplify through the supply chain.
+        The Forecast Adjustment TRM ingests promotional signals and adjusts
+        forecasts based on historical promotional lift patterns, cannibalization
+        effects, and halo impacts on adjacent products.
+      </p>
+
+      <h3>Seasonal Pre-Build</h3>
+      <p>
+        When seasonal demand exceeds production capacity, pre-build decisions
+        must balance inventory carrying costs against lost sales risk. Stochastic
+        planning with Monte Carlo simulation quantifies the trade-off:
+        "What's the probability this pre-build quantity meets demand at an
+        acceptable inventory cost?"
+      </p>
+
+      <h3>Store-Level Replenishment</h3>
+      <p>
+        Hundreds of stores, thousands of SKUs, each with different demand patterns.
+        The system generates store-level replenishment recommendations that
+        account for shelf capacity, delivery windows, and local demand variation.
+      </p>
+    </div>
+  </section>
+
+  <CTA title="See Autonomy for retail" description="Walk through a multi-channel allocation scenario." />
+</PageLayout>

@@ -1,0 +1,82 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Manufacturing Solutions"
+  description="Autonomous planning for discrete and process manufacturers. MPS, MRP, BOM explosion, capacity planning, and shop floor execution."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/solutions" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Solutions</a>
+        <h1 class="mt-4 text-4xl font-bold tracking-tight text-gray-900">Manufacturing</h1>
+        <p class="mt-4 text-lg text-gray-600">
+          From MPS through shop floor execution. Autonomous AI agents handle BOM explosion,
+          capacity constraints, quality disposition, and maintenance scheduling.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>The Manufacturing Challenge</h2>
+      <p>
+        Mid-market manufacturers face a planning paradox: too complex for spreadsheets,
+        too small for the SAP IBP / Kinaxis implementations that Fortune 500 companies
+        can afford. The result is a patchwork of ERP transactions, Excel workarounds,
+        and tribal knowledge.
+      </p>
+
+      <h2>How Autonomy Helps</h2>
+
+      <h3>Master Production Scheduling</h3>
+      <p>
+        Strategic production planning with rough-cut capacity checks. The system
+        balances demand requirements against available capacity, material constraints,
+        and changeover costs — continuously, not just on Monday.
+      </p>
+
+      <h3>Multi-Level BOM Explosion</h3>
+      <p>
+        Recursive component requirements with scrap rates and yield adjustments.
+        Support for phantom assemblies, optional components, and configurable
+        lot sizing rules (LFL, FOQ, POQ, EOQ, MIN/MAX).
+      </p>
+
+      <h3>Manufacturing Execution</h3>
+      <p>
+        The MO Execution TRM manages manufacturing order release, sequencing,
+        expediting, and deferral — deciding in &lt;10ms whether to release,
+        split, or defer based on capacity, material availability, and downstream
+        demand urgency.
+      </p>
+
+      <h3>Make-vs-Buy Decisions</h3>
+      <p>
+        The Subcontracting TRM evaluates internal vs external manufacturing routing
+        based on capacity utilization, cost differentials, lead time impact, and
+        quality considerations.
+      </p>
+
+      <h3>Quality Management</h3>
+      <p>
+        The Quality Disposition TRM evaluates holds and determines accept, reject,
+        rework, scrap, or use-as-is — factoring in downstream demand urgency,
+        rework cost, and quality history.
+      </p>
+
+      <h2>Typical Results</h2>
+      <ul>
+        <li>20-35% reduction in total supply chain cost</li>
+        <li>Exception worklist reduced from 800+ to under 20 items daily</li>
+        <li>Planning cycle compressed from weekly to continuous</li>
+        <li>Institutional knowledge captured and compounding</li>
+      </ul>
+    </div>
+  </section>
+
+  <CTA title="See Autonomy for manufacturing" description="Walk through a production planning scenario with your data." />
+</PageLayout>

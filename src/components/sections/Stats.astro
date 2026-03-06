@@ -1,0 +1,29 @@
+---
+interface Stat {
+  value: string;
+  label: string;
+}
+
+interface Props {
+  stats: Stat[];
+  title?: string;
+}
+
+const { stats, title } = Astro.props;
+---
+
+<section class="section-padding bg-primary-900">
+  <div class="container-wide">
+    {title && (
+      <h2 class="mb-12 text-center text-3xl font-bold text-white">{title}</h2>
+    )}
+    <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-4">
+      {stats.map((stat) => (
+        <div class="text-center">
+          <div class="text-4xl font-bold text-white">{stat.value}</div>
+          <div class="mt-2 text-sm text-primary-200">{stat.label}</div>
+        </div>
+      ))}
+    </div>
+  </div>
+</section>

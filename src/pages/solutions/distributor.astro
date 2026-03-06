@@ -1,0 +1,77 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Distribution Solutions"
+  description="Autonomous planning for wholesale and food distributors. Multi-echelon optimization, cross-DC rebalancing, and demand-driven replenishment."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/solutions" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Solutions</a>
+        <h1 class="mt-4 text-4xl font-bold tracking-tight text-gray-900">Distribution</h1>
+        <p class="mt-4 text-lg text-gray-600">
+          Multi-echelon inventory optimization, cross-DC rebalancing, and demand-driven
+          replenishment for wholesale and food distribution.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>The Distribution Challenge</h2>
+      <p>
+        Distributors operate on thin margins where inventory carrying costs and
+        stockouts both directly impact profitability. Food distributors face the
+        additional complexity of perishability — you can't just hold extra
+        safety stock when it expires.
+      </p>
+
+      <h2>How Autonomy Helps</h2>
+
+      <h3>Multi-Echelon Optimization</h3>
+      <p>
+        Rather than optimizing each warehouse independently, Autonomy views
+        your entire distribution network as a connected graph. The S&OP
+        GraphSAGE analyzes network topology to determine where to position
+        inventory for maximum service with minimum total investment.
+      </p>
+
+      <h3>Cross-DC Rebalancing</h3>
+      <p>
+        The Inventory Rebalancing TRM continuously monitors inventory positions
+        across locations. When one DC has surplus while another faces shortfall,
+        it recommends transfers — factoring in transportation costs, transit
+        time, and demand patterns at both locations.
+      </p>
+
+      <h3>Demand-Driven Replenishment</h3>
+      <p>
+        Instead of fixed reorder points, inventory buffers adjust dynamically
+        based on actual demand patterns, lead time variability, and service
+        level requirements. The Inventory Buffer TRM reoptimizes parameters
+        as conditions change.
+      </p>
+
+      <h3>ATP with Priority Allocation</h3>
+      <p>
+        When supply is constrained, the ATP Executor TRM allocates available
+        inventory based on customer priority, order profitability, and
+        contractual obligations — in under 10ms per order.
+      </p>
+
+      <h2>Food Distribution Specifics</h2>
+      <ul>
+        <li>Shelf-life-aware inventory policies</li>
+        <li>FIFO/FEFO allocation enforcement</li>
+        <li>Temperature-controlled transportation lane modeling</li>
+        <li>Promotional demand spike management</li>
+      </ul>
+    </div>
+  </section>
+
+  <CTA title="See Autonomy for distribution" description="Walk through a multi-echelon distribution planning scenario." />
+</PageLayout>

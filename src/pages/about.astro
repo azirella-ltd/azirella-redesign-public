@@ -1,0 +1,79 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+import CTA from '../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="About Azirella"
+  description="Azirella is a Cyprus-based technology company building the Autonomy supply chain planning platform."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl text-center">
+        <h1 class="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">About Azirella</h1>
+        <p class="mt-6 text-lg text-gray-600">
+          We build Autonomy — the supply chain planning platform where AI agents
+          make decisions, not just recommendations.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>Our Thesis</h2>
+      <p>
+        Supply chain planning is ripe for what Jordi Visser calls the
+        "agentic inversion" — the structural shift from human labor to machine
+        execution. Not automation (the same tasks, faster) but inversion:
+        agents own decisions by default, humans provide governance.
+      </p>
+      <p>
+        We believe the transition happens through a deliberate progression:
+        copilot mode (AI recommends, human decides) to autonomous mode
+        (AI decides within guardrails, human overrides when needed). The
+        overrides during copilot mode are the training signal that enables
+        autonomous mode. This is the compounding loop that creates the moat.
+      </p>
+
+      <h2>Our Approach</h2>
+      <p>
+        We are not building another forecasting tool. We are not building
+        another dashboard. We are building the operating system for autonomous
+        supply chain planning.
+      </p>
+      <ul>
+        <li>
+          <strong>Decisions, not forecasts.</strong> The unit of output is a
+          decision measured in dollars saved, not a forecast measured in
+          accuracy percentage.
+        </li>
+        <li>
+          <strong>Research-grounded.</strong> Every architectural decision maps
+          to peer-reviewed work: Powell's SDAM framework, Samsung's TRM
+          architecture, conformal prediction theory.
+        </li>
+        <li>
+          <strong>Enterprise-ready.</strong> AWS Supply Chain data model
+          compliance, SAP integration, role-based access control, full
+          audit trail.
+        </li>
+      </ul>
+
+      <h2>Company</h2>
+      <p>
+        Azirella Ltd is incorporated in Cyprus. We build the Autonomy platform
+        for mid-market manufacturers, distributors, and retailers who need
+        enterprise-grade supply chain planning without the enterprise-grade
+        price tag and implementation timeline.
+      </p>
+    </div>
+  </section>
+
+  <CTA
+    title="Talk to us"
+    description="We'd love to hear about your supply chain challenges."
+    primaryLabel="Get in Touch"
+    primaryHref="/contact"
+  />
+</PageLayout>

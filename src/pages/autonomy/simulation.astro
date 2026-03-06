@@ -1,0 +1,102 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Digital Twin Simulation"
+  description="The Beer Game module for training, validation, and confidence building with mixed human-AI teams."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/autonomy" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Autonomy</a>
+        <h1 class="mt-4 text-4xl font-bold tracking-tight text-gray-900">Digital Twin Simulation</h1>
+        <p class="mt-4 text-lg text-gray-600">
+          Validate AI agents in a risk-free environment before production deployment.
+          Build team confidence through hands-on experience with autonomous planning.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>The Beer Game</h2>
+      <p>
+        The MIT Beer Game is the world's most widely used supply chain simulation.
+        It demonstrates how rational individual decisions create irrational system
+        behavior — the bullwhip effect — where demand variability amplifies as it
+        moves upstream.
+      </p>
+      <p>
+        Autonomy includes a full digital implementation with multi-echelon supply
+        chain simulation (Retailer, Wholesaler, Distributor, Factory), supporting
+        2-8 participants per scenario in real-time via WebSocket.
+      </p>
+
+      <h2>Mixed Human-AI Scenarios</h2>
+      <p>
+        The real power is in mixed scenarios. Place your team alongside AI agents
+        to see the difference in real-time:
+      </p>
+      <ul>
+        <li><strong>Human vs Human</strong> — Classic Beer Game for bullwhip education</li>
+        <li><strong>Human vs AI</strong> — Your team competes against TRM agents to see autonomous performance</li>
+        <li><strong>Human + AI</strong> — Team up with AI agents in mixed roles to build collaboration skills</li>
+        <li><strong>AI vs AI</strong> — Benchmark different agent strategies against each other</li>
+      </ul>
+
+      <h2>Four Use Cases</h2>
+
+      <h3>1. Employee Training</h3>
+      <p>
+        Scenario-based learning achieves 3-5x higher engagement than traditional
+        supply chain training. New hires experience the bullwhip effect firsthand,
+        understand why autonomous planning matters, and learn to work with AI agents
+        before touching production systems.
+      </p>
+
+      <h3>2. Agent Validation</h3>
+      <p>
+        Before deploying TRM agents to production, run them through simulation
+        scenarios that stress-test edge cases: demand spikes, supplier disruptions,
+        capacity constraints, quality holds. Verify agent behavior in a risk-free
+        environment with full observability.
+      </p>
+
+      <h3>3. Confidence Building</h3>
+      <p>
+        Human vs AI competitions demonstrate AI effectiveness in a way that
+        dashboards and reports cannot. When planners see agents consistently
+        outperform them on cost and service level in the simulation, trust in
+        autonomous decisions follows.
+      </p>
+
+      <h3>4. Continuous Improvement</h3>
+      <p>
+        Human decisions in simulation generate training data for AI agents.
+        Override patterns reveal where human judgment adds value, feeding back
+        into the agent training pipeline for continuous improvement.
+      </p>
+
+      <h2>Digital Twin Training Pipeline</h2>
+      <p>
+        The simulation module serves as the digital twin for the five-phase
+        cold-start pipeline:
+      </p>
+      <ol>
+        <li><strong>Individual BC warm-start</strong> — Behavioral cloning from expert curricula</li>
+        <li><strong>Coordinated multi-agent traces</strong> — SimPy simulation generates training data</li>
+        <li><strong>Stochastic stress-testing</strong> — Monte Carlo scenarios validate robustness</li>
+        <li><strong>Copilot calibration</strong> — Human overrides during copilot mode fine-tune agents</li>
+        <li><strong>Autonomous CDC relearning</strong> — Production outcomes drive continuous improvement</li>
+      </ol>
+    </div>
+  </section>
+
+  <CTA
+    title="Try the Beer Game"
+    description="Run a simulation with your team and see how AI agents compare."
+  />
+</PageLayout>

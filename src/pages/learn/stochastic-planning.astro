@@ -1,0 +1,74 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Stochastic Planning: Beyond Point Estimates"
+  description="Why averages lie and how probability distributions change the planning conversation."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/learn" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Learn</a>
+        <span class="mt-4 inline-flex rounded-full bg-primary-50 px-3 py-1 text-xs font-medium text-primary-700">Technology</span>
+        <h1 class="mt-3 text-4xl font-bold tracking-tight text-gray-900">Stochastic Planning: Beyond Point Estimates</h1>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>The Lie of Averages</h2>
+      <p>
+        Consider two suppliers, both with a 10-day average lead time:
+      </p>
+      <ul>
+        <li><strong>Supplier A:</strong> Delivers in 9-11 days, consistently. Normal distribution, &sigma; = 0.5 days.</li>
+        <li><strong>Supplier B:</strong> Usually delivers in 7 days, but occasionally takes 25 days. Lognormal distribution, heavy right tail.</li>
+      </ul>
+      <p>
+        A traditional planning system treats them identically — average lead time: 10 days.
+        But the safety stock required for 95% service level is dramatically different.
+        Supplier A needs minimal buffer. Supplier B needs a large buffer to protect
+        against those 25-day outliers.
+      </p>
+      <p>
+        Using the average for both means you're either over-investing in buffer for
+        Supplier A or under-protecting against Supplier B. Both waste money.
+      </p>
+
+      <h2>Distribution Fitting</h2>
+      <p>
+        Autonomy fits actual distributions to operational variables using maximum
+        likelihood estimation with KS tests and AIC/BIC model selection. Instead
+        of assuming Normal, the system identifies whether lead times are Weibull,
+        demand is Lognormal, or yields follow a Beta distribution.
+      </p>
+      <p>
+        This changes every downstream calculation: safety stock, reorder points,
+        ATP availability, and capacity requirements all become more accurate
+        when they use the right distribution instead of a Normal approximation.
+      </p>
+
+      <h2>From "What's the Plan?" to "What's the Probability?"</h2>
+      <p>
+        Monte Carlo simulation propagates uncertainty through the entire planning
+        engine. Instead of a single-point supply plan, you get a distribution
+        of outcomes:
+      </p>
+      <ul>
+        <li>"P50 cost: $2.4M, P90 cost: $2.8M"</li>
+        <li>"85% probability OTIF exceeds 95%"</li>
+        <li>"Service level risk: 12% chance of dropping below 90% in Q3"</li>
+      </ul>
+      <p>
+        This transforms the planning conversation. Instead of debating whether
+        the plan is "right," you discuss whether the probability distribution
+        of outcomes is acceptable.
+      </p>
+    </div>
+  </section>
+
+  <CTA title="See stochastic planning in action" description="Run a Monte Carlo simulation on your data and see the probabilistic scorecard." />
+</PageLayout>

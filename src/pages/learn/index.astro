@@ -1,0 +1,79 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import Card from '../../components/ui/Card.astro';
+
+const articles = [
+  {
+    title: 'The Case for Autonomous Planning',
+    description: 'Why the supply chain planning function needs structural change, not incremental optimization. The shift from periodic planning to continuous autonomous response.',
+    category: 'Methodology',
+    href: '/learn/autonomous-planning',
+  },
+  {
+    title: 'Sequential Decision Analytics for Supply Chain',
+    description: 'Warren Powell\'s SDAM framework applied to supply chain planning. How the five core elements and four policy classes map to real planning decisions.',
+    category: 'Framework',
+    href: '/learn/powell-framework',
+  },
+  {
+    title: 'The Agentic Operating Model',
+    description: 'From Jordi Visser\'s "Agentic Inversion" to practical implementation. Why agents should own decisions by default, with humans providing governance.',
+    category: 'Methodology',
+    href: '/learn/agentic-model',
+  },
+  {
+    title: 'Why Safety Stock Is the Wrong Abstraction',
+    description: 'The DDMRP critique: safety stock as a hard demand target causes MRP to generate planned orders that compete with real customer demand. Inventory buffers are uncertainty absorbers.',
+    category: 'Methodology',
+    href: '/learn/inventory-buffers',
+  },
+  {
+    title: 'Stochastic Planning: Beyond Point Estimates',
+    description: 'Why averages lie and how probability distributions change the planning conversation from "what\'s the plan?" to "what\'s the probability the plan works?"',
+    category: 'Technology',
+    href: '/learn/stochastic-planning',
+  },
+  {
+    title: 'The Tuesday Crisis: Why Continuous Planning Matters',
+    description: 'A supplier delay on Tuesday doesn\'t care that your MPS run was Monday. The business case for event-driven, continuous planning.',
+    category: 'Case Study',
+    href: '/learn/continuous-planning',
+  },
+];
+---
+
+<PageLayout
+  title="Learn"
+  description="Deep-dive articles on autonomous supply chain planning methodology, frameworks, and technology."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl text-center">
+        <h1 class="text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl">Learn</h1>
+        <p class="mt-6 text-lg text-gray-600">
+          Deep-dive articles on the methodology, frameworks, and technology
+          behind autonomous supply chain planning.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        {articles.map((article) => (
+          <Card href={article.href} class="group flex flex-col">
+            <span class="inline-flex w-fit rounded-full bg-primary-50 px-3 py-1 text-xs font-medium text-primary-700">
+              {article.category}
+            </span>
+            <h3 class="mt-3 text-lg font-semibold text-gray-900 group-hover:text-primary-600">
+              {article.title}
+            </h3>
+            <p class="mt-2 flex-1 text-sm text-gray-600">{article.description}</p>
+            <div class="mt-4 text-sm font-medium text-primary-600">Read article &rarr;</div>
+          </Card>
+        ))}
+      </div>
+    </div>
+  </section>
+</PageLayout>

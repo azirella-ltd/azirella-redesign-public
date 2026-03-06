@@ -1,0 +1,91 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Execution"
+  description="ATP allocation, order management, manufacturing and transfer order execution, quality disposition, and maintenance scheduling."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/autonomy" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Autonomy</a>
+        <h1 class="mt-4 text-4xl font-bold tracking-tight text-gray-900">Execution</h1>
+        <p class="mt-4 text-lg text-gray-600">
+          Plans are only valuable when executed. Autonomy closes the loop from
+          plan to action with AI-driven execution across ATP, orders, manufacturing,
+          transfers, quality, and maintenance.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>Available-to-Promise (ATP)</h2>
+      <p>
+        Allocated ATP with priority-based consumption. When a customer order arrives,
+        the ATP Executor TRM determines allocation in under 10ms using a priority
+        consumption sequence: own tier first, then bottom-up from lowest priority,
+        never consuming above the order's own tier.
+      </p>
+      <p>
+        This ensures high-priority orders always have supply while lower-priority
+        orders consume from the appropriate pool without starving strategic customers.
+      </p>
+
+      <h2>Capable-to-Promise (CTP)</h2>
+      <p>
+        When ATP is insufficient, CTP evaluates the feasibility of fulfilling an
+        order by checking raw material availability, production capacity, and
+        lead times across the network. The system determines the earliest possible
+        fulfillment date and presents options to the planner.
+      </p>
+
+      <h2>Order Management</h2>
+      <p>
+        Inbound and outbound order lifecycle management from creation through
+        fulfillment. The Order Tracking TRM continuously monitors every order,
+        detecting exceptions (late shipments, quantity mismatches, quality holds)
+        and recommending corrective actions before they impact customers.
+      </p>
+
+      <h2>Manufacturing Execution</h2>
+      <p>
+        The MO Execution TRM manages manufacturing order release, sequencing,
+        splitting, expediting, and deferral. Decisions account for capacity
+        constraints, material availability, setup times, and downstream demand
+        urgency.
+      </p>
+
+      <h2>Transfer Execution</h2>
+      <p>
+        The TO Execution TRM handles transfer order release, consolidation for
+        transportation efficiency, expediting for urgent needs, and deferral when
+        inventory at the destination is sufficient.
+      </p>
+
+      <h2>Quality Disposition</h2>
+      <p>
+        The Quality Disposition TRM evaluates quality holds and determines the
+        appropriate action: accept (release to inventory), reject (return to
+        supplier), rework (reprocess), scrap (write off), or use-as-is
+        (accept with deviation).
+      </p>
+
+      <h2>Maintenance Scheduling</h2>
+      <p>
+        The Maintenance Scheduling TRM balances preventive maintenance requirements
+        against production demands. It can schedule, defer, expedite, or outsource
+        maintenance based on asset criticality, production schedules, and
+        maintenance history.
+      </p>
+    </div>
+  </section>
+
+  <CTA
+    title="See execution in action"
+    description="Walk through the full execution cycle from ATP through order fulfillment."
+  />
+</PageLayout>

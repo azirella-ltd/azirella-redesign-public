@@ -1,0 +1,126 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="The Case for Autonomous Planning"
+  description="Why the supply chain planning function needs structural change, not incremental optimization."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/learn" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Learn</a>
+        <span class="mt-4 inline-flex rounded-full bg-primary-50 px-3 py-1 text-xs font-medium text-primary-700">Methodology</span>
+        <h1 class="mt-3 text-4xl font-bold tracking-tight text-gray-900">The Case for Autonomous Planning</h1>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>The Problem: Planning Hasn't Changed in 20 Years</h2>
+      <p>
+        Most supply chain organizations operate the same way they did a decade ago.
+        Planners open spreadsheets or legacy screens every Monday, review thousands
+        of SKU-level exceptions, make judgment calls under time pressure, and hope
+        the plan holds until next week.
+      </p>
+      <p>
+        When disruptions hit mid-cycle, the response is reactive — phone calls,
+        expedited shipments, and costly overtime. The institutional knowledge that
+        makes this work lives in the heads of a few senior planners, and when they
+        leave, it leaves with them.
+      </p>
+
+      <h2>The Diagnosis</h2>
+      <p>
+        The planning function has three structural problems:
+      </p>
+      <ol>
+        <li>
+          <strong>Periodic cadence in a continuous world.</strong> Supply chains
+          don't wait for the Monday MPS run. A supplier delay on Tuesday, a
+          demand spike on Wednesday, a quality hold on Thursday — each requires
+          response, but the system only replans on schedule.
+        </li>
+        <li>
+          <strong>Human bandwidth as the bottleneck.</strong> A planner reviewing
+          847 exceptions per week can't distinguish signal from noise fast enough.
+          By Thursday, she's reviewed 400. The other 447 roll into next week.
+          Three of them were urgent. One caused a stockout.
+        </li>
+        <li>
+          <strong>Knowledge that walks out the door.</strong> The rules, heuristics,
+          and judgment calls that make planning work are undocumented and
+          non-transferable. When a senior planner retires, 20 years of pattern
+          recognition leaves with them.
+        </li>
+      </ol>
+
+      <h2>The Guiding Policy: Automate-Inform-Inspect-Override</h2>
+      <p>
+        Autonomy doesn't replace planners. It restructures what they spend their
+        time on:
+      </p>
+      <ul>
+        <li>
+          <strong>Automate:</strong> Routine decisions execute within guardrails
+          without human involvement. Guardrails are business rules set by the
+          planning team: maximum order value, maximum safety stock change,
+          minimum service level floor.
+        </li>
+        <li>
+          <strong>Inform:</strong> Actions the system took that the planner
+          should be aware of but doesn't need to approve.
+        </li>
+        <li>
+          <strong>Inspect:</strong> Actions that require human review — significant
+          cost impact, cross-functional trade-offs, novel situations.
+        </li>
+        <li>
+          <strong>Override:</strong> Planners can always override any agent decision.
+          The override is captured, the reasoning is recorded, and the system
+          learns from the outcome.
+        </li>
+      </ul>
+
+      <h2>The Compounding Advantage</h2>
+      <p>
+        When the planning system learns from every decision, every override,
+        and every outcome, it creates a compounding knowledge asset:
+      </p>
+      <p>
+        More decisions &rarr; Better AI &rarr; Less human effort &rarr; More
+        decisions handled &rarr; More decisions...
+      </p>
+      <p>
+        This loop is difficult for competitors to replicate because it is built
+        on <em>your data, your team's judgment, and your specific operating
+        context</em>. The judgment layer becomes the moat.
+      </p>
+
+      <h2>From 847 Exceptions to 14</h2>
+      <p>
+        The same planner who spent four days reviewing 847 exceptions now arrives
+        to a prioritized worklist of 14 items. The system processed the same 847
+        overnight. It auto-resolved 780 within guardrails. It flagged 53 for
+        informational review. And it escalated 14 that require human judgment.
+      </p>
+      <p>
+        For each of those 14 items, she sees what happened, what the system
+        recommends (ranked options with trade-offs), why it recommends it
+        (reasoning grounded in specific data), and what happens if she does nothing.
+      </p>
+      <p>
+        She resolves all 14 by 10 AM. The three urgent items from the old workflow?
+        They were auto-resolved Friday evening.
+      </p>
+    </div>
+  </section>
+
+  <CTA
+    title="Ready to transform your planning function?"
+    description="See how Autonomy reduces exception noise and captures institutional knowledge."
+  />
+</PageLayout>

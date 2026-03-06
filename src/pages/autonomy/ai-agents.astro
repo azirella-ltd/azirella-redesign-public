@@ -1,0 +1,168 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import Card from '../../components/ui/Card.astro';
+import CTA from '../../components/sections/CTA.astro';
+
+const agents = [
+  { name: 'ATP Executor', scope: 'Per order, <10ms', description: 'Allocated Available-to-Promise with priority consumption sequence.' },
+  { name: 'Purchase Order Creation', scope: 'Per product-location', description: 'PO timing and quantity based on net requirements and supplier lead times.' },
+  { name: 'Inventory Rebalancing', scope: 'Cross-location, daily', description: 'Transfer recommendations to balance inventory across the network.' },
+  { name: 'Order Tracking', scope: 'Per order, continuous', description: 'Exception detection with recommended actions for at-risk orders.' },
+  { name: 'MO Execution', scope: 'Per production order', description: 'Manufacturing order release, sequencing, split, expedite, or defer.' },
+  { name: 'TO Execution', scope: 'Per transfer order', description: 'Transfer order release, consolidation, expedite, or defer.' },
+  { name: 'Quality Disposition', scope: 'Per quality order', description: 'Accept, reject, rework, scrap, or use-as-is decisions.' },
+  { name: 'Maintenance Scheduling', scope: 'Per asset/work order', description: 'Preventive maintenance scheduling, deferral, and outsourcing.' },
+  { name: 'Subcontracting', scope: 'Per make-vs-buy decision', description: 'Internal vs external manufacturing routing with split options.' },
+  { name: 'Forecast Adjustment', scope: 'Per signal', description: 'Signal-driven forecast adjustments from email, voice, or market intelligence.' },
+  { name: 'Inventory Buffer', scope: 'Per product-location', description: 'Buffer parameter adjustment and reoptimization based on demand patterns.' },
+];
+---
+
+<PageLayout
+  title="AI Agents"
+  description="11 autonomous TRM agents that execute narrow supply chain decisions at machine speed with full explainability."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/autonomy" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Autonomy</a>
+        <h1 class="mt-4 text-4xl font-bold tracking-tight text-gray-900">AI Agents</h1>
+        <p class="mt-4 text-lg text-gray-600">
+          11 specialized Tiny Recursive Model (TRM) agents execute narrow supply chain
+          decisions at machine speed. Each agent is explainable, overrideable, and
+          continuously improving from outcomes.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-bold text-gray-900">Three-Tier AI Architecture</h2>
+        <p class="mt-4 text-gray-600">
+          Inspired by Warren Powell's Sequential Decision Analytics framework (SDAM),
+          decisions flow through three tiers, each operating at its natural time scale.
+        </p>
+
+        <div class="mt-8 space-y-6">
+          <div class="rounded-xl border-l-4 border-primary-600 bg-primary-50 p-6">
+            <h3 class="font-semibold text-gray-900">Tier 1: S&OP GraphSAGE (Strategic)</h3>
+            <p class="mt-1 text-sm text-gray-500">Weekly/monthly updates</p>
+            <p class="mt-2 text-sm text-gray-600">
+              A graph neural network that analyzes your entire supply chain topology.
+              Computes network criticality scores, concentration risk, resilience metrics,
+              and optimal policy parameters that guide the execution layer.
+              <strong>Powell classification: Cost Function Approximation (CFA).</strong>
+            </p>
+          </div>
+
+          <div class="rounded-xl border-l-4 border-blue-600 bg-blue-50 p-6">
+            <h3 class="font-semibold text-gray-900">Tier 2: Execution tGNN (Operational)</h3>
+            <p class="mt-1 text-sm text-gray-500">Daily updates</p>
+            <p class="mt-2 text-sm text-gray-600">
+              A temporal graph neural network that consumes S&OP embeddings plus
+              transactional data to generate priority allocations across
+              Product x Location. Bridges strategic parameters with real-time execution.
+              <strong>Powell classification: CFA/VFA bridge.</strong>
+            </p>
+          </div>
+
+          <div class="rounded-xl border-l-4 border-accent-600 bg-accent-50 p-6">
+            <h3 class="font-semibold text-gray-900">Tier 3: 11 TRM Agents (Execution)</h3>
+            <p class="mt-1 text-sm text-gray-500">&lt;10ms per decision</p>
+            <p class="mt-2 text-sm text-gray-600">
+              Tiny Recursive Models — 7M parameters, 2-layer transformer with 3-step
+              recursive refinement. Achieve 90-95% accuracy vs optimal policies at
+              100+ decisions per second.
+              <strong>Powell classification: Value Function Approximation (VFA).</strong>
+            </p>
+          </div>
+        </div>
+
+        <h2 class="mt-16 text-2xl font-bold text-gray-900">The TRM Architecture</h2>
+        <p class="mt-4 text-gray-600">
+          Based on research from Samsung SAIL Montreal (arxiv:2510.04871), which
+          demonstrated that a 7M-parameter recursive network outperforms 671B-parameter
+          LLMs on structured reasoning tasks. Key principles:
+        </p>
+        <ul class="mt-4 space-y-2 text-gray-600">
+          <li class="flex gap-3">
+            <span class="font-medium text-primary-600">Recursion</span>
+            <span>— Multiplies compute without multiplying parameters. 2 layers x N applications = 2N effective layers.</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="font-medium text-primary-600">Post-norm</span>
+            <span>— Essential for recursion stability. Bounds hidden state magnitude across refinement steps.</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="font-medium text-primary-600">Deep supervision</span>
+            <span>— Loss at each refinement step encourages good intermediate outputs, not just final answers.</span>
+          </li>
+          <li class="flex gap-3">
+            <span class="font-medium text-primary-600">Fewer parameters</span>
+            <span>— Forces the model to learn rules rather than memorize. Better generalization to unseen scenarios.</span>
+          </li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agent Grid -->
+  <section class="section-padding bg-gray-50">
+    <div class="container-wide">
+      <h2 class="text-center text-2xl font-bold text-gray-900">11 Execution Agents</h2>
+      <p class="mx-auto mt-2 max-w-2xl text-center text-gray-600">
+        Each agent handles one narrow decision type within its authority boundary.
+        No agent operates across sites — all cross-site coordination flows through the tGNN.
+      </p>
+
+      <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        {agents.map((agent) => (
+          <div class="rounded-xl border border-gray-200 bg-white p-5">
+            <h3 class="font-semibold text-gray-900">{agent.name}</h3>
+            <p class="mt-1 text-xs font-medium text-primary-600">{agent.scope}</p>
+            <p class="mt-2 text-sm text-gray-600">{agent.description}</p>
+          </div>
+        ))}
+      </div>
+    </div>
+  </section>
+
+  <!-- Confidence & Override -->
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg">
+      <h2>Conformal Decision Theory</h2>
+      <p>
+        Every TRM decision carries a calibrated risk bound: P(loss > threshold).
+        This is not a heuristic confidence score — it's a distribution-free guarantee
+        from conformal prediction, calibrated hourly from historical decision-outcome pairs.
+      </p>
+      <p>
+        When a TRM's confidence drops below the escalation threshold, the decision
+        automatically routes to a higher reasoning tier — first to Claude Skills
+        for exception handling, then to the Execution tGNN for network-wide context,
+        and finally to human review if needed.
+      </p>
+
+      <h2>Override Effectiveness Tracking</h2>
+      <p>
+        When a human overrides an agent decision, the system tracks what would
+        have happened (the counterfactual) and what actually happened (the outcome).
+        Using Bayesian Beta posteriors, the system learns which overrides actually
+        improve outcomes — and adjusts agent training weights accordingly.
+      </p>
+      <p>
+        This creates a learning loop: human judgment that consistently improves
+        outcomes gets higher training weight, gradually teaching agents to handle
+        those situations autonomously. Human judgment that hurts outcomes is surfaced
+        for coaching.
+      </p>
+    </div>
+  </section>
+
+  <CTA
+    title="See the agents in action"
+    description="Watch TRM agents handle exceptions in real-time with full explainability."
+  />
+</PageLayout>

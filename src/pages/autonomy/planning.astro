@@ -1,0 +1,85 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Demand & Supply Planning"
+  description="AWS SC-compliant demand planning, supply planning, MPS/MRP, and inventory optimization with stochastic capabilities."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/autonomy" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Autonomy</a>
+        <h1 class="mt-4 text-4xl font-bold tracking-tight text-gray-900">Demand & Supply Planning</h1>
+        <p class="mt-4 text-lg text-gray-600">
+          End-to-end planning from demand forecasting through supply plan generation,
+          built on the AWS Supply Chain 3-step process.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>The AWS SC 3-Step Planning Process</h2>
+
+      <h3>Step 1: Demand Processing</h3>
+      <p>
+        Aggregate demand from statistical forecasts, customer orders, and consensus inputs.
+        Net out committed and allocated inventory, then time-phase demand across the
+        planning horizon with P10/P50/P90 percentiles for uncertainty quantification.
+      </p>
+
+      <h3>Step 2: Inventory Target Calculation</h3>
+      <p>
+        Calculate safety stock and target inventory levels using four policy types:
+      </p>
+      <ul>
+        <li><strong>Absolute Level</strong> — Fixed quantity targets (simplest)</li>
+        <li><strong>Days of Coverage (Demand)</strong> — Dynamic targets based on actual demand</li>
+        <li><strong>Days of Coverage (Forecast)</strong> — Dynamic targets based on forecast</li>
+        <li><strong>Service Level</strong> — Statistical safety stock with z-score calculation</li>
+      </ul>
+      <p>
+        Hierarchical overrides ensure the right policy applies at the right level:
+        Product-Site overrides Product overrides Site overrides Config defaults.
+      </p>
+
+      <h3>Step 3: Net Requirements Calculation</h3>
+      <p>
+        Time-phased netting computes gross requirements minus on-hand minus scheduled
+        receipts. Multi-level BOM explosion handles recursive component requirements.
+        Sourcing rules with priorities determine whether to buy, transfer, or manufacture.
+        Lead time offsetting ensures orders are placed when they need to be, not when
+        they're reviewed.
+      </p>
+
+      <h2>Master Production Scheduling (MPS)</h2>
+      <p>
+        Strategic production planning with rough-cut capacity checks. MPS drives
+        finished goods production at the aggregate level, balancing demand requirements
+        against available capacity and material constraints.
+      </p>
+
+      <h2>Material Requirements Planning (MRP)</h2>
+      <p>
+        Detailed component requirements exploded from MPS. Multi-level BOM processing
+        with scrap rates, yield adjustments, and configurable lot sizing rules (LFL,
+        FOQ, POQ, EOQ, MIN/MAX).
+      </p>
+
+      <h2>Capacity Planning</h2>
+      <p>
+        Resource utilization analysis identifies bottlenecks before they become
+        problems. Rough-cut capacity planning at the MPS level and detailed CRP
+        at the MRP level ensure plans are feasible before release.
+      </p>
+    </div>
+  </section>
+
+  <CTA
+    title="See planning in action"
+    description="Walk through the full planning cycle from demand signal to supply plan approval."
+  />
+</PageLayout>

@@ -1,0 +1,101 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="The Tuesday Crisis: Why Continuous Planning Matters"
+  description="A supplier delay on Tuesday doesn't care that your MPS run was Monday."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/learn" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Learn</a>
+        <span class="mt-4 inline-flex rounded-full bg-primary-50 px-3 py-1 text-xs font-medium text-primary-700">Case Study</span>
+        <h1 class="mt-3 text-4xl font-bold tracking-tight text-gray-900">The Tuesday Crisis</h1>
+        <p class="mt-4 text-lg text-gray-600">Why continuous planning matters.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>Tuesday, 10:47 AM</h2>
+      <p>
+        Your second-largest supplier sends a notification: a production line
+        failure will delay shipment of 12 components by 14 days. These components
+        feed into 3 finished goods across 2 manufacturing plants. Downstream,
+        47 customer orders are at risk.
+      </p>
+      <p>
+        Your MPS run was yesterday. Next run is Monday.
+      </p>
+
+      <h2>The Traditional Response</h2>
+      <p>
+        A senior planner spots the email at 11:30 AM. She opens the ERP to check
+        affected orders. She pulls up a spreadsheet to cross-reference component
+        requirements. She calls the supplier for details. She checks alternate
+        sourcing. She emails the sales team about at-risk orders. She runs a
+        partial replan in the planning system.
+      </p>
+      <p>
+        By end of day, she's identified the impact and proposed workarounds.
+        By Wednesday, the workarounds are approved. By Thursday, expedite orders
+        are placed. By Friday, the alternate supplier confirms they can deliver —
+        but 3 days later than needed.
+      </p>
+      <p>
+        Two customer orders ship late. One customer escalates.
+      </p>
+
+      <h2>The Autonomy Response</h2>
+      <p>
+        Tuesday, 10:47 AM. The system detects the supplier notification (via
+        EDI/email ingestion). Within 60 seconds:
+      </p>
+      <ol>
+        <li>The Order Tracking TRM identifies all 47 at-risk orders</li>
+        <li>The system evaluates 3 response options:
+          <ul>
+            <li>Wait for delayed shipment (cost: 2 late deliveries, $45K revenue risk)</li>
+            <li>Source from alternate supplier (cost: $8K premium, 3 days faster)</li>
+            <li>Partial allocation from existing inventory + alternate source for remainder (cost: $3K, 1 order at risk)</li>
+          </ul>
+        </li>
+        <li>Option 3 is within guardrails. The PO Creation TRM generates a purchase order for the alternate supplier. The ATP Executor reallocates existing inventory to the 2 highest-priority orders</li>
+        <li>The planner's worklist shows 1 item: review the reallocation and approve the alternate sourcing</li>
+      </ol>
+      <p>
+        Tuesday, 11:15 AM. The planner reviews and approves. All 47 orders
+        will ship on time. Total cost: $3K in premium sourcing.
+      </p>
+
+      <h2>The Difference</h2>
+      <table>
+        <thead>
+          <tr><th></th><th>Traditional</th><th>With Autonomy</th></tr>
+        </thead>
+        <tbody>
+          <tr><td><strong>Detection to action</strong></td><td>3 days</td><td>28 minutes</td></tr>
+          <tr><td><strong>Late deliveries</strong></td><td>2 orders</td><td>0 orders</td></tr>
+          <tr><td><strong>Cost</strong></td><td>$45K revenue risk</td><td>$3K premium</td></tr>
+          <tr><td><strong>Planner effort</strong></td><td>~8 hours</td><td>~15 minutes</td></tr>
+        </tbody>
+      </table>
+
+      <h2>Why This Matters</h2>
+      <p>
+        Tuesday crises happen every week. Supply chains don't operate on a
+        weekly cadence — they're continuous. Planning systems that only run
+        on schedule leave a gap between reality and response. Continuous
+        planning eliminates the gap.
+      </p>
+    </div>
+  </section>
+
+  <CTA
+    title="Eliminate the Tuesday crisis"
+    description="See how continuous planning responds to disruptions in real-time."
+  />
+</PageLayout>

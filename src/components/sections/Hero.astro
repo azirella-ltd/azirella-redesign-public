@@ -1,0 +1,51 @@
+---
+import Button from '../ui/Button.astro';
+import Badge from '../ui/Badge.astro';
+---
+
+<section class="relative overflow-hidden bg-gradient-to-b from-primary-50/50 to-white">
+  <div class="container-wide section-padding">
+    <div class="mx-auto max-w-4xl text-center">
+      <Badge variant="primary">Autonomous Supply Chain Planning</Badge>
+
+      <h1 class="mt-6 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
+        AI agents that <span class="gradient-text">make decisions</span>,
+        not just recommendations
+      </h1>
+
+      <p class="mx-auto mt-6 max-w-2xl text-lg text-gray-600">
+        Autonomy replaces traditional planning workflows with autonomous AI agents
+        that continuously optimize your supply chain. 20-35% cost reduction
+        with full explainability and human override.
+      </p>
+
+      <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
+        <Button href="/contact" size="lg">
+          Request a Demo
+        </Button>
+        <Button href="/autonomy" variant="outline" size="lg">
+          See How It Works
+        </Button>
+      </div>
+
+      <div class="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-3">
+        <div class="rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-100">
+          <div class="text-3xl font-bold text-primary-600">11</div>
+          <div class="mt-1 text-sm text-gray-600">Autonomous AI Agents</div>
+        </div>
+        <div class="rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-100">
+          <div class="text-3xl font-bold text-primary-600">&lt;10ms</div>
+          <div class="mt-1 text-sm text-gray-600">Decision Latency</div>
+        </div>
+        <div class="rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-100">
+          <div class="text-3xl font-bold text-primary-600">20-35%</div>
+          <div class="mt-1 text-sm text-gray-600">Cost Reduction</div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Background decoration -->
+  <div class="absolute -top-40 right-0 -z-10 h-[500px] w-[500px] rounded-full bg-primary-100/30 blur-3xl"></div>
+  <div class="absolute -bottom-40 left-0 -z-10 h-[400px] w-[400px] rounded-full bg-accent-100/30 blur-3xl"></div>
+</section>

@@ -1,0 +1,71 @@
+export interface NavItem {
+  label: string;
+  href: string;
+  children?: NavItem[];
+}
+
+export const mainNav: NavItem[] = [
+  {
+    label: 'Product',
+    href: '/autonomy',
+    children: [
+      { label: 'Overview', href: '/autonomy' },
+      { label: 'Planning', href: '/autonomy/planning' },
+      { label: 'AI Agents', href: '/autonomy/ai-agents' },
+      { label: 'Execution', href: '/autonomy/execution' },
+      { label: 'Simulation', href: '/autonomy/simulation' },
+      { label: 'Stochastic Planning', href: '/autonomy/stochastic' },
+    ],
+  },
+  {
+    label: 'Solutions',
+    href: '/solutions',
+    children: [
+      { label: 'Manufacturer', href: '/solutions/manufacturer' },
+      { label: 'Distributor', href: '/solutions/distributor' },
+      { label: 'Retailer', href: '/solutions/retailer' },
+    ],
+  },
+  {
+    label: 'Learn',
+    href: '/learn',
+  },
+  {
+    label: 'Technology',
+    href: '/technology',
+  },
+  {
+    label: 'Blog',
+    href: '/blog',
+  },
+  {
+    label: 'About',
+    href: '/about',
+  },
+];
+
+export const footerNav = {
+  product: [
+    { label: 'Planning', href: '/autonomy/planning' },
+    { label: 'AI Agents', href: '/autonomy/ai-agents' },
+    { label: 'Execution', href: '/autonomy/execution' },
+    { label: 'Simulation', href: '/autonomy/simulation' },
+    { label: 'Stochastic Planning', href: '/autonomy/stochastic' },
+  ],
+  solutions: [
+    { label: 'Manufacturer', href: '/solutions/manufacturer' },
+    { label: 'Distributor', href: '/solutions/distributor' },
+    { label: 'Retailer', href: '/solutions/retailer' },
+  ],
+  resources: [
+    { label: 'Learn', href: '/learn' },
+    { label: 'Technology', href: '/technology' },
+    { label: 'Blog', href: '/blog' },
+    { label: 'Contact', href: '/contact' },
+  ],
+  company: [
+    { label: 'About', href: '/about' },
+    { label: 'Contact', href: '/contact' },
+    { label: 'Login', href: 'https://app.azirella.com' },
+  ],
+};
