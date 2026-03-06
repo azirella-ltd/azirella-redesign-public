@@ -1,0 +1,12 @@
+# CloudFlare Pages redirects
+# https://developers.cloudflare.com/pages/configuration/redirects/
+
+# Login redirect to Autonomy platform
+/login https://app.azirella.com 302
+
+# Legacy/alternative paths
+/product /autonomy 301
+/product/* /autonomy/:splat 301
+/platform /autonomy 301
+/demo /contact 301
+/request-demo /contact 301

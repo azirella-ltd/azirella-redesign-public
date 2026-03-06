@@ -1,0 +1,24 @@
+---
+// This page exists as a fallback. The _redirects file handles the 302 to app.azirella.com.
+// This page only renders if the redirect fails.
+import PageLayout from '../layouts/PageLayout.astro';
+---
+
+<PageLayout title="Login" description="Access the Autonomy platform.">
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-md text-center">
+        <h1 class="text-3xl font-bold text-gray-900">Redirecting to Autonomy</h1>
+        <p class="mt-4 text-gray-600">
+          You are being redirected to the Autonomy platform.
+        </p>
+        <a
+          href="https://app.azirella.com"
+          class="mt-8 inline-flex rounded-lg bg-primary-600 px-6 py-3 text-sm font-medium text-white hover:bg-primary-700"
+        >
+          Go to app.azirella.com
+        </a>
+      </div>
+    </div>
+  </section>
+</PageLayout>
