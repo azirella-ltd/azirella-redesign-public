@@ -28,8 +28,16 @@ import CTA from '../../components/sections/CTA.astro';
     <div class="container-narrow prose prose-lg max-w-none">
       <h2>What Is Decision Intelligence?</h2>
       <p>
-        Decision Intelligence is the discipline of turning information into better
-        actions at any setting, at any scale. It unifies three sub-disciplines that
+        Gartner defines Decision Intelligence as <em>"a practical discipline that
+        advances decision making by explicitly understanding and engineering how
+        decisions are made, and how outcomes are evaluated, managed and improved
+        via feedback."</em> By digitizing and modeling decisions as assets, DI bridges
+        the insight-to-action gap.
+      </p>
+      <p>
+        Cassie Kozyrkov, Google's first Chief Decision Scientist, frames it as
+        <em>"the discipline of turning information into better actions at any
+        setting, at any scale"</em> — unifying three sub-disciplines that
         traditionally operate in silos:
       </p>
       <ul>
@@ -258,16 +266,121 @@ import CTA from '../../components/sections/CTA.astro';
           </div>
         </div>
 
-        <div class="mt-8 rounded-xl border-2 border-primary-100 bg-primary-50/50 p-6">
-          <h3 class="font-semibold text-gray-900">Autonomy vs. Horizontal DI Platforms</h3>
-          <p class="mt-2 text-sm text-gray-600">
-            Gartner's MQ Leaders (SAS, FICO, Aera Technology) are horizontal platforms
-            that require extensive customization for supply chain. Autonomy is the first
-            <strong>purpose-built DI platform for supply chain</strong> — delivering Gartner's full
-            DI lifecycle natively with 35 AWS SC entities, 11 specialized agents,
-            and 21 probability distribution types. No customization required for
-            stocking, ordering, and allocation decisions.
-          </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Four Interdependent SC Technologies -->
+  <section class="section-padding bg-gray-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-bold text-gray-900">Four Interdependent Technologies</h2>
+        <p class="mt-4 text-gray-600">
+          Gartner's 2025 Hype Cycle for Supply Chain Planning identifies four technologies
+          as "interdependent levers of change, not individual trends." Autonomy implements
+          all four natively.
+        </p>
+
+        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+          <div class="rounded-xl border border-gray-200 bg-white p-6">
+            <h3 class="font-semibold text-gray-900">Decision-Centric Planning</h3>
+            <p class="mt-1 text-xs font-medium text-primary-600">Innovation Trigger</p>
+            <p class="mt-2 text-sm text-gray-600">
+              The organizing principle. Shift from periodic batch planning to continuous
+              decision execution. Every recurring choice modeled as a repeatable decision asset.
+            </p>
+          </div>
+          <div class="rounded-xl border border-gray-200 bg-white p-6">
+            <h3 class="font-semibold text-gray-900">Agentic AI</h3>
+            <p class="mt-1 text-xs font-medium text-primary-600">Innovation Trigger</p>
+            <p class="mt-2 text-sm text-gray-600">
+              Autonomous agents specialized in different areas interact seamlessly,
+              creating integrated supply chain views. Autonomy deploys 11 per site today.
+            </p>
+          </div>
+          <div class="rounded-xl border border-gray-200 bg-white p-6">
+            <h3 class="font-semibold text-gray-900">Autonomous Planning</h3>
+            <p class="mt-1 text-xs font-medium text-primary-600">Trough → Slope of Enlightenment</p>
+            <p class="mt-2 text-sm text-gray-600">
+              Demands a cultural shift from people-centric to decision-centric.
+              Measured maturity progression governs the transition.
+            </p>
+          </div>
+          <div class="rounded-xl border border-gray-200 bg-white p-6">
+            <h3 class="font-semibold text-gray-900">Explainable AI</h3>
+            <p class="mt-1 text-xs font-medium text-primary-600">Slope of Enlightenment</p>
+            <p class="mt-2 text-sm text-gray-600">
+              Proven but underused. Every Autonomy agent decision includes reasoning
+              with evidence citations and confidence scores. Ask Why at any point.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Competitive Comparison -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-2xl font-bold text-gray-900">Autonomy vs. Horizontal DI Platforms</h2>
+        <p class="mt-4 text-gray-600">
+          Gartner's MQ Leaders (SAS, FICO, Aera Technology) are horizontal platforms
+          that require extensive customization for supply chain.
+        </p>
+
+        <div class="mt-8 overflow-x-auto">
+          <table class="w-full text-sm">
+            <thead>
+              <tr class="border-b-2 border-gray-200">
+                <th class="py-3 pr-4 text-left font-semibold text-gray-900">Capability</th>
+                <th class="py-3 px-4 text-left font-semibold text-gray-500">Horizontal DIPs</th>
+                <th class="py-3 pl-4 text-left font-semibold text-primary-700">Autonomy</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-100">
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Decision Modeling</td>
+                <td class="py-3 px-4 text-gray-500">Generic business rules</td>
+                <td class="py-3 pl-4 text-gray-700">Domain-specific: Powell SDAM for supply chain</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Decision Execution</td>
+                <td class="py-3 px-4 text-gray-500">Rules engines, workflow</td>
+                <td class="py-3 pl-4 text-gray-700">Real-time neural agents (TRM, &lt;10ms)</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Decision Monitoring</td>
+                <td class="py-3 px-4 text-gray-500">BI dashboards</td>
+                <td class="py-3 pl-4 text-gray-700">Conformal prediction + CRPS + CDC triggers</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Decision Governance</td>
+                <td class="py-3 px-4 text-gray-500">Audit logs</td>
+                <td class="py-3 pl-4 text-gray-700">Bayesian override tracking + causal inference</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Supply Chain Domain</td>
+                <td class="py-3 px-4 text-gray-500">Bolt-on or absent</td>
+                <td class="py-3 pl-4 text-gray-700">Native (35 AWS SC entities, 8 policy types)</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Agentic AI</td>
+                <td class="py-3 px-4 text-gray-500">Early / experimental</td>
+                <td class="py-3 pl-4 text-gray-700">11 production agents per site, multi-site coordination</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Probabilistic Planning</td>
+                <td class="py-3 px-4 text-gray-500">Limited</td>
+                <td class="py-3 pl-4 text-gray-700">21 distributions, Monte Carlo, CRPS scoring</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Learning from Overrides</td>
+                <td class="py-3 px-4 text-gray-500">Basic</td>
+                <td class="py-3 pl-4 text-gray-700">Bayesian posteriors + causal forests</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
       </div>
     </div>

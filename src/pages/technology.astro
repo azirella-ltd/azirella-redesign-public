@@ -108,6 +108,33 @@ import CTA from '../components/sections/CTA.astro';
         degradation), it routes to operational replanning (tGNN) or strategic
         replanning (S&OP GraphSAGE) automatically.
       </p>
+
+      <h2>Gartner SCOR Metrics Hierarchy</h2>
+      <p>
+        Autonomy implements the industry-standard SCOR (Supply Chain Operations Reference)
+        metrics framework across three tiers that cascade from strategic assessment to
+        operational correction:
+      </p>
+      <ol>
+        <li>
+          <strong>Assess (Strategic)</strong> — Executive health check. Revenue growth,
+          EBIT margin, return on capital employed. Evaluated by S&OP GraphSAGE at weekly/monthly cadence.
+        </li>
+        <li>
+          <strong>Diagnose (Tactical)</strong> — Cash-flow diagnostics. Inventory turns,
+          cash-to-cash cycle, OTIF. Evaluated by the Execution tGNN at daily cadence.
+        </li>
+        <li>
+          <strong>Correct (Operational)</strong> — Root cause and action. Per-agent
+          execution metrics: decision accuracy, throughput, override rate, touchless rate.
+          Evaluated by 11 TRM agents at per-decision cadence.
+        </li>
+      </ol>
+      <p>
+        Each tier maps to SCOR performance attributes — Reliability, Responsiveness,
+        Agility, Cost, Asset Management — ensuring metrics speak the same language
+        as existing supply chain governance frameworks.
+      </p>
     </div>
   </section>
 
