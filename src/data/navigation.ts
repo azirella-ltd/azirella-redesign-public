@@ -10,6 +10,7 @@ export const mainNav: NavItem[] = [
     href: '/autonomy',
     children: [
       { label: 'Overview', href: '/autonomy' },
+      { label: 'Decision Intelligence', href: '/autonomy/decision-intelligence' },
       { label: 'Planning', href: '/autonomy/planning' },
       { label: 'AI Agents', href: '/autonomy/ai-agents' },
       { label: 'Execution', href: '/autonomy/execution' },
@@ -46,6 +47,7 @@ export const mainNav: NavItem[] = [
 
 export const footerNav = {
   product: [
+    { label: 'Decision Intelligence', href: '/autonomy/decision-intelligence' },
     { label: 'Planning', href: '/autonomy/planning' },
     { label: 'AI Agents', href: '/autonomy/ai-agents' },
     { label: 'Execution', href: '/autonomy/execution' },

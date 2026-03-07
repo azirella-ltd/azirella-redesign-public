@@ -9,33 +9,33 @@ import CTA from '../components/sections/CTA.astro';
 
 const differentiators = [
   {
-    title: 'Continuous, Not Periodic',
-    description: 'Events trigger replanning in minutes, not days. No more waiting for the Monday MPS run while Tuesday\'s disruption erodes service levels.',
-    icon: '⚡',
-  },
-  {
-    title: 'Decisions, Not Forecasts',
-    description: 'The unit of output is a decision measured in dollars saved, not a forecast measured in accuracy percentage. Every recommendation has an expected economic impact.',
+    title: 'Decisions as First-Class Assets',
+    description: 'Every recurring decision — stocking, ordering, allocating — is a trackable digital asset with defined inputs, logic, ownership, and measured outcomes. Not an implicit output of a planning run.',
     icon: '🎯',
   },
   {
-    title: 'Compounding Knowledge',
-    description: 'Every decision, override, and outcome trains the system. Your team\'s judgment becomes institutional memory that compounds over time.',
+    title: 'Full Decision Lifecycle',
+    description: 'Model, orchestrate, monitor, and govern decisions end-to-end. From decision modeling (Powell SDAM) through execution (TRM agents) to outcome tracking and continuous learning.',
+    icon: '🔄',
+  },
+  {
+    title: 'Measured Maturity Progression',
+    description: 'Progress from Support to Augmentation to Automation — governed by measured decision quality, not arbitrary trust thresholds. Bayesian posteriors track override effectiveness.',
     icon: '📈',
   },
   {
     title: 'Full Explainability',
-    description: 'Every AI decision comes with reasoning grounded in specific data: this order, this inventory level, this lead time. Not a black box.',
+    description: 'Every AI decision comes with reasoning grounded in specific data: this order, this inventory level, this lead time. Ask Why at any point in the decision chain.',
     icon: '🔍',
   },
   {
     title: 'Guardrail Governance',
-    description: 'Set business rules — max order value, min service level, cost ceiling. The system acts within bounds automatically and escalates what exceeds them.',
+    description: 'Set business rules — max order value, min service level, cost ceiling. Agents act within bounds automatically and escalate what exceeds them. Every override teaches the system.',
     icon: '🛡️',
   },
   {
-    title: 'AWS SC Compatible',
-    description: 'Built on the AWS Supply Chain data model (35 entities). Integrates with SAP S/4HANA, ECC, and APO. No proprietary data formats.',
+    title: 'Domain-Native Intelligence',
+    description: 'Purpose-built for supply chain with 35 AWS SC entities, 11 specialized agents, and 21 distribution types. Not a generic DI platform that requires customization.',
     icon: '🔗',
   },
 ];
@@ -56,26 +56,37 @@ const stats = [
   <HowItWorks />
 
   <Features
-    title="Why Autonomy Is Different"
-    subtitle="Not another planning tool. A fundamentally different operating model."
+    title="A Decision Intelligence Platform, Not a Planning Tool"
+    subtitle="Autonomy implements Gartner's full DI lifecycle — model, orchestrate, monitor, govern — natively for supply chain."
     features={differentiators}
   />
 
   <Stats stats={stats} title="Built for Enterprise Scale" />
 
-  <!-- Social Proof / Methodology -->
+  <!-- Research & Frameworks -->
   <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="mx-auto max-w-3xl text-center">
         <h2 class="text-3xl font-bold tracking-tight text-gray-900 sm:text-4xl">
-          Grounded in Research
+          Grounded in Research & Industry Frameworks
         </h2>
         <p class="mt-4 text-lg text-gray-600">
-          Autonomy's architecture draws from peer-reviewed research and proven frameworks.
+          Autonomy's architecture draws from Gartner's Decision Intelligence framework,
+          peer-reviewed research, and proven decision science.
         </p>
       </div>
 
-      <div class="mx-auto mt-12 grid max-w-4xl gap-6 sm:grid-cols-2">
+      <div class="mx-auto mt-12 grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-xl border-2 border-primary-100 bg-primary-50/50 p-6">
+          <h3 class="font-semibold text-gray-900">Gartner Decision Intelligence</h3>
+          <p class="mt-1 text-sm font-medium text-primary-600">DIP Framework (2026)</p>
+          <p class="mt-2 text-sm text-gray-600">
+            Autonomy implements Gartner's full DI lifecycle: decision modeling,
+            orchestration, monitoring, and governance. 50% of SCM solutions
+            will use intelligent agents by 2030.
+          </p>
+        </div>
+
         <div class="rounded-xl border border-gray-100 bg-gray-50 p-6">
           <h3 class="font-semibold text-gray-900">Warren B. Powell</h3>
           <p class="mt-1 text-sm font-medium text-primary-600">Sequential Decision Analytics</p>
@@ -87,12 +98,21 @@ const stats = [
         </div>
 
         <div class="rounded-xl border border-gray-100 bg-gray-50 p-6">
+          <h3 class="font-semibold text-gray-900">Cassie Kozyrkov</h3>
+          <p class="mt-1 text-sm font-medium text-primary-600">Decision Science (Google)</p>
+          <p class="mt-2 text-sm text-gray-600">
+            Decision Intelligence as the discipline of turning information into
+            better actions. Analytics, statistics, and ML unified through
+            decision quality, not just prediction accuracy.
+          </p>
+        </div>
+
+        <div class="rounded-xl border border-gray-100 bg-gray-50 p-6">
           <h3 class="font-semibold text-gray-900">Samsung SAIL Montreal</h3>
           <p class="mt-1 text-sm font-medium text-primary-600">Tiny Recursive Models</p>
           <p class="mt-2 text-sm text-gray-600">
-            Research showing a 7M-parameter recursive network outperforms
-            671B-parameter LLMs on structured reasoning. The foundation
-            for our TRM agents.
+            A 7M-parameter recursive network outperforms 671B-parameter LLMs
+            on structured reasoning. The foundation for our TRM agents.
           </p>
         </div>
 
@@ -107,12 +127,12 @@ const stats = [
         </div>
 
         <div class="rounded-xl border border-gray-100 bg-gray-50 p-6">
-          <h3 class="font-semibold text-gray-900">AWS Supply Chain</h3>
-          <p class="mt-1 text-sm font-medium text-primary-600">Enterprise Data Model</p>
+          <h3 class="font-semibold text-gray-900">Lorien Pratt</h3>
+          <p class="mt-1 text-sm font-medium text-primary-600">Causal Decision Diagrams</p>
           <p class="mt-2 text-sm text-gray-600">
-            100% compliance with the AWS Supply Chain data model
-            (35/35 entities). SAP integration via RFC, OData, and CSV
-            for enterprise deployment.
+            Decisions as digital assets with explicit causal chains from
+            levers through intermediaries to outcomes. Every TRM agent
+            maps to a formal CDD.
           </p>
         </div>
       </div>

@@ -1,0 +1,157 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Decision Intelligence for Supply Chain"
+  description="How Gartner's Decision Intelligence framework transforms supply chain planning from data-driven to decision-centric."
+>
+  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/learn" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Learn</a>
+        <span class="mt-4 inline-flex rounded-full bg-primary-50 px-3 py-1 text-xs font-medium text-primary-700">Framework</span>
+        <h1 class="mt-3 text-4xl font-bold tracking-tight text-gray-900">Decision Intelligence for Supply Chain</h1>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>The Shift from Data-Driven to Decision-Centric</h2>
+      <p>
+        For the past decade, "data-driven" has been the aspiration for supply chain
+        organizations. Invest in data lakes, build dashboards, hire data scientists,
+        and better decisions will follow. But data doesn't make decisions. People do.
+        And increasingly, AI agents do.
+      </p>
+      <p>
+        Gartner predicts that by 2028, 25% of CDAO vision statements will become
+        "decision-centric," surpassing "data-driven." The shift is from instrumenting
+        what you can <em>see</em> to instrumenting what you can <em>do</em>.
+      </p>
+
+      <h2>What Is Decision Intelligence?</h2>
+      <p>
+        Cassie Kozyrkov, Google's first Chief Decision Scientist, defines Decision
+        Intelligence as "the discipline of turning information into better actions
+        at any setting, at any scale." It unifies three sub-disciplines:
+      </p>
+      <ul>
+        <li><strong>Applied Data Science</strong> — Analytics, statistics, ML for extracting insights from data</li>
+        <li><strong>Social Science</strong> — Group dynamics, stakeholder perspectives, cognitive biases that affect decisions</li>
+        <li><strong>Managerial Science</strong> — Goal alignment, process management, organizational structure</li>
+      </ul>
+      <p>
+        The key insight: <strong>outcome = decision quality x luck</strong>. You can't control
+        luck (external randomness). You can only control the quality of your decision
+        process. Therefore, track decision quality — not just outcomes.
+      </p>
+
+      <h2>Gartner's DI Platform Framework</h2>
+      <p>
+        In January 2026, Gartner published the inaugural Magic Quadrant for Decision
+        Intelligence Platforms, defining four critical lifecycle capabilities:
+      </p>
+      <ol>
+        <li><strong>Decision Modeling</strong> — Explicitly define decision structure, inputs, logic, constraints, and ownership</li>
+        <li><strong>Decision Orchestration</strong> — Coordinate execution flows across systems and agents</li>
+        <li><strong>Decision Monitoring</strong> — Track outcomes, detect drift, measure quality</li>
+        <li><strong>Decision Governance</strong> — Ensure compliance, auditability, and trustworthiness</li>
+      </ol>
+      <p>
+        Gartner also defined four use cases: Decision Stewardship (governance),
+        Decision Analysis (analytical workflows), Decision Engineering (orchestration),
+        and Decision Science (blended AI reasoning).
+      </p>
+
+      <h2>Decisions as Digital Assets</h2>
+      <p>
+        Dr. Lorien Pratt's work on Causal Decision Diagrams (CDDs) provides the
+        visual framework for treating decisions as trackable assets. Every decision has:
+      </p>
+      <ul>
+        <li><strong>Decision Levers</strong> — What actions can be taken?</li>
+        <li><strong>Externals</strong> — What factors are outside control?</li>
+        <li><strong>Intermediaries</strong> — What leading indicators connect actions to outcomes?</li>
+        <li><strong>Outcomes</strong> — What ultimate goals are affected?</li>
+      </ul>
+      <p>
+        When you formalize this structure, decisions become assets you can catalog,
+        track, improve, and automate — rather than implicit outputs of planning runs.
+      </p>
+
+      <h2>The Three Types of Data Analysis</h2>
+      <p>
+        Kozyrkov classifies data analysis by decision volume, and this maps directly
+        to supply chain decision tiers:
+      </p>
+      <table>
+        <thead>
+          <tr><th>Type</th><th>Decision Count</th><th>Supply Chain Example</th></tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td><strong>Analytics</strong></td>
+            <td>Zero (exploration)</td>
+            <td>Dashboard KPIs, probabilistic balanced scorecard</td>
+          </tr>
+          <tr>
+            <td><strong>Statistics</strong></td>
+            <td>Few (high-stakes)</td>
+            <td>S&OP policy parameters, network design decisions</td>
+          </tr>
+          <tr>
+            <td><strong>ML/AI</strong></td>
+            <td>Many (routine)</td>
+            <td>TRM agent decisions (100+ per second)</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        The key mistake: using ML (designed for many routine decisions) for
+        decisions that need Statistics (few, high-stakes). Or using Analytics
+        (exploration, no decision) when you need ML (scale). Matching the
+        approach to the decision type is the core of DI.
+      </p>
+
+      <h2>Maturity Progression</h2>
+      <p>
+        Decision Intelligence maturity follows three levels:
+      </p>
+      <ol>
+        <li><strong>Decision Support</strong> — Human in the loop. System provides insights. (Traditional BI/planning)</li>
+        <li><strong>Decision Augmentation</strong> — Human on the loop. AI recommends, human approves. Overrides are captured. (Copilot mode)</li>
+        <li><strong>Decision Automation</strong> — Human out of the loop. AI executes within guardrails. Full auditability. (Autonomous mode)</li>
+      </ol>
+      <p>
+        The progression must be <strong>earned through measured decision quality</strong>,
+        not declared by management fiat. Bayesian posteriors track override
+        effectiveness. Conformal prediction provides calibrated confidence.
+        When the data shows the AI consistently makes better decisions than
+        human intervention, the guardrails can safely expand.
+      </p>
+
+      <h2>Why This Matters for Supply Chain</h2>
+      <p>
+        Gartner predicts 50% of SCM solutions will use intelligent agents by 2030.
+        The organizations that instrument their decisions now — tracking quality,
+        capturing overrides, measuring outcomes — will have the training data and
+        institutional knowledge to deploy autonomous agents effectively.
+      </p>
+      <p>
+        Those that don't will be starting from scratch: no decision history, no
+        override patterns, no measured baselines. The compounding advantage of
+        decision intelligence starts the day you begin treating decisions as assets.
+      </p>
+    </div>
+  </section>
+
+  <CTA
+    title="See Decision Intelligence in practice"
+    description="Walk through how Autonomy models, executes, monitors, and governs supply chain decisions."
+    secondaryLabel="Explore the platform"
+    secondaryHref="/autonomy/decision-intelligence"
+  />
+</PageLayout>
