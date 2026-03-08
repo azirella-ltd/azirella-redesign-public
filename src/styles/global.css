@@ -26,6 +26,18 @@
   }
 
   .gradient-text {
-    @apply bg-gradient-to-r from-primary-600 to-accent-500 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-primary-500 to-accent-500 bg-clip-text text-transparent;
+  }
+
+  .gradient-text-light {
+    @apply bg-gradient-to-r from-white to-accent-400 bg-clip-text text-transparent;
+  }
+
+  .glass-card {
+    @apply rounded-xl bg-white/10 p-6 backdrop-blur-sm ring-1 ring-white/20;
+  }
+
+  .shadow-purple {
+    box-shadow: 0 10px 40px -10px rgba(124, 58, 237, 0.15);
   }
 }

@@ -1,0 +1,21 @@
+---
+interface Props {
+  variant?: 'wave-down' | 'wave-up';
+  fillColor?: string;
+  class?: string;
+}
+
+const { variant = 'wave-down', fillColor = 'white', class: className = '' } = Astro.props;
+---
+
+<div class:list={['w-full overflow-hidden leading-none', className]}>
+  {variant === 'wave-down' ? (
+    <svg class="relative block h-12 w-full md:h-20" viewBox="0 0 1440 80" preserveAspectRatio="none" fill={fillColor}>
+      <path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,70 1440,60 L1440,80 L0,80 Z"></path>
+    </svg>
+  ) : (
+    <svg class="relative block h-12 w-full md:h-20" viewBox="0 0 1440 80" preserveAspectRatio="none" fill={fillColor}>
+      <path d="M0,20 C360,-20 720,60 1080,20 C1260,0 1380,-10 1440,0 L1440,0 L0,0 Z"></path>
+    </svg>
+  )}
+</div>

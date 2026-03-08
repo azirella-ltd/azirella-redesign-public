@@ -1,19 +1,20 @@
 ---
 import Button from '../ui/Button.astro';
-import Badge from '../ui/Badge.astro';
 ---
 
-<section class="relative overflow-hidden bg-gradient-to-b from-primary-50/50 to-white">
+<section class="relative overflow-hidden bg-gradient-to-b from-primary-950 via-primary-900 to-primary-800">
   <div class="container-wide section-padding">
     <div class="mx-auto max-w-4xl text-center">
-      <Badge variant="primary">Decision Intelligence Platform for Supply Chain</Badge>
+      <span class="inline-flex items-center rounded-full bg-primary-800/50 px-3 py-1 text-xs font-medium text-primary-200 ring-1 ring-inset ring-primary-500/30">
+        Decision Intelligence Platform for Supply Chain
+      </span>
 
-      <h1 class="mt-6 text-4xl font-bold tracking-tight text-gray-900 sm:text-5xl lg:text-6xl">
-        AI agents that <span class="gradient-text">make decisions</span>,
+      <h1 class="mt-6 text-4xl font-bold tracking-tight text-white sm:text-5xl lg:text-6xl">
+        AI agents that <span class="gradient-text-light">make decisions</span>,
         not just recommendations
       </h1>
 
-      <p class="mx-auto mt-6 max-w-2xl text-lg text-gray-600">
+      <p class="mx-auto mt-6 max-w-2xl text-lg text-primary-200">
         Autonomy is the first purpose-built Decision Intelligence Platform for
         supply chain — modeling, orchestrating, monitoring, and governing every
         planning decision with autonomous AI agents. 20-35% cost reduction
@@ -21,32 +22,209 @@ import Badge from '../ui/Badge.astro';
       </p>
 
       <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-        <Button href="/contact" size="lg">
+        <Button href="/contact" variant="white" size="lg">
           Request a Demo
         </Button>
-        <Button href="/autonomy" variant="outline" size="lg">
+        <a href="/autonomy" class="inline-flex items-center justify-center rounded-lg border-2 border-white/30 px-6 py-3 text-base font-medium text-white transition-all duration-200 hover:bg-white/10">
           See How It Works
-        </Button>
+        </a>
       </div>
 
-      <div class="mt-16 grid grid-cols-1 gap-6 sm:grid-cols-3">
-        <div class="rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-100">
-          <div class="text-3xl font-bold text-primary-600">11</div>
-          <div class="mt-1 text-sm text-gray-600">Autonomous AI Agents</div>
-        </div>
-        <div class="rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-100">
-          <div class="text-3xl font-bold text-primary-600">&lt;10ms</div>
-          <div class="mt-1 text-sm text-gray-600">Decision Latency</div>
-        </div>
-        <div class="rounded-xl bg-white p-6 shadow-sm ring-1 ring-gray-100">
-          <div class="text-3xl font-bold text-primary-600">20-35%</div>
-          <div class="mt-1 text-sm text-gray-600">Cost Reduction</div>
+      <!-- Vertical Synchronization — 4-Layer Agent Hierarchy -->
+      <div class="mx-auto mt-16 max-w-4xl">
+        <div class="relative">
+
+          <!-- LEFT: Context & Guardrails flowing DOWN -->
+          <div class="pointer-events-none absolute -left-2 top-0 bottom-0 hidden w-28 lg:block">
+            <svg class="absolute left-12 top-4 h-[calc(100%-40px)]" width="20" viewBox="0 0 20 500" preserveAspectRatio="none" fill="none">
+              <path d="M10 0 L10 490" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" />
+              <path d="M4 482 L10 496 L16 482" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none" />
+            </svg>
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 -rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-accent-400/70">
+              Context &amp; Guardrails
+            </div>
+          </div>
+
+          <!-- RIGHT: Feedback & Outcomes flowing UP -->
+          <div class="pointer-events-none absolute -right-2 top-0 bottom-0 hidden w-28 lg:block">
+            <svg class="absolute right-12 top-4 h-[calc(100%-40px)]" width="20" viewBox="0 0 20 500" preserveAspectRatio="none" fill="none">
+              <path d="M10 496 L10 6" stroke="rgba(196,181,253,0.35)" stroke-width="1.5" />
+              <path d="M4 14 L10 0 L16 14" stroke="rgba(196,181,253,0.5)" stroke-width="1.5" fill="none" />
+            </svg>
+            <div class="absolute right-0 top-1/2 -translate-y-1/2 rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-primary-400/70">
+              Feedback &amp; Outcomes
+            </div>
+          </div>
+
+          <!-- TIER CONTENT -->
+          <div class="mx-auto max-w-3xl">
+
+            <!-- ═══ LAYER 4: S&OP — Strategic ═══ -->
+            <div class="flex justify-center">
+              <div class="glass-card w-full max-w-lg text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Strategic &middot; Weekly</div>
+                <div class="mt-1 text-lg font-bold text-white">S&OP</div>
+                <div class="mt-1 text-xs text-primary-300">Policy parameters &theta; &middot; Cross-functional alignment &middot; Risk scoring &middot; Demand-supply balancing</div>
+              </div>
+            </div>
+
+            <!-- Bidirectional: S&OP ↔ Network -->
+            <div class="flex justify-center py-0.5">
+              <svg class="h-7 w-48" viewBox="0 0 192 28" fill="none">
+                <path d="M48 0 L48 20" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" /><path d="M44 15 L48 22 L52 15" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none" />
+                <path d="M96 0 L96 20" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" /><path d="M92 15 L96 22 L100 15" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none" />
+                <path d="M144 0 L144 20" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" /><path d="M140 15 L144 22 L148 15" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none" />
+                <path d="M64 28 L64 8" stroke="rgba(196,181,253,0.4)" stroke-width="1" stroke-dasharray="3 2" /><path d="M60 13 L64 6 L68 13" stroke="rgba(196,181,253,0.4)" stroke-width="1" fill="none" />
+                <path d="M112 28 L112 8" stroke="rgba(196,181,253,0.4)" stroke-width="1" stroke-dasharray="3 2" /><path d="M108 13 L112 6 L116 13" stroke="rgba(196,181,253,0.4)" stroke-width="1" fill="none" />
+                <path d="M160 28 L160 8" stroke="rgba(196,181,253,0.4)" stroke-width="1" stroke-dasharray="3 2" /><path d="M156 13 L160 6 L164 13" stroke="rgba(196,181,253,0.4)" stroke-width="1" fill="none" />
+              </svg>
+            </div>
+
+            <!-- ═══ LAYER 3: Tactical — Network ═══ -->
+            <div class="grid grid-cols-3 gap-3">
+              <div class="rounded-xl bg-white/[0.07] p-3 text-center ring-1 ring-white/10">
+                <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Network &middot; Daily</div>
+                <div class="mt-1 text-sm font-bold text-white">Demand Planning</div>
+                <div class="mt-0.5 text-[10px] text-primary-300">Forecasting &middot; Sensing</div>
+              </div>
+              <div class="rounded-xl bg-white/[0.07] p-3 text-center ring-1 ring-white/10">
+                <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Network &middot; Daily</div>
+                <div class="mt-1 text-sm font-bold text-white">Supply Planning</div>
+                <div class="mt-0.5 text-[10px] text-primary-300">MPS &middot; MRP &middot; Sourcing</div>
+              </div>
+              <div class="rounded-xl bg-white/[0.07] p-3 text-center ring-1 ring-white/10">
+                <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Network &middot; Daily</div>
+                <div class="mt-1 text-sm font-bold text-white">Inventory Optimization</div>
+                <div class="mt-0.5 text-[10px] text-primary-300">Buffers &middot; Rebalancing</div>
+              </div>
+            </div>
+
+            <!-- Bidirectional: Network ↔ Site Coordination -->
+            <div class="flex justify-center py-0.5">
+              <svg class="h-7 w-64" viewBox="0 0 256 28" fill="none">
+                <path d="M43 0 L43 20" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" /><path d="M39 15 L43 22 L47 15" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" fill="none" />
+                <path d="M85 0 L85 20" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" /><path d="M81 15 L85 22 L89 15" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" fill="none" />
+                <path d="M128 0 L128 20" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" /><path d="M124 15 L128 22 L132 15" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" fill="none" />
+                <path d="M171 0 L171 20" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" /><path d="M167 15 L171 22 L175 15" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" fill="none" />
+                <path d="M213 0 L213 20" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" /><path d="M209 15 L213 22 L217 15" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" fill="none" />
+                <path d="M56 28 L56 8" stroke="rgba(196,181,253,0.35)" stroke-width="1" stroke-dasharray="3 2" /><path d="M52 13 L56 6 L60 13" stroke="rgba(196,181,253,0.35)" stroke-width="1" fill="none" />
+                <path d="M99 28 L99 8" stroke="rgba(196,181,253,0.35)" stroke-width="1" stroke-dasharray="3 2" /><path d="M95 13 L99 6 L103 13" stroke="rgba(196,181,253,0.35)" stroke-width="1" fill="none" />
+                <path d="M142 28 L142 8" stroke="rgba(196,181,253,0.35)" stroke-width="1" stroke-dasharray="3 2" /><path d="M138 13 L142 6 L146 13" stroke="rgba(196,181,253,0.35)" stroke-width="1" fill="none" />
+                <path d="M184 28 L184 8" stroke="rgba(196,181,253,0.35)" stroke-width="1" stroke-dasharray="3 2" /><path d="M180 13 L184 6 L188 13" stroke="rgba(196,181,253,0.35)" stroke-width="1" fill="none" />
+                <path d="M227 28 L227 8" stroke="rgba(196,181,253,0.35)" stroke-width="1" stroke-dasharray="3 2" /><path d="M223 13 L227 6 L231 13" stroke="rgba(196,181,253,0.35)" stroke-width="1" fill="none" />
+              </svg>
+            </div>
+
+            <!-- ═══ LAYER 2: Operational — Site ═══ -->
+            <div class="grid grid-cols-5 gap-2">
+              <div class="rounded-xl bg-white/[0.06] p-2.5 text-center ring-1 ring-white/10">
+                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Shift</div>
+                <div class="mt-0.5 text-xs font-bold text-white">Plant A</div>
+                <div class="mt-0.5 text-[9px] text-primary-300">Cross-function trade-offs</div>
+              </div>
+              <div class="rounded-xl bg-white/[0.06] p-2.5 text-center ring-1 ring-white/10">
+                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Shift</div>
+                <div class="mt-0.5 text-xs font-bold text-white">DC West</div>
+                <div class="mt-0.5 text-[9px] text-primary-300">Urgency modulation</div>
+              </div>
+              <div class="rounded-xl bg-white/[0.06] p-2.5 text-center ring-1 ring-white/10">
+                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Shift</div>
+                <div class="mt-0.5 text-xs font-bold text-white">DC East</div>
+                <div class="mt-0.5 text-[9px] text-primary-300">Causal coordination</div>
+              </div>
+              <div class="rounded-xl bg-white/[0.06] p-2.5 text-center ring-1 ring-white/10">
+                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Shift</div>
+                <div class="mt-0.5 text-xs font-bold text-white">Plant B</div>
+                <div class="mt-0.5 text-[9px] text-primary-300">Bottleneck detection</div>
+              </div>
+              <div class="rounded-xl bg-white/[0.06] p-2.5 text-center ring-1 ring-white/10">
+                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Shift</div>
+                <div class="mt-0.5 text-xs font-bold text-white">DC Central</div>
+                <div class="mt-0.5 text-[9px] text-primary-300">Synergy signals</div>
+              </div>
+            </div>
+
+            <!-- Bidirectional: Site Coordination ↔ Execution -->
+            <div class="flex justify-center py-0.5">
+              <svg class="h-7 w-80" viewBox="0 0 320 28" fill="none">
+                <path d="M27 0 L27 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M24 15 L27 22 L30 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M75 0 L75 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M72 15 L75 22 L78 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M123 0 L123 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M120 15 L123 22 L126 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M160 0 L160 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M157 15 L160 22 L163 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M197 0 L197 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M194 15 L197 22 L200 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M245 0 L245 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M242 15 L245 22 L248 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M293 0 L293 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M290 15 L293 22 L296 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M40 28 L40 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M37 13 L40 6 L43 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M88 28 L88 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M85 13 L88 6 L91 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M136 28 L136 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M133 13 L136 6 L139 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M184 28 L184 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M181 13 L184 6 L187 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M232 28 L232 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M229 13 L232 6 L235 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M280 28 L280 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M277 13 L280 6 L283 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+              </svg>
+            </div>
+
+            <!-- ═══ LAYER 1: Execution — Function/Job ═══ -->
+            <div class="grid grid-cols-7 gap-1.5">
+              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/10">
+                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
+                <div class="mt-0.5 text-[11px] font-semibold text-white">ATP</div>
+              </div>
+              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/10">
+                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
+                <div class="mt-0.5 text-[11px] font-semibold text-white">PO</div>
+              </div>
+              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/10">
+                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
+                <div class="mt-0.5 text-[11px] font-semibold text-white">MO</div>
+              </div>
+              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/10">
+                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
+                <div class="mt-0.5 text-[11px] font-semibold text-white">TO</div>
+              </div>
+              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/10">
+                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
+                <div class="mt-0.5 text-[11px] font-semibold text-white">Quality</div>
+              </div>
+              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/10">
+                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
+                <div class="mt-0.5 text-[11px] font-semibold text-white">Maint.</div>
+              </div>
+              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/10">
+                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
+                <div class="mt-0.5 text-[11px] font-semibold text-white">+5 more</div>
+              </div>
+            </div>
+
+            <!-- Legend -->
+            <div class="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[11px] text-primary-300">
+              <span class="flex items-center gap-1.5">
+                <svg class="h-3 w-5" viewBox="0 0 20 12" fill="none"><path d="M10 0 L10 8" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" /><path d="M7 5 L10 10 L13 5" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" fill="none" /></svg>
+                Context &amp; guardrails down
+              </span>
+              <span class="flex items-center gap-1.5">
+                <svg class="h-3 w-5" viewBox="0 0 20 12" fill="none"><path d="M10 12 L10 4" stroke="rgba(196,181,253,0.7)" stroke-width="1.5" stroke-dasharray="3 2" /><path d="M7 7 L10 2 L13 7" stroke="rgba(196,181,253,0.7)" stroke-width="1.5" fill="none" /></svg>
+                Feedback &amp; outcomes up
+              </span>
+              <span class="flex items-center gap-1.5">
+                <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent-400"></span>
+                4 layers &middot; 11 agents &middot; 20-35% cost reduction
+              </span>
+            </div>
+
+          </div>
         </div>
       </div>
     </div>
   </div>
 
   <!-- Background decoration -->
-  <div class="absolute -top-40 right-0 -z-10 h-[500px] w-[500px] rounded-full bg-primary-100/30 blur-3xl"></div>
-  <div class="absolute -bottom-40 left-0 -z-10 h-[400px] w-[400px] rounded-full bg-accent-100/30 blur-3xl"></div>
+  <div class="absolute -top-40 right-0 -z-10 h-[500px] w-[500px] rounded-full bg-primary-500/20 blur-3xl"></div>
+  <div class="absolute -bottom-40 left-0 -z-10 h-[400px] w-[400px] rounded-full bg-accent-500/20 blur-3xl"></div>
+
+  <!-- Wave divider -->
+  <div class="absolute bottom-0 left-0 w-full overflow-hidden leading-none">
+    <svg class="relative block h-12 w-full md:h-20" viewBox="0 0 1440 80" preserveAspectRatio="none" fill="white">
+      <path d="M0,40 C360,80 720,0 1080,40 C1260,60 1380,70 1440,60 L1440,80 L0,80 Z"></path>
+    </svg>
+  </div>
 </section>

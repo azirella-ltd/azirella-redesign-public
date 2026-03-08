@@ -29,12 +29,12 @@ const roleColors: Record<string, string> = {
   title="AI Agents"
   description="A five-layer agent hierarchy that coordinates decisions from strategic policy to millisecond execution across every site in your supply chain."
 >
-  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+  <section class="section-padding bg-gradient-to-b from-primary-950 via-primary-900 to-primary-800">
     <div class="container-wide">
       <div class="mx-auto max-w-3xl">
-        <a href="/autonomy" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Autonomy</a>
-        <h1 class="mt-4 text-4xl font-bold tracking-tight text-gray-900">AI Agents</h1>
-        <p class="mt-4 text-lg text-gray-600">
+        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
+        <h1 class="mt-4 text-4xl font-bold tracking-tight text-white">AI Agents</h1>
+        <p class="mt-4 text-lg text-primary-200">
           A five-layer decision hierarchy coordinates strategic policy, network-wide
           allocation, cross-agent learning, and millisecond execution — with 11
           specialized agents at every site, each explainable, overrideable, and
@@ -173,6 +173,173 @@ const roleColors: Record<string, string> = {
             <div class="rounded-lg bg-purple-50 p-2 text-center">
               <div class="text-xs font-bold text-purple-700">Builder</div>
               <div class="mt-1 text-[11px] text-gray-500">MO · TO Execution</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OODA: Decision-First Operating Rhythm -->
+  <section class="section-padding bg-gradient-to-b from-primary-950 via-primary-900 to-primary-800">
+    <div class="container-wide">
+      <h2 class="text-center text-3xl font-bold text-white">Decision-First: The OODA Operating Rhythm</h2>
+      <p class="mx-auto mt-4 max-w-3xl text-center text-primary-200">
+        Autonomy is not a planning tool that generates plans. It is a <strong class="text-white">decision engine</strong> that
+        continuously observes, orients, decides, and acts across every level of the hierarchy.
+        Each layer runs its own OODA loop at its natural cadence — and each loop's output becomes
+        the context and guardrails for the layer below.
+      </p>
+
+      <div class="mx-auto mt-14 max-w-5xl">
+        <!-- OODA Diagram -->
+        <div class="grid gap-6 lg:grid-cols-2">
+          <!-- Left: The OODA Loop Visual -->
+          <div class="rounded-2xl bg-white/10 p-8 backdrop-blur-sm ring-1 ring-white/20">
+            <h3 class="text-lg font-bold text-white">The OODA Loop</h3>
+            <p class="mt-2 text-sm text-primary-200">
+              John Boyd's Observe-Orient-Decide-Act framework, originally developed for air combat,
+              maps precisely to how autonomous supply chain agents operate. The side that cycles
+              through OODA faster wins — and agents cycle in milliseconds.
+            </p>
+
+            <div class="mt-8 grid grid-cols-2 gap-4">
+              <div class="rounded-xl bg-blue-500/20 p-5 ring-1 ring-blue-400/30">
+                <div class="text-sm font-bold text-blue-300">OBSERVE</div>
+                <p class="mt-2 text-xs text-primary-200">
+                  Ingest real-time state: inventory levels, incoming orders, supplier signals,
+                  demand patterns, quality results, capacity utilization.
+                </p>
+              </div>
+              <div class="rounded-xl bg-accent-500/20 p-5 ring-1 ring-accent-400/30">
+                <div class="text-sm font-bold text-accent-300">ORIENT</div>
+                <p class="mt-2 text-xs text-primary-200">
+                  Apply context from higher layers: policy parameters, priority allocations,
+                  authority boundaries, confidence thresholds. This is where guardrails shape judgment.
+                </p>
+              </div>
+              <div class="rounded-xl bg-primary-500/20 p-5 ring-1 ring-primary-400/30">
+                <div class="text-sm font-bold text-primary-300">DECIDE</div>
+                <p class="mt-2 text-xs text-primary-200">
+                  Select action within authority boundaries. The deterministic engine provides
+                  a baseline; the learned agent adjusts. Confidence checks gate autonomy.
+                </p>
+              </div>
+              <div class="rounded-xl bg-emerald-500/20 p-5 ring-1 ring-emerald-400/30">
+                <div class="text-sm font-bold text-emerald-300">ACT</div>
+                <p class="mt-2 text-xs text-primary-200">
+                  Execute the decision. Record the action, the reasoning, the confidence level,
+                  and the counterfactual. Feed outcomes back up the hierarchy.
+                </p>
+              </div>
+            </div>
+
+            <!-- Cycle arrow -->
+            <div class="mt-4 text-center">
+              <span class="text-xs text-primary-400">Continuous loop — every decision triggers the next observation</span>
+            </div>
+          </div>
+
+          <!-- Right: Nested OODA at Each Layer -->
+          <div class="space-y-4">
+            <h3 class="text-lg font-bold text-white">Nested OODA Across the Hierarchy</h3>
+            <p class="text-sm text-primary-200">
+              Each layer runs its own OODA loop. Higher layers cycle slower but produce
+              <strong class="text-white">context that constrains</strong> the faster loops below.
+              Lower layers produce <strong class="text-white">feedback that informs</strong> the
+              slower loops above.
+            </p>
+
+            <div class="space-y-3">
+              <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
+                <div class="flex items-center justify-between">
+                  <span class="text-sm font-bold text-primary-300">Layer 4 — Strategic OODA</span>
+                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-primary-200">Weekly</span>
+                </div>
+                <p class="mt-1 text-xs text-primary-300">
+                  <strong class="text-white">Observe:</strong> Network performance metrics, market shifts.
+                  <strong class="text-white">Orient:</strong> Bottleneck analysis, risk scoring.
+                  <strong class="text-white">Decide:</strong> Policy parameters (safety stock multipliers, priority weights).
+                  <strong class="text-white">Act:</strong> Push parameters to all downstream layers.
+                </p>
+                <p class="mt-2 text-[11px] text-accent-400">&#8595; Outputs: guardrails, thresholds, risk tolerances</p>
+              </div>
+
+              <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
+                <div class="flex items-center justify-between">
+                  <span class="text-sm font-bold text-primary-300">Layer 2 — Operational OODA</span>
+                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-primary-200">Daily</span>
+                </div>
+                <p class="mt-1 text-xs text-primary-300">
+                  <strong class="text-white">Observe:</strong> Yesterday's demand, supplier status, inventory positions.
+                  <strong class="text-white">Orient:</strong> Within strategic policy envelope.
+                  <strong class="text-white">Decide:</strong> Priority allocations per product per site.
+                  <strong class="text-white">Act:</strong> Push directives to execution agents.
+                </p>
+                <p class="mt-2 text-[11px] text-accent-400">&#8595; Outputs: priority allocations, demand forecasts, exception probabilities</p>
+              </div>
+
+              <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
+                <div class="flex items-center justify-between">
+                  <span class="text-sm font-bold text-primary-300">Layer 1.5 — Coordination OODA</span>
+                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-primary-200">Hourly</span>
+                </div>
+                <p class="mt-1 text-xs text-primary-300">
+                  <strong class="text-white">Observe:</strong> Cross-agent signal patterns, cascade indicators.
+                  <strong class="text-white">Orient:</strong> Learned causal graph between 11 agents.
+                  <strong class="text-white">Decide:</strong> Urgency adjustments to pre-empt cascades.
+                  <strong class="text-white">Act:</strong> Modulate agent urgency vectors.
+                </p>
+                <p class="mt-2 text-[11px] text-accent-400">&#8595; Outputs: urgency adjustments, pre-emptive signals</p>
+              </div>
+
+              <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
+                <div class="flex items-center justify-between">
+                  <span class="text-sm font-bold text-primary-300">Layer 1 — Execution OODA</span>
+                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-primary-200">&lt;10ms</span>
+                </div>
+                <p class="mt-1 text-xs text-primary-300">
+                  <strong class="text-white">Observe:</strong> Event trigger (order, shipment, quality hold).
+                  <strong class="text-white">Orient:</strong> Within allocations, urgency, and authority from above.
+                  <strong class="text-white">Decide:</strong> Narrow execution action (release, defer, rebalance).
+                  <strong class="text-white">Act:</strong> Execute and record decision + outcome for learning.
+                </p>
+                <p class="mt-2 text-[11px] text-emerald-400">&#8593; Outputs: decisions, outcomes, override signals — fed back up to all layers</p>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Feedback emphasis -->
+        <div class="mx-auto mt-10 max-w-3xl rounded-2xl bg-white/10 p-8 ring-1 ring-white/20">
+          <h3 class="text-center text-lg font-bold text-white">The Feedback Loop: Every Intervention Teaches</h3>
+          <p class="mt-3 text-center text-sm text-primary-200">
+            Both human overrides and agent decisions flow back up the hierarchy as learning signals.
+            When a planner overrides a PO quantity, the system records the counterfactual (what the
+            agent would have done), tracks the actual outcome, and statistically measures whether the
+            override improved results. This feedback compounds across all four OODA loops:
+          </p>
+          <div class="mt-6 grid gap-4 sm:grid-cols-3">
+            <div class="rounded-xl bg-white/5 p-4 text-center ring-1 ring-white/10">
+              <div class="text-sm font-bold text-accent-400">Agent Learning</div>
+              <p class="mt-1 text-xs text-primary-300">
+                Execution agents retrain on decision-outcome pairs. Overrides that consistently
+                improve outcomes increase training weight.
+              </p>
+            </div>
+            <div class="rounded-xl bg-white/5 p-4 text-center ring-1 ring-white/10">
+              <div class="text-sm font-bold text-accent-400">Policy Calibration</div>
+              <p class="mt-1 text-xs text-primary-300">
+                Override patterns reveal where guardrails are too tight or too loose.
+                Strategic layer adjusts policy parameters based on aggregated feedback.
+              </p>
+            </div>
+            <div class="rounded-xl bg-white/5 p-4 text-center ring-1 ring-white/10">
+              <div class="text-sm font-bold text-accent-400">Trust Progression</div>
+              <p class="mt-1 text-xs text-primary-300">
+                As measured decision quality improves, autonomy expands.
+                From copilot (human on the loop) to autonomous (human out of the loop).
+              </p>
             </div>
           </div>
         </div>

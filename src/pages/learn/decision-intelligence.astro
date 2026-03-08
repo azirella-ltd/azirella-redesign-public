@@ -5,145 +5,349 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Decision Intelligence for Supply Chain"
-  description="How Gartner's Decision Intelligence framework transforms supply chain planning from data-driven to decision-centric."
+  description="How Decision Intelligence — from Google Research to Gartner, McKinsey, BCG, and beyond — transforms supply chain planning from data-driven to decision-centric."
 >
-  <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
+  <section class="section-padding bg-gradient-to-b from-primary-950 via-primary-900 to-primary-800">
     <div class="container-wide">
       <div class="mx-auto max-w-3xl">
-        <a href="/learn" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Learn</a>
-        <span class="mt-4 inline-flex rounded-full bg-primary-50 px-3 py-1 text-xs font-medium text-primary-700">Framework</span>
-        <h1 class="mt-3 text-4xl font-bold tracking-tight text-gray-900">Decision Intelligence for Supply Chain</h1>
+        <a href="/learn" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Learn</a>
+        <span class="mt-4 inline-flex rounded-full bg-primary-800/50 px-3 py-1 text-xs font-medium text-primary-200 ring-1 ring-inset ring-primary-500/30">Framework</span>
+        <h1 class="mt-3 text-4xl font-bold tracking-tight text-white">Decision Intelligence Theory</h1>
+        <p class="mt-4 text-lg text-primary-200">
+          The academic and industry foundations behind decision-first supply chain planning —
+          from Google Research to Gartner's inaugural Magic Quadrant.
+        </p>
       </div>
     </div>
   </section>
 
+  <!-- Google Research / Kozyrkov -->
   <section class="section-padding bg-white">
     <div class="container-narrow prose prose-lg max-w-none">
-      <h2>The Shift from Data-Driven to Decision-Centric</h2>
+      <h2>The Origin: Google Research</h2>
       <p>
-        For the past decade, "data-driven" has been the aspiration for supply chain
-        organizations. Invest in data lakes, build dashboards, hire data scientists,
-        and better decisions will follow. But data doesn't make decisions. People do.
-        And increasingly, AI agents do.
+        Decision Intelligence was formalized as a discipline by <strong>Cassie Kozyrkov</strong>,
+        Google's first Chief Decision Scientist (2018–2023). Her core definition:
+      </p>
+      <blockquote class="border-l-4 border-primary-500 bg-primary-50/50 p-4 italic">
+        "Decision intelligence is the discipline of turning information into better actions
+        at any setting, at any scale."
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          — Cassie Kozyrkov,
+          <a href="https://kozyrkov.medium.com/" class="text-primary-600 hover:underline" target="_blank" rel="noopener">Medium</a>
+        </footer>
+      </blockquote>
+      <p>
+        Kozyrkov unified three sub-disciplines — Applied Data Science, Social Science,
+        and Managerial Science — into a single framework for making better decisions at scale.
+        Her critical insight:
+      </p>
+      <blockquote class="border-l-4 border-primary-500 bg-primary-50/50 p-4 italic">
+        "Many decision-makers chase data with too much zeal and end up as part of the problem."
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          — Cassie Kozyrkov,
+          <a href="https://hbr.org/2019/06/what-great-data-analysts-do-and-why-every-organization-needs-them" class="text-primary-600 hover:underline" target="_blank" rel="noopener">Harvard Business Review, June 2019</a>
+        </footer>
+      </blockquote>
+      <p>
+        The foundational principle: <strong>outcome = decision quality &times; luck</strong>.
+        You can't control luck (external randomness). You can only control your decision process.
+        Therefore, instrument decision quality — not just outcomes. This separates Decision Intelligence
+        from traditional Business Intelligence, which stops at visualization.
       </p>
       <p>
-        Gartner predicts that by 2028, 25% of CDAO vision statements will become
-        "decision-centric," surpassing "data-driven." The shift is from instrumenting
-        what you can <em>see</em> to instrumenting what you can <em>do</em>.
-      </p>
-
-      <h2>What Is Decision Intelligence?</h2>
-      <p>
-        Google's former Chief Decision Scientist defines Decision
-        Intelligence as "the discipline of turning information into better actions
-        at any setting, at any scale." It unifies three sub-disciplines:
+        Three types of data analysis, each matched to decision volume:
       </p>
       <ul>
-        <li><strong>Applied Data Science</strong> — Analytics, statistics, ML for extracting insights from data</li>
-        <li><strong>Social Science</strong> — Group dynamics, stakeholder perspectives, cognitive biases that affect decisions</li>
-        <li><strong>Managerial Science</strong> — Goal alignment, process management, organizational structure</li>
+        <li><strong>Analytics</strong> — Zero decisions (exploration, dashboard KPIs)</li>
+        <li><strong>Statistics</strong> — Few high-stakes decisions (S&OP policy parameters, network design)</li>
+        <li><strong>ML/AI</strong> — Many routine decisions at scale (100+ agent decisions per second)</li>
       </ul>
       <p>
-        The key insight: <strong>outcome = decision quality x luck</strong>. You can't control
-        luck (external randomness). You can only control the quality of your decision
-        process. Therefore, track decision quality — not just outcomes.
+        The key mistake: using ML (designed for many routine decisions) for decisions that need
+        Statistics (few, high-stakes). Or stopping at Analytics (exploration) when you need ML (scale).
+        Matching approach to decision type is the core of DI.
       </p>
+    </div>
+  </section>
 
-      <h2>Gartner's DI Platform Framework</h2>
+  <!-- Gartner -->
+  <section class="section-padding bg-primary-50/30">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>Gartner: Decision Intelligence Platforms</h2>
       <p>
-        In January 2026, Gartner published the inaugural Magic Quadrant for Decision
-        Intelligence Platforms, defining four critical lifecycle capabilities:
+        In <strong>January 2026</strong>, Gartner published the inaugural
+        <strong>Magic Quadrant for Decision Intelligence Platforms</strong> (Leaders: SAS, FICO,
+        Aera Technology), defining DIPs as:
+      </p>
+      <blockquote class="border-l-4 border-primary-500 bg-white p-4 italic">
+        "Software solutions designed to support, automate, and augment decision-making
+        for humans and machines."
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          — Gartner, Magic Quadrant for Decision Intelligence Platforms, January 2026
+        </footer>
+      </blockquote>
+      <p>
+        Gartner's framework defines four lifecycle capabilities that any Decision Intelligence
+        Platform must deliver:
       </p>
       <ol>
         <li><strong>Decision Modeling</strong> — Explicitly define decision structure, inputs, logic, constraints, and ownership</li>
         <li><strong>Decision Orchestration</strong> — Coordinate execution flows across systems and agents</li>
-        <li><strong>Decision Monitoring</strong> — Track outcomes, detect drift, measure quality</li>
-        <li><strong>Decision Governance</strong> — Ensure compliance, auditability, and trustworthiness</li>
+        <li><strong>Decision Monitoring</strong> — Track outcomes, detect drift, measure quality over time</li>
+        <li><strong>Decision Governance</strong> — Ensure compliance, auditability, and trustworthiness of every decision</li>
       </ol>
-      <p>
-        Gartner also defined four use cases: Decision Stewardship (governance),
-        Decision Analysis (analytical workflows), Decision Engineering (orchestration),
-        and Decision Science (blended AI reasoning).
-      </p>
 
-      <h2>Decisions as Digital Assets</h2>
-      <p>
-        The Causal Decision Diagrams (CDDs) framework provides the
-        visual framework for treating decisions as trackable assets. Every decision has:
-      </p>
-      <ul>
-        <li><strong>Decision Levers</strong> — What actions can be taken?</li>
-        <li><strong>Externals</strong> — What factors are outside control?</li>
-        <li><strong>Intermediaries</strong> — What leading indicators connect actions to outcomes?</li>
-        <li><strong>Outcomes</strong> — What ultimate goals are affected?</li>
-      </ul>
-      <p>
-        When you formalize this structure, decisions become assets you can catalog,
-        track, improve, and automate — rather than implicit outputs of planning runs.
-      </p>
+      <div class="not-prose my-8 grid gap-4 sm:grid-cols-2">
+        <div class="rounded-xl border border-primary-200 bg-white p-6 shadow-sm">
+          <p class="text-sm font-medium text-primary-600">Prediction</p>
+          <p class="mt-1 text-2xl font-bold text-gray-900">50%</p>
+          <p class="mt-1 text-sm text-gray-600">of SCM solutions will use intelligent agents by 2030</p>
+        </div>
+        <div class="rounded-xl border border-primary-200 bg-white p-6 shadow-sm">
+          <p class="text-sm font-medium text-primary-600">Prediction</p>
+          <p class="mt-1 text-2xl font-bold text-gray-900">25%</p>
+          <p class="mt-1 text-sm text-gray-600">of CDAO vision statements will become "decision-centric" by 2028</p>
+        </div>
+      </div>
 
-      <h2>The Three Types of Data Analysis</h2>
       <p>
-        Decision science classifies data analysis by decision volume, and this maps directly
-        to supply chain decision tiers:
+        On agentic AI specifically, Gartner analyst Kaitlynn Sommers distinguishes it from
+        traditional automation:
       </p>
-      <table>
-        <thead>
-          <tr><th>Type</th><th>Decision Count</th><th>Supply Chain Example</th></tr>
-        </thead>
-        <tbody>
-          <tr>
-            <td><strong>Analytics</strong></td>
-            <td>Zero (exploration)</td>
-            <td>Dashboard KPIs, probabilistic balanced scorecard</td>
-          </tr>
-          <tr>
-            <td><strong>Statistics</strong></td>
-            <td>Few (high-stakes)</td>
-            <td>S&OP policy parameters, network design decisions</td>
-          </tr>
-          <tr>
-            <td><strong>ML/AI</strong></td>
-            <td>Many (routine)</td>
-            <td>Agent decisions (100+ per second)</td>
-          </tr>
-        </tbody>
-      </table>
-      <p>
-        The key mistake: using ML (designed for many routine decisions) for
-        decisions that need Statistics (few, high-stakes). Or using Analytics
-        (exploration, no decision) when you need ML (scale). Matching the
-        approach to the decision type is the core of DI.
-      </p>
+      <blockquote class="border-l-4 border-primary-500 bg-white p-4 italic">
+        "When we talk about traditional AI or bots and RPA, they follow predetermined rules.
+        An AI agent can learn, adapt, make decisions."
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          — Kaitlynn Sommers, Gartner, on Agentic AI vs RPA
+        </footer>
+      </blockquote>
+    </div>
+  </section>
 
-      <h2>Maturity Progression</h2>
+  <!-- BCG & MIT Sloan -->
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>BCG &amp; MIT Sloan: AI as Decision-Maker</h2>
       <p>
-        Decision Intelligence maturity follows three levels:
+        BCG and MIT Sloan Management Review's joint research identifies a fundamental shift in
+        how organizations view AI — from tool to decision-making coworker:
       </p>
-      <ol>
-        <li><strong>Decision Support</strong> — Human in the loop. System provides insights. (Traditional BI/planning)</li>
-        <li><strong>Decision Augmentation</strong> — Human on the loop. AI recommends, human approves. Overrides are captured. (Copilot mode)</li>
-        <li><strong>Decision Automation</strong> — Human out of the loop. AI executes within guardrails. Full auditability. (Autonomous mode)</li>
-      </ol>
+      <blockquote class="border-l-4 border-accent-500 bg-accent-50/50 p-4 italic">
+        "AI is no longer just an instrument for human use — it is also an actor."
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          — Sam Ransbotham et al.,
+          <a href="https://fortune.com/2025/12/11/ai-is-shifting-from-an-instrument-to-actor-heres-what-that-means-bcg/" class="text-primary-600 hover:underline" target="_blank" rel="noopener">Fortune, December 2025</a>
+        </footer>
+      </blockquote>
       <p>
-        The progression must be <strong>earned through measured decision quality</strong>,
-        not declared by management fiat. Override effectiveness is tracked
-        statistically. Calibrated confidence provides mathematical guarantees.
-        When the data shows the AI consistently makes better decisions than
-        human intervention, the guardrails can safely expand.
+        Their research shows that <strong>76% of executives</strong> now see AI as a coworker rather
+        than just a tool, and <strong>35% are already deploying agentic AI</strong> in production.
+        The shift from "AI as analytics tool" to "AI as autonomous decision-maker" is the defining
+        technology transition of the decade.
       </p>
+      <blockquote class="border-l-4 border-accent-500 bg-accent-50/50 p-4 italic">
+        "We observe a shift in organizations from viewing AI only as a tool...
+        to treating AI as a quasi-autonomous actor."
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          — BCG &amp; MIT Sloan Management Review, AI Global Executive Study, 2025
+        </footer>
+      </blockquote>
+    </div>
+  </section>
 
+  <!-- McKinsey -->
+  <section class="section-padding bg-primary-50/30">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>McKinsey: The Autonomous Supply Chain</h2>
+      <p>
+        McKinsey's supply chain practice quantifies the impact of AI-driven autonomous
+        planning across hundreds of implementations:
+      </p>
+      <div class="not-prose my-8 grid gap-4 sm:grid-cols-3">
+        <div class="rounded-xl border border-primary-200 bg-white p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-600">+4%</p>
+          <p class="mt-1 text-sm text-gray-600">Revenue growth</p>
+        </div>
+        <div class="rounded-xl border border-primary-200 bg-white p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-600">-20%</p>
+          <p class="mt-1 text-sm text-gray-600">Inventory reduction</p>
+        </div>
+        <div class="rounded-xl border border-primary-200 bg-white p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-600">-10%</p>
+          <p class="mt-1 text-sm text-gray-600">Supply chain costs</p>
+        </div>
+      </div>
+      <p>
+        Further analysis breaks down the opportunity by function:
+        <strong>15% logistics cost reduction</strong>, <strong>35% inventory reduction</strong>,
+        and <strong>65% improvement in service levels</strong>.
+      </p>
+      <blockquote class="border-l-4 border-primary-500 bg-white p-4 italic">
+        "AI can have insights into a container on a ship somewhere in the Atlantic and know
+        in advance whether it will arrive on time. No human can do that at scale."
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          — Knut Alicke, McKinsey Partner, Supply Chain Practice
+        </footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Deloitte -->
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>Deloitte: The Trust Equation</h2>
+      <p>
+        Deloitte's research focuses on the critical human dimension: <strong>trust</strong> as the
+        gateway to autonomous operations. Their "State of AI in the Enterprise" survey reveals that
+        while <strong>60% of organizations use AI for decision-making</strong>, only <strong>5%</strong>
+        have reached leading maturity.
+      </p>
+      <blockquote class="border-l-4 border-primary-500 bg-primary-50/50 p-4 italic">
+        "The real question for AI decisions isn't 'is it accurate?' It's 'who gets to disagree
+        with it, and how fast?'"
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          — Deloitte, State of AI in the Enterprise
+        </footer>
+      </blockquote>
+      <p>
+        Their research finds a <strong>10x trust-value correlation</strong> — organizations that
+        systematically build trust in AI decisions (through transparency, override capture, and
+        measured outcomes) realize an order of magnitude more value than those that deploy AI
+        without a trust framework.
+      </p>
+      <p>
+        This aligns directly with the decision-first approach: trust isn't declared, it's
+        <strong>earned through measured decision quality</strong>. Every override is captured.
+        Every outcome is measured. The system proves itself statistically before guardrails expand.
+      </p>
+    </div>
+  </section>
+
+  <!-- Accenture -->
+  <section class="section-padding bg-primary-50/30">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>Accenture: The Autonomy Gap</h2>
+      <p>
+        Accenture's research reveals a striking gap between aspiration and reality in supply
+        chain autonomy:
+      </p>
+      <div class="not-prose my-8 grid gap-4 sm:grid-cols-3">
+        <div class="rounded-xl border border-primary-200 bg-white p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-600">16%</p>
+          <p class="mt-1 text-sm text-gray-600">Median autonomy maturity across enterprises</p>
+        </div>
+        <div class="rounded-xl border border-primary-200 bg-white p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-600">23%</p>
+          <p class="mt-1 text-sm text-gray-600">Higher margins for AI-leading organizations</p>
+        </div>
+        <div class="rounded-xl border border-primary-200 bg-white p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-600">43%</p>
+          <p class="mt-1 text-sm text-gray-600">Supply chain hours affected by GenAI</p>
+        </div>
+      </div>
+      <p>
+        The gap between 16% median maturity and 23% margin advantage for leaders represents
+        an enormous opportunity. The question isn't <em>whether</em> to adopt autonomous
+        decision-making — it's <em>how fast</em> you can build the decision infrastructure
+        to get there.
+      </p>
+    </div>
+  </section>
+
+  <!-- HBR & Forrester -->
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>HBR &amp; Forrester: Human Judgment Meets AI Scale</h2>
+      <p>
+        Harvard Business Review emphasizes that AI doesn't replace human judgment — it
+        reconfigures where judgment is applied:
+      </p>
+      <blockquote class="border-l-4 border-accent-500 bg-accent-50/50 p-4 italic">
+        "Decisions depend on interpretation, context, and strategic framing — areas where
+        human judgment remains indispensable."
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          — Martin Reeves et al.,
+          <a href="https://hbr.org/" class="text-primary-600 hover:underline" target="_blank" rel="noopener">Harvard Business Review, December 2024</a>
+        </footer>
+      </blockquote>
+      <p>
+        Forrester's <strong>AI Decisioning Platforms Wave</strong> (Q2 2025) builds on this,
+        defining a new category of platforms that:
+      </p>
+      <blockquote class="border-l-4 border-accent-500 bg-accent-50/50 p-4 italic">
+        "Transform how organizations operationalize both human intelligence and AI at scale."
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          — Forrester, The Forrester Wave: AI Decisioning Platforms, Q2 2025
+        </footer>
+      </blockquote>
+      <p>
+        The convergence is clear: the industry's most respected voices agree that the future
+        belongs to platforms that make decisions — not just insights — their primary output.
+      </p>
+    </div>
+  </section>
+
+  <!-- Convergence -->
+  <section class="section-padding bg-gradient-to-b from-primary-950 via-primary-900 to-primary-800">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl text-center">
+        <h2 class="text-3xl font-bold tracking-tight text-white">The Convergence</h2>
+        <p class="mt-4 text-lg text-primary-200">
+          Every major research firm and consultancy has arrived at the same conclusion.
+        </p>
+      </div>
+
+      <div class="mx-auto mt-12 grid max-w-4xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">Google Research</p>
+          <p class="mt-2 text-white">Decisions as the unit of value. Instrument decision quality, not just data.</p>
+        </div>
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">Gartner</p>
+          <p class="mt-2 text-white">Decision Intelligence Platform as a new software category with four lifecycle capabilities.</p>
+        </div>
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">BCG &amp; MIT Sloan</p>
+          <p class="mt-2 text-white">AI shifting from instrument to actor. 76% of executives see AI as coworker.</p>
+        </div>
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">McKinsey</p>
+          <p class="mt-2 text-white">Quantified impact: +4% revenue, -20% inventory, -10% supply chain costs.</p>
+        </div>
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">Deloitte</p>
+          <p class="mt-2 text-white">Trust as the gateway. 10x value correlation with systematic trust-building.</p>
+        </div>
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">Accenture</p>
+          <p class="mt-2 text-white">16% median autonomy maturity. Leaders earn 23% higher margins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why This Matters -->
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
       <h2>Why This Matters for Supply Chain</h2>
       <p>
-        Gartner predicts 50% of SCM solutions will use intelligent agents by 2030.
-        The organizations that instrument their decisions now — tracking quality,
-        capturing overrides, measuring outcomes — will have the training data and
-        institutional knowledge to deploy autonomous agents effectively.
+        Supply chain is uniquely positioned for Decision Intelligence because it already
+        has the three prerequisites: <strong>high decision volume</strong> (thousands of
+        order/inventory/routing decisions daily), <strong>measurable outcomes</strong>
+        (cost, service level, inventory turns), and <strong>rich feedback loops</strong>
+        (every decision has a verifiable outcome within days or weeks).
       </p>
       <p>
-        Those that don't will be starting from scratch: no decision history, no
-        override patterns, no measured baselines. The compounding advantage of
-        decision intelligence starts the day you begin treating decisions as assets.
+        The organizations that instrument their decisions now — modeling structure,
+        capturing overrides, measuring outcomes, tracking quality — will have the
+        training data and institutional knowledge to deploy autonomous agents effectively.
+        Those that don't will be starting from scratch: no decision history, no override
+        patterns, no measured baselines.
+      </p>
+      <p>
+        <strong>The compounding advantage of decision intelligence starts the day you begin
+        treating decisions as assets.</strong>
       </p>
     </div>
   </section>
