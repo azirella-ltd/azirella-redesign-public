@@ -3,5 +3,8 @@
   // https://developers.cloudflare.com/pages/configuration/wrangler-configuration/
   "name": "azirella-com",
   "pages_build_output_dir": "dist",
-  "compatibility_date": "2026-03-01"
+  "compatibility_date": "2026-03-01",
+  "assets": {
+    "directory": "./dist"
+  }
 }
