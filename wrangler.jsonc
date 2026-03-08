@@ -1,7 +1,7 @@
 {
   // CloudFlare Pages project configuration
   // https://developers.cloudflare.com/pages/configuration/wrangler-configuration/
-  "name": "azirella-website",
+  "name": "azirella-com",
   "pages_build_output_dir": "dist",
   "compatibility_date": "2026-03-01"
 }
