@@ -145,9 +145,8 @@ const roleColors: Record<string, string> = {
             <div>
               <h3 class="font-bold text-gray-900">Layer 1 — 11 Execution Agents</h3>
               <p class="mt-1 text-sm text-gray-600">
-                Narrow neural networks with recursive refinement. Each handles one decision
-                type within its authority boundary. Coordinated via a biologically-inspired
-                signal system with pheromone-like decay.
+                Specialized AI models handle one decision type each within defined authority
+                boundaries. Coordinated via a biologically-inspired signal system.
               </p>
             </div>
             <span class="flex-shrink-0 rounded-full bg-gray-300 px-3 py-1 text-xs font-bold text-gray-800">&lt;10ms</span>
@@ -270,38 +269,6 @@ const roleColors: Record<string, string> = {
     </div>
   </section>
 
-  <!-- The TRM Architecture -->
-  <section class="section-padding bg-gray-50">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl">
-        <h2 class="text-2xl font-bold text-gray-900">The TRM Architecture</h2>
-        <p class="mt-4 text-gray-600">
-          Based on research from Samsung SAIL Montreal (arxiv:2510.04871), which
-          demonstrated that a 7M-parameter recursive network outperforms 671B-parameter
-          LLMs on structured reasoning tasks.
-        </p>
-        <ul class="mt-6 space-y-3 text-gray-600">
-          <li class="flex gap-3">
-            <span class="font-medium text-primary-600">Recursion</span>
-            <span>— Multiplies compute without multiplying parameters. 2 layers x N applications = 2N effective layers.</span>
-          </li>
-          <li class="flex gap-3">
-            <span class="font-medium text-primary-600">Post-norm</span>
-            <span>— Essential for recursion stability. Bounds hidden state magnitude across refinement steps.</span>
-          </li>
-          <li class="flex gap-3">
-            <span class="font-medium text-primary-600">Deep supervision</span>
-            <span>— Loss at each refinement step encourages good intermediate outputs, not just final answers.</span>
-          </li>
-          <li class="flex gap-3">
-            <span class="font-medium text-primary-600">Fewer parameters</span>
-            <span>— Forces the model to learn rules rather than memorize. Better generalization to unseen scenarios.</span>
-          </li>
-        </ul>
-      </div>
-    </div>
-  </section>
-
   <!-- Agent Grid -->
   <section class="section-padding bg-white">
     <div class="container-wide">
@@ -385,11 +352,11 @@ const roleColors: Record<string, string> = {
   <!-- Confidence & Override -->
   <section class="section-padding bg-white">
     <div class="container-narrow prose prose-lg max-w-none">
-      <h2>Conformal Decision Theory</h2>
+      <h2>Confidence & Escalation</h2>
       <p>
-        Every TRM decision carries a calibrated risk bound: P(loss > threshold).
-        This is not a heuristic confidence score — it's a distribution-free guarantee
-        from conformal prediction, calibrated hourly from historical decision-outcome pairs.
+        Every agent decision carries a calibrated confidence score.
+        Confidence is calibrated continuously from historical decision-outcome pairs — not
+        a heuristic score, but a mathematical guarantee.
       </p>
       <p>
         Three checks govern routing: agent confidence below threshold (default 0.6),
@@ -403,7 +370,7 @@ const roleColors: Record<string, string> = {
       <p>
         When a human overrides an agent decision, the system tracks what would
         have happened (the counterfactual) and what actually happened (the outcome).
-        Using Bayesian Beta posteriors, the system learns which overrides actually
+        The system statistically learns which overrides actually
         improve outcomes — and adjusts agent training weights accordingly.
       </p>
       <p>
@@ -457,6 +424,6 @@ const roleColors: Record<string, string> = {
 
   <CTA
     title="See the agents in action"
-    description="Watch TRM agents handle exceptions in real-time with full explainability."
+    description="Watch agents handle exceptions in real-time with full explainability."
   />
 </PageLayout>

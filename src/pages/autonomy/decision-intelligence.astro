@@ -35,7 +35,7 @@ import CTA from '../../components/sections/CTA.astro';
         the insight-to-action gap.
       </p>
       <p>
-        Cassie Kozyrkov, Google's first Chief Decision Scientist, frames it as
+        Google's first Chief Decision Scientist frames it as
         <em>"the discipline of turning information into better actions at any
         setting, at any scale"</em> — unifying three sub-disciplines that
         traditionally operate in silos:
@@ -71,13 +71,13 @@ import CTA from '../../components/sections/CTA.astro';
           <h3 class="mt-4 text-lg font-semibold text-gray-900">Decision Modeling</h3>
           <p class="mt-1 text-sm font-medium text-primary-600">Define what decisions exist and how they work</p>
           <p class="mt-3 text-sm text-gray-600">
-            Powell SDAM framework models every decision with five elements: State
+            A sequential decision framework models every decision with five elements: State
             (inventory, backlog, pipeline), Decision (order quantity, allocation),
             Exogenous Information (demand, lead times), Transition Function, and
             Objective (dollar-denominated outcomes).
           </p>
           <p class="mt-2 text-xs text-gray-500">
-            Implemented: 11 TRM agent definitions, Powell state decomposition (R<sub>t</sub>, I<sub>t</sub>, B<sub>t</sub>)
+            Implemented: 11 agent definitions, state decomposition across physical, information, and belief dimensions
           </p>
         </div>
 
@@ -88,13 +88,13 @@ import CTA from '../../components/sections/CTA.astro';
           <h3 class="mt-4 text-lg font-semibold text-gray-900">Decision Orchestration</h3>
           <p class="mt-1 text-sm font-medium text-blue-600">Coordinate execution flows across agents and systems</p>
           <p class="mt-3 text-sm text-gray-600">
-            TRM Hive 6-phase decision cycle coordinates 11 agents per site. The
+            A 6-phase decision cycle coordinates 11 agents per site. The
             Agentic Authorization Protocol (AAP) handles cross-functional trade-offs
             at machine speed — 25+ negotiation scenarios across manufacturing,
             distribution, procurement, and finance.
           </p>
           <p class="mt-2 text-xs text-gray-500">
-            Implemented: HiveSignalBus, UrgencyVector, AAP authorization surfaces
+            Implemented: Signal propagation, urgency coordination, authorization surfaces
           </p>
         </div>
 
@@ -106,12 +106,12 @@ import CTA from '../../components/sections/CTA.astro';
           <p class="mt-1 text-sm font-medium text-accent-600">Track outcomes, detect drift, measure quality</p>
           <p class="mt-3 text-sm text-gray-600">
             Hourly outcome collection scores every decision against actual results.
-            Conformal prediction provides calibrated confidence intervals. CRPS scoring
-            measures probabilistic forecast quality. CDC triggers detect when agents
+            Calibrated confidence intervals track certainty. Forecast quality scoring
+            measures probabilistic accuracy. Drift triggers detect when agents
             need retraining.
           </p>
           <p class="mt-2 text-xs text-gray-500">
-            Implemented: OutcomeCollector, CDT calibration, CRPS, drift detection
+            Implemented: Outcome collection, confidence calibration, quality scoring, drift detection
           </p>
         </div>
 
@@ -122,8 +122,8 @@ import CTA from '../../components/sections/CTA.astro';
           <h3 class="mt-4 text-lg font-semibold text-gray-900">Decision Governance</h3>
           <p class="mt-1 text-sm font-medium text-orange-600">Ensure compliance, auditability, and trustworthiness</p>
           <p class="mt-3 text-sm text-gray-600">
-            Bayesian Beta posteriors track override effectiveness per user and
-            decision type. CDT risk bounds on every decision provide distribution-free
+            Override effectiveness is tracked statistically per user and
+            decision type. Confidence bounds on every decision provide mathematical
             guarantees. The Escalation Arbiter routes persistent drift to higher
             reasoning tiers. Full audit trail from decision to outcome.
           </p>
@@ -180,7 +180,7 @@ import CTA from '../../components/sections/CTA.astro';
               <strong>Human out of the loop.</strong> AI agents execute autonomously
               within pre-approved guardrails. Full auditability. Humans focus on
               governance, exception review, and strategic decisions. Progression
-              governed by CDT confidence, override posteriors, and decision quality scores.
+              governed by calibrated confidence, override effectiveness scores, and decision quality metrics.
             </p>
           </div>
         </div>
@@ -216,8 +216,7 @@ import CTA from '../../components/sections/CTA.astro';
 
       <h2>Causal Decision Diagrams</h2>
       <p>
-        Every TRM agent maps to a formal Causal Decision Diagram (CDD) following
-        Dr. Lorien Pratt's framework:
+        Every agent maps to a formal Causal Decision Diagram (CDD):
       </p>
       <ul>
         <li><strong>Decision Levers</strong> — Actions the agent can take (order quantity, transfer amount, release/defer)</li>
@@ -342,22 +341,22 @@ import CTA from '../../components/sections/CTA.astro';
               <tr>
                 <td class="py-3 pr-4 font-medium text-gray-900">Decision Modeling</td>
                 <td class="py-3 px-4 text-gray-500">Generic business rules</td>
-                <td class="py-3 pl-4 text-gray-700">Domain-specific: Powell SDAM for supply chain</td>
+                <td class="py-3 pl-4 text-gray-700">Domain-specific sequential decision framework for supply chain</td>
               </tr>
               <tr>
                 <td class="py-3 pr-4 font-medium text-gray-900">Decision Execution</td>
                 <td class="py-3 px-4 text-gray-500">Rules engines, workflow</td>
-                <td class="py-3 pl-4 text-gray-700">Real-time neural agents (TRM, &lt;10ms)</td>
+                <td class="py-3 pl-4 text-gray-700">Real-time specialized agents (&lt;10ms)</td>
               </tr>
               <tr>
                 <td class="py-3 pr-4 font-medium text-gray-900">Decision Monitoring</td>
                 <td class="py-3 px-4 text-gray-500">BI dashboards</td>
-                <td class="py-3 pl-4 text-gray-700">Conformal prediction + CRPS + CDC triggers</td>
+                <td class="py-3 pl-4 text-gray-700">Calibrated confidence + quality scoring + drift triggers</td>
               </tr>
               <tr>
                 <td class="py-3 pr-4 font-medium text-gray-900">Decision Governance</td>
                 <td class="py-3 px-4 text-gray-500">Audit logs</td>
-                <td class="py-3 pl-4 text-gray-700">Bayesian override tracking + causal inference</td>
+                <td class="py-3 pl-4 text-gray-700">Statistical override tracking + causal inference</td>
               </tr>
               <tr>
                 <td class="py-3 pr-4 font-medium text-gray-900">Supply Chain Domain</td>
@@ -372,12 +371,12 @@ import CTA from '../../components/sections/CTA.astro';
               <tr>
                 <td class="py-3 pr-4 font-medium text-gray-900">Probabilistic Planning</td>
                 <td class="py-3 px-4 text-gray-500">Limited</td>
-                <td class="py-3 pl-4 text-gray-700">21 distributions, Monte Carlo, CRPS scoring</td>
+                <td class="py-3 pl-4 text-gray-700">21 distributions, Monte Carlo, forecast quality scoring</td>
               </tr>
               <tr>
                 <td class="py-3 pr-4 font-medium text-gray-900">Learning from Overrides</td>
                 <td class="py-3 px-4 text-gray-500">Basic</td>
-                <td class="py-3 pl-4 text-gray-700">Bayesian posteriors + causal forests</td>
+                <td class="py-3 pl-4 text-gray-700">Statistical tracking + causal forests</td>
               </tr>
             </tbody>
           </table>

@@ -5,7 +5,7 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Sequential Decision Analytics for Supply Chain"
-  description="Warren Powell's SDAM framework applied to supply chain planning decisions."
+  description="A unified framework for sequential decision-making under uncertainty, applied to supply chain."
 >
   <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
     <div class="container-wide">
@@ -21,11 +21,11 @@ import CTA from '../../components/sections/CTA.astro';
     <div class="container-narrow prose prose-lg max-w-none">
       <h2>The Unified Framework</h2>
       <p>
-        Warren B. Powell's Sequential Decision Analytics and Modeling (SDAM)
-        provides a unified language for all sequential decision problems under
-        uncertainty. Rather than treating reinforcement learning, stochastic
-        programming, dynamic programming, and optimal control as separate fields,
-        SDAM unifies them through five core elements.
+        Sequential Decision Analytics provides a unified language for all
+        sequential decision problems under uncertainty. Rather than treating
+        reinforcement learning, stochastic programming, dynamic programming,
+        and optimal control as separate fields, this framework unifies them
+        through five core elements.
       </p>
 
       <h2>Five Core Elements</h2>
@@ -37,7 +37,7 @@ import CTA from '../../components/sections/CTA.astro';
       <ul>
         <li><strong>Physical state (R<sub>t</sub>)</strong> — Inventory levels, backlog, pipeline orders, available capacity</li>
         <li><strong>Information state (I<sub>t</sub>)</strong> — Forecasts, lead time estimates, supplier status, market signals</li>
-        <li><strong>Belief state (B<sub>t</sub>)</strong> — Conformal prediction intervals, TRM confidence scores, CDT calibration</li>
+        <li><strong>Belief state (B<sub>t</sub>)</strong> — Calibrated confidence intervals, agent confidence scores, uncertainty calibration</li>
       </ul>
 
       <h3>2. Decision (x<sub>t</sub>)</h3>
@@ -65,7 +65,7 @@ import CTA from '../../components/sections/CTA.astro';
       <h3>5. Objective Function</h3>
       <p>
         What you're optimizing: minimize total cost, maximize service level,
-        maximize expected profit subject to risk constraints. Powell emphasizes
+        maximize expected profit subject to risk constraints. The framework emphasizes
         that the objective must capture the full economic impact, not proxy metrics.
       </p>
 
@@ -84,22 +84,22 @@ import CTA from '../../components/sections/CTA.astro';
         </thead>
         <tbody>
           <tr>
-            <td><strong>PFA</strong></td>
+            <td><strong>Direct rules</strong></td>
             <td>Direct state &rarr; action rules (e.g., order up to S)</td>
             <td>Deterministic engine base-stock rules</td>
           </tr>
           <tr>
-            <td><strong>CFA</strong></td>
+            <td><strong>Parameterized optimization</strong></td>
             <td>Optimize parameterized cost function</td>
-            <td>S&OP GraphSAGE policy parameters &theta;</td>
+            <td>Strategic analysis computes policy parameters</td>
           </tr>
           <tr>
-            <td><strong>VFA</strong></td>
+            <td><strong>Learned value functions</strong></td>
             <td>Learn state values from outcomes (Q-learning)</td>
-            <td>TRM agents (value function approximation)</td>
+            <td>Execution agents (learned value functions)</td>
           </tr>
           <tr>
-            <td><strong>DLA</strong></td>
+            <td><strong>Lookahead</strong></td>
             <td>Model predictive control, lookahead</td>
             <td>Monte Carlo simulation for scenario evaluation</td>
           </tr>
@@ -110,9 +110,9 @@ import CTA from '../../components/sections/CTA.astro';
       <p>
         The framework prevents a common mistake: using a sophisticated approach
         where a simple one suffices, or a simple approach where sophistication
-        is required. Base-stock rules (PFA) work well for stable, high-volume
-        items. VFA-trained TRMs excel at high-variability, exception-heavy
-        decisions. CFA provides the policy parameters that guide both.
+        is required. Base-stock rules work well for stable, high-volume
+        items. Value-trained agents excel at high-variability, exception-heavy
+        decisions. Parameterized optimization provides the policy parameters that guide both.
       </p>
       <p>
         By mapping each decision type to its appropriate policy class, Autonomy
@@ -123,6 +123,6 @@ import CTA from '../../components/sections/CTA.astro';
 
   <CTA
     title="See the framework in practice"
-    description="Walk through how Powell's policy classes map to real planning decisions in Autonomy."
+    description="Walk through how these policy approaches map to real planning decisions in Autonomy."
   />
 </PageLayout>
