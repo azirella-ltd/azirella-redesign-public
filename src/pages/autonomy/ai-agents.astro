@@ -1,26 +1,33 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
-import Card from '../../components/ui/Card.astro';
 import CTA from '../../components/sections/CTA.astro';
 
 const agents = [
-  { name: 'ATP Executor', scope: 'Per order, <10ms', description: 'Allocated Available-to-Promise with priority consumption sequence.' },
-  { name: 'Purchase Order Creation', scope: 'Per product-location', description: 'PO timing and quantity based on net requirements and supplier lead times.' },
-  { name: 'Inventory Rebalancing', scope: 'Cross-location, daily', description: 'Transfer recommendations to balance inventory across the network.' },
-  { name: 'Order Tracking', scope: 'Per order, continuous', description: 'Exception detection with recommended actions for at-risk orders.' },
-  { name: 'MO Execution', scope: 'Per production order', description: 'Manufacturing order release, sequencing, split, expedite, or defer.' },
-  { name: 'TO Execution', scope: 'Per transfer order', description: 'Transfer order release, consolidation, expedite, or defer.' },
-  { name: 'Quality Disposition', scope: 'Per quality order', description: 'Accept, reject, rework, scrap, or use-as-is decisions.' },
-  { name: 'Maintenance Scheduling', scope: 'Per asset/work order', description: 'Preventive maintenance scheduling, deferral, and outsourcing.' },
-  { name: 'Subcontracting', scope: 'Per make-vs-buy decision', description: 'Internal vs external manufacturing routing with split options.' },
-  { name: 'Forecast Adjustment', scope: 'Per signal', description: 'Signal-driven forecast adjustments from email, voice, or market intelligence.' },
-  { name: 'Inventory Buffer', scope: 'Per product-location', description: 'Buffer parameter adjustment and reoptimization based on demand patterns.' },
+  { name: 'ATP Executor', role: 'Scout', scope: 'Per order, <10ms', description: 'Allocated Available-to-Promise with priority consumption sequence.' },
+  { name: 'Order Tracking', role: 'Scout', scope: 'Per order, continuous', description: 'Exception detection with recommended actions for at-risk orders.' },
+  { name: 'PO Creation', role: 'Forager', scope: 'Per product-location', description: 'PO timing and quantity based on net requirements and supplier lead times.' },
+  { name: 'Inventory Rebalancing', role: 'Forager', scope: 'Cross-location, daily', description: 'Transfer recommendations to balance inventory across the network.' },
+  { name: 'Subcontracting', role: 'Forager', scope: 'Per make-vs-buy', description: 'Internal vs external manufacturing routing with split options.' },
+  { name: 'Inventory Buffer', role: 'Nurse', scope: 'Per product-location', description: 'Buffer parameter adjustment and reoptimization based on demand patterns.' },
+  { name: 'Forecast Adjustment', role: 'Nurse', scope: 'Per signal', description: 'Signal-driven forecast adjustments from email, voice, or market intelligence.' },
+  { name: 'Quality Disposition', role: 'Guard', scope: 'Per quality order', description: 'Accept, reject, rework, scrap, or use-as-is decisions.' },
+  { name: 'Maintenance Scheduling', role: 'Guard', scope: 'Per asset/work order', description: 'Preventive maintenance scheduling, deferral, and outsourcing.' },
+  { name: 'MO Execution', role: 'Builder', scope: 'Per production order', description: 'Manufacturing order release, sequencing, split, expedite, or defer.' },
+  { name: 'TO Execution', role: 'Builder', scope: 'Per transfer order', description: 'Transfer order release, consolidation, expedite, or defer.' },
 ];
+
+const roleColors: Record<string, string> = {
+  Scout: 'bg-blue-100 text-blue-700',
+  Forager: 'bg-amber-100 text-amber-700',
+  Nurse: 'bg-emerald-100 text-emerald-700',
+  Guard: 'bg-red-100 text-red-700',
+  Builder: 'bg-purple-100 text-purple-700',
+};
 ---
 
 <PageLayout
   title="AI Agents"
-  description="11 autonomous TRM agents that execute narrow supply chain decisions at machine speed with full explainability."
+  description="A five-layer agent hierarchy that coordinates decisions from strategic policy to millisecond execution across every site in your supply chain."
 >
   <section class="section-padding bg-gradient-to-b from-primary-50/50 to-white">
     <div class="container-wide">
@@ -28,65 +35,252 @@ const agents = [
         <a href="/autonomy" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Autonomy</a>
         <h1 class="mt-4 text-4xl font-bold tracking-tight text-gray-900">AI Agents</h1>
         <p class="mt-4 text-lg text-gray-600">
-          11 specialized Tiny Recursive Model (TRM) agents execute narrow supply chain
-          decisions at machine speed. Each agent is explainable, overrideable, and
+          A five-layer decision hierarchy coordinates strategic policy, network-wide
+          allocation, cross-agent learning, and millisecond execution — with 11
+          specialized agents at every site, each explainable, overrideable, and
           continuously improving from outcomes.
         </p>
       </div>
     </div>
   </section>
 
+  <!-- Five-Layer Agent Hierarchy Diagram -->
   <section class="section-padding bg-white">
     <div class="container-wide">
-      <div class="mx-auto max-w-3xl">
-        <h2 class="text-2xl font-bold text-gray-900">Three-Tier AI Architecture</h2>
-        <p class="mt-4 text-gray-600">
-          Inspired by Warren Powell's Sequential Decision Analytics framework (SDAM),
-          decisions flow through three tiers, each operating at its natural time scale.
-        </p>
+      <h2 class="text-center text-3xl font-bold text-gray-900">Five-Layer Agent Hierarchy</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-600">
+        Each layer operates at its natural time horizon and produces outputs that
+        constrain the layer below. Information flows down as policy and directives,
+        and back up as signals and outcomes.
+      </p>
 
-        <div class="mt-8 space-y-6">
-          <div class="rounded-xl border-l-4 border-primary-600 bg-primary-50 p-6">
-            <h3 class="font-semibold text-gray-900">Tier 1: S&OP GraphSAGE (Strategic)</h3>
-            <p class="mt-1 text-sm text-gray-500">Weekly/monthly updates</p>
-            <p class="mt-2 text-sm text-gray-600">
-              A graph neural network that analyzes your entire supply chain topology.
-              Computes network criticality scores, concentration risk, resilience metrics,
-              and optimal policy parameters that guide the execution layer.
-              <strong>Powell classification: Cost Function Approximation (CFA).</strong>
-            </p>
-          </div>
-
-          <div class="rounded-xl border-l-4 border-blue-600 bg-blue-50 p-6">
-            <h3 class="font-semibold text-gray-900">Tier 2: Execution tGNN (Operational)</h3>
-            <p class="mt-1 text-sm text-gray-500">Daily updates</p>
-            <p class="mt-2 text-sm text-gray-600">
-              A temporal graph neural network that consumes S&OP embeddings plus
-              transactional data to generate priority allocations across
-              Product x Location. Bridges strategic parameters with real-time execution.
-              <strong>Powell classification: CFA/VFA bridge.</strong>
-            </p>
-          </div>
-
-          <div class="rounded-xl border-l-4 border-accent-600 bg-accent-50 p-6">
-            <h3 class="font-semibold text-gray-900">Tier 3: 11 TRM Agents (Execution)</h3>
-            <p class="mt-1 text-sm text-gray-500">&lt;10ms per decision</p>
-            <p class="mt-2 text-sm text-gray-600">
-              Tiny Recursive Models — 7M parameters, 2-layer transformer with 3-step
-              recursive refinement. Achieve 90-95% accuracy vs optimal policies at
-              100+ decisions per second.
-              <strong>Powell classification: Value Function Approximation (VFA).</strong>
-            </p>
+      <div class="mx-auto mt-12 max-w-3xl space-y-3">
+        <!-- Layer 4 -->
+        <div class="rounded-xl border-2 border-primary-300 bg-primary-50 p-5">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-bold text-gray-900">Layer 4 — Strategic Consensus</h3>
+              <p class="mt-1 text-sm text-gray-600">
+                Network analysis examines supply chain topology — bottlenecks, concentration risk,
+                fragility — and produces <strong>policy parameters</strong> that shape all downstream behavior.
+                A site identified as a critical chokepoint gets a 1.4x safety stock multiplier.
+              </p>
+            </div>
+            <span class="flex-shrink-0 rounded-full bg-primary-200 px-3 py-1 text-xs font-bold text-primary-800">Weekly</span>
           </div>
         </div>
 
-        <h2 class="mt-16 text-2xl font-bold text-gray-900">The TRM Architecture</h2>
+        <!-- Arrow down -->
+        <div class="flex justify-center">
+          <div class="flex flex-col items-center">
+            <svg class="h-6 w-6 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+            <span class="text-xs text-gray-400">policy parameters</span>
+          </div>
+        </div>
+
+        <!-- Layer 3 + AAP side by side -->
+        <div class="grid gap-3 sm:grid-cols-5">
+          <div class="rounded-xl border-2 border-blue-300 bg-blue-50 p-5 sm:col-span-3">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <h3 class="font-bold text-gray-900">Layer 2 — Network Coordination</h3>
+                <p class="mt-1 text-sm text-gray-600">
+                  Combines structural embeddings with real-time transactional data to produce
+                  <strong>daily site directives</strong>: demand forecasts, exception probabilities,
+                  and priority allocations.
+                </p>
+              </div>
+              <span class="flex-shrink-0 rounded-full bg-blue-200 px-3 py-1 text-xs font-bold text-blue-800">Daily</span>
+            </div>
+          </div>
+          <div class="rounded-xl border-2 border-orange-300 bg-orange-50 p-5 sm:col-span-2">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <h3 class="font-bold text-gray-900">Layer 3 — Cross-Authority</h3>
+                <p class="mt-1 text-sm text-gray-600">
+                  Handles trade-offs across functional boundaries at machine speed.
+                  25+ negotiation scenarios.
+                </p>
+              </div>
+              <span class="flex-shrink-0 rounded-full bg-orange-200 px-3 py-1 text-xs font-bold text-orange-800">Ad Hoc</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Arrow down -->
+        <div class="flex justify-center">
+          <div class="flex flex-col items-center">
+            <svg class="h-6 w-6 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+            <span class="text-xs text-gray-400">site directives</span>
+          </div>
+        </div>
+
+        <!-- Layer 1.5 -->
+        <div class="rounded-xl border-2 border-accent-300 bg-accent-50 p-5">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-bold text-gray-900">Layer 1.5 — Site Cross-Agent Coordination</h3>
+              <p class="mt-1 text-sm text-gray-600">
+                Learns causal relationships between the 11 agents (22 directed edges) and
+                <strong>predicts cascade effects before they happen</strong>. A production spike
+                will generate quality load 2-4 hours later — Layer 1.5 pre-adjusts urgency
+                so downstream agents are ready.
+              </p>
+            </div>
+            <span class="flex-shrink-0 rounded-full bg-accent-200 px-3 py-1 text-xs font-bold text-accent-800">Hourly</span>
+          </div>
+        </div>
+
+        <!-- Arrow down / up -->
+        <div class="flex justify-center">
+          <div class="flex flex-col items-center gap-0.5">
+            <svg class="h-6 w-6 text-gray-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 14l-7 7m0 0l-7-7m7 7V3"/></svg>
+            <span class="text-xs text-gray-400">urgency adjustments &#8595; &#8593; signals &amp; outcomes</span>
+          </div>
+        </div>
+
+        <!-- Layer 1 -->
+        <div class="rounded-xl border-2 border-gray-300 bg-gray-50 p-5">
+          <div class="flex items-start justify-between gap-4">
+            <div>
+              <h3 class="font-bold text-gray-900">Layer 1 — 11 Execution Agents</h3>
+              <p class="mt-1 text-sm text-gray-600">
+                Narrow neural networks with recursive refinement. Each handles one decision
+                type within its authority boundary. Coordinated via a biologically-inspired
+                signal system with pheromone-like decay.
+              </p>
+            </div>
+            <span class="flex-shrink-0 rounded-full bg-gray-300 px-3 py-1 text-xs font-bold text-gray-800">&lt;10ms</span>
+          </div>
+
+          <!-- 5 roles within Layer 1 -->
+          <div class="mt-4 grid gap-2 sm:grid-cols-5">
+            <div class="rounded-lg bg-blue-50 p-2 text-center">
+              <div class="text-xs font-bold text-blue-700">Scout</div>
+              <div class="mt-1 text-[11px] text-gray-500">ATP · Order Tracking</div>
+            </div>
+            <div class="rounded-lg bg-amber-50 p-2 text-center">
+              <div class="text-xs font-bold text-amber-700">Forager</div>
+              <div class="mt-1 text-[11px] text-gray-500">PO · Rebalancing · Subcontracting</div>
+            </div>
+            <div class="rounded-lg bg-emerald-50 p-2 text-center">
+              <div class="text-xs font-bold text-emerald-700">Nurse</div>
+              <div class="mt-1 text-[11px] text-gray-500">Buffer · Forecast</div>
+            </div>
+            <div class="rounded-lg bg-red-50 p-2 text-center">
+              <div class="text-xs font-bold text-red-700">Guard</div>
+              <div class="mt-1 text-[11px] text-gray-500">Quality · Maintenance</div>
+            </div>
+            <div class="rounded-lg bg-purple-50 p-2 text-center">
+              <div class="text-xs font-bold text-purple-700">Builder</div>
+              <div class="mt-1 text-[11px] text-gray-500">MO · TO Execution</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Decision Flow Diagram -->
+  <section class="section-padding bg-gray-50">
+    <div class="container-wide">
+      <h2 class="text-center text-2xl font-bold text-gray-900">How a Decision Flows</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-600">
+        Every decision follows the same path: deterministic baseline, learned adjustment,
+        confidence check, and outcome recording. No black boxes.
+      </p>
+
+      <div class="mx-auto mt-10 max-w-5xl">
+        <div class="flex flex-col items-center gap-2 sm:flex-row sm:items-start sm:justify-center sm:gap-0">
+          <!-- Event -->
+          <div class="w-40 rounded-lg border-2 border-gray-300 bg-white p-3 text-center">
+            <div class="text-xs font-bold text-gray-500">EVENT</div>
+            <div class="mt-1 text-[13px] font-medium text-gray-900">Supplier delay, demand spike, quality hold</div>
+          </div>
+          <div class="flex items-center justify-center sm:px-1 sm:pt-8">
+            <svg class="h-5 w-5 rotate-90 text-gray-400 sm:rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+          <!-- Engine -->
+          <div class="w-40 rounded-lg border-2 border-primary-300 bg-primary-50 p-3 text-center">
+            <div class="text-xs font-bold text-primary-600">ENGINE</div>
+            <div class="mt-1 text-[13px] font-medium text-gray-900">Deterministic baseline</div>
+            <div class="mt-0.5 text-xs text-gray-500">100% auditable</div>
+          </div>
+          <div class="flex items-center justify-center sm:px-1 sm:pt-8">
+            <svg class="h-5 w-5 rotate-90 text-gray-400 sm:rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+          <!-- Agent -->
+          <div class="w-40 rounded-lg border-2 border-accent-300 bg-accent-50 p-3 text-center">
+            <div class="text-xs font-bold text-accent-600">AGENT</div>
+            <div class="mt-1 text-[13px] font-medium text-gray-900">Learned adjustment</div>
+            <div class="mt-0.5 text-xs text-gray-500">&lt;10ms, bounded &plusmn;20%</div>
+          </div>
+          <div class="flex items-center justify-center sm:px-1 sm:pt-8">
+            <svg class="h-5 w-5 rotate-90 text-gray-400 sm:rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+          <!-- Confidence -->
+          <div class="w-40 rounded-lg border-2 border-amber-300 bg-amber-50 p-3 text-center">
+            <div class="text-xs font-bold text-amber-600">CONFIDENCE</div>
+            <div class="mt-1 text-[13px] text-gray-900">
+              <span class="font-medium text-accent-700">High &rarr;</span> Auto-execute<br/>
+              <span class="font-medium text-orange-600">Low &rarr;</span> Escalate
+            </div>
+          </div>
+          <div class="flex items-center justify-center sm:px-1 sm:pt-8">
+            <svg class="h-5 w-5 rotate-90 text-gray-400 sm:rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
+          </div>
+          <!-- Learn -->
+          <div class="w-40 rounded-lg border-2 border-blue-300 bg-blue-50 p-3 text-center">
+            <div class="text-xs font-bold text-blue-600">LEARN</div>
+            <div class="mt-1 text-[13px] font-medium text-gray-900">Record &amp; improve</div>
+            <div class="mt-0.5 text-xs text-gray-500">Continuous learning</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Layer 1.5 Detail -->
+  <section class="section-padding bg-white">
+    <div class="container-narrow prose prose-lg max-w-none">
+      <h2>Layer 1.5: Predictive Cross-Agent Coordination</h2>
+      <p>
+        Between daily network-level inference and sub-millisecond reactive signals
+        lies a temporal gap. Many cross-agent interactions within a site are causal
+        and predictable on an hourly timescale, but neither the reactive signal
+        system nor the daily batch inference captures them.
+      </p>
+      <p>
+        <strong>Example:</strong> A manufacturer's production schedule spikes — 40%
+        more manufacturing orders released than usual. This will, with high probability,
+        generate increased quality inspection load 2-4 hours later, which may create
+        maintenance pressure if equipment runs harder, which in turn drives purchasing
+        activity if quality rejects increase. The signal system captures each link
+        <em>after</em> it happens. Layer 1.5 learns the chain as a whole and
+        pre-adjusts urgency <em>before</em> the cascade unfolds.
+      </p>
+      <p>
+        The model treats the 11 agents as nodes in a directed graph connected by
+        22 causal edges. Dynamic graph attention makes the relevance of each neighbor
+        depend on the current situation — the importance of the ATP-to-MO relationship
+        depends on whether ATP is currently in shortage or surplus mode.
+        Adjustments are deliberately small and additive: the coordinator shifts
+        emphasis, never overrides decisions.
+      </p>
+    </div>
+  </section>
+
+  <!-- The TRM Architecture -->
+  <section class="section-padding bg-gray-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-bold text-gray-900">The TRM Architecture</h2>
         <p class="mt-4 text-gray-600">
           Based on research from Samsung SAIL Montreal (arxiv:2510.04871), which
           demonstrated that a 7M-parameter recursive network outperforms 671B-parameter
-          LLMs on structured reasoning tasks. Key principles:
+          LLMs on structured reasoning tasks.
         </p>
-        <ul class="mt-4 space-y-2 text-gray-600">
+        <ul class="mt-6 space-y-3 text-gray-600">
           <li class="flex gap-3">
             <span class="font-medium text-primary-600">Recursion</span>
             <span>— Multiplies compute without multiplying parameters. 2 layers x N applications = 2N effective layers.</span>
@@ -109,18 +303,22 @@ const agents = [
   </section>
 
   <!-- Agent Grid -->
-  <section class="section-padding bg-gray-50">
+  <section class="section-padding bg-white">
     <div class="container-wide">
       <h2 class="text-center text-2xl font-bold text-gray-900">11 Execution Agents</h2>
       <p class="mx-auto mt-2 max-w-2xl text-center text-gray-600">
         Each agent handles one narrow decision type within its authority boundary.
-        No agent operates across sites — all cross-site coordination flows through the tGNN.
+        Organized into five functional roles following a six-phase decision cycle:
+        SENSE, ASSESS, ACQUIRE, PROTECT, BUILD, REFLECT.
       </p>
 
       <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {agents.map((agent) => (
           <div class="rounded-xl border border-gray-200 bg-white p-5">
-            <h3 class="font-semibold text-gray-900">{agent.name}</h3>
+            <div class="flex items-center gap-2">
+              <h3 class="font-semibold text-gray-900">{agent.name}</h3>
+              <span class={`rounded-full px-2 py-0.5 text-[10px] font-bold ${roleColors[agent.role]}`}>{agent.role}</span>
+            </div>
             <p class="mt-1 text-xs font-medium text-primary-600">{agent.scope}</p>
             <p class="mt-2 text-sm text-gray-600">{agent.description}</p>
           </div>
@@ -129,9 +327,64 @@ const agents = [
     </div>
   </section>
 
+  <!-- 6-Phase Warm Start Pipeline -->
+  <section class="section-padding bg-gray-50">
+    <div class="container-wide">
+      <h2 class="text-center text-2xl font-bold text-gray-900">From Zero to Autonomous in 3-5 Weeks</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-600">
+        A six-phase digital twin pipeline takes agents from zero experience to
+        production autonomy — no months of "let it learn" in production.
+      </p>
+
+      <div class="mx-auto mt-10 max-w-5xl grid gap-3 sm:grid-cols-6">
+        <div class="rounded-xl border border-primary-200 bg-white p-4">
+          <div class="text-2xl font-bold text-primary-600">1</div>
+          <h3 class="mt-1 text-sm font-bold text-gray-900">Individual Agent Learning</h3>
+          <p class="mt-1 text-xs text-gray-500">1-2 days</p>
+          <p class="mt-2 text-xs text-gray-600">Each agent trains independently on curriculum-generated data. Supervised from the deterministic engine baseline.</p>
+        </div>
+        <div class="rounded-xl border border-primary-200 bg-white p-4">
+          <div class="text-2xl font-bold text-primary-600">2</div>
+          <h3 class="mt-1 text-sm font-bold text-gray-900">Coordinated Simulation</h3>
+          <p class="mt-1 text-xs text-gray-500">2-3 days</p>
+          <p class="mt-2 text-xs text-gray-600">All 11 agents run simultaneously with the signal system active. They learn coordination — how signals flow between roles.</p>
+        </div>
+        <div class="rounded-xl border border-primary-200 bg-white p-4">
+          <div class="text-2xl font-bold text-primary-600">3</div>
+          <h3 class="mt-1 text-sm font-bold text-gray-900">Cross-Agent Model</h3>
+          <p class="mt-1 text-xs text-gray-500">~1 day</p>
+          <p class="mt-2 text-xs text-gray-600">Layer 1.5 trains on coordinated traces, learning the causal relationships and predicting cascade effects.</p>
+        </div>
+        <div class="rounded-xl border border-primary-200 bg-white p-4">
+          <div class="text-2xl font-bold text-primary-600">4</div>
+          <h3 class="mt-1 text-sm font-bold text-gray-900">Stress Testing</h3>
+          <p class="mt-1 text-xs text-gray-500">3-5 days</p>
+          <p class="mt-2 text-xs text-gray-600">Adversarial scenarios: demand spikes, supplier failures, capacity shocks. Agents that panic or freeze are retrained.</p>
+        </div>
+        <div class="rounded-xl border border-primary-200 bg-white p-4">
+          <div class="text-2xl font-bold text-primary-600">5</div>
+          <h3 class="mt-1 text-sm font-bold text-gray-900">Copilot Calibration</h3>
+          <p class="mt-1 text-xs text-gray-500">2-4 weeks</p>
+          <p class="mt-2 text-xs text-gray-600">Agents run in copilot mode. Every override is captured and scored. The system absorbs your team's specific judgment patterns.</p>
+        </div>
+        <div class="rounded-xl border border-accent-200 bg-accent-50 p-4">
+          <div class="text-2xl font-bold text-accent-600">6</div>
+          <h3 class="mt-1 text-sm font-bold text-gray-900">Autonomous Operation</h3>
+          <p class="mt-1 text-xs text-gray-500">Continuous</p>
+          <p class="mt-2 text-xs text-gray-600">Continuous learning loop: outcome collection, uncertainty calibration, and retraining. The system gets smarter every hour.</p>
+        </div>
+      </div>
+
+      <p class="mx-auto mt-6 max-w-xl text-center text-sm text-gray-500">
+        The digital twin (simulation) feeds phases 1, 2, 4, and 6 — enabling
+        counterfactual evaluation at every stage.
+      </p>
+    </div>
+  </section>
+
   <!-- Confidence & Override -->
   <section class="section-padding bg-white">
-    <div class="container-narrow prose prose-lg">
+    <div class="container-narrow prose prose-lg max-w-none">
       <h2>Conformal Decision Theory</h2>
       <p>
         Every TRM decision carries a calibrated risk bound: P(loss > threshold).
@@ -139,10 +392,11 @@ const agents = [
         from conformal prediction, calibrated hourly from historical decision-outcome pairs.
       </p>
       <p>
-        When a TRM's confidence drops below the escalation threshold, the decision
-        automatically routes to a higher reasoning tier — first to Claude Skills
-        for exception handling, then to the Execution tGNN for network-wide context,
-        and finally to human review if needed.
+        Three checks govern routing: agent confidence below threshold (default 0.6),
+        risk bound above threshold, or prediction interval width exceeding 50% of
+        the value range. When any triggers, the decision escalates to higher
+        reasoning — first to an exception handler with decision memory context,
+        then to human review with ranked options and trade-off analysis.
       </p>
 
       <h2>Override Effectiveness Tracking</h2>
@@ -153,11 +407,51 @@ const agents = [
         improve outcomes — and adjusts agent training weights accordingly.
       </p>
       <p>
-        This creates a learning loop: human judgment that consistently improves
-        outcomes gets higher training weight, gradually teaching agents to handle
-        those situations autonomously. Human judgment that hurts outcomes is surfaced
-        for coaching.
+        Override effectiveness is measured at two scopes: <strong>decision-local</strong>
+        (did the override improve this specific decision?) and <strong>site-wide</strong>
+        (did the override improve the site's aggregate balanced scorecard?). The composite
+        score weights site-wide impact more heavily (60/40) to prevent locally-optimal
+        but systemically-harmful overrides from inflating training weight.
       </p>
+    </div>
+  </section>
+
+  <!-- Performance -->
+  <section class="section-padding bg-gray-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-2xl">
+        <h2 class="text-center text-2xl font-bold text-gray-900">Performance</h2>
+        <div class="mt-8 overflow-x-auto">
+          <table class="w-full text-sm">
+            <tbody class="divide-y divide-gray-100">
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Execution agent inference</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-700">&lt;10ms per decision</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Full cluster decision cycle</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-700">~20ms (11 agents)</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Network coordination daily inference</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-700">~15 seconds</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Exception escalation</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-700">~200ms</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Retraining (when triggered)</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-700">~5 min per agent</td>
+              </tr>
+              <tr>
+                <td class="py-3 pr-4 font-medium text-gray-900">Digital twin simulation</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-700">Days in minutes</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+      </div>
     </div>
   </section>
 
