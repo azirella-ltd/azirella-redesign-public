@@ -49,13 +49,13 @@ const capabilities = [
   description="A complete supply chain planning and execution platform with autonomous AI agents, stochastic optimization, and digital twin simulation."
 >
   <!-- Hero -->
-  <section class="section-padding bg-gradient-to-b from-primary-950 via-primary-900 to-primary-800">
+  <section class="section-padding bg-surface">
     <div class="container-wide">
       <div class="mx-auto max-w-3xl text-center">
         <h1 class="text-4xl font-bold tracking-tight text-white sm:text-5xl">
           The Autonomy Platform
         </h1>
-        <p class="mt-6 text-lg text-primary-200">
+        <p class="mt-6 text-lg text-gray-400">
           The first purpose-built Decision Intelligence Platform for supply chain.
           Model, orchestrate, monitor, and govern every planning decision with
           autonomous AI agents, stochastic optimization, and digital twin simulation.
@@ -65,51 +65,51 @@ const capabilities = [
   </section>
 
   <!-- Architecture Overview -->
-  <section class="section-padding bg-white">
+  <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-bold text-gray-900">Four-Tier Architecture</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-600">
+      <h2 class="text-center text-3xl font-bold text-white">Four-Tier Architecture</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
         Each layer handles decisions at its natural time scale, from strategic
         policy parameters to sub-second execution.
       </p>
 
       <div class="mx-auto mt-12 max-w-4xl space-y-4">
-        <div class="rounded-xl border-2 border-primary-200 bg-primary-50 p-6">
+        <div class="rounded-xl border-2 border-primary-500/20 bg-primary-500/10 p-6">
           <div class="flex items-center gap-4">
             <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-600 text-sm font-bold text-white">S</div>
             <div>
-              <h3 class="font-semibold text-gray-900">Strategic Consensus</h3>
-              <p class="text-sm text-gray-600">Weekly/monthly. Network-wide policy parameters, risk scoring, bottleneck detection.</p>
+              <h3 class="font-semibold text-white">Strategic Consensus</h3>
+              <p class="text-sm text-gray-400">Weekly/monthly. Network-wide policy parameters, risk scoring, bottleneck detection.</p>
             </div>
           </div>
         </div>
 
-        <div class="rounded-xl border-2 border-blue-200 bg-blue-50 p-6">
+        <div class="rounded-xl border-2 border-blue-500/20 bg-blue-500/10 p-6">
           <div class="flex items-center gap-4">
             <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-600 text-sm font-bold text-white">O</div>
             <div>
-              <h3 class="font-semibold text-gray-900">Network Coordination</h3>
-              <p class="text-sm text-gray-600">Daily. Priority allocations, cross-site coordination, context for execution agents.</p>
+              <h3 class="font-semibold text-white">Network Coordination</h3>
+              <p class="text-sm text-gray-400">Daily. Priority allocations, cross-site coordination, context for execution agents.</p>
             </div>
           </div>
         </div>
 
-        <div class="rounded-xl border-2 border-accent-200 bg-accent-50 p-6">
+        <div class="rounded-xl border-2 border-accent-500/20 bg-accent-500/10 p-6">
           <div class="flex items-center gap-4">
             <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-600 text-sm font-bold text-white">E</div>
             <div>
-              <h3 class="font-semibold text-gray-900">Execution — 11 Specialized Agents</h3>
-              <p class="text-sm text-gray-600">&lt;10ms. Narrow decisions: ATP, purchase orders, rebalancing, manufacturing, quality, maintenance.</p>
+              <h3 class="font-semibold text-white">Execution — 11 Specialized Agents</h3>
+              <p class="text-sm text-gray-400">&lt;10ms. Narrow decisions: ATP, purchase orders, rebalancing, manufacturing, quality, maintenance.</p>
             </div>
           </div>
         </div>
 
-        <div class="rounded-xl border-2 border-gray-200 bg-gray-50 p-6">
+        <div class="rounded-xl border-2 border-white/[0.08] bg-surface-50 p-6">
           <div class="flex items-center gap-4">
             <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-gray-600 text-sm font-bold text-white">D</div>
             <div>
-              <h3 class="font-semibold text-gray-900">Deterministic — Planning Engine</h3>
-              <p class="text-sm text-gray-600">Always runs first. MPS/MRP, BOM explosion, safety stock calculation, net requirements.</p>
+              <h3 class="font-semibold text-white">Deterministic — Planning Engine</h3>
+              <p class="text-sm text-gray-400">Always runs first. MPS/MRP, BOM explosion, safety stock calculation, net requirements.</p>
             </div>
           </div>
         </div>
@@ -118,16 +118,16 @@ const capabilities = [
   </section>
 
   <!-- Capabilities -->
-  <section class="section-padding bg-gray-50">
+  <section class="section-padding bg-surface">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-bold text-gray-900">Capabilities</h2>
+      <h2 class="text-center text-3xl font-bold text-white">Capabilities</h2>
       <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
         {capabilities.map((cap) => (
           <Card href={cap.href} class="group">
             <div class="text-3xl">{cap.icon}</div>
-            <h3 class="mt-3 text-lg font-semibold text-gray-900 group-hover:text-primary-600">{cap.title}</h3>
-            <p class="mt-2 text-sm text-gray-600">{cap.description}</p>
-            <div class="mt-4 text-sm font-medium text-primary-600">
+            <h3 class="mt-3 text-lg font-semibold text-white group-hover:text-primary-400">{cap.title}</h3>
+            <p class="mt-2 text-sm text-gray-400">{cap.description}</p>
+            <div class="mt-4 text-sm font-medium text-primary-400">
               Learn more &rarr;
             </div>
           </Card>

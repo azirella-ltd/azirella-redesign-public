@@ -29,10 +29,23 @@ export default {
           800: '#7a5518',
           900: '#5c3f12',
         },
+        surface: {
+          DEFAULT: '#0A0A0F',
+          50: '#13131A',
+          100: '#1A1A24',
+          200: '#22222E',
+          300: '#2A2A38',
+        },
       },
       fontFamily: {
         sans: ['Trebuchet MS', 'Lucida Grande', 'system-ui', 'sans-serif'],
         display: ['Trebuchet MS', 'Lucida Grande', 'system-ui', 'sans-serif'],
+      },
+      boxShadow: {
+        'glow-sm': '0 0 15px -3px rgba(124, 58, 237, 0.15)',
+        'glow': '0 0 30px -5px rgba(124, 58, 237, 0.2)',
+        'glow-lg': '0 0 50px -10px rgba(124, 58, 237, 0.25)',
+        'glow-accent': '0 0 30px -5px rgba(250, 204, 21, 0.15)',
       },
     },
   },

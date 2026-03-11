@@ -4,7 +4,7 @@ import { footerNav } from '../../data/navigation';
 const year = new Date().getFullYear();
 ---
 
-<footer class="border-t border-primary-800 bg-primary-950">
+<footer class="border-t border-white/[0.06] bg-surface-50">
   <div class="container-wide py-12 lg:py-16">
     <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
       <!-- Brand -->
@@ -12,7 +12,7 @@ const year = new Date().getFullYear();
         <a href="/" class="flex items-center">
           <img src="/images/logos/Azirella_logo.png" alt="Azirella" class="h-8 w-auto" />
         </a>
-        <p class="mt-4 max-w-sm text-sm text-primary-300">
+        <p class="mt-4 max-w-sm text-sm text-gray-400">
           Autonomous supply chain planning. AI agents that make decisions, not just recommendations.
         </p>
       </div>
@@ -23,7 +23,7 @@ const year = new Date().getFullYear();
         <ul class="mt-4 space-y-2">
           {footerNav.product.map((item) => (
             <li>
-              <a href={item.href} class="text-sm text-primary-300 transition-colors hover:text-white">
+              <a href={item.href} class="text-sm text-gray-400 transition-colors hover:text-white">
                 {item.label}
               </a>
             </li>
@@ -37,7 +37,7 @@ const year = new Date().getFullYear();
         <ul class="mt-4 space-y-2">
           {footerNav.resources.map((item) => (
             <li>
-              <a href={item.href} class="text-sm text-primary-300 transition-colors hover:text-white">
+              <a href={item.href} class="text-sm text-gray-400 transition-colors hover:text-white">
                 {item.label}
               </a>
             </li>
@@ -51,7 +51,7 @@ const year = new Date().getFullYear();
         <ul class="mt-4 space-y-2">
           {footerNav.company.map((item) => (
             <li>
-              <a href={item.href} class="text-sm text-primary-300 transition-colors hover:text-white">
+              <a href={item.href} class="text-sm text-gray-400 transition-colors hover:text-white">
                 {item.label}
               </a>
             </li>
@@ -61,8 +61,8 @@ const year = new Date().getFullYear();
     </div>
 
     <!-- Bottom -->
-    <div class="mt-12 border-t border-primary-800 pt-8">
-      <p class="text-center text-sm text-primary-400">
+    <div class="mt-12 border-t border-white/[0.06] pt-8">
+      <p class="text-center text-sm text-gray-500">
         &copy; {year} Azirella Ltd. All rights reserved. Cyprus.
       </p>
     </div>

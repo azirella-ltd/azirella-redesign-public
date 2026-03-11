@@ -17,11 +17,11 @@ const agents = [
 ];
 
 const roleColors: Record<string, string> = {
-  Scout: 'bg-blue-100 text-blue-700',
-  Forager: 'bg-amber-100 text-amber-700',
-  Nurse: 'bg-emerald-100 text-emerald-700',
-  Guard: 'bg-red-100 text-red-700',
-  Builder: 'bg-purple-100 text-purple-700',
+  Scout: 'bg-blue-500/10 text-blue-400',
+  Forager: 'bg-amber-500/10 text-amber-400',
+  Nurse: 'bg-emerald-500/10 text-emerald-400',
+  Guard: 'bg-red-500/10 text-red-400',
+  Builder: 'bg-purple-500/10 text-purple-400',
 };
 ---
 
@@ -29,12 +29,12 @@ const roleColors: Record<string, string> = {
   title="AI Agents"
   description="A four-tier agent hierarchy that coordinates decisions from strategic policy to millisecond execution across every site in your supply chain."
 >
-  <section class="section-padding bg-gradient-to-b from-primary-950 via-primary-900 to-primary-800">
+  <section class="section-padding bg-surface">
     <div class="container-wide">
       <div class="mx-auto max-w-3xl">
         <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
         <h1 class="mt-4 text-4xl font-bold tracking-tight text-white">AI Agents</h1>
-        <p class="mt-4 text-lg text-primary-200">
+        <p class="mt-4 text-lg text-gray-400">
           A four-tier decision hierarchy coordinates strategic policy, network-wide
           allocation, cross-agent learning, and millisecond execution — with 11
           specialized agents at every site, each explainable, overrideable, and
@@ -47,10 +47,10 @@ const roleColors: Record<string, string> = {
   </section>
 
   <!-- Four-Tier Agent Hierarchy Diagram -->
-  <section class="section-padding bg-white">
+  <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-bold text-gray-900">Four-Tier Agent Hierarchy</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-600">
+      <h2 class="text-center text-3xl font-bold text-white">Four-Tier Agent Hierarchy</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
         Each layer operates at its natural time horizon and produces outputs that
         constrain the layer below. Information flows down as policy and directives,
         and back up as signals and outcomes.
@@ -58,17 +58,17 @@ const roleColors: Record<string, string> = {
 
       <div class="mx-auto mt-12 max-w-3xl space-y-3">
         <!-- Layer 4 -->
-        <div class="rounded-xl border-2 border-primary-300 bg-primary-50 p-5">
+        <div class="rounded-xl border-2 border-primary-500/20 bg-primary-500/10 p-5">
           <div class="flex items-start justify-between gap-4">
             <div>
-              <h3 class="font-bold text-gray-900">Layer 4 — Strategic Consensus</h3>
-              <p class="mt-1 text-sm text-gray-600">
+              <h3 class="font-bold text-white">Layer 4 — Strategic Consensus</h3>
+              <p class="mt-1 text-sm text-gray-400">
                 Network analysis examines supply chain topology — bottlenecks, concentration risk,
                 fragility — and produces <strong>policy parameters</strong> that shape all downstream behavior.
                 A site identified as a critical chokepoint gets a 1.4x safety stock multiplier.
               </p>
             </div>
-            <span class="flex-shrink-0 rounded-full bg-primary-200 px-3 py-1 text-xs font-bold text-primary-800">Weekly</span>
+            <span class="flex-shrink-0 rounded-full bg-primary-500/20 px-3 py-1 text-xs font-bold text-primary-400">Weekly</span>
           </div>
         </div>
 
@@ -82,29 +82,29 @@ const roleColors: Record<string, string> = {
 
         <!-- Layer 3 + AAP side by side -->
         <div class="grid gap-3 sm:grid-cols-5">
-          <div class="rounded-xl border-2 border-blue-300 bg-blue-50 p-5 sm:col-span-3">
+          <div class="rounded-xl border-2 border-blue-500/20 bg-blue-500/10 p-5 sm:col-span-3">
             <div class="flex items-start justify-between gap-4">
               <div>
-                <h3 class="font-bold text-gray-900">Layer 2 — Network Coordination</h3>
-                <p class="mt-1 text-sm text-gray-600">
+                <h3 class="font-bold text-white">Layer 2 — Network Coordination</h3>
+                <p class="mt-1 text-sm text-gray-400">
                   Combines structural embeddings with real-time transactional data to produce
                   <strong>daily site directives</strong>: demand forecasts, exception probabilities,
                   and priority allocations.
                 </p>
               </div>
-              <span class="flex-shrink-0 rounded-full bg-blue-200 px-3 py-1 text-xs font-bold text-blue-800">Daily</span>
+              <span class="flex-shrink-0 rounded-full bg-blue-500/20 px-3 py-1 text-xs font-bold text-blue-400">Daily</span>
             </div>
           </div>
-          <div class="rounded-xl border-2 border-orange-300 bg-orange-50 p-5 sm:col-span-2">
+          <div class="rounded-xl border-2 border-orange-500/20 bg-orange-500/10 p-5 sm:col-span-2">
             <div class="flex items-start justify-between gap-4">
               <div>
-                <h3 class="font-bold text-gray-900">Layer 3 — Cross-Authority</h3>
-                <p class="mt-1 text-sm text-gray-600">
+                <h3 class="font-bold text-white">Layer 3 — Cross-Authority</h3>
+                <p class="mt-1 text-sm text-gray-400">
                   Handles trade-offs across functional boundaries at machine speed.
                   25+ negotiation scenarios.
                 </p>
               </div>
-              <span class="flex-shrink-0 rounded-full bg-orange-200 px-3 py-1 text-xs font-bold text-orange-800">Ad Hoc</span>
+              <span class="flex-shrink-0 rounded-full bg-orange-500/20 px-3 py-1 text-xs font-bold text-orange-400">Ad Hoc</span>
             </div>
           </div>
         </div>
@@ -118,18 +118,18 @@ const roleColors: Record<string, string> = {
         </div>
 
         <!-- Layer 1.5 -->
-        <div class="rounded-xl border-2 border-accent-300 bg-accent-50 p-5">
+        <div class="rounded-xl border-2 border-accent-500/20 bg-accent-500/10 p-5">
           <div class="flex items-start justify-between gap-4">
             <div>
-              <h3 class="font-bold text-gray-900">Layer 1.5 — Site Cross-Agent Coordination</h3>
-              <p class="mt-1 text-sm text-gray-600">
+              <h3 class="font-bold text-white">Layer 1.5 — Site Cross-Agent Coordination</h3>
+              <p class="mt-1 text-sm text-gray-400">
                 Learns causal relationships between the 11 agents (22 directed edges) and
                 <strong>predicts cascade effects before they happen</strong>. A production spike
                 will generate quality load 2-4 hours later — Layer 1.5 pre-adjusts urgency
                 so downstream agents are ready.
               </p>
             </div>
-            <span class="flex-shrink-0 rounded-full bg-accent-200 px-3 py-1 text-xs font-bold text-accent-800">Hourly</span>
+            <span class="flex-shrink-0 rounded-full bg-accent-500/20 px-3 py-1 text-xs font-bold text-accent-400">Hourly</span>
           </div>
         </div>
 
@@ -142,38 +142,38 @@ const roleColors: Record<string, string> = {
         </div>
 
         <!-- Layer 1 -->
-        <div class="rounded-xl border-2 border-gray-300 bg-gray-50 p-5">
+        <div class="rounded-xl border-2 border-white/[0.08] bg-surface-50 p-5">
           <div class="flex items-start justify-between gap-4">
             <div>
-              <h3 class="font-bold text-gray-900">Layer 1 — 11 Execution Agents</h3>
-              <p class="mt-1 text-sm text-gray-600">
+              <h3 class="font-bold text-white">Layer 1 — 11 Execution Agents</h3>
+              <p class="mt-1 text-sm text-gray-400">
                 Specialized AI models handle one decision type each within defined authority
                 boundaries. Coordinated via a biologically-inspired signal system.
               </p>
             </div>
-            <span class="flex-shrink-0 rounded-full bg-gray-300 px-3 py-1 text-xs font-bold text-gray-800">&lt;10ms</span>
+            <span class="flex-shrink-0 rounded-full bg-white/10 px-3 py-1 text-xs font-bold text-gray-400">&lt;10ms</span>
           </div>
 
           <!-- 5 roles within Layer 1 -->
           <div class="mt-4 grid gap-2 sm:grid-cols-5">
-            <div class="rounded-lg bg-blue-50 p-2 text-center">
-              <div class="text-xs font-bold text-blue-700">Scout</div>
+            <div class="rounded-lg bg-blue-500/10 p-2 text-center">
+              <div class="text-xs font-bold text-blue-400">Scout</div>
               <div class="mt-1 text-[11px] text-gray-500">ATP · Order Tracking</div>
             </div>
-            <div class="rounded-lg bg-amber-50 p-2 text-center">
-              <div class="text-xs font-bold text-amber-700">Forager</div>
+            <div class="rounded-lg bg-amber-500/10 p-2 text-center">
+              <div class="text-xs font-bold text-amber-400">Forager</div>
               <div class="mt-1 text-[11px] text-gray-500">PO · Rebalancing · Subcontracting</div>
             </div>
-            <div class="rounded-lg bg-emerald-50 p-2 text-center">
-              <div class="text-xs font-bold text-emerald-700">Nurse</div>
+            <div class="rounded-lg bg-emerald-500/10 p-2 text-center">
+              <div class="text-xs font-bold text-emerald-400">Nurse</div>
               <div class="mt-1 text-[11px] text-gray-500">Buffer · Forecast</div>
             </div>
-            <div class="rounded-lg bg-red-50 p-2 text-center">
-              <div class="text-xs font-bold text-red-700">Guard</div>
+            <div class="rounded-lg bg-red-500/10 p-2 text-center">
+              <div class="text-xs font-bold text-red-400">Guard</div>
               <div class="mt-1 text-[11px] text-gray-500">Quality · Maintenance</div>
             </div>
-            <div class="rounded-lg bg-purple-50 p-2 text-center">
-              <div class="text-xs font-bold text-purple-700">Builder</div>
+            <div class="rounded-lg bg-purple-500/10 p-2 text-center">
+              <div class="text-xs font-bold text-purple-400">Builder</div>
               <div class="mt-1 text-[11px] text-gray-500">MO · TO Execution</div>
             </div>
           </div>
@@ -183,10 +183,10 @@ const roleColors: Record<string, string> = {
   </section>
 
   <!-- OODA: Decision-First Operating Rhythm -->
-  <section class="section-padding bg-gradient-to-b from-primary-950 via-primary-900 to-primary-800">
+  <section class="section-padding bg-surface">
     <div class="container-wide">
       <h2 class="text-center text-3xl font-bold text-white">Decision-First: The OODA Operating Rhythm</h2>
-      <p class="mx-auto mt-4 max-w-3xl text-center text-primary-200">
+      <p class="mx-auto mt-4 max-w-3xl text-center text-gray-400">
         Autonomy is not a planning tool that generates plans. It is a <strong class="text-white">decision engine</strong> that
         continuously observes, orients, decides, and acts across every level of the hierarchy.
         Each layer runs its own OODA loop at its natural cadence — and each loop's output becomes
@@ -199,7 +199,7 @@ const roleColors: Record<string, string> = {
           <!-- Left: The OODA Loop Visual -->
           <div class="rounded-2xl bg-white/10 p-8 backdrop-blur-sm ring-1 ring-white/20">
             <h3 class="text-lg font-bold text-white">The OODA Loop</h3>
-            <p class="mt-2 text-sm text-primary-200">
+            <p class="mt-2 text-sm text-gray-400">
               John Boyd's Observe-Orient-Decide-Act framework, originally developed for air combat,
               maps precisely to how autonomous supply chain agents operate. The side that cycles
               through OODA faster wins — and agents cycle in milliseconds.
@@ -208,28 +208,28 @@ const roleColors: Record<string, string> = {
             <div class="mt-8 grid grid-cols-2 gap-4">
               <div class="rounded-xl bg-blue-500/20 p-5 ring-1 ring-blue-400/30">
                 <div class="text-sm font-bold text-blue-300">OBSERVE</div>
-                <p class="mt-2 text-xs text-primary-200">
+                <p class="mt-2 text-xs text-gray-400">
                   Ingest real-time state: inventory levels, incoming orders, supplier signals,
                   demand patterns, quality results, capacity utilization.
                 </p>
               </div>
               <div class="rounded-xl bg-accent-500/20 p-5 ring-1 ring-accent-400/30">
                 <div class="text-sm font-bold text-accent-300">ORIENT</div>
-                <p class="mt-2 text-xs text-primary-200">
+                <p class="mt-2 text-xs text-gray-400">
                   Apply context from higher layers: policy parameters, priority allocations,
                   authority boundaries, confidence thresholds. This is where guardrails shape judgment.
                 </p>
               </div>
               <div class="rounded-xl bg-primary-500/20 p-5 ring-1 ring-primary-400/30">
-                <div class="text-sm font-bold text-primary-300">DECIDE</div>
-                <p class="mt-2 text-xs text-primary-200">
+                <div class="text-sm font-bold text-gray-400">DECIDE</div>
+                <p class="mt-2 text-xs text-gray-400">
                   Select action within authority boundaries. The deterministic engine provides
                   a baseline; the learned agent adjusts. Confidence checks gate autonomy.
                 </p>
               </div>
               <div class="rounded-xl bg-emerald-500/20 p-5 ring-1 ring-emerald-400/30">
                 <div class="text-sm font-bold text-emerald-300">ACT</div>
-                <p class="mt-2 text-xs text-primary-200">
+                <p class="mt-2 text-xs text-gray-400">
                   Execute the decision. Record the action, the reasoning, the confidence level,
                   and the counterfactual. Feed outcomes back up the hierarchy.
                 </p>
@@ -245,7 +245,7 @@ const roleColors: Record<string, string> = {
           <!-- Right: Nested OODA at Each Layer -->
           <div class="space-y-4">
             <h3 class="text-lg font-bold text-white">Nested OODA Across the Hierarchy</h3>
-            <p class="text-sm text-primary-200">
+            <p class="text-sm text-gray-400">
               Each layer runs its own OODA loop. Higher layers cycle slower but produce
               <strong class="text-white">context that constrains</strong> the faster loops below.
               Lower layers produce <strong class="text-white">feedback that informs</strong> the
@@ -255,10 +255,10 @@ const roleColors: Record<string, string> = {
             <div class="space-y-3">
               <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
                 <div class="flex items-center justify-between">
-                  <span class="text-sm font-bold text-primary-300">Layer 4 — Strategic OODA</span>
-                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-primary-200">Weekly</span>
+                  <span class="text-sm font-bold text-gray-400">Layer 4 — Strategic OODA</span>
+                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-gray-400">Weekly</span>
                 </div>
-                <p class="mt-1 text-xs text-primary-300">
+                <p class="mt-1 text-xs text-gray-400">
                   <strong class="text-white">Observe:</strong> Network performance metrics, market shifts.
                   <strong class="text-white">Orient:</strong> Bottleneck analysis, risk scoring.
                   <strong class="text-white">Decide:</strong> Policy parameters (safety stock multipliers, priority weights).
@@ -269,10 +269,10 @@ const roleColors: Record<string, string> = {
 
               <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
                 <div class="flex items-center justify-between">
-                  <span class="text-sm font-bold text-primary-300">Layer 2 — Operational OODA</span>
-                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-primary-200">Daily</span>
+                  <span class="text-sm font-bold text-gray-400">Layer 2 — Operational OODA</span>
+                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-gray-400">Daily</span>
                 </div>
-                <p class="mt-1 text-xs text-primary-300">
+                <p class="mt-1 text-xs text-gray-400">
                   <strong class="text-white">Observe:</strong> Yesterday's demand, supplier status, inventory positions.
                   <strong class="text-white">Orient:</strong> Within strategic policy envelope.
                   <strong class="text-white">Decide:</strong> Priority allocations per product per site.
@@ -283,10 +283,10 @@ const roleColors: Record<string, string> = {
 
               <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
                 <div class="flex items-center justify-between">
-                  <span class="text-sm font-bold text-primary-300">Layer 1.5 — Coordination OODA</span>
-                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-primary-200">Hourly</span>
+                  <span class="text-sm font-bold text-gray-400">Layer 1.5 — Coordination OODA</span>
+                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-gray-400">Hourly</span>
                 </div>
-                <p class="mt-1 text-xs text-primary-300">
+                <p class="mt-1 text-xs text-gray-400">
                   <strong class="text-white">Observe:</strong> Cross-agent signal patterns, cascade indicators.
                   <strong class="text-white">Orient:</strong> Learned causal graph between 11 agents.
                   <strong class="text-white">Decide:</strong> Urgency adjustments to pre-empt cascades.
@@ -297,10 +297,10 @@ const roleColors: Record<string, string> = {
 
               <div class="rounded-xl bg-white/10 p-4 ring-1 ring-white/10">
                 <div class="flex items-center justify-between">
-                  <span class="text-sm font-bold text-primary-300">Layer 1 — Execution OODA</span>
-                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-primary-200">&lt;10ms</span>
+                  <span class="text-sm font-bold text-gray-400">Layer 1 — Execution OODA</span>
+                  <span class="rounded-full bg-primary-800 px-2 py-0.5 text-[10px] font-bold text-gray-400">&lt;10ms</span>
                 </div>
-                <p class="mt-1 text-xs text-primary-300">
+                <p class="mt-1 text-xs text-gray-400">
                   <strong class="text-white">Observe:</strong> Event trigger (order, shipment, quality hold).
                   <strong class="text-white">Orient:</strong> Within allocations, urgency, and authority from above.
                   <strong class="text-white">Decide:</strong> Narrow execution action (release, defer, rebalance).
@@ -315,7 +315,7 @@ const roleColors: Record<string, string> = {
         <!-- Feedback emphasis -->
         <div class="mx-auto mt-10 max-w-3xl rounded-2xl bg-white/10 p-8 ring-1 ring-white/20">
           <h3 class="text-center text-lg font-bold text-white">The Reinforcement Learning Loop: Every Intervention Teaches</h3>
-          <p class="mt-3 text-center text-sm text-primary-200">
+          <p class="mt-3 text-center text-sm text-gray-400">
             Both human overrides and agent decisions flow back up the hierarchy as learning signals.
             When a planner overrides a PO quantity, the system records the counterfactual (what the
             agent would have done), tracks the actual outcome, and statistically measures whether the
@@ -325,21 +325,21 @@ const roleColors: Record<string, string> = {
           <div class="mt-6 grid gap-4 sm:grid-cols-3">
             <div class="rounded-xl bg-white/5 p-4 text-center ring-1 ring-white/10">
               <div class="text-sm font-bold text-accent-400">Agent Learning</div>
-              <p class="mt-1 text-xs text-primary-300">
+              <p class="mt-1 text-xs text-gray-400">
                 Execution agents retrain on decision-outcome pairs. Overrides that consistently
                 improve outcomes increase training weight.
               </p>
             </div>
             <div class="rounded-xl bg-white/5 p-4 text-center ring-1 ring-white/10">
               <div class="text-sm font-bold text-accent-400">Policy Calibration</div>
-              <p class="mt-1 text-xs text-primary-300">
+              <p class="mt-1 text-xs text-gray-400">
                 Override patterns reveal where guardrails are too tight or too loose.
                 Strategic layer adjusts policy parameters based on aggregated feedback.
               </p>
             </div>
             <div class="rounded-xl bg-white/5 p-4 text-center ring-1 ring-white/10">
               <div class="text-sm font-bold text-accent-400">Trust Progression</div>
-              <p class="mt-1 text-xs text-primary-300">
+              <p class="mt-1 text-xs text-gray-400">
                 As measured decision quality improves, autonomy expands.
                 From copilot (human on the loop) to autonomous (human out of the loop).
               </p>
@@ -351,10 +351,10 @@ const roleColors: Record<string, string> = {
   </section>
 
   <!-- Decision Flow Diagram -->
-  <section class="section-padding bg-gray-50">
+  <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <h2 class="text-center text-2xl font-bold text-gray-900">How a Decision Flows</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-600">
+      <h2 class="text-center text-2xl font-bold text-white">How a Decision Flows</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
         Every decision follows the same path: deterministic baseline, learned adjustment,
         confidence check, and outcome recording. No black boxes.
       </p>
@@ -362,35 +362,35 @@ const roleColors: Record<string, string> = {
       <div class="mx-auto mt-10 max-w-5xl">
         <div class="flex flex-col items-center gap-2 sm:flex-row sm:items-start sm:justify-center sm:gap-0">
           <!-- Event -->
-          <div class="w-40 rounded-lg border-2 border-gray-300 bg-white p-3 text-center">
+          <div class="w-40 rounded-lg border-2 border-white/[0.08] bg-white/[0.04] p-3 text-center">
             <div class="text-xs font-bold text-gray-500">EVENT</div>
-            <div class="mt-1 text-[13px] font-medium text-gray-900">Supplier delay, demand spike, quality hold</div>
+            <div class="mt-1 text-[13px] font-medium text-white">Supplier delay, demand spike, quality hold</div>
           </div>
           <div class="flex items-center justify-center sm:px-1 sm:pt-8">
             <svg class="h-5 w-5 rotate-90 text-gray-400 sm:rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
           </div>
           <!-- Engine -->
-          <div class="w-40 rounded-lg border-2 border-primary-300 bg-primary-50 p-3 text-center">
-            <div class="text-xs font-bold text-primary-600">ENGINE</div>
-            <div class="mt-1 text-[13px] font-medium text-gray-900">Deterministic baseline</div>
+          <div class="w-40 rounded-lg border-2 border-primary-500/20 bg-primary-500/10 p-3 text-center">
+            <div class="text-xs font-bold text-primary-400">ENGINE</div>
+            <div class="mt-1 text-[13px] font-medium text-white">Deterministic baseline</div>
             <div class="mt-0.5 text-xs text-gray-500">100% auditable</div>
           </div>
           <div class="flex items-center justify-center sm:px-1 sm:pt-8">
             <svg class="h-5 w-5 rotate-90 text-gray-400 sm:rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
           </div>
           <!-- Agent -->
-          <div class="w-40 rounded-lg border-2 border-accent-300 bg-accent-50 p-3 text-center">
-            <div class="text-xs font-bold text-accent-600">AGENT</div>
-            <div class="mt-1 text-[13px] font-medium text-gray-900">Learned adjustment</div>
+          <div class="w-40 rounded-lg border-2 border-accent-500/20 bg-accent-500/10 p-3 text-center">
+            <div class="text-xs font-bold text-accent-400">AGENT</div>
+            <div class="mt-1 text-[13px] font-medium text-white">Learned adjustment</div>
             <div class="mt-0.5 text-xs text-gray-500">&lt;10ms, bounded &plusmn;20%</div>
           </div>
           <div class="flex items-center justify-center sm:px-1 sm:pt-8">
             <svg class="h-5 w-5 rotate-90 text-gray-400 sm:rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
           </div>
           <!-- Confidence -->
-          <div class="w-40 rounded-lg border-2 border-amber-300 bg-amber-50 p-3 text-center">
-            <div class="text-xs font-bold text-amber-600">CONFIDENCE</div>
-            <div class="mt-1 text-[13px] text-gray-900">
+          <div class="w-40 rounded-lg border-2 border-amber-500/20 bg-amber-500/10 p-3 text-center">
+            <div class="text-xs font-bold text-amber-400">CONFIDENCE</div>
+            <div class="mt-1 text-[13px] text-white">
               <span class="font-medium text-accent-700">High &rarr;</span> Auto-execute<br/>
               <span class="font-medium text-orange-600">Low &rarr;</span> Escalate
             </div>
@@ -399,9 +399,9 @@ const roleColors: Record<string, string> = {
             <svg class="h-5 w-5 rotate-90 text-gray-400 sm:rotate-0" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M14 5l7 7m0 0l-7 7m7-7H3"/></svg>
           </div>
           <!-- Learn -->
-          <div class="w-40 rounded-lg border-2 border-blue-300 bg-blue-50 p-3 text-center">
-            <div class="text-xs font-bold text-blue-600">LEARN</div>
-            <div class="mt-1 text-[13px] font-medium text-gray-900">Record &amp; improve</div>
+          <div class="w-40 rounded-lg border-2 border-blue-500/20 bg-blue-500/10 p-3 text-center">
+            <div class="text-xs font-bold text-blue-400">LEARN</div>
+            <div class="mt-1 text-[13px] font-medium text-white">Record &amp; improve</div>
             <div class="mt-0.5 text-xs text-gray-500">Continuous learning</div>
           </div>
         </div>
@@ -410,8 +410,8 @@ const roleColors: Record<string, string> = {
   </section>
 
   <!-- Layer 1.5 Detail -->
-  <section class="section-padding bg-white">
-    <div class="container-narrow prose prose-lg max-w-none">
+  <section class="section-padding bg-surface">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
       <h2>Layer 1.5: Predictive Cross-Agent Coordination</h2>
       <p>
         Between daily network-level inference and sub-millisecond reactive signals
@@ -440,10 +440,10 @@ const roleColors: Record<string, string> = {
   </section>
 
   <!-- Agent Grid -->
-  <section class="section-padding bg-white">
+  <section class="section-padding bg-surface">
     <div class="container-wide">
-      <h2 class="text-center text-2xl font-bold text-gray-900">11 Execution Agents</h2>
-      <p class="mx-auto mt-2 max-w-2xl text-center text-gray-600">
+      <h2 class="text-center text-2xl font-bold text-white">11 Execution Agents</h2>
+      <p class="mx-auto mt-2 max-w-2xl text-center text-gray-400">
         Each agent handles one narrow decision type within its authority boundary.
         Organized into five functional roles following a six-phase decision cycle:
         SENSE, ASSESS, ACQUIRE, PROTECT, BUILD, REFLECT.
@@ -451,13 +451,13 @@ const roleColors: Record<string, string> = {
 
       <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
         {agents.map((agent) => (
-          <div class="rounded-xl border border-gray-200 bg-white p-5">
+          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-5">
             <div class="flex items-center gap-2">
-              <h3 class="font-semibold text-gray-900">{agent.name}</h3>
+              <h3 class="font-semibold text-white">{agent.name}</h3>
               <span class={`rounded-full px-2 py-0.5 text-[10px] font-bold ${roleColors[agent.role]}`}>{agent.role}</span>
             </div>
-            <p class="mt-1 text-xs font-medium text-primary-600">{agent.scope}</p>
-            <p class="mt-2 text-sm text-gray-600">{agent.description}</p>
+            <p class="mt-1 text-xs font-medium text-primary-400">{agent.scope}</p>
+            <p class="mt-2 text-sm text-gray-400">{agent.description}</p>
           </div>
         ))}
       </div>
@@ -465,50 +465,50 @@ const roleColors: Record<string, string> = {
   </section>
 
   <!-- 6-Phase Warm Start Pipeline -->
-  <section class="section-padding bg-gray-50">
+  <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <h2 class="text-center text-2xl font-bold text-gray-900">From Zero to Autonomous in 3-5 Weeks</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-600">
+      <h2 class="text-center text-2xl font-bold text-white">From Zero to Autonomous in 3-5 Weeks</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
         A six-phase digital twin pipeline takes agents from zero experience to
         production autonomy — no months of "let it learn" in production.
       </p>
 
       <div class="mx-auto mt-10 max-w-5xl grid gap-3 sm:grid-cols-6">
-        <div class="rounded-xl border border-primary-200 bg-white p-4">
-          <div class="text-2xl font-bold text-primary-600">1</div>
-          <h3 class="mt-1 text-sm font-bold text-gray-900">Individual Agent Learning</h3>
+        <div class="rounded-xl border border-primary-500/20 bg-white/[0.04] p-4">
+          <div class="text-2xl font-bold text-primary-400">1</div>
+          <h3 class="mt-1 text-sm font-bold text-white">Individual Agent Learning</h3>
           <p class="mt-1 text-xs text-gray-500">1-2 days</p>
-          <p class="mt-2 text-xs text-gray-600">Each agent trains independently on curriculum-generated data. Supervised from the deterministic engine baseline.</p>
+          <p class="mt-2 text-xs text-gray-400">Each agent trains independently on curriculum-generated data. Supervised from the deterministic engine baseline.</p>
         </div>
-        <div class="rounded-xl border border-primary-200 bg-white p-4">
-          <div class="text-2xl font-bold text-primary-600">2</div>
-          <h3 class="mt-1 text-sm font-bold text-gray-900">Coordinated Simulation</h3>
+        <div class="rounded-xl border border-primary-500/20 bg-white/[0.04] p-4">
+          <div class="text-2xl font-bold text-primary-400">2</div>
+          <h3 class="mt-1 text-sm font-bold text-white">Coordinated Simulation</h3>
           <p class="mt-1 text-xs text-gray-500">2-3 days</p>
-          <p class="mt-2 text-xs text-gray-600">All 11 agents run simultaneously with the signal system active. They learn coordination — how signals flow between roles.</p>
+          <p class="mt-2 text-xs text-gray-400">All 11 agents run simultaneously with the signal system active. They learn coordination — how signals flow between roles.</p>
         </div>
-        <div class="rounded-xl border border-primary-200 bg-white p-4">
-          <div class="text-2xl font-bold text-primary-600">3</div>
-          <h3 class="mt-1 text-sm font-bold text-gray-900">Cross-Agent Model</h3>
+        <div class="rounded-xl border border-primary-500/20 bg-white/[0.04] p-4">
+          <div class="text-2xl font-bold text-primary-400">3</div>
+          <h3 class="mt-1 text-sm font-bold text-white">Cross-Agent Model</h3>
           <p class="mt-1 text-xs text-gray-500">~1 day</p>
-          <p class="mt-2 text-xs text-gray-600">Layer 1.5 trains on coordinated traces, learning the causal relationships and predicting cascade effects.</p>
+          <p class="mt-2 text-xs text-gray-400">Layer 1.5 trains on coordinated traces, learning the causal relationships and predicting cascade effects.</p>
         </div>
-        <div class="rounded-xl border border-primary-200 bg-white p-4">
-          <div class="text-2xl font-bold text-primary-600">4</div>
-          <h3 class="mt-1 text-sm font-bold text-gray-900">Stress Testing</h3>
+        <div class="rounded-xl border border-primary-500/20 bg-white/[0.04] p-4">
+          <div class="text-2xl font-bold text-primary-400">4</div>
+          <h3 class="mt-1 text-sm font-bold text-white">Stress Testing</h3>
           <p class="mt-1 text-xs text-gray-500">3-5 days</p>
-          <p class="mt-2 text-xs text-gray-600">Adversarial scenarios: demand spikes, supplier failures, capacity shocks. Agents that panic or freeze are retrained.</p>
+          <p class="mt-2 text-xs text-gray-400">Adversarial scenarios: demand spikes, supplier failures, capacity shocks. Agents that panic or freeze are retrained.</p>
         </div>
-        <div class="rounded-xl border border-primary-200 bg-white p-4">
-          <div class="text-2xl font-bold text-primary-600">5</div>
-          <h3 class="mt-1 text-sm font-bold text-gray-900">Copilot Calibration</h3>
+        <div class="rounded-xl border border-primary-500/20 bg-white/[0.04] p-4">
+          <div class="text-2xl font-bold text-primary-400">5</div>
+          <h3 class="mt-1 text-sm font-bold text-white">Copilot Calibration</h3>
           <p class="mt-1 text-xs text-gray-500">2-4 weeks</p>
-          <p class="mt-2 text-xs text-gray-600">Agents run in copilot mode. Every override is captured and scored. The system absorbs your team's specific judgment patterns.</p>
+          <p class="mt-2 text-xs text-gray-400">Agents run in copilot mode. Every override is captured and scored. The system absorbs your team's specific judgment patterns.</p>
         </div>
-        <div class="rounded-xl border border-accent-200 bg-accent-50 p-4">
+        <div class="rounded-xl border border-accent-500/20 bg-accent-500/10 p-4">
           <div class="text-2xl font-bold text-accent-600">6</div>
-          <h3 class="mt-1 text-sm font-bold text-gray-900">Autonomous Operation</h3>
+          <h3 class="mt-1 text-sm font-bold text-white">Autonomous Operation</h3>
           <p class="mt-1 text-xs text-gray-500">Continuous</p>
-          <p class="mt-2 text-xs text-gray-600">Continuous reinforcement learning loop: outcome collection, policy improvement, uncertainty calibration, and retraining. Agents never sleep, never take holidays, and don't break for lunch — they learn and improve 24/7, handling the repetitive and mundane so humans focus on truly impactful decisions.</p>
+          <p class="mt-2 text-xs text-gray-400">Continuous reinforcement learning loop: outcome collection, policy improvement, uncertainty calibration, and retraining. Agents never sleep, never take holidays, and don't break for lunch — they learn and improve 24/7, handling the repetitive and mundane so humans focus on truly impactful decisions.</p>
         </div>
       </div>
 
@@ -520,8 +520,8 @@ const roleColors: Record<string, string> = {
   </section>
 
   <!-- Confidence & Override -->
-  <section class="section-padding bg-white">
-    <div class="container-narrow prose prose-lg max-w-none">
+  <section class="section-padding bg-surface">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
       <h2>Confidence & Escalation</h2>
       <p>
         Every agent decision carries a calibrated confidence score.
@@ -554,36 +554,36 @@ const roleColors: Record<string, string> = {
   </section>
 
   <!-- Performance -->
-  <section class="section-padding bg-gray-50">
+  <section class="section-padding bg-surface-50">
     <div class="container-wide">
       <div class="mx-auto max-w-2xl">
-        <h2 class="text-center text-2xl font-bold text-gray-900">Performance</h2>
+        <h2 class="text-center text-2xl font-bold text-white">Performance</h2>
         <div class="mt-8 overflow-x-auto">
           <table class="w-full text-sm">
-            <tbody class="divide-y divide-gray-100">
+            <tbody class="divide-y divide-white/[0.08]">
               <tr>
-                <td class="py-3 pr-4 font-medium text-gray-900">Execution agent inference</td>
-                <td class="py-3 pl-4 text-right font-mono text-primary-700">&lt;10ms per decision</td>
+                <td class="py-3 pr-4 font-medium text-white">Execution agent inference</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-400">&lt;10ms per decision</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-gray-900">Full cluster decision cycle</td>
-                <td class="py-3 pl-4 text-right font-mono text-primary-700">~20ms (11 agents)</td>
+                <td class="py-3 pr-4 font-medium text-white">Full cluster decision cycle</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-400">~20ms (11 agents)</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-gray-900">Network coordination daily inference</td>
-                <td class="py-3 pl-4 text-right font-mono text-primary-700">~15 seconds</td>
+                <td class="py-3 pr-4 font-medium text-white">Network coordination daily inference</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-400">~15 seconds</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-gray-900">Exception escalation</td>
-                <td class="py-3 pl-4 text-right font-mono text-primary-700">~200ms</td>
+                <td class="py-3 pr-4 font-medium text-white">Exception escalation</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-400">~200ms</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-gray-900">Retraining (when triggered)</td>
-                <td class="py-3 pl-4 text-right font-mono text-primary-700">~5 min per agent</td>
+                <td class="py-3 pr-4 font-medium text-white">Retraining (when triggered)</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-400">~5 min per agent</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-gray-900">Digital twin simulation</td>
-                <td class="py-3 pl-4 text-right font-mono text-primary-700">Days in minutes</td>
+                <td class="py-3 pr-4 font-medium text-white">Digital twin simulation</td>
+                <td class="py-3 pl-4 text-right font-mono text-primary-400">Days in minutes</td>
               </tr>
             </tbody>
           </table>

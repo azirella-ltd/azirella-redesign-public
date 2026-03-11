@@ -42,7 +42,7 @@ const canonicalURL = new URL(Astro.url.pathname, Astro.site);
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content={new URL(image, Astro.site)} />
   </head>
-  <body class="min-h-screen bg-white">
+  <body class="min-h-screen bg-surface">
     <slot />
   </body>
 </html>
