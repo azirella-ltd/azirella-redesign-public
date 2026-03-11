@@ -76,101 +76,69 @@ const stats = [
         </p>
       </div>
 
-      <!-- Two-column: image + callouts -->
-      <div class="mt-14 grid items-start gap-12 lg:grid-cols-2">
+      <!-- Screenshot — full width -->
+      <div class="relative mt-14">
+        <div class="overflow-hidden rounded-2xl ring-1 ring-white/[0.08] shadow-glow-lg">
+          <img
+            src="/images/screenshots/DecisionStream.png"
+            alt="Autonomy Decision Stream — agent decisions ranked by urgency and likelihood"
+            class="w-full"
+          />
+        </div>
+        <div class="absolute -inset-4 -z-10 rounded-3xl bg-primary-600/10 blur-2xl"></div>
+      </div>
 
-        <!-- Screenshot -->
-        <div class="relative">
-          <div class="overflow-hidden rounded-2xl ring-1 ring-white/[0.08] shadow-glow-lg">
-            <img
-              src="/images/screenshots/DecisionStream.png"
-              alt="Autonomy Decision Stream — agent decisions ranked by urgency and likelihood"
-              class="w-full"
-            />
+      <!-- Callouts — 2x2 grid below screenshot -->
+      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+
+        <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-500/10">
+            <svg class="h-5 w-5 text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
           </div>
-          <!-- Subtle glow behind image -->
-          <div class="absolute -inset-4 -z-10 rounded-3xl bg-primary-600/10 blur-2xl"></div>
+          <h3 class="mt-3 font-semibold text-white">Urgency Score</h3>
+          <p class="mt-1 text-sm text-gray-400">
+            Time-sensitivity rated by downstream impact, cost-of-delay, and cascading network risk. The decisions where waiting costs real money surface first.
+          </p>
         </div>
 
-        <!-- Callouts -->
-        <div class="space-y-6">
-
-          <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-            <div class="flex items-start gap-4">
-              <div class="mt-0.5 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-red-500/10">
-                <svg class="h-5 w-5 text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-              </div>
-              <div>
-                <h3 class="font-semibold text-white">Urgency Score</h3>
-                <p class="mt-1 text-sm text-gray-400">
-                  Each decision carries a time-sensitivity rating based on downstream
-                  impact, cost-of-delay, and cascading risk across the network. High-urgency
-                  decisions surface to the top — the ones where waiting costs real money.
-                </p>
-              </div>
-            </div>
+        <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-green-500/10">
+            <svg class="h-5 w-5 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
           </div>
-
-          <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-            <div class="flex items-start gap-4">
-              <div class="mt-0.5 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-green-500/10">
-                <svg class="h-5 w-5 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-              </div>
-              <div>
-                <h3 class="font-semibold text-white">Likelihood Score</h3>
-                <p class="mt-1 text-sm text-gray-400">
-                  Every agent recommendation comes with a calibrated confidence
-                  that the proposed action will achieve the intended outcome —
-                  whether that's maintaining service level, reducing excess stock,
-                  or hitting a production target. Low confidence routes to human review automatically.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-            <div class="flex items-start gap-4">
-              <div class="mt-0.5 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500/10">
-                <svg class="h-5 w-5 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-                </svg>
-              </div>
-              <div>
-                <h3 class="font-semibold text-white">Full Reasoning, On Demand</h3>
-                <p class="mt-1 text-sm text-gray-400">
-                  Expand any decision to see exactly why the agent acted: which data
-                  points triggered it, what alternatives were considered, and what the
-                  outcome trajectory looks like. Every action is explainable, auditable,
-                  and overrideable — and every override makes the agent smarter.
-                </p>
-              </div>
-            </div>
-          </div>
-
-          <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-            <div class="flex items-start gap-4">
-              <div class="mt-0.5 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-accent-500/10">
-                <svg class="h-5 w-5 text-accent-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-                </svg>
-              </div>
-              <div>
-                <h3 class="font-semibold text-white">Human Attention on What Matters</h3>
-                <p class="mt-1 text-sm text-gray-400">
-                  The vast majority of decisions — high urgency, high likelihood — are
-                  executed autonomously. What reaches you are the cross-functional
-                  trade-offs, novel situations, and strategic calls where human
-                  judgment creates genuine value.
-                </p>
-              </div>
-            </div>
-          </div>
-
+          <h3 class="mt-3 font-semibold text-white">Likelihood Score</h3>
+          <p class="mt-1 text-sm text-gray-400">
+            Calibrated confidence that the agent's recommendation will achieve the desired outcome. Low confidence routes automatically to human review.
+          </p>
         </div>
+
+        <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-500/10">
+            <svg class="h-5 w-5 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+            </svg>
+          </div>
+          <h3 class="mt-3 font-semibold text-white">Full Reasoning On Demand</h3>
+          <p class="mt-1 text-sm text-gray-400">
+            Expand any decision to see exactly why the agent acted, what alternatives were scored, and what the outcome trajectory looks like. Every action is auditable.
+          </p>
+        </div>
+
+        <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-500/10">
+            <svg class="h-5 w-5 text-accent-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+            </svg>
+          </div>
+          <h3 class="mt-3 font-semibold text-white">Human Attention on What Matters</h3>
+          <p class="mt-1 text-sm text-gray-400">
+            High-urgency, high-likelihood decisions execute autonomously. What reaches you are the cross-functional trade-offs and strategic calls where judgment creates real value.
+          </p>
+        </div>
+
       </div>
 
     </div>
