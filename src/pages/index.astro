@@ -56,6 +56,126 @@ const stats = [
 <PageLayout title="Autonomous Supply Chain Planning">
   <Hero />
 
+  <!-- Decision Stream -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+
+      <!-- Header -->
+      <div class="mx-auto max-w-3xl text-center">
+        <span class="inline-flex items-center rounded-full bg-primary-500/10 px-3 py-1 text-xs font-medium text-primary-300 ring-1 ring-inset ring-primary-500/20">
+          Decision-First Interface
+        </span>
+        <h2 class="mt-4 text-3xl font-bold tracking-tight text-white sm:text-4xl">
+          Agents surface decisions.<br />You provide judgment.
+        </h2>
+        <p class="mt-4 text-lg text-gray-400">
+          The Decision Stream is your command center. Every decision an agent has made —
+          or needs your input on — is ranked by two dimensions: how urgently it needs
+          to be acted upon, and how confident the agent is that its recommendation
+          will deliver the desired outcome.
+        </p>
+      </div>
+
+      <!-- Two-column: image + callouts -->
+      <div class="mt-14 grid items-start gap-12 lg:grid-cols-2">
+
+        <!-- Screenshot -->
+        <div class="relative">
+          <div class="overflow-hidden rounded-2xl ring-1 ring-white/[0.08] shadow-glow-lg">
+            <img
+              src="/images/screenshots/DecisionStream.png"
+              alt="Autonomy Decision Stream — agent decisions ranked by urgency and likelihood"
+              class="w-full"
+            />
+          </div>
+          <!-- Subtle glow behind image -->
+          <div class="absolute -inset-4 -z-10 rounded-3xl bg-primary-600/10 blur-2xl"></div>
+        </div>
+
+        <!-- Callouts -->
+        <div class="space-y-6">
+
+          <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+            <div class="flex items-start gap-4">
+              <div class="mt-0.5 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-red-500/10">
+                <svg class="h-5 w-5 text-red-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-semibold text-white">Urgency Score</h3>
+                <p class="mt-1 text-sm text-gray-400">
+                  Each decision carries a time-sensitivity rating based on downstream
+                  impact, cost-of-delay, and cascading risk across the network. High-urgency
+                  decisions surface to the top — the ones where waiting costs real money.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+            <div class="flex items-start gap-4">
+              <div class="mt-0.5 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-green-500/10">
+                <svg class="h-5 w-5 text-green-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-semibold text-white">Likelihood Score</h3>
+                <p class="mt-1 text-sm text-gray-400">
+                  Every agent recommendation comes with a calibrated confidence
+                  that the proposed action will achieve the intended outcome —
+                  whether that's maintaining service level, reducing excess stock,
+                  or hitting a production target. Low confidence routes to human review automatically.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+            <div class="flex items-start gap-4">
+              <div class="mt-0.5 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-primary-500/10">
+                <svg class="h-5 w-5 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-semibold text-white">Full Reasoning, On Demand</h3>
+                <p class="mt-1 text-sm text-gray-400">
+                  Expand any decision to see exactly why the agent acted: which data
+                  points triggered it, what alternatives were considered, and what the
+                  outcome trajectory looks like. Every action is explainable, auditable,
+                  and overrideable — and every override makes the agent smarter.
+                </p>
+              </div>
+            </div>
+          </div>
+
+          <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+            <div class="flex items-start gap-4">
+              <div class="mt-0.5 flex h-10 w-10 flex-shrink-0 items-center justify-center rounded-lg bg-accent-500/10">
+                <svg class="h-5 w-5 text-accent-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
+                </svg>
+              </div>
+              <div>
+                <h3 class="font-semibold text-white">Human Attention on What Matters</h3>
+                <p class="mt-1 text-sm text-gray-400">
+                  The vast majority of decisions — high urgency, high likelihood — are
+                  executed autonomously. What reaches you are the cross-functional
+                  trade-offs, novel situations, and strategic calls where human
+                  judgment creates genuine value.
+                </p>
+              </div>
+            </div>
+          </div>
+
+        </div>
+      </div>
+
+    </div>
+  </section>
+
   <Pillars />
 
   <HowItWorks />
