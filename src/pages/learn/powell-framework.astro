@@ -30,6 +30,65 @@ import CTA from '../../components/sections/CTA.astro';
 
       <h2>Five Core Elements</h2>
 
+      <div class="mt-8 mb-8 not-prose">
+        <svg viewBox="0 0 700 180" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+          <!-- Background -->
+          <rect width="700" height="180" rx="12" fill="rgba(15,15,25,0.85)" stroke="rgba(168,85,247,0.25)" stroke-width="1"/>
+
+          <!-- Node: State S_t (blue, left) -->
+          <rect x="30" y="60" width="110" height="50" rx="10" fill="rgba(59,130,246,0.18)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
+          <text x="85" y="82" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="13" font-weight="600">State</text>
+          <text x="85" y="100" text-anchor="middle" fill="rgba(59,130,246,0.8)" font-size="11">S&#x209C;</text>
+
+          <!-- Node: Decision x_t (purple, top) -->
+          <rect x="210" y="10" width="120" height="50" rx="10" fill="rgba(168,85,247,0.18)" stroke="rgba(168,85,247,0.7)" stroke-width="1.5"/>
+          <text x="270" y="32" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="13" font-weight="600">Decision</text>
+          <text x="270" y="50" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-size="11">x&#x209C;</text>
+
+          <!-- Node: Exogenous W_t+1 (red/orange, right) -->
+          <rect x="420" y="10" width="130" height="50" rx="10" fill="rgba(239,68,68,0.15)" stroke="rgba(239,68,68,0.7)" stroke-width="1.5"/>
+          <text x="485" y="32" text-anchor="middle" fill="rgba(239,68,68,1)" font-size="13" font-weight="600">Exogenous</text>
+          <text x="475" y="50" text-anchor="middle" fill="rgba(239,68,68,0.8)" font-size="11">W&#x209C;&#x208A;&#x2081;</text>
+          <!-- Lightning bolt suggesting randomness -->
+          <path d="M530 22 L525 35 L533 33 L527 48" fill="none" stroke="rgba(250,204,21,0.8)" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+
+          <!-- Node: Transition S^M (gold, bottom-right) -->
+          <rect x="440" y="110" width="130" height="50" rx="10" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.7)" stroke-width="1.5"/>
+          <text x="505" y="132" text-anchor="middle" fill="rgba(250,204,21,1)" font-size="13" font-weight="600">Transition</text>
+          <text x="505" y="150" text-anchor="middle" fill="rgba(250,204,21,0.8)" font-size="11">S&#x1d39;</text>
+
+          <!-- Node: Objective (green, bottom-left) -->
+          <rect x="210" y="110" width="120" height="50" rx="10" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.7)" stroke-width="1.5"/>
+          <text x="270" y="132" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="13" font-weight="600">Objective</text>
+          <text x="270" y="150" text-anchor="middle" fill="rgba(16,185,129,0.8)" font-size="11">min C / max F</text>
+
+          <!-- Arrows -->
+          <!-- State -> Decision -->
+          <line x1="140" y1="68" x2="210" y2="45" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" marker-end="url(#arrowW)"/>
+          <!-- Decision -> Exogenous -->
+          <line x1="330" y1="35" x2="420" y2="35" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" marker-end="url(#arrowW)"/>
+          <!-- Exogenous -> Transition -->
+          <line x1="500" y1="60" x2="510" y2="110" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" marker-end="url(#arrowW)"/>
+          <!-- Transition -> Objective -->
+          <line x1="440" y1="135" x2="330" y2="135" stroke="rgba(255,255,255,0.35)" stroke-width="1.5" marker-end="url(#arrowW)"/>
+          <!-- Objective -> State (loop back) -->
+          <path d="M210 135 Q160 135 100 110" fill="none" stroke="rgba(59,130,246,0.5)" stroke-width="1.5" stroke-dasharray="5,3" marker-end="url(#arrowB)"/>
+
+          <!-- Center equation -->
+          <text x="350" y="90" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="11" font-style="italic">S&#x209C;&#x208A;&#x2081; = S&#x1d39;(S&#x209C;, x&#x209C;, W&#x209C;&#x208A;&#x2081;)</text>
+
+          <!-- Arrow markers -->
+          <defs>
+            <marker id="arrowW" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+              <path d="M0,0 L8,3 L0,6" fill="none" stroke="rgba(255,255,255,0.5)" stroke-width="1"/>
+            </marker>
+            <marker id="arrowB" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+              <path d="M0,0 L8,3 L0,6" fill="none" stroke="rgba(59,130,246,0.6)" stroke-width="1"/>
+            </marker>
+          </defs>
+        </svg>
+      </div>
+
       <h3>1. State (S<sub>t</sub>)</h3>
       <p>
         Everything you need to make a decision at time t. In supply chain:
@@ -73,6 +132,47 @@ import CTA from '../../components/sections/CTA.astro';
       <p>
         Every decision-making approach falls into one of four classes:
       </p>
+
+      <div class="mt-6 mb-6 not-prose">
+        <svg viewBox="0 0 700 100" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+          <!-- Background -->
+          <rect width="700" height="100" rx="10" fill="rgba(15,15,25,0.85)" stroke="rgba(168,85,247,0.25)" stroke-width="1"/>
+
+          <!-- Top arrow: Low compute -> High compute -->
+          <line x1="60" y1="14" x2="640" y2="14" stroke="rgba(255,255,255,0.25)" stroke-width="1" marker-end="url(#arrowSpec)"/>
+          <text x="60" y="11" fill="rgba(255,255,255,0.4)" font-size="9">Low compute</text>
+          <text x="640" y="11" text-anchor="end" fill="rgba(255,255,255,0.4)" font-size="9">High compute</text>
+
+          <!-- 4 Policy boxes -->
+          <!-- Direct Rules (gray) -->
+          <rect x="20" y="28" width="150" height="40" rx="8" fill="rgba(156,163,175,0.15)" stroke="rgba(156,163,175,0.6)" stroke-width="1.5"/>
+          <text x="95" y="53" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="12" font-weight="600">Direct Rules</text>
+
+          <!-- Parameterized Opt. (blue) -->
+          <rect x="190" y="28" width="150" height="40" rx="8" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.6)" stroke-width="1.5"/>
+          <text x="265" y="48" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="11" font-weight="600">Parameterized</text>
+          <text x="265" y="62" text-anchor="middle" fill="rgba(59,130,246,0.8)" font-size="11">Opt.</text>
+
+          <!-- Learned Values (purple) -->
+          <rect x="360" y="28" width="150" height="40" rx="8" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.6)" stroke-width="1.5"/>
+          <text x="435" y="53" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="12" font-weight="600">Learned Values</text>
+
+          <!-- Lookahead (gold) -->
+          <rect x="530" y="28" width="150" height="40" rx="8" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
+          <text x="605" y="53" text-anchor="middle" fill="rgba(250,204,21,1)" font-size="12" font-weight="600">Lookahead</text>
+
+          <!-- Bottom arrow: Simple -> Sophisticated -->
+          <line x1="60" y1="86" x2="640" y2="86" stroke="rgba(255,255,255,0.25)" stroke-width="1" marker-end="url(#arrowSpec)"/>
+          <text x="60" y="96" fill="rgba(255,255,255,0.4)" font-size="9">Simple</text>
+          <text x="640" y="96" text-anchor="end" fill="rgba(255,255,255,0.4)" font-size="9">Sophisticated</text>
+
+          <defs>
+            <marker id="arrowSpec" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto">
+              <path d="M0,0 L7,2.5 L0,5" fill="none" stroke="rgba(255,255,255,0.4)" stroke-width="1"/>
+            </marker>
+          </defs>
+        </svg>
+      </div>
 
       <table>
         <thead>

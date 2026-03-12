@@ -7,10 +7,16 @@ import CTA from '../components/sections/CTA.astro';
   title="Technology"
   description="The Decision Intelligence architecture and research foundations behind Autonomy's three-tier AI, stochastic planning, and digital twin capabilities."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden section-padding bg-surface">
+    <div class="absolute inset-0 dot-pattern"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[500px] w-[500px] rounded-full bg-primary-600/10 blur-3xl"></div>
+    <div class="container-wide relative">
       <div class="mx-auto max-w-3xl text-center">
-        <h1 class="text-4xl font-bold tracking-tight text-white sm:text-5xl">Technology</h1>
+        <span class="inline-flex items-center rounded-full bg-primary-500/10 px-3 py-1 text-xs font-medium text-primary-300 ring-1 ring-inset ring-primary-500/20">
+          Research-Backed Architecture
+        </span>
+        <h1 class="mt-6 text-4xl font-bold tracking-tight text-white sm:text-5xl">Technology</h1>
         <p class="mt-6 text-lg text-gray-400">
           Built on peer-reviewed research, enterprise data standards, and a decade of
           supply chain optimization practice.
@@ -19,142 +25,691 @@ import CTA from '../components/sections/CTA.astro';
     </div>
   </section>
 
+  <!-- Decision Intelligence Architecture -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Decision Intelligence Architecture</h2>
-      <p>
-        Autonomy is built as a Decision Intelligence Platform following Gartner's
-        DIP framework (inaugural MQ, January 2026). The architecture implements
-        all four DI lifecycle capabilities natively for supply chain:
-      </p>
-      <ul>
-        <li><strong>Decision Modeling</strong> - Five decision elements define every decision structure</li>
-        <li><strong>Decision Orchestration</strong> - Agent coordination + Authorization Protocol coordinate execution across agents</li>
-        <li><strong>Decision Monitoring</strong> - Drift detection, calibrated confidence, and forecast quality scoring track outcomes</li>
-        <li><strong>Decision Governance</strong> - Override effectiveness tracking, confidence bounds, and escalation arbiter</li>
-      </ul>
-      <p>
-        The architecture is informed by decision science research - turning
-        information into better actions, mapping decision levers through
-        intermediaries to outcomes, and providing a mathematical foundation
-        for decisions under uncertainty.
-      </p>
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-3xl font-bold text-white text-center">Decision Intelligence Architecture</h2>
+        <p class="mt-4 text-center text-gray-400 max-w-2xl mx-auto">
+          Autonomy is built as a Decision Intelligence Platform following Gartner's
+          DIP framework (inaugural MQ, January 2026). The architecture implements
+          all four DI lifecycle capabilities natively for supply chain.
+        </p>
 
-      <h2>Sequential Decision Framework</h2>
-      <p>
-        A unified sequential decision framework provides
-        the theoretical foundation for Autonomy's decision architecture.
-        The framework maps directly to our three-tier AI architecture,
-        from deterministic rules to agent-driven learning to simulation-based
-        scenario planning.
-      </p>
+        <!-- DI Lifecycle Diagram -->
+        <div class="mt-12 relative">
+          <svg viewBox="0 0 800 340" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+            <!-- Central hub -->
+            <circle cx="400" cy="170" r="50" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1.5"/>
+            <text x="400" y="163" text-anchor="middle" fill="#c084fc" font-size="10" font-weight="600" font-family="system-ui">DECISION</text>
+            <text x="400" y="178" text-anchor="middle" fill="white" font-size="12" font-weight="700" font-family="system-ui">INTELLIGENCE</text>
 
-      <h2>Execution Agent Architecture</h2>
-      <p>
-        Each agent uses a compact, purpose-built architecture that achieves
-        near-optimal performance while running at &lt;10ms per decision.
-      </p>
-      <p>
-        The key design principle: small, focused models that learn generalizable
-        rules rather than memorizing patterns. This keeps agents fast, explainable,
-        and reliable in production.
-      </p>
+            <!-- Circular flow arrows -->
+            <!-- Top arc: Model -> Orchestrate -->
+            <path d="M350 130 C350 70 450 70 450 130" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+            <path d="M446 125 L450 133 L455 125" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none"/>
+            <!-- Right arc: Orchestrate -> Monitor -->
+            <path d="M450 200 C510 200 510 140 450 140" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+            <!-- Bottom arc: Monitor -> Govern -->
+            <path d="M450 210 C450 270 350 270 350 210" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
+            <!-- Left arc: Govern -> Model -->
+            <path d="M350 140 C290 140 290 200 350 200" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" fill="none" stroke-dasharray="4 3"/>
 
-      <h2>Conformal Prediction - Confidence Guarantees</h2>
-      <p>
-        Every AI decision carries a distribution-free confidence guarantee via
-        <strong>conformal prediction</strong>. Unlike heuristic confidence scores
-        that require distributional assumptions, conformal prediction provides
-        mathematically calibrated coverage: the true outcome falls within the
-        prediction set with guaranteed probability, regardless of the underlying
-        data distribution.
-      </p>
-      <p>
-        This guarantee holds even when the model is wrong - misspecification widens
-        the prediction set (making the agent less precise) but never breaks the coverage
-        guarantee. For supply chain decisions, this means an agent's stated confidence
-        is trustworthy by construction, not by assumption.
-      </p>
-      <p>
-        Confidence calibration runs continuously from historical decision-outcome pairs.
-        When prediction set size grows (indicating uncertainty), decisions automatically
-        route to higher reasoning tiers. Coverage remains valid even under the
-        distribution shifts that are routine in supply chains - seasonal demand changes,
-        supplier disruptions, and market volatility.
-      </p>
+            <!-- Quadrant 1: Decision Modeling (top-left) -->
+            <rect x="100" y="20" width="200" height="100" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <text x="200" y="48" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="1.5">01 MODEL</text>
+            <text x="200" y="68" text-anchor="middle" fill="white" font-size="13" font-weight="700" font-family="system-ui">Decision Modeling</text>
+            <text x="200" y="88" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">Five decision elements define</text>
+            <text x="200" y="102" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">every decision structure</text>
+            <!-- Connector line -->
+            <line x1="300" y1="70" x2="350" y2="145" stroke="rgba(250,204,21,0.25)" stroke-width="1" stroke-dasharray="3 3"/>
 
-      <h2>Causal AI - Decision Attribution</h2>
-      <p>
-        Knowing an outcome is good is not enough - you need to know whether
-        the decision <em>caused</em> the good outcome. Autonomy uses counterfactual
-        reasoning to evaluate every agent decision: what actually happened vs.
-        what would have happened if the agent had decided differently.
-      </p>
-      <p>
-        This causal attribution drives everything downstream. Agent training
-        weights decisions by causal impact, not outcome correlation. Override
-        effectiveness is measured by comparing the human's outcome against
-        the agent's counterfactual. Guardrail boundaries expand or contract
-        based on causal evidence that agent decisions are genuinely improving outcomes.
-      </p>
-      <p>
-        Without causal reasoning, an autonomous system reinforces lucky decisions
-        and punishes skillful decisions that encountered bad luck. Causal AI
-        ensures the system gets genuinely smarter with every decision cycle.
-      </p>
+            <!-- Quadrant 2: Decision Orchestration (top-right) -->
+            <rect x="500" y="20" width="200" height="100" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <text x="600" y="48" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="1.5">02 ORCHESTRATE</text>
+            <text x="600" y="68" text-anchor="middle" fill="white" font-size="13" font-weight="700" font-family="system-ui">Decision Orchestration</text>
+            <text x="600" y="88" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">Agent coordination + AAP</text>
+            <text x="600" y="102" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">coordinate execution</text>
+            <line x1="500" y1="70" x2="450" y2="145" stroke="rgba(250,204,21,0.25)" stroke-width="1" stroke-dasharray="3 3"/>
 
-      <h2>Agentic Authorization Protocol</h2>
-      <p>
-        When an agent needs to take an action outside its authority boundary
-        (cross-functional trade-offs, resource sharing, priority overrides),
-        the Agentic Authorization Protocol (AAP) provides machine-speed
-        negotiation. Each agent evaluates the full balanced scorecard impact
-        of proposed actions, then requests authorization from affected agents.
-      </p>
+            <!-- Quadrant 3: Decision Monitoring (bottom-right) -->
+            <rect x="500" y="220" width="200" height="100" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <text x="600" y="248" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="1.5">03 MONITOR</text>
+            <text x="600" y="268" text-anchor="middle" fill="white" font-size="13" font-weight="700" font-family="system-ui">Decision Monitoring</text>
+            <text x="600" y="288" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">Drift detection, calibrated</text>
+            <text x="600" y="302" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">confidence, quality scoring</text>
+            <line x1="500" y1="270" x2="450" y2="195" stroke="rgba(250,204,21,0.25)" stroke-width="1" stroke-dasharray="3 3"/>
 
-      <h2>AWS Supply Chain Data Model</h2>
-      <p>
-        100% compliance with 35 AWS Supply Chain entities. This ensures
-        interoperability with enterprise ERP systems (SAP S/4HANA, APO, ECC)
-        via RFC, OData, and CSV integration. No proprietary data formats -
-        your data stays portable.
-      </p>
+            <!-- Quadrant 4: Decision Governance (bottom-left) -->
+            <rect x="100" y="220" width="200" height="100" rx="12" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <text x="200" y="248" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="1.5">04 GOVERN</text>
+            <text x="200" y="268" text-anchor="middle" fill="white" font-size="13" font-weight="700" font-family="system-ui">Decision Governance</text>
+            <text x="200" y="288" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">Override tracking, confidence</text>
+            <text x="200" y="302" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">bounds, escalation arbiter</text>
+            <line x1="300" y1="270" x2="350" y2="195" stroke="rgba(250,204,21,0.25)" stroke-width="1" stroke-dasharray="3 3"/>
+          </svg>
+        </div>
 
-      <h2>Escalation Arbiter</h2>
-      <p>
-        Inspired by dual-process cognitive theory, the
-        Escalation Arbiter monitors agent decision quality over time. When persistent
-        drift is detected (not one-off outliers, but sustained performance
-        degradation), it routes to operational replanning or strategic
-        replanning automatically.
-      </p>
+        <p class="mt-6 text-sm text-gray-500 text-center italic">
+          Architecture informed by decision science research - turning information into better actions,
+          mapping decision levers through intermediaries to outcomes.
+          Concept adapted from <a href="https://www.flexrule.com/articles/what-is-decision-intelligence-architecture/" class="text-primary-400 hover:text-primary-300 underline" target="_blank" rel="noopener">FlexRule's DI Architecture</a>
+          and <a href="https://en.wikipedia.org/wiki/Decision_intelligence" class="text-primary-400 hover:text-primary-300 underline" target="_blank" rel="noopener">Wikipedia: Decision Intelligence</a>.
+        </p>
+      </div>
+    </div>
+  </section>
 
-      <h2>Gartner SCOR Metrics Hierarchy</h2>
-      <p>
-        Autonomy implements the industry-standard SCOR (Supply Chain Operations Reference)
-        metrics framework across three tiers that cascade from strategic assessment to
-        operational correction:
-      </p>
-      <ol>
-        <li>
-          <strong>Assess (Strategic)</strong> - Executive health check. Revenue growth,
-          EBIT margin, return on capital employed. Evaluated by the strategic layer at weekly/monthly cadence.
-        </li>
-        <li>
-          <strong>Diagnose (Tactical)</strong> - Cash-flow diagnostics. Inventory turns,
-          cash-to-cash cycle, OTIF. Evaluated by the coordination layer at daily cadence.
-        </li>
-        <li>
-          <strong>Correct (Operational)</strong> - Root cause and action. Per-agent
-          execution metrics: decision accuracy, throughput, override rate, touchless rate.
-          Evaluated by 11 execution agents at per-decision cadence.
-        </li>
-      </ol>
-      <p>
-        Each tier maps to SCOR performance attributes (Reliability, Responsiveness,
-        Agility, Cost, Asset Management) ensuring metrics speak the same language
-        as existing supply chain governance frameworks.
-      </p>
+  <!-- Sequential Decision Framework -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-3xl font-bold text-white text-center">Sequential Decision Framework</h2>
+        <p class="mt-4 text-center text-gray-400 max-w-2xl mx-auto">
+          A unified sequential decision framework provides
+          the theoretical foundation for Autonomy's decision architecture,
+          mapping directly to our three-tier AI architecture.
+        </p>
+
+        <!-- Three-Tier Stack Diagram -->
+        <div class="mt-12">
+          <svg viewBox="0 0 800 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+            <!-- Tier 3: Simulation / Strategic -->
+            <rect x="100" y="10" width="600" height="75" rx="12" fill="rgba(168,85,247,0.06)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5"/>
+            <rect x="110" y="18" width="8" height="59" rx="4" fill="rgba(168,85,247,0.4)"/>
+            <text x="140" y="38" fill="#c084fc" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">TIER 3 - STRATEGIC</text>
+            <text x="140" y="56" fill="white" font-size="14" font-weight="700" font-family="system-ui">Simulation-Based Scenario Planning</text>
+            <text x="140" y="73" fill="#9ca3af" font-size="11" font-family="system-ui">Digital twins, stochastic models, Monte Carlo rollouts, what-if analysis</text>
+            <!-- Icon -->
+            <g transform="translate(680, 30)">
+              <circle cx="15" cy="15" r="14" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.3)" stroke-width="1"/>
+              <path d="M8 22 L12 14 L16 18 L22 8" stroke="#c084fc" stroke-width="1.5" fill="none" stroke-linecap="round" stroke-linejoin="round"/>
+              <circle cx="12" cy="14" r="1.5" fill="#c084fc"/>
+              <circle cx="16" cy="18" r="1.5" fill="#c084fc"/>
+              <circle cx="22" cy="8" r="1.5" fill="#c084fc"/>
+            </g>
+
+            <!-- Arrow down -->
+            <svg x="385" y="85" width="30" height="25" viewBox="0 0 30 25">
+              <path d="M15 0 L15 16" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+              <path d="M10 12 L15 20 L20 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none"/>
+            </svg>
+
+            <!-- Tier 2: Agent-Driven / Tactical -->
+            <rect x="100" y="110" width="600" height="75" rx="12" fill="rgba(250,204,21,0.04)" stroke="rgba(250,204,21,0.3)" stroke-width="1.5"/>
+            <rect x="110" y="118" width="8" height="59" rx="4" fill="rgba(250,204,21,0.4)"/>
+            <text x="140" y="138" fill="#facc15" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">TIER 2 - TACTICAL</text>
+            <text x="140" y="156" fill="white" font-size="14" font-weight="700" font-family="system-ui">Agent-Driven Learning</text>
+            <text x="140" y="173" fill="#9ca3af" font-size="11" font-family="system-ui">Reinforcement learning, multi-agent coordination, causal attribution</text>
+            <!-- Icon -->
+            <g transform="translate(680, 130)">
+              <circle cx="15" cy="15" r="14" fill="rgba(250,204,21,0.1)" stroke="rgba(250,204,21,0.3)" stroke-width="1"/>
+              <circle cx="10" cy="12" r="3" fill="none" stroke="#facc15" stroke-width="1.2"/>
+              <circle cx="20" cy="12" r="3" fill="none" stroke="#facc15" stroke-width="1.2"/>
+              <circle cx="15" cy="21" r="3" fill="none" stroke="#facc15" stroke-width="1.2"/>
+              <line x1="12" y1="14" x2="14" y2="19" stroke="#facc15" stroke-width="0.8" opacity="0.5"/>
+              <line x1="18" y1="14" x2="16" y2="19" stroke="#facc15" stroke-width="0.8" opacity="0.5"/>
+              <line x1="13" y1="12" x2="17" y2="12" stroke="#facc15" stroke-width="0.8" opacity="0.5"/>
+            </g>
+
+            <!-- Arrow down -->
+            <svg x="385" y="185" width="30" height="25" viewBox="0 0 30 25">
+              <path d="M15 0 L15 16" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+              <path d="M10 12 L15 20 L20 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none"/>
+            </svg>
+
+            <!-- Tier 1: Deterministic / Operational -->
+            <rect x="100" y="210" width="600" height="75" rx="12" fill="rgba(59,130,246,0.04)" stroke="rgba(59,130,246,0.3)" stroke-width="1.5"/>
+            <rect x="110" y="218" width="8" height="59" rx="4" fill="rgba(59,130,246,0.4)"/>
+            <text x="140" y="238" fill="#93c5fd" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">TIER 1 - OPERATIONAL</text>
+            <text x="140" y="256" fill="white" font-size="14" font-weight="700" font-family="system-ui">Deterministic Rules</text>
+            <text x="140" y="273" fill="#9ca3af" font-size="11" font-family="system-ui">Business constraints, safety guardrails, compliance rules, hard bounds</text>
+            <!-- Icon -->
+            <g transform="translate(680, 230)">
+              <circle cx="15" cy="15" r="14" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.3)" stroke-width="1"/>
+              <rect x="8" y="10" width="14" height="10" rx="2" fill="none" stroke="#93c5fd" stroke-width="1.2"/>
+              <line x1="8" y1="15" x2="22" y2="15" stroke="#93c5fd" stroke-width="0.8"/>
+              <line x1="15" y1="10" x2="15" y2="20" stroke="#93c5fd" stroke-width="0.8"/>
+            </g>
+
+            <!-- Right-side label -->
+            <text x="790" y="155" text-anchor="end" fill="#6b7280" font-size="9" font-weight="500" font-family="system-ui" transform="rotate(-90,790,155)">INCREASING COMPLEXITY</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Execution Agent Architecture -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-3xl font-bold text-white text-center">Execution Agent Architecture</h2>
+        <p class="mt-4 text-center text-gray-400 max-w-2xl mx-auto">
+          Each agent uses a compact, purpose-built architecture that achieves
+          near-optimal performance while running at &lt;10ms per decision.
+        </p>
+
+        <!-- Agent Architecture Diagram -->
+        <div class="mt-12">
+          <svg viewBox="0 0 800 280" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+            <!-- Input -->
+            <rect x="20" y="100" width="120" height="80" rx="10" fill="rgba(59,130,246,0.06)" stroke="rgba(59,130,246,0.3)" stroke-width="1.2"/>
+            <text x="80" y="130" text-anchor="middle" fill="#93c5fd" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="1">INPUT</text>
+            <text x="80" y="148" text-anchor="middle" fill="white" font-size="11" font-weight="600" font-family="system-ui">Decision</text>
+            <text x="80" y="163" text-anchor="middle" fill="white" font-size="11" font-weight="600" font-family="system-ui">Context</text>
+
+            <!-- Arrow -->
+            <line x1="140" y1="140" x2="185" y2="140" stroke="rgba(250,204,21,0.4)" stroke-width="1.5"/>
+            <path d="M180 136 L188 140 L180 144" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none"/>
+
+            <!-- Agent Core -->
+            <rect x="190" y="40" width="280" height="200" rx="14" fill="rgba(168,85,247,0.04)" stroke="rgba(168,85,247,0.25)" stroke-width="1.5"/>
+            <text x="330" y="65" text-anchor="middle" fill="#c084fc" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">AGENT CORE</text>
+
+            <!-- Feature extraction -->
+            <rect x="210" y="80" width="110" height="45" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <text x="265" y="100" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui">FEATURE</text>
+            <text x="265" y="114" text-anchor="middle" fill="white" font-size="10" font-weight="600" font-family="system-ui">Extraction</text>
+
+            <!-- Decision model -->
+            <rect x="340" y="80" width="110" height="45" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+            <text x="395" y="100" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui">DECISION</text>
+            <text x="395" y="114" text-anchor="middle" fill="white" font-size="10" font-weight="600" font-family="system-ui">Model</text>
+
+            <!-- Arrow between -->
+            <line x1="320" y1="102" x2="335" y2="102" stroke="rgba(250,204,21,0.3)" stroke-width="1"/>
+            <path d="M332 99 L338 102 L332 105" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none"/>
+
+            <!-- Conformal layer -->
+            <rect x="210" y="140" width="240" height="40" rx="8" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.25)" stroke-width="1"/>
+            <text x="330" y="156" text-anchor="middle" fill="#6ee7b7" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="1">CONFORMAL PREDICTION</text>
+            <text x="330" y="171" text-anchor="middle" fill="white" font-size="10" font-weight="600" font-family="system-ui">Confidence Calibration Layer</text>
+
+            <!-- Causal layer -->
+            <rect x="210" y="192" width="240" height="35" rx="8" fill="rgba(239,68,68,0.05)" stroke="rgba(239,68,68,0.2)" stroke-width="1"/>
+            <text x="330" y="207" text-anchor="middle" fill="#fca5a5" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="1">CAUSAL ATTRIBUTION</text>
+            <text x="330" y="220" text-anchor="middle" fill="white" font-size="10" font-weight="600" font-family="system-ui">Counterfactual Evaluator</text>
+
+            <!-- Arrow out -->
+            <line x1="470" y1="140" x2="515" y2="140" stroke="rgba(250,204,21,0.4)" stroke-width="1.5"/>
+            <path d="M510 136 L518 140 L510 144" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none"/>
+
+            <!-- Output -->
+            <rect x="520" y="75" width="130" height="60" rx="10" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.3)" stroke-width="1.2"/>
+            <text x="585" y="98" text-anchor="middle" fill="#6ee7b7" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="1">OUTPUT</text>
+            <text x="585" y="116" text-anchor="middle" fill="white" font-size="11" font-weight="600" font-family="system-ui">Decision + Confidence</text>
+
+            <!-- Feedback loop -->
+            <rect x="520" y="155" width="130" height="60" rx="10" fill="rgba(196,181,253,0.06)" stroke="rgba(196,181,253,0.25)" stroke-width="1.2"/>
+            <text x="585" y="178" text-anchor="middle" fill="#c4b5fd" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="1">FEEDBACK</text>
+            <text x="585" y="196" text-anchor="middle" fill="white" font-size="11" font-weight="600" font-family="system-ui">Outcome Signal</text>
+
+            <!-- Feedback arrow back -->
+            <path d="M585 215 L585 260 L330 260 L330 240" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="4 3" fill="none"/>
+            <path d="M326 244 L330 236 L334 244" stroke="rgba(196,181,253,0.4)" stroke-width="1" fill="none"/>
+
+            <!-- Performance badge -->
+            <rect x="660" y="108" width="120" height="65" rx="10" fill="rgba(250,204,21,0.06)" stroke="rgba(250,204,21,0.2)" stroke-width="1"/>
+            <text x="720" y="130" text-anchor="middle" fill="#facc15" font-size="22" font-weight="700" font-family="system-ui">&lt;10ms</text>
+            <text x="720" y="148" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">per decision</text>
+            <text x="720" y="163" text-anchor="middle" fill="#6b7280" font-size="9" font-family="system-ui">near-optimal accuracy</text>
+          </svg>
+        </div>
+
+        <p class="mt-6 text-center text-gray-400 text-sm">
+          Small, focused models that learn generalizable rules rather than memorizing patterns.
+          This keeps agents fast, explainable, and reliable in production.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Conformal Prediction -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <!-- Text -->
+          <div>
+            <h2 class="text-3xl font-bold text-white">Conformal Prediction</h2>
+            <p class="mt-2 text-sm font-semibold text-primary-400 uppercase tracking-wider">Confidence Guarantees</p>
+            <p class="mt-4 text-gray-400">
+              Every AI decision carries a distribution-free confidence guarantee via
+              conformal prediction. Unlike heuristic confidence scores
+              that require distributional assumptions, conformal prediction provides
+              mathematically calibrated coverage: the true outcome falls within the
+              prediction set with guaranteed probability, regardless of the underlying
+              data distribution.
+            </p>
+            <p class="mt-4 text-gray-400">
+              This guarantee holds even when the model is wrong - misspecification widens
+              the prediction set but never breaks the coverage guarantee.
+            </p>
+            <div class="mt-6 grid grid-cols-2 gap-3">
+              <div class="rounded-lg bg-white/[0.04] p-3 ring-1 ring-white/[0.08]">
+                <div class="text-lg font-bold text-primary-400">95%+</div>
+                <div class="text-xs text-gray-400">Coverage guarantee</div>
+              </div>
+              <div class="rounded-lg bg-white/[0.04] p-3 ring-1 ring-white/[0.08]">
+                <div class="text-lg font-bold text-accent-400">0</div>
+                <div class="text-xs text-gray-400">Distributional assumptions</div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Visualization -->
+          <div>
+            <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+              <!-- Background grid -->
+              <line x1="60" y1="280" x2="380" y2="280" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <line x1="60" y1="30" x2="60" y2="280" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <!-- Grid lines -->
+              <line x1="60" y1="230" x2="380" y2="230" stroke="rgba(255,255,255,0.04)" stroke-width="0.5"/>
+              <line x1="60" y1="180" x2="380" y2="180" stroke="rgba(255,255,255,0.04)" stroke-width="0.5"/>
+              <line x1="60" y1="130" x2="380" y2="130" stroke="rgba(255,255,255,0.04)" stroke-width="0.5"/>
+              <line x1="60" y1="80" x2="380" y2="80" stroke="rgba(255,255,255,0.04)" stroke-width="0.5"/>
+
+              <!-- Confidence band (wider = more uncertainty) -->
+              <path d="M80 100 C120 95 160 90 200 100 C240 110 280 140 320 160 C340 170 360 180 370 185"
+                    stroke="none" fill="none"/>
+              <path d="M80 80 C120 70 160 60 200 70 C240 85 280 120 320 145 C340 155 360 170 370 175
+                       L370 195 C360 195 340 190 320 180 C280 165 240 140 200 130 C160 120 120 118 80 120 Z"
+                    fill="rgba(168,85,247,0.12)" stroke="none"/>
+
+              <!-- Prediction line -->
+              <path d="M80 100 C120 95 160 90 200 100 C240 110 280 140 320 160 C340 170 360 180 370 185"
+                    stroke="#a855f7" stroke-width="2" fill="none"/>
+
+              <!-- Actual points (mostly inside band) -->
+              <circle cx="100" cy="95" r="3" fill="#6ee7b7"/>
+              <circle cx="140" cy="88" r="3" fill="#6ee7b7"/>
+              <circle cx="180" cy="97" r="3" fill="#6ee7b7"/>
+              <circle cx="220" cy="108" r="3" fill="#6ee7b7"/>
+              <circle cx="260" cy="128" r="3" fill="#6ee7b7"/>
+              <circle cx="300" cy="155" r="3" fill="#6ee7b7"/>
+              <circle cx="340" cy="168" r="3" fill="#6ee7b7"/>
+              <!-- One outside (widening band catches it) -->
+              <circle cx="320" cy="148" r="3" fill="#facc15"/>
+
+              <!-- Labels -->
+              <text x="220" y="55" text-anchor="middle" fill="#c084fc" font-size="10" font-weight="600" font-family="system-ui">PREDICTION SET (95% COVERAGE)</text>
+              <text x="60" y="25" fill="#6b7280" font-size="9" font-family="system-ui">Value</text>
+              <text x="380" y="296" text-anchor="end" fill="#6b7280" font-size="9" font-family="system-ui">Time</text>
+
+              <!-- Wider band region annotation -->
+              <path d="M270 195 L310 195 L310 170" stroke="rgba(250,204,21,0.4)" stroke-width="1" stroke-dasharray="2 2" fill="none"/>
+              <text x="310" y="210" text-anchor="middle" fill="#facc15" font-size="8" font-weight="500" font-family="system-ui">Uncertainty grows</text>
+              <text x="310" y="222" text-anchor="middle" fill="#facc15" font-size="8" font-weight="500" font-family="system-ui">= band widens</text>
+              <text x="310" y="234" text-anchor="middle" fill="#facc15" font-size="8" font-weight="500" font-family="system-ui">= routes to higher tier</text>
+
+              <!-- Legend -->
+              <circle cx="80" cy="305" r="3" fill="#a855f7"/>
+              <text x="90" y="308" fill="#9ca3af" font-size="9" font-family="system-ui">Prediction</text>
+              <rect x="140" y="300" width="16" height="8" rx="2" fill="rgba(168,85,247,0.15)"/>
+              <text x="162" y="308" fill="#9ca3af" font-size="9" font-family="system-ui">Confidence band</text>
+              <circle cx="240" cy="305" r="3" fill="#6ee7b7"/>
+              <text x="250" y="308" fill="#9ca3af" font-size="9" font-family="system-ui">Actual outcome</text>
+            </svg>
+            <p class="mt-2 text-xs text-gray-500 text-center italic">
+              Concept adapted from <a href="https://github.com/valeman/awesome-conformal-prediction" class="text-primary-400 hover:text-primary-300 underline" target="_blank" rel="noopener">Awesome Conformal Prediction</a>
+              and <a href="https://www.bbvaaifactory.com/conformal-prediction-an-introduction-to-measuring-uncertainty/" class="text-primary-400 hover:text-primary-300 underline" target="_blank" rel="noopener">BBVA AI Factory</a>.
+            </p>
+          </div>
+        </div>
+
+        <!-- Additional detail cards -->
+        <div class="mt-10 grid md:grid-cols-3 gap-4">
+          <div class="glass-card">
+            <div class="text-sm font-semibold text-white">Distribution-Free</div>
+            <p class="mt-2 text-xs text-gray-400">Coverage guarantee holds regardless of the underlying data distribution - no Gaussian assumptions needed.</p>
+          </div>
+          <div class="glass-card">
+            <div class="text-sm font-semibold text-white">Continuous Calibration</div>
+            <p class="mt-2 text-xs text-gray-400">Runs continuously from historical decision-outcome pairs. Adapts to seasonal demand, supplier disruptions, market shifts.</p>
+          </div>
+          <div class="glass-card">
+            <div class="text-sm font-semibold text-white">Automatic Routing</div>
+            <p class="mt-2 text-xs text-gray-400">When prediction set size grows, decisions automatically route to higher reasoning tiers for more thorough analysis.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Causal AI -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <div class="grid md:grid-cols-2 gap-12 items-center">
+          <!-- Visualization (left side) -->
+          <div>
+            <svg viewBox="0 0 400 320" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+              <!-- Title -->
+              <text x="200" y="20" text-anchor="middle" fill="#6b7280" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1">COUNTERFACTUAL REASONING</text>
+
+              <!-- Decision node -->
+              <circle cx="80" cy="120" r="28" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.4)" stroke-width="1.5"/>
+              <text x="80" y="116" text-anchor="middle" fill="#facc15" font-size="8" font-weight="600" font-family="system-ui">DECISION</text>
+              <text x="80" y="129" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">Point</text>
+
+              <!-- Actual path (green, solid) -->
+              <path d="M108 110 C160 80 220 70 310 60" stroke="#6ee7b7" stroke-width="2" fill="none"/>
+              <circle cx="310" cy="60" r="16" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.4)" stroke-width="1.2"/>
+              <text x="310" y="57" text-anchor="middle" fill="#6ee7b7" font-size="7" font-weight="600" font-family="system-ui">ACTUAL</text>
+              <text x="310" y="68" text-anchor="middle" fill="white" font-size="9" font-weight="700" font-family="system-ui">Outcome A</text>
+              <text x="220" y="68" text-anchor="middle" fill="#6ee7b7" font-size="8" font-family="system-ui">Agent decided X</text>
+
+              <!-- Counterfactual path (purple, dashed) -->
+              <path d="M108 130 C160 160 220 170 310 180" stroke="#c084fc" stroke-width="1.5" stroke-dasharray="5 3" fill="none"/>
+              <circle cx="310" cy="180" r="16" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.3)" stroke-width="1.2"/>
+              <text x="310" y="177" text-anchor="middle" fill="#c084fc" font-size="7" font-weight="600" font-family="system-ui">COUNTER-</text>
+              <text x="310" y="188" text-anchor="middle" fill="white" font-size="9" font-weight="700" font-family="system-ui">Outcome B</text>
+              <text x="220" y="172" text-anchor="middle" fill="#c084fc" font-size="8" font-family="system-ui">What if decided Y?</text>
+
+              <!-- Causal impact measurement -->
+              <line x1="340" y1="60" x2="340" y2="180" stroke="rgba(250,204,21,0.4)" stroke-width="1"/>
+              <path d="M336 68 L340 60 L344 68" stroke="rgba(250,204,21,0.5)" stroke-width="1" fill="none"/>
+              <path d="M336 172 L340 180 L344 172" stroke="rgba(250,204,21,0.5)" stroke-width="1" fill="none"/>
+              <text x="365" y="118" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui">CAUSAL</text>
+              <text x="365" y="130" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui">IMPACT</text>
+
+              <!-- Downstream effects -->
+              <rect x="40" y="230" width="100" height="50" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <text x="90" y="252" text-anchor="middle" fill="#facc15" font-size="8" font-weight="600" font-family="system-ui">TRAINING</text>
+              <text x="90" y="266" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Weight by impact</text>
+
+              <rect x="155" y="230" width="100" height="50" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <text x="205" y="252" text-anchor="middle" fill="#facc15" font-size="8" font-weight="600" font-family="system-ui">OVERRIDES</text>
+              <text x="205" y="266" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Measure effectiveness</text>
+
+              <rect x="270" y="230" width="100" height="50" rx="8" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+              <text x="320" y="252" text-anchor="middle" fill="#facc15" font-size="8" font-weight="600" font-family="system-ui">GUARDRAILS</text>
+              <text x="320" y="266" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Expand / contract</text>
+
+              <!-- Connecting arrows down -->
+              <line x1="200" y1="200" x2="90" y2="228" stroke="rgba(250,204,21,0.2)" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="200" y1="200" x2="205" y2="228" stroke="rgba(250,204,21,0.2)" stroke-width="1" stroke-dasharray="3 3"/>
+              <line x1="200" y1="200" x2="320" y2="228" stroke="rgba(250,204,21,0.2)" stroke-width="1" stroke-dasharray="3 3"/>
+
+              <!-- Legend -->
+              <line x1="60" y1="305" x2="80" y2="305" stroke="#6ee7b7" stroke-width="2"/>
+              <text x="86" y="308" fill="#9ca3af" font-size="9" font-family="system-ui">Actual path</text>
+              <line x1="160" y1="305" x2="180" y2="305" stroke="#c084fc" stroke-width="1.5" stroke-dasharray="4 3"/>
+              <text x="186" y="308" fill="#9ca3af" font-size="9" font-family="system-ui">Counterfactual</text>
+              <line x1="280" y1="305" x2="290" y2="305" stroke="rgba(250,204,21,0.5)" stroke-width="1"/>
+              <path d="M284 301 L290 305 L284 309" stroke="rgba(250,204,21,0.5)" stroke-width="1" fill="none"/>
+              <text x="296" y="308" fill="#9ca3af" font-size="9" font-family="system-ui">Causal impact</text>
+            </svg>
+            <p class="mt-2 text-xs text-gray-500 text-center italic">
+              Concept based on <a href="https://christophm.github.io/interpretable-ml-book/counterfactual.html" class="text-primary-400 hover:text-primary-300 underline" target="_blank" rel="noopener">Interpretable ML - Counterfactual Explanations</a>
+              (CC BY-NC-SA 4.0).
+            </p>
+          </div>
+
+          <!-- Text -->
+          <div>
+            <h2 class="text-3xl font-bold text-white">Causal AI</h2>
+            <p class="mt-2 text-sm font-semibold text-primary-400 uppercase tracking-wider">Decision Attribution</p>
+            <p class="mt-4 text-gray-400">
+              Knowing an outcome is good is not enough - you need to know whether
+              the decision <em>caused</em> the good outcome. Autonomy uses counterfactual
+              reasoning to evaluate every agent decision: what actually happened vs.
+              what would have happened if the agent had decided differently.
+            </p>
+            <p class="mt-4 text-gray-400">
+              This causal attribution drives everything downstream. Agent training
+              weights decisions by causal impact, not outcome correlation. Override
+              effectiveness is measured by comparing the human's outcome against
+              the agent's counterfactual.
+            </p>
+            <p class="mt-4 text-gray-400">
+              Without causal reasoning, an autonomous system reinforces lucky decisions
+              and punishes skillful decisions that encountered bad luck. Causal AI
+              ensures the system gets genuinely smarter with every decision cycle.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agentic Authorization Protocol -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-3xl font-bold text-white text-center">Agentic Authorization Protocol</h2>
+        <p class="mt-4 text-center text-gray-400 max-w-2xl mx-auto">
+          When an agent needs to take an action outside its authority boundary,
+          the AAP provides machine-speed negotiation across affected agents.
+        </p>
+
+        <!-- Protocol Flow Diagram -->
+        <div class="mt-12">
+          <svg viewBox="0 0 800 200" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+            <!-- Agent A -->
+            <polygon points="80,50 110,50 125,75 110,100 80,100 65,75" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.4)" stroke-width="1.2"/>
+            <text x="95" y="72" text-anchor="middle" fill="#93c5fd" font-size="8" font-weight="600" font-family="system-ui">AGENT</text>
+            <text x="95" y="84" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">A</text>
+            <text x="95" y="120" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Requesting</text>
+
+            <!-- Arrow 1: Request -->
+            <line x1="130" y1="65" x2="210" y2="65" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+            <path d="M205 61 L213 65 L205 69" stroke="rgba(250,204,21,0.6)" stroke-width="1.5" fill="none"/>
+            <text x="170" y="58" text-anchor="middle" fill="#facc15" font-size="8" font-weight="500" font-family="system-ui">1. Request</text>
+
+            <!-- Evaluate box -->
+            <rect x="215" y="45" width="130" height="60" rx="10" fill="rgba(250,204,21,0.06)" stroke="rgba(250,204,21,0.25)" stroke-width="1.2"/>
+            <text x="280" y="68" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui">SCORECARD</text>
+            <text x="280" y="82" text-anchor="middle" fill="white" font-size="10" font-weight="600" font-family="system-ui">Impact Evaluation</text>
+            <text x="280" y="96" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Full balanced scorecard</text>
+
+            <!-- Arrow 2: Authorize -->
+            <line x1="350" y1="65" x2="420" y2="65" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+            <path d="M415 61 L423 65 L415 69" stroke="rgba(250,204,21,0.6)" stroke-width="1.5" fill="none"/>
+            <text x="385" y="58" text-anchor="middle" fill="#facc15" font-size="8" font-weight="500" font-family="system-ui">2. Authorize</text>
+
+            <!-- Affected Agents -->
+            <polygon points="440,40 470,40 485,65 470,90 440,90 425,65" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1.2"/>
+            <text x="455" y="62" text-anchor="middle" fill="#d8b4fe" font-size="8" font-weight="600" font-family="system-ui">AGENT</text>
+            <text x="455" y="74" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">B</text>
+
+            <polygon points="440,100 470,100 485,125 470,150 440,150 425,125" fill="rgba(239,68,68,0.08)" stroke="rgba(239,68,68,0.35)" stroke-width="1.2"/>
+            <text x="455" y="122" text-anchor="middle" fill="#fca5a5" font-size="8" font-weight="600" font-family="system-ui">AGENT</text>
+            <text x="455" y="134" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">C</text>
+
+            <text x="455" y="170" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Affected agents</text>
+
+            <!-- Arrow 3: Consensus -->
+            <line x1="490" y1="75" x2="560" y2="75" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
+            <path d="M555 71 L563 75 L555 79" stroke="rgba(16,185,129,0.6)" stroke-width="1.5" fill="none"/>
+            <text x="525" y="68" text-anchor="middle" fill="#6ee7b7" font-size="8" font-weight="500" font-family="system-ui">3. Consensus</text>
+
+            <!-- Execution -->
+            <rect x="565" y="50" width="130" height="50" rx="10" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.3)" stroke-width="1.2"/>
+            <text x="630" y="72" text-anchor="middle" fill="#6ee7b7" font-size="9" font-weight="600" font-family="system-ui">AUTHORIZED</text>
+            <text x="630" y="86" text-anchor="middle" fill="white" font-size="11" font-weight="700" font-family="system-ui">Execute Action</text>
+
+            <!-- Timing annotation -->
+            <rect x="560" y="130" width="140" height="35" rx="8" fill="rgba(250,204,21,0.04)" stroke="rgba(250,204,21,0.15)" stroke-width="1"/>
+            <text x="630" y="148" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui">Machine-speed: &lt;100ms</text>
+            <text x="630" y="160" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">End-to-end negotiation</text>
+          </svg>
+        </div>
+
+        <p class="mt-4 text-sm text-gray-500 text-center italic">
+          Multi-agent coordination pattern inspired by
+          <a href="https://docs.google.com/document/d/1JTgaJkxJmVpB3bwMGO0JVKmI0oDgi8KS4vGbblDhINo" class="text-primary-400 hover:text-primary-300 underline" target="_blank" rel="noopener">Google A2A Protocol</a>
+          and <a href="https://developer.nvidia.com/blog/multi-agent-warehouse-ai-command-layer-enables-operational-excellence-and-supply-chain-intelligence/" class="text-primary-400 hover:text-primary-300 underline" target="_blank" rel="noopener">NVIDIA Multi-Agent Warehouse AI</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AWS + Escalation Arbiter (two-column) -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl grid md:grid-cols-2 gap-8">
+        <!-- AWS Supply Chain Data Model -->
+        <div class="glass-card">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="flex items-center justify-center w-10 h-10 rounded-lg bg-primary-500/10 ring-1 ring-primary-500/20">
+              <svg class="w-5 h-5 text-primary-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M4 6h16M4 10h16M4 14h16M4 18h16"/>
+                <path d="M8 6v12M12 6v12M16 6v12"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white">AWS Supply Chain Data Model</h3>
+          </div>
+
+          <div class="space-y-3">
+            <div class="flex items-center justify-between rounded-lg bg-white/[0.03] px-3 py-2 ring-1 ring-white/[0.06]">
+              <span class="text-sm text-gray-300">Entity compliance</span>
+              <span class="text-sm font-bold text-accent-400">35 / 35</span>
+            </div>
+            <div class="flex items-center justify-between rounded-lg bg-white/[0.03] px-3 py-2 ring-1 ring-white/[0.06]">
+              <span class="text-sm text-gray-300">ERP integrations</span>
+              <span class="text-sm font-bold text-accent-400">SAP S/4, APO, ECC</span>
+            </div>
+            <div class="flex items-center justify-between rounded-lg bg-white/[0.03] px-3 py-2 ring-1 ring-white/[0.06]">
+              <span class="text-sm text-gray-300">Protocols</span>
+              <span class="text-sm font-bold text-accent-400">RFC, OData, CSV</span>
+            </div>
+            <div class="flex items-center justify-between rounded-lg bg-white/[0.03] px-3 py-2 ring-1 ring-white/[0.06]">
+              <span class="text-sm text-gray-300">Proprietary formats</span>
+              <span class="text-sm font-bold text-primary-400">None - fully portable</span>
+            </div>
+          </div>
+        </div>
+
+        <!-- Escalation Arbiter -->
+        <div class="glass-card">
+          <div class="flex items-center gap-3 mb-4">
+            <div class="flex items-center justify-center w-10 h-10 rounded-lg bg-accent-500/10 ring-1 ring-accent-500/20">
+              <svg class="w-5 h-5 text-accent-400" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M12 2L2 7l10 5 10-5-10-5z"/>
+                <path d="M2 17l10 5 10-5"/>
+                <path d="M2 12l10 5 10-5"/>
+              </svg>
+            </div>
+            <h3 class="text-lg font-bold text-white">Escalation Arbiter</h3>
+          </div>
+
+          <p class="text-sm text-gray-400 mb-4">
+            Inspired by dual-process cognitive theory, monitors agent decision quality over time.
+          </p>
+
+          <!-- Dual-process flow -->
+          <svg viewBox="0 0 340 140" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+            <!-- Input -->
+            <rect x="10" y="45" width="70" height="35" rx="6" fill="rgba(255,255,255,0.04)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <text x="45" y="60" text-anchor="middle" fill="#facc15" font-size="7" font-weight="600" font-family="system-ui">DRIFT</text>
+            <text x="45" y="72" text-anchor="middle" fill="white" font-size="8" font-weight="600" font-family="system-ui">Detected</text>
+
+            <!-- Arrow -->
+            <line x1="82" y1="62" x2="110" y2="62" stroke="rgba(250,204,21,0.4)" stroke-width="1"/>
+            <path d="M106 59 L112 62 L106 65" stroke="rgba(250,204,21,0.5)" stroke-width="1" fill="none"/>
+
+            <!-- Arbiter -->
+            <circle cx="140" cy="62" r="22" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.3)" stroke-width="1"/>
+            <text x="140" y="58" text-anchor="middle" fill="#c084fc" font-size="7" font-weight="600" font-family="system-ui">ARBITER</text>
+            <text x="140" y="70" text-anchor="middle" fill="white" font-size="8" font-weight="600" font-family="system-ui">Evaluate</text>
+
+            <!-- Branch: Operational -->
+            <line x1="162" y1="50" x2="200" y2="30" stroke="rgba(59,130,246,0.4)" stroke-width="1"/>
+            <path d="M195 28 L203 28 L198 34" stroke="rgba(59,130,246,0.5)" stroke-width="1" fill="none"/>
+            <rect x="205" y="12" width="120" height="35" rx="6" fill="rgba(59,130,246,0.06)" stroke="rgba(59,130,246,0.25)" stroke-width="1"/>
+            <text x="265" y="28" text-anchor="middle" fill="#93c5fd" font-size="7" font-weight="600" font-family="system-ui">OPERATIONAL</text>
+            <text x="265" y="40" text-anchor="middle" fill="white" font-size="8" font-weight="600" font-family="system-ui">Replan Parameters</text>
+
+            <!-- Branch: Strategic -->
+            <line x1="162" y1="75" x2="200" y2="95" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+            <path d="M195 92 L203 97 L198 100" stroke="rgba(168,85,247,0.5)" stroke-width="1" fill="none"/>
+            <rect x="205" y="80" width="120" height="35" rx="6" fill="rgba(168,85,247,0.06)" stroke="rgba(168,85,247,0.25)" stroke-width="1"/>
+            <text x="265" y="96" text-anchor="middle" fill="#c084fc" font-size="7" font-weight="600" font-family="system-ui">STRATEGIC</text>
+            <text x="265" y="108" text-anchor="middle" fill="white" font-size="8" font-weight="600" font-family="system-ui">Full Replanning</text>
+
+            <!-- Annotation -->
+            <text x="170" y="130" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Sustained drift (not one-off outliers) triggers routing</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- SCOR Metrics Hierarchy -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-3xl font-bold text-white text-center">SCOR Metrics Hierarchy</h2>
+        <p class="mt-4 text-center text-gray-400 max-w-2xl mx-auto">
+          Industry-standard SCOR (Supply Chain Operations Reference) metrics framework
+          across three tiers that cascade from strategic assessment to operational correction.
+        </p>
+
+        <!-- SCOR Pyramid Diagram -->
+        <div class="mt-12">
+          <svg viewBox="0 0 800 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+            <!-- Tier 1: Assess (Strategic) - Narrowest -->
+            <path d="M300 30 L500 30 L530 105 L270 105 Z" fill="rgba(168,85,247,0.06)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5"/>
+            <text x="400" y="52" text-anchor="middle" fill="#c084fc" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">ASSESS - STRATEGIC</text>
+            <text x="400" y="72" text-anchor="middle" fill="white" font-size="12" font-weight="700" font-family="system-ui">Executive Health Check</text>
+            <text x="400" y="90" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">Revenue growth - EBIT margin - Return on capital</text>
+            <text x="400" y="102" text-anchor="middle" fill="#6b7280" font-size="9" font-family="system-ui">Weekly / Monthly cadence</text>
+
+            <!-- Connector -->
+            <line x1="400" y1="108" x2="400" y2="125" stroke="rgba(250,204,21,0.4)" stroke-width="1.5"/>
+            <path d="M396 120 L400 128 L404 120" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none"/>
+
+            <!-- Tier 2: Diagnose (Tactical) - Medium -->
+            <path d="M230 130 L570 130 L610 225 L190 225 Z" fill="rgba(250,204,21,0.04)" stroke="rgba(250,204,21,0.3)" stroke-width="1.5"/>
+            <text x="400" y="155" text-anchor="middle" fill="#facc15" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">DIAGNOSE - TACTICAL</text>
+            <text x="400" y="175" text-anchor="middle" fill="white" font-size="12" font-weight="700" font-family="system-ui">Cash-Flow Diagnostics</text>
+            <text x="400" y="195" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">Inventory turns - Cash-to-cash cycle - OTIF</text>
+            <text x="400" y="210" text-anchor="middle" fill="#6b7280" font-size="9" font-family="system-ui">Daily cadence - Coordination layer</text>
+
+            <!-- Connector -->
+            <line x1="400" y1="228" x2="400" y2="245" stroke="rgba(250,204,21,0.4)" stroke-width="1.5"/>
+            <path d="M396 240 L400 248 L404 240" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none"/>
+
+            <!-- Tier 3: Correct (Operational) - Widest -->
+            <path d="M140 250 L660 250 L700 345 L100 345 Z" fill="rgba(59,130,246,0.04)" stroke="rgba(59,130,246,0.25)" stroke-width="1.5"/>
+            <text x="400" y="275" text-anchor="middle" fill="#93c5fd" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">CORRECT - OPERATIONAL</text>
+            <text x="400" y="295" text-anchor="middle" fill="white" font-size="12" font-weight="700" font-family="system-ui">Root Cause and Action</text>
+            <text x="400" y="315" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">Decision accuracy - Throughput - Override rate - Touchless rate</text>
+            <text x="400" y="330" text-anchor="middle" fill="#6b7280" font-size="9" font-family="system-ui">Per-decision cadence - 11 execution agents</text>
+
+            <!-- Performance attribute badges along the right -->
+            <g transform="translate(720, 50)">
+              <rect x="0" y="0" width="65" height="22" rx="4" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.2)" stroke-width="0.8"/>
+              <text x="32" y="15" text-anchor="middle" fill="#c084fc" font-size="8" font-weight="500" font-family="system-ui">Reliability</text>
+            </g>
+            <g transform="translate(720, 80)">
+              <rect x="0" y="0" width="65" height="22" rx="4" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.2)" stroke-width="0.8"/>
+              <text x="32" y="15" text-anchor="middle" fill="#facc15" font-size="8" font-weight="500" font-family="system-ui">Responsive</text>
+            </g>
+            <g transform="translate(720, 110)">
+              <rect x="0" y="0" width="65" height="22" rx="4" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.2)" stroke-width="0.8"/>
+              <text x="32" y="15" text-anchor="middle" fill="#6ee7b7" font-size="8" font-weight="500" font-family="system-ui">Agility</text>
+            </g>
+            <g transform="translate(720, 140)">
+              <rect x="0" y="0" width="65" height="22" rx="4" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.2)" stroke-width="0.8"/>
+              <text x="32" y="15" text-anchor="middle" fill="#93c5fd" font-size="8" font-weight="500" font-family="system-ui">Cost</text>
+            </g>
+            <g transform="translate(720, 170)">
+              <rect x="0" y="0" width="65" height="22" rx="4" fill="rgba(239,68,68,0.08)" stroke="rgba(239,68,68,0.2)" stroke-width="0.8"/>
+              <text x="32" y="15" text-anchor="middle" fill="#fca5a5" font-size="8" font-weight="500" font-family="system-ui">Assets</text>
+            </g>
+            <text x="752" y="210" text-anchor="middle" fill="#6b7280" font-size="8" font-weight="500" font-family="system-ui">SCOR</text>
+            <text x="752" y="222" text-anchor="middle" fill="#6b7280" font-size="8" font-weight="500" font-family="system-ui">Attributes</text>
+          </svg>
+        </div>
+
+        <p class="mt-4 text-sm text-gray-500 text-center italic">
+          Based on the <a href="https://scor.ascm.org/" class="text-primary-400 hover:text-primary-300 underline" target="_blank" rel="noopener">ASCM SCOR Digital Standard</a>.
+          Metrics hierarchy follows the <a href="https://www.apics.org/docs/default-source/scor-p-toolkits/apics-scc-scor-quick-reference-guide.pdf" class="text-primary-400 hover:text-primary-300 underline" target="_blank" rel="noopener">SCOR v12.0 Quick Reference</a>.
+        </p>
+      </div>
     </div>
   </section>
 

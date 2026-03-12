@@ -63,6 +63,47 @@ import CTA from '../../components/sections/CTA.astro';
         for supply chain in Autonomy.
       </p>
 
+      <div class="mt-8 mb-8">
+        <svg viewBox="0 0 700 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Decision Intelligence lifecycle: Model, Orchestrate, Monitor, Govern in a circular flow">
+          <defs>
+            <marker id="arrow-purple" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 0 L 10 5 L 0 10 z" fill="rgba(168,85,247,0.7)"/>
+            </marker>
+            <marker id="arrow-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 0 L 10 5 L 0 10 z" fill="rgba(59,130,246,0.7)"/>
+            </marker>
+            <marker id="arrow-gold" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 0 L 10 5 L 0 10 z" fill="rgba(250,204,21,0.7)"/>
+            </marker>
+            <marker id="arrow-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 0 L 10 5 L 0 10 z" fill="rgba(249,115,22,0.7)"/>
+            </marker>
+          </defs>
+          <!-- Model (top) -->
+          <rect x="295" y="6" width="110" height="36" rx="8" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.5)" stroke-width="1.5"/>
+          <text x="350" y="30" text-anchor="middle" fill="white" font-family="system-ui" font-size="13" font-weight="600">Model</text>
+          <!-- Orchestrate (right) -->
+          <rect x="510" y="62" width="130" height="36" rx="8" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
+          <text x="575" y="86" text-anchor="middle" fill="white" font-family="system-ui" font-size="13" font-weight="600">Orchestrate</text>
+          <!-- Monitor (bottom) -->
+          <rect x="295" y="118" width="110" height="36" rx="8" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <text x="350" y="142" text-anchor="middle" fill="white" font-family="system-ui" font-size="13" font-weight="600">Monitor</text>
+          <!-- Govern (left) -->
+          <rect x="70" y="62" width="110" height="36" rx="8" fill="rgba(249,115,22,0.15)" stroke="rgba(249,115,22,0.5)" stroke-width="1.5"/>
+          <text x="125" y="86" text-anchor="middle" fill="white" font-family="system-ui" font-size="13" font-weight="600">Govern</text>
+          <!-- Curved arrows: Model -> Orchestrate -->
+          <path d="M 405 30 Q 480 20, 520 62" fill="none" stroke="rgba(168,85,247,0.7)" stroke-width="2" marker-end="url(#arrow-purple)"/>
+          <!-- Orchestrate -> Monitor -->
+          <path d="M 540 98 Q 480 140, 405 140" fill="none" stroke="rgba(59,130,246,0.7)" stroke-width="2" marker-end="url(#arrow-blue)"/>
+          <!-- Monitor -> Govern -->
+          <path d="M 295 140 Q 220 148, 165 98" fill="none" stroke="rgba(250,204,21,0.7)" stroke-width="2" marker-end="url(#arrow-gold)"/>
+          <!-- Govern -> Model -->
+          <path d="M 155 62 Q 220 20, 295 22" fill="none" stroke="rgba(249,115,22,0.7)" stroke-width="2" marker-end="url(#arrow-orange)"/>
+          <!-- Center DI label -->
+          <text x="350" y="86" text-anchor="middle" fill="#facc15" font-family="system-ui" font-size="16" font-weight="700">DI</text>
+        </svg>
+      </div>
+
       <div class="mx-auto mt-12 max-w-4xl grid gap-6 sm:grid-cols-2">
         <div class="rounded-xl border-2 border-primary-500/20 bg-white/[0.04] p-8">
           <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary-500/10">
@@ -145,6 +186,35 @@ import CTA from '../../components/sections/CTA.astro';
           decision quality, not arbitrary trust thresholds or time-based milestones.
         </p>
 
+        <div class="mt-6 mb-6">
+          <svg viewBox="0 0 700 80" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Maturity progression: Support to Augmentation to Automation">
+            <defs>
+              <linearGradient id="maturity-gradient" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="rgba(107,114,128,0.6)"/>
+                <stop offset="50%" stop-color="rgba(168,85,247,0.6)"/>
+                <stop offset="100%" stop-color="rgba(250,204,21,0.6)"/>
+              </linearGradient>
+              <marker id="maturity-arrow" viewBox="0 0 12 12" refX="10" refY="6" markerWidth="8" markerHeight="8" orient="auto">
+                <path d="M 0 0 L 12 6 L 0 12 z" fill="rgba(250,204,21,0.7)"/>
+              </marker>
+            </defs>
+            <!-- Thick gradient arrow -->
+            <line x1="60" y1="26" x2="640" y2="26" stroke="url(#maturity-gradient)" stroke-width="6" stroke-linecap="round" marker-end="url(#maturity-arrow)"/>
+            <!-- Support (gray) -->
+            <circle cx="120" cy="26" r="8" fill="rgba(107,114,128,0.3)" stroke="rgba(107,114,128,0.6)" stroke-width="1.5"/>
+            <text x="120" y="55" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="13" font-weight="600">Support</text>
+            <!-- Augmentation (purple, highlighted) -->
+            <circle cx="350" cy="26" r="10" fill="rgba(168,85,247,0.25)" stroke="rgba(168,85,247,0.8)" stroke-width="2"/>
+            <circle cx="350" cy="26" r="4" fill="rgba(168,85,247,0.8)"/>
+            <text x="350" y="55" text-anchor="middle" fill="rgba(168,85,247,1)" font-family="system-ui" font-size="13" font-weight="700">Augmentation</text>
+            <!-- Automation (gold) -->
+            <circle cx="580" cy="26" r="8" fill="rgba(250,204,21,0.2)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
+            <text x="580" y="55" text-anchor="middle" fill="#facc15" font-family="system-ui" font-size="13" font-weight="600">Automation</text>
+            <!-- Subtitle -->
+            <text x="350" y="75" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10" font-style="italic">Governed by decision quality, not time</text>
+          </svg>
+        </div>
+
         <div class="mt-8 space-y-6">
           <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6">
             <div class="flex items-center gap-3">
@@ -224,6 +294,46 @@ import CTA from '../../components/sections/CTA.astro';
         <li><strong>Intermediaries</strong> - Leading indicators along the chain (fill rate, days of supply, pipeline position)</li>
         <li><strong>Outcomes</strong> - Ultimate measurable goals (total cost, OTIF, inventory turns)</li>
       </ul>
+
+      <div class="mt-6 mb-8 not-prose">
+        <svg viewBox="0 0 700 100" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Decision mapping causal chain: Decision Levers to Externals to Intermediaries to Outcomes">
+          <defs>
+            <marker id="chain-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse">
+              <path d="M 0 0 L 10 5 L 0 10 z" fill="rgba(250,204,21,0.8)"/>
+            </marker>
+          </defs>
+          <!-- Decision Levers -->
+          <rect x="10" y="10" width="140" height="38" rx="6" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
+          <text x="80" y="34" text-anchor="middle" fill="white" font-family="system-ui" font-size="12" font-weight="600">Decision Levers</text>
+          <!-- Arrow 1 -->
+          <line x1="154" y1="29" x2="188" y2="29" stroke="rgba(250,204,21,0.8)" stroke-width="2" marker-end="url(#chain-arrow)"/>
+          <!-- Externals with wavy line -->
+          <rect x="192" y="10" width="130" height="38" rx="6" fill="rgba(249,115,22,0.15)" stroke="rgba(249,115,22,0.5)" stroke-width="1.5"/>
+          <path d="M 210 36 Q 218 30, 226 36 Q 234 42, 242 36 Q 250 30, 258 36 Q 266 42, 274 36 Q 282 30, 290 36" fill="none" stroke="rgba(249,115,22,0.3)" stroke-width="1"/>
+          <text x="257" y="30" text-anchor="middle" fill="white" font-family="system-ui" font-size="12" font-weight="600">Externals</text>
+          <!-- Arrow 2 -->
+          <line x1="326" y1="29" x2="360" y2="29" stroke="rgba(250,204,21,0.8)" stroke-width="2" marker-end="url(#chain-arrow)"/>
+          <!-- Intermediaries -->
+          <rect x="364" y="10" width="140" height="38" rx="6" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <text x="434" y="34" text-anchor="middle" fill="white" font-family="system-ui" font-size="12" font-weight="600">Intermediaries</text>
+          <!-- Arrow 3 -->
+          <line x1="508" y1="29" x2="542" y2="29" stroke="rgba(250,204,21,0.8)" stroke-width="2" marker-end="url(#chain-arrow)"/>
+          <!-- Outcomes -->
+          <rect x="546" y="10" width="140" height="38" rx="6" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
+          <text x="616" y="34" text-anchor="middle" fill="white" font-family="system-ui" font-size="12" font-weight="600">Outcomes</text>
+          <!-- Example text -->
+          <text x="350" y="78" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="11" font-style="italic">Order qty</text>
+          <text x="350" y="92" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="11" font-style="italic"> </text>
+          <text x="80" y="78" text-anchor="middle" fill="rgba(59,130,246,0.7)" font-family="system-ui" font-size="10">Order qty</text>
+          <text x="210" y="78" text-anchor="middle" fill="rgba(249,115,22,0.7)" font-family="system-ui" font-size="10" font-style="italic">demand variability</text>
+          <text x="146" y="78" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">&rarr;</text>
+          <text x="434" y="78" text-anchor="middle" fill="rgba(250,204,21,0.7)" font-family="system-ui" font-size="10">fill rate</text>
+          <text x="320" y="78" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">&rarr;</text>
+          <text x="616" y="78" text-anchor="middle" fill="rgba(16,185,129,0.7)" font-family="system-ui" font-size="10">$ saved</text>
+          <text x="510" y="78" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">&rarr;</text>
+        </svg>
+      </div>
+
       <p>
         This makes the causal chain transparent: how does this specific order
         quantity decision flow through inventory levels, service rates, and

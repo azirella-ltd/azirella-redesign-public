@@ -39,6 +39,70 @@ import CTA from '../../components/sections/CTA.astro';
         inventory for maximum service with minimum total investment.
       </p>
 
+      <div class="mt-6 mb-8 not-prose">
+        <div class="rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-6">
+          <svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Multi-echelon network topology diagram">
+            <style>
+              .node-label { font-family: system-ui, sans-serif; fill: white; text-anchor: middle; }
+              .zone-label { font-family: system-ui, sans-serif; fill: #9ca3af; text-anchor: middle; font-size: 9px; }
+              .diagram-label { font-family: system-ui, sans-serif; fill: #facc15; text-anchor: middle; font-size: 11px; }
+            </style>
+
+            <!-- Central DC -->
+            <circle cx="350" cy="40" r="22" fill="rgba(168,85,247,0.25)" stroke="rgba(168,85,247,0.8)" stroke-width="2"/>
+            <text x="350" y="44" class="node-label" font-size="10">Central DC</text>
+
+            <!-- Regional DCs -->
+            <circle cx="150" cy="120" r="18" fill="rgba(59,130,246,0.2)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
+            <text x="150" y="124" class="node-label" font-size="9">Regional West</text>
+
+            <circle cx="350" cy="120" r="18" fill="rgba(59,130,246,0.2)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
+            <text x="350" y="124" class="node-label" font-size="9">Regional Central</text>
+
+            <circle cx="550" cy="120" r="18" fill="rgba(59,130,246,0.2)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
+            <text x="550" y="124" class="node-label" font-size="9">Regional East</text>
+
+            <!-- Inventory flow lines (gold, Central to Regional) -->
+            <line x1="335" y1="58" x2="165" y2="105" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
+            <line x1="350" y1="62" x2="350" y2="102" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
+            <line x1="365" y1="58" x2="535" y2="105" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
+
+            <!-- Dashed lines between DCs (connected graph visibility) -->
+            <line x1="168" y1="120" x2="332" y2="120" stroke="rgba(168,85,247,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
+            <line x1="368" y1="120" x2="532" y2="120" stroke="rgba(168,85,247,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
+            <line x1="165" y1="135" x2="535" y2="135" stroke="rgba(168,85,247,0.25)" stroke-width="1" stroke-dasharray="3,5"/>
+
+            <!-- Customer Zone nodes -->
+            <circle cx="90" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <text x="90" y="220" class="zone-label">Zone 1</text>
+            <line x1="143" y1="135" x2="97" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+            <circle cx="210" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <text x="210" y="220" class="zone-label">Zone 2</text>
+            <line x1="155" y1="137" x2="205" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+            <circle cx="300" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <text x="300" y="220" class="zone-label">Zone 3</text>
+            <line x1="343" y1="137" x2="305" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+            <circle cx="400" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <text x="400" y="220" class="zone-label">Zone 4</text>
+            <line x1="357" y1="137" x2="395" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+            <circle cx="490" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <text x="490" y="220" class="zone-label">Zone 5</text>
+            <line x1="543" y1="135" x2="497" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+            <circle cx="610" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <text x="610" y="220" class="zone-label">Zone 6</text>
+            <line x1="557" y1="135" x2="605" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+
+            <!-- Label -->
+            <text x="350" y="246" class="diagram-label">Network-wide optimization vs. DC-independent</text>
+          </svg>
+        </div>
+      </div>
+
       <h3>Cross-DC Rebalancing</h3>
       <p>
         The Inventory Rebalancing agent continuously monitors inventory positions
@@ -47,6 +111,57 @@ import CTA from '../../components/sections/CTA.astro';
         time, and demand patterns at both locations.
       </p>
 
+      <div class="mt-6 mb-8 not-prose">
+        <div class="rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-6">
+          <svg viewBox="0 0 700 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-DC rebalancing scenario diagram">
+            <style>
+              .rb-label { font-family: system-ui, sans-serif; fill: white; text-anchor: middle; font-size: 13px; font-weight: 600; }
+              .rb-stat { font-family: system-ui, sans-serif; text-anchor: middle; font-size: 11px; }
+              .rb-factor { font-family: system-ui, sans-serif; fill: #9ca3af; text-anchor: middle; font-size: 9px; }
+              .rb-arrow-label { font-family: system-ui, sans-serif; fill: #facc15; text-anchor: middle; font-size: 11px; font-weight: 500; }
+            </style>
+
+            <!-- DC A -->
+            <rect x="40" y="20" width="180" height="70" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <text x="130" y="45" class="rb-label">DC A</text>
+            <!-- Surplus bar -->
+            <rect x="65" y="55" width="130" height="14" rx="4" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.5)" stroke-width="1"/>
+            <rect x="65" y="55" width="110" height="14" rx="4" fill="rgba(16,185,129,0.35)"/>
+            <text x="130" y="65" class="rb-stat" fill="rgba(16,185,129,1)">Surplus +340 units</text>
+
+            <!-- DC B -->
+            <rect x="480" y="20" width="180" height="70" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <text x="570" y="45" class="rb-label">DC B</text>
+            <!-- Shortfall bar -->
+            <rect x="505" y="55" width="130" height="14" rx="4" fill="rgba(239,68,68,0.15)" stroke="rgba(239,68,68,0.5)" stroke-width="1"/>
+            <rect x="505" y="55" width="95" height="14" rx="4" fill="rgba(239,68,68,0.35)"/>
+            <text x="570" y="65" class="rb-stat" fill="rgba(239,68,68,1)">Shortfall -280 units</text>
+
+            <!-- Curved arrow -->
+            <defs>
+              <marker id="arrowhead" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
+                <polygon points="0 0, 8 3, 0 6" fill="rgba(250,204,21,0.8)"/>
+              </marker>
+            </defs>
+            <path d="M 220 45 C 300 -10, 400 -10, 480 45" fill="none" stroke="rgba(250,204,21,0.6)" stroke-width="2" marker-end="url(#arrowhead)"/>
+            <text x="350" y="18" class="rb-arrow-label">Rebalance Transfer</text>
+
+            <!-- Factor boxes -->
+            <rect x="220" y="110" width="90" height="26" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <text x="265" y="127" class="rb-factor">Transport cost</text>
+
+            <rect x="325" y="110" width="80" height="26" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <text x="365" y="127" class="rb-factor">Transit time</text>
+
+            <rect x="420" y="110" width="95" height="26" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <text x="467" y="127" class="rb-factor">Demand pattern</text>
+
+            <!-- Connector lines from arrow to factors -->
+            <line x1="350" y1="28" x2="350" y2="110" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="3,3"/>
+          </svg>
+        </div>
+      </div>
+
       <h3>Demand-Driven Replenishment</h3>
       <p>
         Instead of fixed reorder points, inventory buffers adjust dynamically
@@ -54,6 +169,70 @@ import CTA from '../../components/sections/CTA.astro';
         level requirements. The Inventory Buffer agent reoptimizes parameters
         as conditions change.
       </p>
+
+      <div class="mt-6 mb-8 not-prose">
+        <div class="rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-6">
+          <svg viewBox="0 0 700 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Traditional vs dynamic buffer replenishment diagram">
+            <style>
+              .rep-title { font-family: system-ui, sans-serif; text-anchor: middle; font-size: 13px; font-weight: 600; }
+              .rep-label { font-family: system-ui, sans-serif; fill: #9ca3af; font-size: 9px; }
+              .rep-label-center { font-family: system-ui, sans-serif; fill: #9ca3af; text-anchor: middle; font-size: 9px; }
+            </style>
+
+            <!-- Divider -->
+            <line x1="350" y1="10" x2="350" y2="170" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="4,4"/>
+
+            <!-- LEFT: Traditional -->
+            <text x="170" y="22" class="rep-title" fill="white">Traditional</text>
+
+            <!-- Axes -->
+            <line x1="40" y1="140" x2="330" y2="140" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+            <line x1="40" y1="40" x2="40" y2="140" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+            <text x="35" y="38" class="rep-label" text-anchor="end" fill="#9ca3af">Qty</text>
+            <text x="330" y="153" class="rep-label-center">Time</text>
+
+            <!-- Fixed reorder point line -->
+            <line x1="40" y1="95" x2="330" y2="95" stroke="rgba(250,204,21,0.4)" stroke-width="1" stroke-dasharray="6,3"/>
+            <text x="335" y="98" class="rep-label" fill="#facc15" text-anchor="start" font-size="8">Reorder Point</text>
+
+            <!-- Sawtooth pattern hitting stockout -->
+            <polyline points="40,50 90,95 90,55 140,95 140,60 190,105 190,50 240,110 240,65 280,140 280,55 330,100"
+              fill="none" stroke="rgba(239,68,68,0.7)" stroke-width="1.5"/>
+
+            <!-- Stockout zone highlight -->
+            <rect x="240" y="110" width="40" height="30" rx="2" fill="rgba(239,68,68,0.12)"/>
+            <text x="260" y="158" class="rep-label-center" fill="rgba(239,68,68,0.9)">Stockout</text>
+
+            <!-- Zero line label -->
+            <text x="35" y="143" class="rep-label" text-anchor="end" fill="#9ca3af">0</text>
+
+            <!-- RIGHT: Dynamic Buffer -->
+            <text x="530" y="22" class="rep-title" fill="white">Dynamic Buffer</text>
+
+            <!-- Axes -->
+            <line x1="400" y1="140" x2="680" y2="140" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+            <line x1="400" y1="40" x2="400" y2="140" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+            <text x="395" y="38" class="rep-label" text-anchor="end" fill="#9ca3af">Qty</text>
+            <text x="680" y="153" class="rep-label-center">Time</text>
+
+            <!-- Adaptive buffer line (moves with demand) -->
+            <polyline points="400,95 440,90 480,85 520,92 560,80 600,88 640,82 680,86"
+              fill="none" stroke="rgba(16,185,129,0.5)" stroke-width="1.5" stroke-dasharray="6,3"/>
+            <text x="685" y="85" class="rep-label" fill="rgba(16,185,129,0.9)" text-anchor="start" font-size="8">Buffer</text>
+
+            <!-- Inventory pattern stays above zero -->
+            <polyline points="400,50 440,85 440,52 480,80 480,48 520,88 520,55 560,75 560,45 600,82 600,50 640,78 640,48 680,80"
+              fill="none" stroke="rgba(16,185,129,0.8)" stroke-width="1.5"/>
+
+            <!-- Safe zone indicator -->
+            <rect x="400" y="120" width="280" height="20" rx="2" fill="rgba(16,185,129,0.06)"/>
+            <text x="540" y="158" class="rep-label-center" fill="rgba(16,185,129,0.9)">No stockouts - buffer adapts to demand</text>
+
+            <!-- Zero line label -->
+            <text x="395" y="143" class="rep-label" text-anchor="end" fill="#9ca3af">0</text>
+          </svg>
+        </div>
+      </div>
 
       <h3>ATP with Priority Allocation</h3>
       <p>

@@ -43,6 +43,106 @@ import CTA from '../../components/sections/CTA.astro';
         expense of real demand.
       </p>
 
+      <div class="mt-6 mb-8 not-prose">
+        <svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+          <defs>
+            <linearGradient id="leftBg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="rgba(239,68,68,0.08)"/>
+              <stop offset="100%" stop-color="rgba(30,30,40,0.0)"/>
+            </linearGradient>
+            <linearGradient id="rightBg" x1="0" y1="0" x2="0" y2="1">
+              <stop offset="0%" stop-color="rgba(16,185,129,0.08)"/>
+              <stop offset="100%" stop-color="rgba(30,30,40,0.0)"/>
+            </linearGradient>
+          </defs>
+
+          <!-- Background -->
+          <rect width="700" height="220" rx="12" fill="rgba(15,15,25,0.95)" stroke="rgba(168,85,247,0.25)" stroke-width="1"/>
+
+          <!-- Title -->
+          <text x="350" y="24" text-anchor="middle" fill="rgba(168,85,247,0.9)" font-size="13" font-weight="700" letter-spacing="0.5">Safety Stock vs. Dynamic Buffer</text>
+
+          <!-- Vertical divider -->
+          <line x1="350" y1="34" x2="350" y2="210" stroke="rgba(168,85,247,0.2)" stroke-width="1" stroke-dasharray="4,3"/>
+
+          <!-- ======================== LEFT HALF ======================== -->
+          <rect x="12" y="34" width="326" height="176" rx="6" fill="url(#leftBg)"/>
+
+          <!-- Left subtitle -->
+          <text x="175" y="52" text-anchor="middle" fill="rgba(239,68,68,0.85)" font-size="11" font-weight="600">Traditional Safety Stock</text>
+
+          <!-- Left axes -->
+          <line x1="45" y1="62" x2="45" y2="180" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+          <line x1="45" y1="180" x2="325" y2="180" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+          <text x="42" y="75" text-anchor="end" fill="rgba(255,255,255,0.3)" font-size="7">Inv</text>
+          <text x="325" y="192" text-anchor="end" fill="rgba(255,255,255,0.3)" font-size="7">Time</text>
+
+          <!-- Safety stock line (red dashed, fixed) -->
+          <line x1="45" y1="148" x2="325" y2="148" stroke="rgba(239,68,68,0.6)" stroke-width="1.2" stroke-dasharray="6,4"/>
+          <text x="328" y="151" fill="rgba(239,68,68,0.7)" font-size="7" text-anchor="start">Safety Stock Level</text>
+
+          <!-- Sawtooth inventory pattern (gray) - drops below safety stock at one point -->
+          <polyline
+            points="50,80 95,130 95,78 140,125 140,75 185,155 185,90 230,135 230,82 275,128 275,76 320,120"
+            fill="none" stroke="rgba(180,180,190,0.7)" stroke-width="1.8" stroke-linejoin="round"/>
+
+          <!-- Stockout zone highlight -->
+          <rect x="170" y="148" width="30" height="12" rx="2" fill="rgba(239,68,68,0.15)"/>
+
+          <!-- Stockout label -->
+          <text x="185" y="170" text-anchor="middle" fill="rgba(239,68,68,0.95)" font-size="8" font-weight="700">Stockout!</text>
+
+          <!-- Small arrow pointing at the dip below safety stock -->
+          <line x1="185" y1="164" x2="185" y2="158" stroke="rgba(239,68,68,0.8)" stroke-width="1" marker-end="none"/>
+          <polygon points="182,159 185,155 188,159" fill="rgba(239,68,68,0.8)"/>
+
+          <!-- Left bottom label -->
+          <text x="175" y="204" text-anchor="middle" fill="rgba(255,255,255,0.45)" font-size="8" font-style="italic">Hard demand competes with real orders</text>
+
+          <!-- ======================== RIGHT HALF ======================== -->
+          <rect x="362" y="34" width="326" height="176" rx="6" fill="url(#rightBg)"/>
+
+          <!-- Right subtitle -->
+          <text x="525" y="52" text-anchor="middle" fill="rgba(16,185,129,0.9)" font-size="11" font-weight="600">Dynamic Buffer</text>
+
+          <!-- Right axes -->
+          <line x1="395" y1="62" x2="395" y2="180" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+          <line x1="395" y1="180" x2="675" y2="180" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
+          <text x="392" y="75" text-anchor="end" fill="rgba(255,255,255,0.3)" font-size="7">Inv</text>
+          <text x="675" y="192" text-anchor="end" fill="rgba(255,255,255,0.3)" font-size="7">Time</text>
+
+          <!-- Dynamic buffer line (green dashed, moves up and down) -->
+          <polyline
+            points="395,140 430,140 445,132 470,132 490,145 520,145 540,128 570,128 590,138 620,138 650,130 675,130"
+            fill="none" stroke="rgba(16,185,129,0.6)" stroke-width="1.2" stroke-dasharray="6,4"/>
+
+          <!-- Small adjustment arrows on the dynamic buffer line -->
+          <!-- Arrow up at 445 -->
+          <line x1="445" y1="128" x2="445" y2="122" stroke="rgba(250,204,21,0.7)" stroke-width="1"/>
+          <polygon points="442,124 445,119 448,124" fill="rgba(250,204,21,0.7)"/>
+          <!-- Arrow down at 490 -->
+          <line x1="490" y1="149" x2="490" y2="155" stroke="rgba(250,204,21,0.7)" stroke-width="1"/>
+          <polygon points="487,153 490,158 493,153" fill="rgba(250,204,21,0.7)"/>
+          <!-- Arrow up at 540 -->
+          <line x1="540" y1="124" x2="540" y2="118" stroke="rgba(250,204,21,0.7)" stroke-width="1"/>
+          <polygon points="537,120 540,115 543,120" fill="rgba(250,204,21,0.7)"/>
+          <!-- Arrow down at 620 -->
+          <line x1="620" y1="142" x2="620" y2="148" stroke="rgba(250,204,21,0.7)" stroke-width="1"/>
+          <polygon points="617,146 620,151 623,146" fill="rgba(250,204,21,0.7)"/>
+
+          <!-- Sawtooth inventory pattern (gold/green) - never touches zero -->
+          <polyline
+            points="400,80 440,120 440,78 480,125 480,82 520,118 520,76 560,112 560,80 600,115 600,78 640,108 640,82 675,105"
+            fill="none" stroke="rgba(250,204,21,0.7)" stroke-width="1.8" stroke-linejoin="round"/>
+
+          <!-- "Buffer adjusts" label near arrows -->
+          <text x="445" y="115" fill="rgba(250,204,21,0.6)" font-size="6.5">adjusts</text>
+
+          <!-- Right bottom label -->
+          <text x="525" y="204" text-anchor="middle" fill="rgba(255,255,255,0.45)" font-size="8" font-style="italic">Soft replenishment, lower priority</text>
+        </svg>
+      </div>
+
       <h2>Dynamic Buffer Management</h2>
       <p>
         Rather than a fixed safety stock quantity, the Inventory Buffer agent

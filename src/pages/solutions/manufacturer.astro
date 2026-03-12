@@ -46,6 +46,50 @@ import CTA from '../../components/sections/CTA.astro';
         lot sizing rules (LFL, FOQ, POQ, EOQ, MIN/MAX).
       </p>
 
+      <div class="mt-6 mb-8 not-prose">
+        <svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-4" style="font-family: system-ui;">
+          <!-- Connecting lines -->
+          <line x1="350" y1="45" x2="210" y2="100" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <line x1="350" y1="45" x2="490" y2="100" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <line x1="210" y1="130" x2="105" y2="185" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <line x1="210" y1="130" x2="265" y2="185" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <line x1="490" y1="130" x2="435" y2="185" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <line x1="490" y1="130" x2="595" y2="185" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+
+          <!-- Line labels -->
+          <text x="268" y="68" fill="#6b7280" font-size="9" text-anchor="middle">Qty: 2</text>
+          <text x="432" y="68" fill="#6b7280" font-size="9" text-anchor="middle">Qty: 1</text>
+          <text x="148" y="155" fill="#6b7280" font-size="9" text-anchor="middle">Qty: 4</text>
+          <text x="245" y="155" fill="#6b7280" font-size="9" text-anchor="middle">Scrap: 3%</text>
+          <text x="455" y="155" fill="#6b7280" font-size="9" text-anchor="middle">Qty: 2</text>
+          <text x="555" y="155" fill="#6b7280" font-size="9" text-anchor="middle">Scrap: 5%</text>
+
+          <!-- Level 0 - Finished Product -->
+          <rect x="280" y="15" width="140" height="30" rx="6" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.6)" stroke-width="1.5"/>
+          <text x="350" y="35" fill="white" font-size="12" font-weight="600" text-anchor="middle">Finished Product</text>
+
+          <!-- Level 1 - Sub-Assemblies -->
+          <rect x="135" y="100" width="150" height="30" rx="6" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <text x="210" y="120" fill="#facc15" font-size="11" font-weight="500" text-anchor="middle">Sub-Assembly A</text>
+
+          <rect x="415" y="100" width="150" height="30" rx="6" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <text x="490" y="120" fill="#facc15" font-size="11" font-weight="500" text-anchor="middle">Sub-Assembly B</text>
+
+          <!-- Level 2 - Components -->
+          <rect x="40" y="185" width="130" height="28" rx="6" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
+          <text x="105" y="203" fill="rgba(59,130,246,0.9)" font-size="11" font-weight="500" text-anchor="middle">Component 1</text>
+
+          <rect x="200" y="185" width="130" height="28" rx="6" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
+          <text x="265" y="203" fill="rgba(59,130,246,0.9)" font-size="11" font-weight="500" text-anchor="middle">Component 2</text>
+
+          <rect x="370" y="185" width="130" height="28" rx="6" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
+          <text x="435" y="203" fill="rgba(59,130,246,0.9)" font-size="11" font-weight="500" text-anchor="middle">Component 3</text>
+
+          <rect x="530" y="185" width="130" height="28" rx="6" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
+          <text x="595" y="203" fill="rgba(59,130,246,0.9)" font-size="11" font-weight="500" text-anchor="middle">Component 4</text>
+        </svg>
+      </div>
+
       <h3>Manufacturing Execution</h3>
       <p>
         The MO Execution agent manages manufacturing order release, sequencing,
@@ -53,6 +97,68 @@ import CTA from '../../components/sections/CTA.astro';
         split, or defer based on capacity, material availability, and downstream
         demand urgency.
       </p>
+
+      <div class="mt-6 mb-8 not-prose">
+        <svg viewBox="0 0 700 120" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-4" style="font-family: system-ui;">
+          <!-- Flow arrows -->
+          <line x1="120" y1="50" x2="165" y2="50" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowME)"/>
+          <line x1="215" y1="50" x2="275" y2="50" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowME)"/>
+          <line x1="325" y1="50" x2="385" y2="50" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowME)"/>
+          <line x1="435" y1="50" x2="485" y2="50" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowME)"/>
+
+          <!-- Outcome arrows -->
+          <line x1="535" y1="50" x2="580" y2="30" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
+          <line x1="535" y1="50" x2="580" y2="50" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <line x1="535" y1="50" x2="580" y2="70" stroke="rgba(239,68,68,0.5)" stroke-width="1.5"/>
+
+          <defs>
+            <marker id="arrowME" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+              <path d="M0,0 L8,3 L0,6" fill="rgba(255,255,255,0.25)"/>
+            </marker>
+          </defs>
+
+          <!-- MO Created -->
+          <rect x="20" y="35" width="100" height="30" rx="6" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.5)" stroke-width="1.5"/>
+          <text x="70" y="54" fill="white" font-size="10" font-weight="600" text-anchor="middle">MO Created</text>
+
+          <!-- Diamond: Capacity? -->
+          <g transform="translate(190,50)">
+            <rect x="-25" y="-25" width="50" height="50" rx="4" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" transform="rotate(45)"/>
+            <text x="0" y="4" fill="#facc15" font-size="9" font-weight="500" text-anchor="middle">Capacity?</text>
+          </g>
+
+          <!-- Diamond: Materials? -->
+          <g transform="translate(300,50)">
+            <rect x="-25" y="-25" width="50" height="50" rx="4" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" transform="rotate(45)"/>
+            <text x="0" y="4" fill="#facc15" font-size="9" font-weight="500" text-anchor="middle">Materials?</text>
+          </g>
+
+          <!-- Diamond: Urgency? -->
+          <g transform="translate(410,50)">
+            <rect x="-25" y="-25" width="50" height="50" rx="4" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" transform="rotate(45)"/>
+            <text x="0" y="4" fill="#facc15" font-size="9" font-weight="500" text-anchor="middle">Urgency?</text>
+          </g>
+
+          <!-- Decision hub -->
+          <circle cx="510" cy="50" r="25" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.4)" stroke-width="1.5"/>
+          <text x="510" y="46" fill="white" font-size="8" font-weight="600" text-anchor="middle">Decision</text>
+          <text x="510" y="56" fill="#9ca3af" font-size="7" text-anchor="middle">Agent</text>
+
+          <!-- Outcomes -->
+          <rect x="585" y="18" width="70" height="22" rx="4" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.5)" stroke-width="1"/>
+          <text x="620" y="33" fill="rgba(16,185,129,0.9)" font-size="10" font-weight="600" text-anchor="middle">Release</text>
+
+          <rect x="585" y="39" width="70" height="22" rx="4" fill="rgba(250,204,21,0.1)" stroke="rgba(250,204,21,0.5)" stroke-width="1"/>
+          <text x="620" y="54" fill="#facc15" font-size="10" font-weight="600" text-anchor="middle">Split</text>
+
+          <rect x="585" y="60" width="70" height="22" rx="4" fill="rgba(239,68,68,0.1)" stroke="rgba(239,68,68,0.5)" stroke-width="1"/>
+          <text x="620" y="75" fill="rgba(239,68,68,0.9)" font-size="10" font-weight="600" text-anchor="middle">Defer</text>
+
+          <!-- <10ms badge -->
+          <rect x="470" y="85" width="55" height="18" rx="9" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.4)" stroke-width="1"/>
+          <text x="497" y="97" fill="rgba(16,185,129,0.9)" font-size="9" font-weight="600" text-anchor="middle">&lt;10ms</text>
+        </svg>
+      </div>
 
       <h3>Make-vs-Buy Decisions</h3>
       <p>
@@ -67,6 +173,61 @@ import CTA from '../../components/sections/CTA.astro';
         rework, scrap, or use-as-is - factoring in downstream demand urgency,
         rework cost, and quality history.
       </p>
+
+      <div class="mt-6 mb-8 not-prose">
+        <svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-4" style="font-family: system-ui;">
+          <defs>
+            <marker id="arrowQM" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+              <path d="M0,0 L8,3 L0,6" fill="rgba(255,255,255,0.25)"/>
+            </marker>
+          </defs>
+
+          <!-- Flow arrows -->
+          <line x1="105" y1="55" x2="155" y2="55" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowQM)"/>
+          <line x1="310" y1="55" x2="350" y2="55" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowQM)"/>
+
+          <!-- Quality Hold -->
+          <rect x="15" y="38" width="90" height="34" rx="6" fill="rgba(239,68,68,0.1)" stroke="rgba(239,68,68,0.5)" stroke-width="1.5"/>
+          <text x="60" y="59" fill="rgba(239,68,68,0.9)" font-size="11" font-weight="600" text-anchor="middle">Quality Hold</text>
+
+          <!-- Agent Evaluates -->
+          <rect x="160" y="30" width="150" height="50" rx="8" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.5)" stroke-width="1.5"/>
+          <text x="235" y="48" fill="white" font-size="11" font-weight="600" text-anchor="middle">Agent Evaluates</text>
+          <!-- Consideration factors -->
+          <text x="235" y="62" fill="#6b7280" font-size="8" text-anchor="middle">quality history / demand urgency / rework cost</text>
+
+          <!-- Decision point -->
+          <circle cx="370" cy="55" r="20" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1.5"/>
+          <text x="370" y="59" fill="#9ca3af" font-size="8" font-weight="500" text-anchor="middle">decide</text>
+
+          <!-- Branch lines -->
+          <line x1="390" y1="55" x2="440" y2="25" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
+          <line x1="390" y1="55" x2="440" y2="55" stroke="rgba(239,68,68,0.5)" stroke-width="1.5"/>
+          <line x1="390" y1="55" x2="440" y2="85" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <line x1="390" y1="55" x2="440" y2="115" stroke="rgba(239,68,68,0.4)" stroke-width="1.5"/>
+          <line x1="390" y1="55" x2="440" y2="145" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
+
+          <!-- Outcome: Accept -->
+          <rect x="445" y="12" width="90" height="26" rx="5" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.5)" stroke-width="1"/>
+          <text x="490" y="29" fill="rgba(16,185,129,0.9)" font-size="11" font-weight="600" text-anchor="middle">Accept</text>
+
+          <!-- Outcome: Reject -->
+          <rect x="445" y="42" width="90" height="26" rx="5" fill="rgba(239,68,68,0.1)" stroke="rgba(239,68,68,0.5)" stroke-width="1"/>
+          <text x="490" y="59" fill="rgba(239,68,68,0.9)" font-size="11" font-weight="600" text-anchor="middle">Reject</text>
+
+          <!-- Outcome: Rework -->
+          <rect x="445" y="72" width="90" height="26" rx="5" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.5)" stroke-width="1"/>
+          <text x="490" y="89" fill="#facc15" font-size="11" font-weight="600" text-anchor="middle">Rework</text>
+
+          <!-- Outcome: Scrap -->
+          <rect x="445" y="102" width="90" height="26" rx="5" fill="rgba(239,68,68,0.08)" stroke="rgba(239,68,68,0.4)" stroke-width="1"/>
+          <text x="490" y="119" fill="rgba(239,68,68,0.8)" font-size="11" font-weight="600" text-anchor="middle">Scrap</text>
+
+          <!-- Outcome: Use-as-is -->
+          <rect x="445" y="132" width="90" height="26" rx="5" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.5)" stroke-width="1"/>
+          <text x="490" y="149" fill="rgba(59,130,246,0.9)" font-size="11" font-weight="600" text-anchor="middle">Use-as-is</text>
+        </svg>
+      </div>
 
       <h3>Continuous Learning from the Shop Floor</h3>
       <p>

@@ -66,12 +66,139 @@ import CTA from '../../components/sections/CTA.astro';
         <li>Option 3 is within guardrails. The PO Creation agent generates a purchase order for the alternate supplier. The ATP agent reallocates existing inventory to the 2 highest-priority orders</li>
         <li>The planner's worklist shows 1 item: inspect the reallocation and the alternate sourcing decision</li>
       </ol>
+      <div class="mt-6 mb-6 not-prose">
+        <svg viewBox="0 0 700 100" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+          <rect width="700" height="100" rx="12" fill="rgba(15,15,25,0.9)" stroke="rgba(168,85,247,0.2)" stroke-width="1"/>
+          <text x="350" y="16" fill="rgba(200,200,220,0.5)" font-size="9" text-anchor="middle" font-weight="600" letter-spacing="1.5">CASCADE IMPACT ANALYSIS</text>
+          <!-- Node 1: Supplier Delay -->
+          <rect x="20" y="30" width="90" height="40" rx="6" fill="rgba(239,68,68,0.15)" stroke="rgba(239,68,68,0.6)" stroke-width="1.5"/>
+          <text x="65" y="48" fill="rgba(239,68,68,1)" font-size="9" text-anchor="middle" font-weight="700">Supplier</text>
+          <text x="65" y="60" fill="rgba(239,68,68,0.8)" font-size="8" text-anchor="middle">Delay</text>
+          <!-- Arrow 1 -->
+          <line x1="112" y1="50" x2="130" y2="50" stroke="rgba(200,200,220,0.4)" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <defs><marker id="arrowhead" markerWidth="6" markerHeight="5" refX="5" refY="2.5" orient="auto"><polygon points="0 0, 6 2.5, 0 5" fill="rgba(200,200,220,0.5)"/></marker></defs>
+          <!-- Node 2: 12 Components -->
+          <rect x="132" y="28" width="94" height="44" rx="6" fill="rgba(250,204,21,0.1)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <text x="179" y="48" fill="rgba(250,204,21,1)" font-size="12" text-anchor="middle" font-weight="700">12</text>
+          <text x="179" y="62" fill="rgba(250,204,21,0.7)" font-size="8" text-anchor="middle">Components</text>
+          <!-- Arrow 2 -->
+          <line x1="228" y1="50" x2="248" y2="50" stroke="rgba(200,200,220,0.4)" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <!-- Node 3: 3 Finished Goods -->
+          <rect x="250" y="26" width="98" height="48" rx="6" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
+          <text x="299" y="47" fill="rgba(59,130,246,1)" font-size="13" text-anchor="middle" font-weight="700">3</text>
+          <text x="299" y="62" fill="rgba(59,130,246,0.7)" font-size="8" text-anchor="middle">Finished Goods</text>
+          <!-- Arrow 3 -->
+          <line x1="350" y1="50" x2="370" y2="50" stroke="rgba(200,200,220,0.4)" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <!-- Node 4: 2 Plants -->
+          <rect x="372" y="24" width="86" height="52" rx="6" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.5)" stroke-width="1.5"/>
+          <text x="415" y="47" fill="rgba(168,85,247,1)" font-size="14" text-anchor="middle" font-weight="700">2</text>
+          <text x="415" y="62" fill="rgba(168,85,247,0.7)" font-size="8" text-anchor="middle">Plants</text>
+          <!-- Arrow 4 -->
+          <line x1="460" y1="50" x2="480" y2="50" stroke="rgba(200,200,220,0.4)" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <!-- Node 5: 47 Orders -->
+          <rect x="482" y="22" width="92" height="56" rx="6" fill="rgba(250,204,21,0.1)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
+          <text x="528" y="47" fill="rgba(250,204,21,1)" font-size="15" text-anchor="middle" font-weight="700">47</text>
+          <text x="528" y="62" fill="rgba(250,204,21,0.7)" font-size="8" text-anchor="middle">Orders</text>
+          <!-- Arrow 5 -->
+          <line x1="576" y1="50" x2="596" y2="50" stroke="rgba(200,200,220,0.4)" stroke-width="1.5" marker-end="url(#arrowhead)"/>
+          <!-- Node 6: $45K Risk -->
+          <rect x="598" y="20" width="82" height="60" rx="6" fill="rgba(239,68,68,0.15)" stroke="rgba(239,68,68,0.7)" stroke-width="2"/>
+          <text x="639" y="46" fill="rgba(239,68,68,1)" font-size="16" text-anchor="middle" font-weight="700">$45K</text>
+          <text x="639" y="62" fill="rgba(239,68,68,0.8)" font-size="8" text-anchor="middle">Risk</text>
+          <!-- Amplification label -->
+          <text x="350" y="94" fill="rgba(200,200,220,0.35)" font-size="8" text-anchor="middle" font-style="italic">Each stage amplifies downstream impact</text>
+        </svg>
+      </div>
       <p>
         Tuesday, 11:15 AM. The planner inspects - no override needed. All 47 orders
         will ship on time. Total cost: $3K in premium sourcing.
       </p>
 
       <h2>The Difference</h2>
+      <div class="mt-6 mb-6 not-prose">
+        <svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+          <defs>
+            <linearGradient id="redBar" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="rgba(239,68,68,0.15)"/>
+              <stop offset="100%" stop-color="rgba(239,68,68,0.05)"/>
+            </linearGradient>
+            <linearGradient id="greenBar" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="rgba(16,185,129,0.15)"/>
+              <stop offset="100%" stop-color="rgba(16,185,129,0.05)"/>
+            </linearGradient>
+          </defs>
+          <!-- Background -->
+          <rect width="700" height="200" rx="12" fill="rgba(15,15,25,0.9)" stroke="rgba(168,85,247,0.2)" stroke-width="1"/>
+          <!-- Traditional Response - Top Half -->
+          <rect x="20" y="12" width="660" height="80" rx="8" fill="url(#redBar)" stroke="rgba(239,68,68,0.2)" stroke-width="1"/>
+          <text x="36" y="32" fill="rgba(239,68,68,0.9)" font-size="11" font-weight="700">TRADITIONAL RESPONSE</text>
+          <text x="620" y="32" fill="rgba(239,68,68,0.7)" font-size="10" font-weight="600" text-anchor="end">~3 days</text>
+          <!-- Timeline bar -->
+          <line x1="50" y1="58" x2="650" y2="58" stroke="rgba(239,68,68,0.25)" stroke-width="2"/>
+          <!-- Monday: MPS Run -->
+          <circle cx="80" cy="58" r="4" fill="rgba(168,85,247,0.8)"/>
+          <text x="80" y="50" fill="rgba(168,85,247,0.9)" font-size="8" text-anchor="middle" font-weight="600">MON</text>
+          <text x="80" y="74" fill="rgba(200,200,220,0.7)" font-size="7" text-anchor="middle">MPS Run</text>
+          <!-- Tuesday 10:47: Supplier Delay -->
+          <circle cx="210" cy="58" r="6" fill="rgba(239,68,68,0.9)"/>
+          <circle cx="210" cy="58" r="10" fill="none" stroke="rgba(239,68,68,0.4)" stroke-width="1.5">
+            <animate attributeName="r" values="8;14;8" dur="2s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+          </circle>
+          <text x="210" y="44" fill="rgba(239,68,68,1)" font-size="8" text-anchor="middle" font-weight="700">TUE 10:47</text>
+          <text x="210" y="74" fill="rgba(239,68,68,0.8)" font-size="7" text-anchor="middle">Supplier Delay</text>
+          <!-- Tuesday 11:30: Email spotted -->
+          <circle cx="270" cy="58" r="4" fill="rgba(250,204,21,0.7)"/>
+          <text x="270" y="44" fill="rgba(250,204,21,0.8)" font-size="8" text-anchor="middle">11:30</text>
+          <text x="270" y="74" fill="rgba(200,200,220,0.7)" font-size="7" text-anchor="middle">Email spotted</text>
+          <!-- Wednesday: Workaround sign-off -->
+          <circle cx="400" cy="58" r="4" fill="rgba(250,204,21,0.5)"/>
+          <text x="400" y="44" fill="rgba(200,200,220,0.6)" font-size="8" text-anchor="middle">WED</text>
+          <text x="400" y="74" fill="rgba(200,200,220,0.7)" font-size="7" text-anchor="middle">Workaround sign-off</text>
+          <!-- Thursday: Expedite orders -->
+          <circle cx="510" cy="58" r="4" fill="rgba(250,204,21,0.5)"/>
+          <text x="510" y="44" fill="rgba(200,200,220,0.6)" font-size="8" text-anchor="middle">THU</text>
+          <text x="510" y="74" fill="rgba(200,200,220,0.7)" font-size="7" text-anchor="middle">Expedite orders</text>
+          <!-- Friday: Partial resolution -->
+          <circle cx="620" cy="58" r="4" fill="rgba(239,68,68,0.6)"/>
+          <text x="620" y="44" fill="rgba(200,200,220,0.6)" font-size="8" text-anchor="middle">FRI</text>
+          <text x="620" y="74" fill="rgba(239,68,68,0.7)" font-size="7" text-anchor="middle">Partial resolution</text>
+          <!-- Duration bracket -->
+          <line x1="210" y1="82" x2="620" y2="82" stroke="rgba(239,68,68,0.4)" stroke-width="1" stroke-dasharray="3,2"/>
+
+          <!-- Autonomy Response - Bottom Half -->
+          <rect x="20" y="108" width="660" height="80" rx="8" fill="url(#greenBar)" stroke="rgba(16,185,129,0.2)" stroke-width="1"/>
+          <text x="36" y="128" fill="rgba(16,185,129,0.9)" font-size="11" font-weight="700">AUTONOMY RESPONSE</text>
+          <text x="620" y="128" fill="rgba(16,185,129,0.9)" font-size="10" font-weight="600" text-anchor="end">28 minutes</text>
+          <!-- Timeline bar -->
+          <line x1="50" y1="154" x2="650" y2="154" stroke="rgba(16,185,129,0.25)" stroke-width="2"/>
+          <!-- Monday: MPS Run (dimmed reference) -->
+          <circle cx="80" cy="154" r="3" fill="rgba(168,85,247,0.3)"/>
+          <text x="80" y="146" fill="rgba(168,85,247,0.4)" font-size="8" text-anchor="middle">MON</text>
+          <!-- Tuesday 10:47: Supplier Delay (same event) -->
+          <circle cx="210" cy="154" r="6" fill="rgba(239,68,68,0.9)"/>
+          <circle cx="210" cy="154" r="10" fill="none" stroke="rgba(239,68,68,0.4)" stroke-width="1.5">
+            <animate attributeName="r" values="8;14;8" dur="2s" repeatCount="indefinite"/>
+            <animate attributeName="opacity" values="1;0.3;1" dur="2s" repeatCount="indefinite"/>
+          </circle>
+          <text x="210" y="140" fill="rgba(239,68,68,1)" font-size="8" text-anchor="middle" font-weight="700">TUE 10:47</text>
+          <text x="210" y="170" fill="rgba(239,68,68,0.8)" font-size="7" text-anchor="middle">Supplier Delay</text>
+          <!-- Tuesday 10:48: Auto-detection -->
+          <circle cx="225" cy="154" r="4" fill="rgba(16,185,129,0.9)"/>
+          <text x="232" y="140" fill="rgba(16,185,129,0.9)" font-size="8" text-anchor="middle">10:48</text>
+          <text x="232" y="170" fill="rgba(16,185,129,0.8)" font-size="7" text-anchor="middle">Auto-detection</text>
+          <!-- Tuesday 11:15: Resolved -->
+          <circle cx="270" cy="154" r="5" fill="rgba(16,185,129,1)"/>
+          <text x="270" y="140" fill="rgba(16,185,129,1)" font-size="8" text-anchor="middle" font-weight="700">11:15</text>
+          <text x="270" y="170" fill="rgba(16,185,129,0.9)" font-size="7" text-anchor="middle">Resolved</text>
+          <!-- Checkmark -->
+          <path d="M265,154 L268,157 L275,150" stroke="white" stroke-width="1.5" fill="none" stroke-linecap="round"/>
+          <!-- Duration bracket -->
+          <line x1="210" y1="178" x2="270" y2="178" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
+          <line x1="210" y1="175" x2="210" y2="181" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
+          <line x1="270" y1="175" x2="270" y2="181" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
+        </svg>
+      </div>
       <table>
         <thead>
           <tr><th></th><th>Traditional</th><th>With Autonomy</th></tr>
