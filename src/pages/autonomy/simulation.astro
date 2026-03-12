@@ -16,6 +16,95 @@ import CTA from '../../components/sections/CTA.astro';
           Validate AI agents in a risk-free environment before production deployment.
           Build team confidence through hands-on experience with autonomous planning.
         </p>
+        <!-- Digital Twin Visualization -->
+        <div class="mt-10">
+          <svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-lg" style="background:#13131A;">
+            <defs>
+              <marker id="arrow-phys" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#6b7280"/></marker>
+              <marker id="arrow-twin" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#facc15"/></marker>
+            </defs>
+
+            <!-- Divider -->
+            <line x1="40" y1="200" x2="760" y2="200" stroke="#2A2A38" stroke-width="1" stroke-dasharray="6,4"/>
+
+            <!-- Labels -->
+            <text x="400" y="32" text-anchor="middle" fill="#c084fc" font-size="13" font-weight="600" font-family="system-ui" letter-spacing="0.05em">PHYSICAL SUPPLY CHAIN</text>
+            <text x="400" y="232" text-anchor="middle" fill="#facc15" font-size="13" font-weight="600" font-family="system-ui" letter-spacing="0.05em">DIGITAL TWIN</text>
+
+            <!-- Column labels -->
+            <text x="110" y="56" text-anchor="middle" fill="#6b7280" font-size="9" font-weight="500" font-family="system-ui" letter-spacing="0.08em">SUPPLIERS</text>
+            <text x="315" y="78" text-anchor="middle" fill="#6b7280" font-size="9" font-weight="500" font-family="system-ui" letter-spacing="0.08em">PRODUCTION</text>
+            <text x="525" y="78" text-anchor="middle" fill="#6b7280" font-size="9" font-weight="500" font-family="system-ui" letter-spacing="0.08em">STORAGE</text>
+            <text x="715" y="56" text-anchor="middle" fill="#6b7280" font-size="9" font-weight="500" font-family="system-ui" letter-spacing="0.08em">CUSTOMERS</text>
+
+            <!-- Physical Layer -->
+            <rect x="60" y="70" width="100" height="44" rx="6" fill="none" stroke="#c084fc" stroke-width="1.5"/>
+            <text x="110" y="89" text-anchor="middle" fill="#e9d5ff" font-size="10" font-weight="500" font-family="system-ui">Supplier A</text>
+            <text x="110" y="103" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Raw Materials</text>
+
+            <rect x="60" y="130" width="100" height="44" rx="6" fill="none" stroke="#c084fc" stroke-width="1.5"/>
+            <text x="110" y="149" text-anchor="middle" fill="#e9d5ff" font-size="10" font-weight="500" font-family="system-ui">Supplier B</text>
+            <text x="110" y="163" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Components</text>
+
+            <rect x="260" y="90" width="110" height="50" rx="6" fill="rgba(192,132,252,0.08)" stroke="#c084fc" stroke-width="1.5"/>
+            <text x="315" y="112" text-anchor="middle" fill="#e9d5ff" font-size="11" font-weight="600" font-family="system-ui">Factory</text>
+            <text x="315" y="127" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Manufacturing</text>
+
+            <rect x="470" y="90" width="110" height="50" rx="6" fill="rgba(192,132,252,0.08)" stroke="#c084fc" stroke-width="1.5"/>
+            <text x="525" y="112" text-anchor="middle" fill="#e9d5ff" font-size="11" font-weight="600" font-family="system-ui">Warehouse</text>
+            <text x="525" y="127" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Distribution</text>
+
+            <rect x="670" y="70" width="90" height="38" rx="6" fill="none" stroke="#c084fc" stroke-width="1.5"/>
+            <text x="715" y="93" text-anchor="middle" fill="#e9d5ff" font-size="10" font-weight="500" font-family="system-ui">Region 1</text>
+
+            <rect x="670" y="120" width="90" height="38" rx="6" fill="none" stroke="#c084fc" stroke-width="1.5"/>
+            <text x="715" y="143" text-anchor="middle" fill="#e9d5ff" font-size="10" font-weight="500" font-family="system-ui">Region 2</text>
+
+            <!-- Physical arrows -->
+            <line x1="160" y1="92" x2="254" y2="108" stroke="#6b7280" stroke-width="1.2" marker-end="url(#arrow-phys)"/>
+            <line x1="160" y1="152" x2="254" y2="122" stroke="#6b7280" stroke-width="1.2" marker-end="url(#arrow-phys)"/>
+            <line x1="370" y1="115" x2="464" y2="115" stroke="#6b7280" stroke-width="1.2" marker-end="url(#arrow-phys)"/>
+            <line x1="580" y1="105" x2="664" y2="89" stroke="#6b7280" stroke-width="1.2" marker-end="url(#arrow-phys)"/>
+            <line x1="580" y1="125" x2="664" y2="139" stroke="#6b7280" stroke-width="1.2" marker-end="url(#arrow-phys)"/>
+
+            <!-- Digital Twin Layer -->
+            <rect x="60" y="266" width="100" height="44" rx="6" fill="none" stroke="#facc15" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <text x="110" y="285" text-anchor="middle" fill="#fef9c3" font-size="10" font-weight="500" font-family="system-ui">Supplier A</text>
+            <text x="110" y="299" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Simulated</text>
+
+            <rect x="60" y="326" width="100" height="44" rx="6" fill="none" stroke="#facc15" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <text x="110" y="345" text-anchor="middle" fill="#fef9c3" font-size="10" font-weight="500" font-family="system-ui">Supplier B</text>
+            <text x="110" y="359" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Simulated</text>
+
+            <rect x="260" y="286" width="110" height="50" rx="6" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <text x="315" y="308" text-anchor="middle" fill="#fef9c3" font-size="11" font-weight="600" font-family="system-ui">Factory</text>
+            <text x="315" y="323" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Simulated</text>
+
+            <rect x="470" y="286" width="110" height="50" rx="6" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <text x="525" y="308" text-anchor="middle" fill="#fef9c3" font-size="11" font-weight="600" font-family="system-ui">Warehouse</text>
+            <text x="525" y="323" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Simulated</text>
+
+            <rect x="670" y="266" width="90" height="38" rx="6" fill="none" stroke="#facc15" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <text x="715" y="289" text-anchor="middle" fill="#fef9c3" font-size="10" font-weight="500" font-family="system-ui">Region 1</text>
+
+            <rect x="670" y="316" width="90" height="38" rx="6" fill="none" stroke="#facc15" stroke-width="1.5" stroke-dasharray="5,3"/>
+            <text x="715" y="339" text-anchor="middle" fill="#fef9c3" font-size="10" font-weight="500" font-family="system-ui">Region 2</text>
+
+            <!-- Twin arrows -->
+            <line x1="160" y1="288" x2="254" y2="304" stroke="#facc15" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arrow-twin)"/>
+            <line x1="160" y1="348" x2="254" y2="318" stroke="#facc15" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arrow-twin)"/>
+            <line x1="370" y1="311" x2="464" y2="311" stroke="#facc15" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arrow-twin)"/>
+            <line x1="580" y1="301" x2="664" y2="285" stroke="#facc15" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arrow-twin)"/>
+            <line x1="580" y1="321" x2="664" y2="335" stroke="#facc15" stroke-width="1.2" stroke-dasharray="4,3" marker-end="url(#arrow-twin)"/>
+
+            <!-- Mirror connections -->
+            <line x1="110" y1="174" x2="110" y2="266" stroke="#2A2A38" stroke-width="0.8" stroke-dasharray="2,3"/>
+            <line x1="315" y1="140" x2="315" y2="286" stroke="#2A2A38" stroke-width="0.8" stroke-dasharray="2,3"/>
+            <line x1="525" y1="140" x2="525" y2="286" stroke="#2A2A38" stroke-width="0.8" stroke-dasharray="2,3"/>
+            <line x1="715" y1="158" x2="715" y2="266" stroke="#2A2A38" stroke-width="0.8" stroke-dasharray="2,3"/>
+          </svg>
+        </div>
+
       </div>
     </div>
   </section>

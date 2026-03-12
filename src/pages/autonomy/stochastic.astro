@@ -20,6 +20,92 @@ import CTA from '../../components/sections/CTA.astro';
     </div>
   </section>
 
+  <!-- Monte Carlo Fan-Out Visualization -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <h2 class="text-center text-3xl font-bold text-white">From One Signal to 1,000 Scenarios</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+        Monte Carlo simulation fans a single demand signal into thousands of possible futures, revealing the full distribution of outcomes.
+      </p>
+      <div class="mx-auto mt-10 max-w-4xl">
+        <svg viewBox="0 0 800 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+          <!-- Faint grid -->
+          <line x1="0" y1="75" x2="800" y2="75" stroke="#374151" stroke-width="0.5" stroke-dasharray="4 4"/>
+          <line x1="0" y1="150" x2="800" y2="150" stroke="#374151" stroke-width="0.5" stroke-dasharray="4 4"/>
+          <line x1="0" y1="225" x2="800" y2="225" stroke="#374151" stroke-width="0.5" stroke-dasharray="4 4"/>
+
+          <!-- Origin point -->
+          <circle cx="60" cy="150" r="8" fill="#F59E0B" opacity="0.2" stroke="#F59E0B" stroke-width="2"/>
+          <circle cx="60" cy="150" r="3" fill="#F59E0B"/>
+          <text x="60" y="180" text-anchor="middle" fill="#9CA3AF" font-size="11" font-family="system-ui">Demand Signal</text>
+
+          <!-- Fan-out paths — varying opacity for probability density -->
+          <path d="M68 150 Q200 150 400 30" stroke="#F59E0B" stroke-width="1" opacity="0.12"/>
+          <path d="M68 150 Q200 148 400 45" stroke="#F59E0B" stroke-width="1" opacity="0.15"/>
+          <path d="M68 150 Q200 146 400 60" stroke="#F59E0B" stroke-width="1" opacity="0.20"/>
+          <path d="M68 150 Q200 144 400 75" stroke="#F59E0B" stroke-width="1" opacity="0.28"/>
+          <path d="M68 150 Q200 142 400 90" stroke="#F59E0B" stroke-width="1" opacity="0.38"/>
+          <path d="M68 150 Q200 140 400 100" stroke="#F59E0B" stroke-width="1" opacity="0.50"/>
+          <path d="M68 150 Q200 148 400 112" stroke="#F59E0B" stroke-width="1" opacity="0.62"/>
+          <path d="M68 150 Q200 150 400 125" stroke="#F59E0B" stroke-width="1" opacity="0.75"/>
+          <path d="M68 150 Q200 150 400 137" stroke="#F59E0B" stroke-width="1" opacity="0.85"/>
+          <path d="M68 150 Q200 150 400 150" stroke="#F59E0B" stroke-width="1.5" opacity="0.95"/>
+          <path d="M68 150 Q200 150 400 163" stroke="#F59E0B" stroke-width="1" opacity="0.85"/>
+          <path d="M68 150 Q200 152 400 175" stroke="#F59E0B" stroke-width="1" opacity="0.75"/>
+          <path d="M68 150 Q200 152 400 188" stroke="#F59E0B" stroke-width="1" opacity="0.62"/>
+          <path d="M68 150 Q200 156 400 200" stroke="#F59E0B" stroke-width="1" opacity="0.50"/>
+          <path d="M68 150 Q200 158 400 210" stroke="#F59E0B" stroke-width="1" opacity="0.38"/>
+          <path d="M68 150 Q200 160 400 225" stroke="#F59E0B" stroke-width="1" opacity="0.28"/>
+          <path d="M68 150 Q200 154 400 240" stroke="#F59E0B" stroke-width="1" opacity="0.20"/>
+          <path d="M68 150 Q200 152 400 255" stroke="#F59E0B" stroke-width="1" opacity="0.15"/>
+          <path d="M68 150 Q200 150 400 270" stroke="#F59E0B" stroke-width="1" opacity="0.12"/>
+
+          <!-- Continue paths to histogram -->
+          <path d="M400 30 L510 30" stroke="#F59E0B" stroke-width="0.5" opacity="0.12"/>
+          <path d="M400 60 L510 60" stroke="#F59E0B" stroke-width="0.5" opacity="0.20"/>
+          <path d="M400 90 L510 90" stroke="#F59E0B" stroke-width="0.5" opacity="0.38"/>
+          <path d="M400 125 L510 125" stroke="#F59E0B" stroke-width="0.5" opacity="0.75"/>
+          <path d="M400 150 L510 150" stroke="#F59E0B" stroke-width="0.5" opacity="0.95"/>
+          <path d="M400 175 L510 175" stroke="#F59E0B" stroke-width="0.5" opacity="0.75"/>
+          <path d="M400 210 L510 210" stroke="#F59E0B" stroke-width="0.5" opacity="0.38"/>
+          <path d="M400 240 L510 240" stroke="#F59E0B" stroke-width="0.5" opacity="0.20"/>
+          <path d="M400 270 L510 270" stroke="#F59E0B" stroke-width="0.5" opacity="0.12"/>
+
+          <!-- Histogram axis -->
+          <line x1="520" y1="20" x2="520" y2="280" stroke="#6B7280" stroke-width="1"/>
+
+          <!-- Histogram bars — bell curve shape -->
+          <rect x="520" y="25" width="20" height="14" fill="#F59E0B" opacity="0.12" rx="1"/>
+          <rect x="520" y="43" width="35" height="14" fill="#F59E0B" opacity="0.18" rx="1"/>
+          <rect x="520" y="61" width="60" height="14" fill="#F59E0B" opacity="0.25" rx="1"/>
+          <rect x="520" y="79" width="95" height="14" fill="#F59E0B" opacity="0.35" rx="1"/>
+          <rect x="520" y="97" width="135" height="14" fill="#F59E0B" opacity="0.48" rx="1"/>
+          <rect x="520" y="115" width="175" height="14" fill="#F59E0B" opacity="0.62" rx="1"/>
+          <rect x="520" y="133" width="210" height="14" fill="#F59E0B" opacity="0.78" rx="1"/>
+          <rect x="520" y="151" width="230" height="14" fill="#F59E0B" opacity="0.92" rx="1"/>
+          <rect x="520" y="169" width="210" height="14" fill="#F59E0B" opacity="0.78" rx="1"/>
+          <rect x="520" y="187" width="175" height="14" fill="#F59E0B" opacity="0.62" rx="1"/>
+          <rect x="520" y="205" width="135" height="14" fill="#F59E0B" opacity="0.48" rx="1"/>
+          <rect x="520" y="223" width="95" height="14" fill="#F59E0B" opacity="0.35" rx="1"/>
+          <rect x="520" y="241" width="60" height="14" fill="#F59E0B" opacity="0.25" rx="1"/>
+          <rect x="520" y="259" width="35" height="14" fill="#F59E0B" opacity="0.18" rx="1"/>
+
+          <!-- P10 / P50 / P90 markers -->
+          <line x1="515" y1="79" x2="760" y2="79" stroke="#EF4444" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="765" y="83" fill="#EF4444" font-size="10" font-family="system-ui">P10</text>
+          <line x1="515" y1="155" x2="760" y2="155" stroke="#10B981" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <text x="765" y="159" fill="#10B981" font-size="10" font-family="system-ui">P50</text>
+          <line x1="515" y1="230" x2="760" y2="230" stroke="#EF4444" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="765" y="234" fill="#EF4444" font-size="10" font-family="system-ui">P90</text>
+
+          <!-- Labels -->
+          <text x="240" y="20" text-anchor="middle" fill="#6B7280" font-size="10" font-family="system-ui">1,000+ Scenarios</text>
+          <text x="650" y="20" text-anchor="middle" fill="#9CA3AF" font-size="11" font-family="system-ui">Outcome Distribution</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
   <section class="section-padding bg-surface-50">
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
       <h2>Why Stochastic?</h2>

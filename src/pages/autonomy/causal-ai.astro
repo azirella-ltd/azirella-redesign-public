@@ -21,6 +21,78 @@ import CTA from '../../components/sections/CTA.astro';
     </div>
   </section>
 
+  <!-- Counterfactual Comparison Diagram -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <svg viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg" class="w-full" role="img" aria-label="Counterfactual comparison: actual outcome vs what would have happened">
+          <defs>
+            <marker id="arrowR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#f59e0b"/></marker>
+            <marker id="arrowL" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M8,0 L0,4 L8,8" fill="#f59e0b"/></marker>
+          </defs>
+
+          <!-- Left: What Happened -->
+          <text x="200" y="32" text-anchor="middle" fill="white" font-size="16" font-weight="600" font-family="system-ui">What Happened</text>
+          <text x="200" y="52" text-anchor="middle" fill="#9ca3af" font-size="12" font-family="system-ui">(Actual outcome after agent decision)</text>
+
+          <!-- Right: What Would Have Happened -->
+          <text x="600" y="32" text-anchor="middle" fill="white" font-size="16" font-weight="600" font-family="system-ui">What Would Have Happened</text>
+          <text x="600" y="52" text-anchor="middle" fill="#9ca3af" font-size="12" font-family="system-ui">(Counterfactual — no decision)</text>
+
+          <!-- Left timeline -->
+          <line x1="200" y1="80" x2="200" y2="300" stroke="#6b7280" stroke-width="1"/>
+          <line x1="200" y1="116" x2="200" y2="154" stroke="#10b981" stroke-width="2"/>
+          <line x1="200" y1="166" x2="200" y2="204" stroke="#10b981" stroke-width="2"/>
+          <line x1="200" y1="216" x2="200" y2="262" stroke="#10b981" stroke-width="2"/>
+
+          <circle cx="200" cy="110" r="6" fill="#10b981"/>
+          <text x="220" y="114" fill="#9ca3af" font-size="12" font-family="system-ui">State observed</text>
+
+          <circle cx="200" cy="160" r="6" fill="#10b981"/>
+          <rect x="218" y="148" width="120" height="24" rx="4" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
+          <text x="278" y="164" text-anchor="middle" fill="#34d399" font-size="12" font-weight="600" font-family="system-ui">Agent decides</text>
+
+          <circle cx="200" cy="210" r="6" fill="#10b981"/>
+          <text x="220" y="214" fill="#9ca3af" font-size="12" font-family="system-ui">Action executes</text>
+
+          <circle cx="200" cy="270" r="8" fill="#10b981"/>
+          <rect x="218" y="258" width="130" height="24" rx="4" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
+          <text x="283" y="274" text-anchor="middle" fill="#34d399" font-size="12" font-weight="600" font-family="system-ui">Outcome: $120K</text>
+
+          <!-- Right timeline (dashed) -->
+          <line x1="600" y1="80" x2="600" y2="300" stroke="#6b7280" stroke-width="1" stroke-dasharray="6 4"/>
+          <line x1="600" y1="116" x2="600" y2="154" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+          <line x1="600" y1="166" x2="600" y2="204" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+          <line x1="600" y1="216" x2="600" y2="262" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+
+          <circle cx="600" cy="110" r="6" fill="#6b7280"/>
+          <text x="580" y="114" text-anchor="end" fill="#9ca3af" font-size="12" font-family="system-ui">Same state</text>
+
+          <circle cx="600" cy="160" r="6" fill="#6b7280"/>
+          <rect x="462" y="148" width="120" height="24" rx="4" fill="transparent" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="522" y="164" text-anchor="middle" fill="#9ca3af" font-size="12" font-family="system-ui">No decision made</text>
+
+          <circle cx="600" cy="210" r="6" fill="#6b7280"/>
+          <text x="580" y="214" text-anchor="end" fill="#9ca3af" font-size="12" font-family="system-ui">No action</text>
+
+          <circle cx="600" cy="270" r="8" fill="#6b7280"/>
+          <rect x="462" y="258" width="120" height="24" rx="4" fill="transparent" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="522" y="274" text-anchor="middle" fill="#9ca3af" font-size="12" font-family="system-ui">Outcome: $85K</text>
+
+          <!-- Causal Impact comparison -->
+          <rect x="348" y="254" width="104" height="32" rx="6" fill="#f59e0b" fill-opacity="0.10" stroke="#f59e0b" stroke-width="1.5"/>
+          <text x="400" y="266" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600" font-family="system-ui">CAUSAL IMPACT</text>
+          <text x="400" y="280" text-anchor="middle" fill="#fcd34d" font-size="13" font-weight="700" font-family="system-ui">+$35K</text>
+
+          <line x1="283" y1="270" x2="346" y2="270" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrowR)"/>
+          <line x1="460" y1="270" x2="517" y2="270" stroke="#f59e0b" stroke-width="1.5" marker-start="url(#arrowL)"/>
+
+          <text x="400" y="320" text-anchor="middle" fill="#6b7280" font-size="10" font-family="system-ui">TIME →</text>
+        </svg>
+      </div>
+    </div>
+  </section>
+
   <!-- The Core Problem -->
   <section class="section-padding bg-surface-50">
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
