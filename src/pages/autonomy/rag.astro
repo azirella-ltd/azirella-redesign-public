@@ -23,14 +23,126 @@ import CTA from '../../components/sections/CTA.astro';
     </div>
   </section>
 
-  <!-- Three Channels Overview -->
+  <!-- Why Context Matters - Industry Stats -->
   <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <h2 class="text-center text-3xl font-bold text-white">Why Context Matters</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+        Industry research consistently shows that AI value comes from grounding decisions
+        in organizational context, not just transactional data.
+      </p>
+
+      <div class="mx-auto mt-10 grid max-w-4xl gap-4 sm:grid-cols-3">
+        <div class="rounded-xl border border-white/[0.08] bg-surface p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-accent-400">BCG, September 2025</p>
+          <p class="mt-1 text-3xl font-bold text-white">70%</p>
+          <p class="mt-1 text-sm text-gray-400">of AI value is concentrated in core business functions: sales, supply chain, and pricing</p>
+        </div>
+        <div class="rounded-xl border border-white/[0.08] bg-surface p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-accent-400">McKinsey, 2025</p>
+          <p class="mt-1 text-3xl font-bold text-white">88%</p>
+          <p class="mt-1 text-sm text-gray-400">of organizations report regular AI use in at least one business function</p>
+        </div>
+        <div class="rounded-xl border border-white/[0.08] bg-surface p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-accent-400">Gartner, August 2025</p>
+          <p class="mt-1 text-3xl font-bold text-white">40%</p>
+          <p class="mt-1 text-sm text-gray-400">of enterprise apps will include task-specific AI agents by 2026 (up from &lt;5%)</p>
+        </div>
+      </div>
+
+      <blockquote class="mx-auto mt-10 max-w-3xl border-l-4 border-accent-500 bg-accent-500/10 p-5 italic text-gray-300">
+        "Respondents most often report using AI to capture information as well as
+        processing and delivering it, such as through a conversational interface."
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          - McKinsey,
+          <a href="https://www.mckinsey.com/capabilities/quantumblack/our-insights/the-state-of-ai" class="text-primary-400 hover:underline" target="_blank" rel="noopener">The State of AI, March 2025</a>
+        </footer>
+      </blockquote>
+    </div>
+  </section>
+
+  <!-- Three Channels Overview -->
+  <section class="section-padding bg-surface">
     <div class="container-wide">
       <h2 class="text-center text-3xl font-bold text-white">Three Input Channels</h2>
       <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
         Each channel captures a different type of organizational signal, processes it through
         language understanding, and routes context to the appropriate decision layer.
       </p>
+
+      <!-- Three Channel Architecture SVG -->
+      <div class="mx-auto mt-10 max-w-4xl">
+        <svg viewBox="0 0 800 320" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-lg" style="background:#13131A;">
+          <!-- Channel 1: Documents -->
+          <rect x="30" y="20" width="220" height="100" rx="10" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1"/>
+          <text x="140" y="45" text-anchor="middle" fill="#facc15" font-size="12" font-weight="700" font-family="system-ui">Documents &amp; RAG</text>
+          <text x="140" y="62" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Strategy docs, annual reports,</text>
+          <text x="140" y="74" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">operating models, market analysis</text>
+          <rect x="60" y="85" width="160" height="22" rx="4" fill="rgba(250,204,21,0.1)" stroke="#facc15" stroke-width="0.6"/>
+          <text x="140" y="100" text-anchor="middle" fill="#fef3c7" font-size="8" font-weight="500" font-family="system-ui">Embed &middot; Retrieve &middot; Inject</text>
+
+          <!-- Channel 2: Talk to Me -->
+          <rect x="290" y="20" width="220" height="100" rx="10" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1"/>
+          <text x="400" y="45" text-anchor="middle" fill="#facc15" font-size="12" font-weight="700" font-family="system-ui">Talk to Me</text>
+          <text x="400" y="62" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Natural language directives</text>
+          <text x="400" y="74" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">from executives and planners</text>
+          <rect x="320" y="85" width="160" height="22" rx="4" fill="rgba(250,204,21,0.1)" stroke="#facc15" stroke-width="0.6"/>
+          <text x="400" y="100" text-anchor="middle" fill="#fef3c7" font-size="8" font-weight="500" font-family="system-ui">Parse &middot; Classify &middot; Route</text>
+
+          <!-- Channel 3: Email Signals -->
+          <rect x="550" y="20" width="220" height="100" rx="10" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1"/>
+          <text x="660" y="45" text-anchor="middle" fill="#facc15" font-size="12" font-weight="700" font-family="system-ui">Email Signals</text>
+          <text x="660" y="62" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Automated inbox monitoring</text>
+          <text x="660" y="74" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">for supply chain signals</text>
+          <rect x="580" y="85" width="160" height="22" rx="4" fill="rgba(250,204,21,0.1)" stroke="#facc15" stroke-width="0.6"/>
+          <text x="660" y="100" text-anchor="middle" fill="#fef3c7" font-size="8" font-weight="500" font-family="system-ui">Detect &middot; Extract &middot; Route</text>
+
+          <!-- Converging arrows -->
+          <path d="M140 120 L400 155" stroke="#facc15" stroke-width="1.2" opacity="0.4"/>
+          <path d="M400 120 L400 155" stroke="#facc15" stroke-width="1.2" opacity="0.5"/>
+          <path d="M660 120 L400 155" stroke="#facc15" stroke-width="1.2" opacity="0.4"/>
+
+          <!-- Context Engine -->
+          <rect x="290" y="155" width="220" height="50" rx="10" fill="rgba(250,204,21,0.1)" stroke="#facc15" stroke-width="1.5"/>
+          <text x="400" y="177" text-anchor="middle" fill="white" font-size="14" font-weight="700" font-family="system-ui">Context Engine</text>
+          <text x="400" y="195" text-anchor="middle" fill="#facc15" font-size="9" font-weight="500" font-family="system-ui">CONTINUOUS &middot; MULTI-CHANNEL &middot; CONFIDENCE-GATED</text>
+
+          <!-- Fan-out arrows to layers -->
+          <defs>
+            <marker id="arrow-ce" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto"><path d="M0,0 L6,2.5 L0,5" fill="#facc15"/></marker>
+          </defs>
+          <path d="M310 205 L140 248" stroke="#facc15" stroke-width="1" opacity="0.5" marker-end="url(#arrow-ce)"/>
+          <path d="M370 205 L300 248" stroke="#facc15" stroke-width="1" opacity="0.5" marker-end="url(#arrow-ce)"/>
+          <path d="M400 205 L400 248" stroke="#facc15" stroke-width="1.2" opacity="0.6" marker-end="url(#arrow-ce)"/>
+          <path d="M430 205 L500 248" stroke="#facc15" stroke-width="1" opacity="0.5" marker-end="url(#arrow-ce)"/>
+          <path d="M490 205 L660 248" stroke="#facc15" stroke-width="1" opacity="0.5" marker-end="url(#arrow-ce)"/>
+
+          <!-- Decision layers -->
+          <rect x="75" y="250" width="130" height="35" rx="6" fill="rgba(192,132,252,0.08)" stroke="#c084fc" stroke-width="0.8"/>
+          <text x="140" y="265" text-anchor="middle" fill="#e9d5ff" font-size="9" font-weight="600" font-family="system-ui">Strategic (S&amp;OP)</text>
+          <text x="140" y="278" text-anchor="middle" fill="#6b7280" font-size="7" font-family="system-ui">VP / C-suite directives</text>
+
+          <rect x="235" y="250" width="130" height="35" rx="6" fill="rgba(192,132,252,0.08)" stroke="#c084fc" stroke-width="0.8"/>
+          <text x="300" y="265" text-anchor="middle" fill="#e9d5ff" font-size="9" font-weight="600" font-family="system-ui">Tactical (Planning)</text>
+          <text x="300" y="278" text-anchor="middle" fill="#6b7280" font-size="7" font-family="system-ui">Director-level context</text>
+
+          <rect x="395" y="250" width="130" height="35" rx="6" fill="rgba(192,132,252,0.08)" stroke="#c084fc" stroke-width="0.8"/>
+          <text x="460" y="265" text-anchor="middle" fill="#e9d5ff" font-size="9" font-weight="600" font-family="system-ui">Operational (Site)</text>
+          <text x="460" y="278" text-anchor="middle" fill="#6b7280" font-size="7" font-family="system-ui">Manager adjustments</text>
+
+          <rect x="555" y="250" width="180" height="35" rx="6" fill="rgba(192,132,252,0.08)" stroke="#c084fc" stroke-width="0.8"/>
+          <text x="645" y="265" text-anchor="middle" fill="#e9d5ff" font-size="9" font-weight="600" font-family="system-ui">Execution (Agent Hive)</text>
+          <text x="645" y="278" text-anchor="middle" fill="#6b7280" font-size="7" font-family="system-ui">Analyst context + email signals</text>
+
+          <!-- Legend -->
+          <circle cx="200" cy="308" r="3" fill="rgba(250,204,21,0.4)" stroke="#facc15" stroke-width="0.8"/>
+          <text x="210" y="311" fill="#6b7280" font-size="8" font-family="system-ui">Input channel</text>
+          <circle cx="330" cy="308" r="3" fill="rgba(250,204,21,0.6)" stroke="#facc15" stroke-width="0.8"/>
+          <text x="340" y="311" fill="#6b7280" font-size="8" font-family="system-ui">Context Engine</text>
+          <circle cx="460" cy="308" r="3" fill="rgba(192,132,252,0.4)" stroke="#c084fc" stroke-width="0.8"/>
+          <text x="470" y="311" fill="#6b7280" font-size="8" font-family="system-ui">Decision layer</text>
+        </svg>
+      </div>
 
       <div class="mx-auto mt-12 grid max-w-5xl gap-6 lg:grid-cols-3">
         <!-- Channel 1: Documents -->
@@ -136,142 +248,377 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Talk to Me Detail -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Talk to Me - Natural Language Directives</h2>
-      <p>
-        Supply chain decisions are shaped by context that lives in people's heads -
-        a VP who just left a board meeting, a category manager who heard pricing
-        rumors, a plant director managing a labor constraint. Talk to Me gives
-        these stakeholders a direct channel to influence agent behavior without
-        writing rules or filing tickets.
-      </p>
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-3xl font-bold text-white">Talk to Me - Natural Language Directives</h2>
+        <p class="mt-4 text-lg text-gray-400">
+          Supply chain decisions are shaped by context that lives in people's heads -
+          a VP who just left a board meeting, a category manager who heard pricing
+          rumors, a plant director managing a labor constraint. Talk to Me gives
+          these stakeholders a direct channel to influence agent behavior without
+          writing rules or filing tickets.
+        </p>
+      </div>
 
-      <h3>How It Works</h3>
-      <p>
-        A user types or speaks a directive in plain language. The system parses the
-        intent, extracts structured parameters (products, regions, time horizons,
-        constraints), and classifies the directive by type and urgency. If anything
-        is ambiguous, the system asks a targeted clarifying question rather than
-        guessing wrong.
-      </p>
+      <!-- Talk to Me Flow Diagram -->
+      <div class="mx-auto mt-10 max-w-4xl">
+        <svg viewBox="0 0 800 380" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-lg" style="background:#13131A;">
+          <defs>
+            <marker id="arrow-ttm" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto"><path d="M0,0 L6,2.5 L0,5" fill="#facc15"/></marker>
+          </defs>
 
-      <h3>Role-Based Routing</h3>
-      <p>
-        Directives are routed to decision layers based on the user's organizational role,
-        ensuring that influence matches authority:
-      </p>
-      <ul>
-        <li><strong>VP / C-suite</strong> - Routes to the strategic layer. Directives affect
-          policy parameters, risk tolerances, and cross-functional priorities across the
-          entire network.</li>
-        <li><strong>Director</strong> - Routes to the tactical layer. Directives adjust
-          demand/supply planning parameters, sourcing preferences, and inventory
-          policies within a business unit or region.</li>
-        <li><strong>Manager</strong> - Routes to the operational layer. Directives influence
-          site-level coordination, shift priorities, and cross-function trade-offs.</li>
-        <li><strong>Analyst</strong> - Routes to the execution layer. Directives adjust
-          specific agent behaviors for individual orders, suppliers, or products.</li>
-      </ul>
+          <!-- Step 1: User Input -->
+          <text x="110" y="28" text-anchor="middle" fill="#facc15" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="0.05em">1. USER DIRECTIVE</text>
+          <rect x="25" y="38" width="170" height="80" rx="8" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1"/>
+          <!-- Chat bubble -->
+          <rect x="42" y="50" width="136" height="40" rx="8" fill="rgba(255,255,255,0.08)" stroke="rgba(255,255,255,0.15)" stroke-width="0.8"/>
+          <text x="110" y="67" text-anchor="middle" fill="white" font-size="8" font-weight="500" font-family="system-ui">"Prioritize margin over</text>
+          <text x="110" y="79" text-anchor="middle" fill="white" font-size="8" font-weight="500" font-family="system-ui">volume for Q2"</text>
+          <text x="110" y="108" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Text, voice, or chat</text>
 
-      <h3>Confidence Gating</h3>
-      <p>
-        Not every directive is auto-applied. The system evaluates confidence in its
-        understanding of the user's intent. High-confidence directives are applied
-        automatically with a notification. Lower-confidence interpretations are
-        presented back to the user for confirmation before taking effect. Over time,
-        Bayesian effectiveness tracking learns which directive patterns produce good
-        outcomes and adjusts confidence thresholds accordingly.
-      </p>
+          <!-- Arrow 1→2 -->
+          <path d="M195 78 L235 78" stroke="#facc15" stroke-width="1" marker-end="url(#arrow-ttm)"/>
+
+          <!-- Step 2: Parse -->
+          <text x="330" y="28" text-anchor="middle" fill="#facc15" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="0.05em">2. PARSE &amp; CLASSIFY</text>
+          <rect x="240" y="38" width="180" height="80" rx="8" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1"/>
+          <text x="330" y="58" text-anchor="middle" fill="#fef3c7" font-size="9" font-weight="500" font-family="system-ui">Intent extraction</text>
+          <rect x="258" y="64" width="144" height="18" rx="3" fill="rgba(250,204,21,0.08)" stroke="#facc15" stroke-width="0.5"/>
+          <text x="330" y="77" text-anchor="middle" fill="#9ca3af" font-size="7" font-family="system-ui">type: policy_override | urgency: high</text>
+          <rect x="258" y="86" width="144" height="18" rx="3" fill="rgba(250,204,21,0.08)" stroke="#facc15" stroke-width="0.5"/>
+          <text x="330" y="99" text-anchor="middle" fill="#9ca3af" font-size="7" font-family="system-ui">scope: network | horizon: Q2 2026</text>
+          <text x="330" y="108" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui"></text>
+
+          <!-- Arrow 2→3 -->
+          <path d="M420 78 L460 78" stroke="#facc15" stroke-width="1" marker-end="url(#arrow-ttm)"/>
+
+          <!-- Step 3: Confidence Gate -->
+          <text x="545" y="28" text-anchor="middle" fill="#facc15" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="0.05em">3. CONFIDENCE GATE</text>
+          <rect x="465" y="38" width="160" height="80" rx="8" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1"/>
+          <!-- Gauge -->
+          <circle cx="545" cy="75" r="22" fill="none" stroke="rgba(255,255,255,0.1)" stroke-width="4"/>
+          <circle cx="545" cy="75" r="22" fill="none" stroke="#10b981" stroke-width="4" stroke-dasharray="110 28" stroke-dashoffset="0" transform="rotate(-90 545 75)"/>
+          <text x="545" y="79" text-anchor="middle" fill="#6ee7b7" font-size="12" font-weight="700" font-family="system-ui">0.92</text>
+          <text x="545" y="108" text-anchor="middle" fill="#6ee7b7" font-size="8" font-weight="500" font-family="system-ui">Auto-apply</text>
+
+          <!-- Arrow 3→4 -->
+          <path d="M625 78 L665 78" stroke="#facc15" stroke-width="1" marker-end="url(#arrow-ttm)"/>
+
+          <!-- Step 4: Route -->
+          <text x="730" y="28" text-anchor="middle" fill="#facc15" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="0.05em">4. ROUTE</text>
+          <rect x="668" y="38" width="120" height="80" rx="8" fill="rgba(192,132,252,0.08)" stroke="#c084fc" stroke-width="1"/>
+          <text x="728" y="58" text-anchor="middle" fill="#e9d5ff" font-size="9" font-weight="600" font-family="system-ui">Strategic Layer</text>
+          <text x="728" y="72" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Policy parameters</text>
+          <text x="728" y="84" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">updated across</text>
+          <text x="728" y="96" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">entire network</text>
+
+          <!-- Role-based routing table -->
+          <text x="400" y="155" text-anchor="middle" fill="#facc15" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="0.05em">ROLE-BASED ROUTING</text>
+
+          <!-- Header row -->
+          <rect x="100" y="168" width="200" height="24" rx="0" fill="rgba(250,204,21,0.1)"/>
+          <rect x="300" y="168" width="200" height="24" rx="0" fill="rgba(250,204,21,0.1)"/>
+          <rect x="500" y="168" width="200" height="24" rx="0" fill="rgba(250,204,21,0.1)"/>
+          <text x="200" y="184" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui">Role</text>
+          <text x="400" y="184" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui">Routes To</text>
+          <text x="600" y="184" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui">Scope</text>
+
+          <!-- VP row -->
+          <rect x="100" y="192" width="200" height="30" rx="0" fill="rgba(255,255,255,0.03)"/>
+          <rect x="300" y="192" width="200" height="30" rx="0" fill="rgba(255,255,255,0.03)"/>
+          <rect x="500" y="192" width="200" height="30" rx="0" fill="rgba(255,255,255,0.03)"/>
+          <text x="200" y="211" text-anchor="middle" fill="white" font-size="9" font-weight="500" font-family="system-ui">VP / C-suite</text>
+          <text x="400" y="211" text-anchor="middle" fill="#e9d5ff" font-size="9" font-family="system-ui">Strategic (S&amp;OP)</text>
+          <text x="600" y="211" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Network-wide policies</text>
+
+          <!-- Director row -->
+          <rect x="100" y="222" width="200" height="30" rx="0" fill="rgba(255,255,255,0.01)"/>
+          <rect x="300" y="222" width="200" height="30" rx="0" fill="rgba(255,255,255,0.01)"/>
+          <rect x="500" y="222" width="200" height="30" rx="0" fill="rgba(255,255,255,0.01)"/>
+          <text x="200" y="241" text-anchor="middle" fill="white" font-size="9" font-weight="500" font-family="system-ui">Director</text>
+          <text x="400" y="241" text-anchor="middle" fill="#e9d5ff" font-size="9" font-family="system-ui">Tactical (Planning)</text>
+          <text x="600" y="241" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">BU / regional parameters</text>
+
+          <!-- Manager row -->
+          <rect x="100" y="252" width="200" height="30" rx="0" fill="rgba(255,255,255,0.03)"/>
+          <rect x="300" y="252" width="200" height="30" rx="0" fill="rgba(255,255,255,0.03)"/>
+          <rect x="500" y="252" width="200" height="30" rx="0" fill="rgba(255,255,255,0.03)"/>
+          <text x="200" y="271" text-anchor="middle" fill="white" font-size="9" font-weight="500" font-family="system-ui">Manager</text>
+          <text x="400" y="271" text-anchor="middle" fill="#e9d5ff" font-size="9" font-family="system-ui">Operational (Site)</text>
+          <text x="600" y="271" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Shift / cross-function</text>
+
+          <!-- Analyst row -->
+          <rect x="100" y="282" width="200" height="30" rx="0" fill="rgba(255,255,255,0.01)"/>
+          <rect x="300" y="282" width="200" height="30" rx="0" fill="rgba(255,255,255,0.01)"/>
+          <rect x="500" y="282" width="200" height="30" rx="0" fill="rgba(255,255,255,0.01)"/>
+          <text x="200" y="301" text-anchor="middle" fill="white" font-size="9" font-weight="500" font-family="system-ui">Analyst</text>
+          <text x="400" y="301" text-anchor="middle" fill="#e9d5ff" font-size="9" font-family="system-ui">Execution (Agent Hive)</text>
+          <text x="600" y="301" text-anchor="middle" fill="#9ca3af" font-size="9" font-family="system-ui">Individual orders / SKUs</text>
+
+          <!-- Table borders -->
+          <rect x="100" y="168" width="600" height="144" rx="6" fill="none" stroke="rgba(255,255,255,0.08)" stroke-width="0.8"/>
+          <line x1="300" y1="168" x2="300" y2="312" stroke="rgba(255,255,255,0.06)" stroke-width="0.5"/>
+          <line x1="500" y1="168" x2="500" y2="312" stroke="rgba(255,255,255,0.06)" stroke-width="0.5"/>
+
+          <!-- Bayesian tracking note -->
+          <text x="400" y="340" text-anchor="middle" fill="#6b7280" font-size="9" font-family="system-ui">Bayesian effectiveness tracking learns which directive patterns produce good outcomes</text>
+          <text x="400" y="355" text-anchor="middle" fill="#6b7280" font-size="9" font-family="system-ui">and adjusts confidence thresholds over time</text>
+          <!-- Feedback arrow -->
+          <path d="M680 335 Q700 335 700 320 Q700 115 728 115" stroke="#c084fc" stroke-width="0.8" stroke-dasharray="3,2" fill="none" opacity="0.4"/>
+        </svg>
+      </div>
+
+      <blockquote class="mx-auto mt-10 max-w-3xl border-l-4 border-primary-500 bg-primary-500/10 p-5 italic text-gray-300">
+        "AI is no longer just an instrument for human use - it is also an actor."
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          - Sam Ransbotham et al.,
+          <a href="https://fortune.com/2025/12/11/ai-is-shifting-from-an-instrument-to-actor-heres-what-that-means-bcg/" class="text-primary-400 hover:underline" target="_blank" rel="noopener">Fortune / BCG &amp; MIT Sloan, December 2025</a>
+        </footer>
+      </blockquote>
     </div>
   </section>
 
   <!-- Email Signals Detail -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-3xl font-bold text-white">Email Signal Intelligence</h2>
+        <p class="mt-4 text-lg text-gray-400">
+          Critical supply chain signals arrive by email hours or days before they
+          appear in transactional systems. A supplier mentions lead time extension
+          in a reply. A customer hints at a large order. A logistics provider flags
+          port congestion. Email Signal Intelligence captures these signals
+          automatically so agents can act before the data hits ERP.
+        </p>
+      </div>
+
+      <!-- Email Signal Routing Diagram -->
+      <div class="mx-auto mt-10 max-w-4xl">
+        <svg viewBox="0 0 800 340" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-lg" style="background:#13131A;">
+          <defs>
+            <marker id="arrow-es" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto"><path d="M0,0 L6,2.5 L0,5" fill="#facc15"/></marker>
+            <marker id="arrow-green" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto"><path d="M0,0 L6,2.5 L0,5" fill="#10b981"/></marker>
+          </defs>
+
+          <!-- Email input -->
+          <rect x="25" y="40" width="155" height="260" rx="8" fill="rgba(250,204,21,0.04)" stroke="#facc15" stroke-width="0.8" stroke-dasharray="4,3"/>
+          <text x="103" y="30" text-anchor="middle" fill="#facc15" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="0.05em">INBOUND EMAIL</text>
+
+          <!-- Sample emails -->
+          <rect x="38" y="52" width="130" height="35" rx="4" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="0.6"/>
+          <text x="103" y="67" text-anchor="middle" fill="white" font-size="7" font-weight="500" font-family="system-ui">From: Supplier ABC</text>
+          <text x="103" y="79" text-anchor="middle" fill="#9ca3af" font-size="6" font-family="system-ui">"Lead times extended to 8 weeks..."</text>
+
+          <rect x="38" y="95" width="130" height="35" rx="4" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="0.6"/>
+          <text x="103" y="110" text-anchor="middle" fill="white" font-size="7" font-weight="500" font-family="system-ui">From: Customer XYZ</text>
+          <text x="103" y="122" text-anchor="middle" fill="#9ca3af" font-size="6" font-family="system-ui">"Expecting 40% volume increase..."</text>
+
+          <rect x="38" y="138" width="130" height="35" rx="4" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="0.6"/>
+          <text x="103" y="153" text-anchor="middle" fill="white" font-size="7" font-weight="500" font-family="system-ui">From: Quality Dept.</text>
+          <text x="103" y="165" text-anchor="middle" fill="#9ca3af" font-size="6" font-family="system-ui">"Batch 2847 failed inspection..."</text>
+
+          <rect x="38" y="181" width="130" height="35" rx="4" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="0.6"/>
+          <text x="103" y="196" text-anchor="middle" fill="white" font-size="7" font-weight="500" font-family="system-ui">From: Logistics Co.</text>
+          <text x="103" y="208" text-anchor="middle" fill="#9ca3af" font-size="6" font-family="system-ui">"Port congestion, 5-day delay..."</text>
+
+          <rect x="38" y="224" width="130" height="35" rx="4" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.1)" stroke-width="0.6"/>
+          <text x="103" y="239" text-anchor="middle" fill="white" font-size="7" font-weight="500" font-family="system-ui">From: Raw Materials</text>
+          <text x="103" y="251" text-anchor="middle" fill="#9ca3af" font-size="6" font-family="system-ui">"Steel price up 12% effective..."</text>
+
+          <rect x="38" y="267" width="130" height="25" rx="4" fill="rgba(255,255,255,0.03)" stroke="rgba(255,255,255,0.06)" stroke-width="0.5" stroke-dasharray="3,2"/>
+          <text x="103" y="283" text-anchor="middle" fill="#6b7280" font-size="7" font-family="system-ui">+ more signals...</text>
+
+          <!-- Arrows to classifier -->
+          <path d="M180 70 L240 120" stroke="#facc15" stroke-width="0.8" opacity="0.4" marker-end="url(#arrow-es)"/>
+          <path d="M180 113 L240 130" stroke="#facc15" stroke-width="0.8" opacity="0.4" marker-end="url(#arrow-es)"/>
+          <path d="M180 155 L240 145" stroke="#facc15" stroke-width="0.8" opacity="0.5" marker-end="url(#arrow-es)"/>
+          <path d="M180 198 L240 160" stroke="#facc15" stroke-width="0.8" opacity="0.4" marker-end="url(#arrow-es)"/>
+          <path d="M180 240 L240 175" stroke="#facc15" stroke-width="0.8" opacity="0.4" marker-end="url(#arrow-es)"/>
+
+          <!-- Signal Classifier -->
+          <rect x="240" y="85" width="160" height="130" rx="8" fill="rgba(250,204,21,0.08)" stroke="#facc15" stroke-width="1.2"/>
+          <text x="320" y="30" text-anchor="middle" fill="#facc15" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="0.05em">SIGNAL CLASSIFIER</text>
+
+          <text x="320" y="108" text-anchor="middle" fill="#fef3c7" font-size="9" font-weight="600" font-family="system-ui">Language Understanding</text>
+
+          <!-- Classification outputs -->
+          <rect x="258" y="115" width="124" height="16" rx="3" fill="rgba(59,130,246,0.1)" stroke="#3b82f6" stroke-width="0.5"/>
+          <text x="320" y="126" text-anchor="middle" fill="#93c5fd" font-size="7" font-family="system-ui">lead_time_change (0.94)</text>
+
+          <rect x="258" y="135" width="124" height="16" rx="3" fill="rgba(16,185,129,0.1)" stroke="#10b981" stroke-width="0.5"/>
+          <text x="320" y="146" text-anchor="middle" fill="#6ee7b7" font-size="7" font-family="system-ui">demand_increase (0.88)</text>
+
+          <rect x="258" y="155" width="124" height="16" rx="3" fill="rgba(239,68,68,0.1)" stroke="#ef4444" stroke-width="0.5"/>
+          <text x="320" y="166" text-anchor="middle" fill="#fca5a5" font-size="7" font-family="system-ui">quality_issue (0.91)</text>
+
+          <rect x="258" y="175" width="124" height="16" rx="3" fill="rgba(245,158,11,0.1)" stroke="#f59e0b" stroke-width="0.5"/>
+          <text x="320" y="186" text-anchor="middle" fill="#fcd34d" font-size="7" font-family="system-ui">supply_disruption (0.86)</text>
+
+          <rect x="258" y="195" width="124" height="16" rx="3" fill="rgba(168,85,247,0.1)" stroke="#a855f7" stroke-width="0.5"/>
+          <text x="320" y="206" text-anchor="middle" fill="#d8b4fe" font-size="7" font-family="system-ui">price_change (0.79)</text>
+
+          <!-- Confidence Gate -->
+          <rect x="435" y="110" width="110" height="80" rx="8" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="0.8"/>
+          <text x="490" y="135" text-anchor="middle" fill="#fef3c7" font-size="9" font-weight="500" font-family="system-ui">Confidence</text>
+          <text x="490" y="148" text-anchor="middle" fill="#fef3c7" font-size="9" font-weight="500" font-family="system-ui">Gate</text>
+          <line x1="450" y1="158" x2="530" y2="158" stroke="rgba(255,255,255,0.1)" stroke-width="0.5"/>
+          <text x="490" y="173" text-anchor="middle" fill="#10b981" font-size="8" font-family="system-ui">High: auto-route</text>
+          <text x="490" y="185" text-anchor="middle" fill="#f59e0b" font-size="8" font-family="system-ui">Low: human review</text>
+
+          <path d="M400 150 L435 150" stroke="#facc15" stroke-width="1" marker-end="url(#arrow-es)"/>
+
+          <!-- Agent routing -->
+          <path d="M545 125 L590 70" stroke="#10b981" stroke-width="1" marker-end="url(#arrow-green)"/>
+          <path d="M545 138 L590 115" stroke="#10b981" stroke-width="1" marker-end="url(#arrow-green)"/>
+          <path d="M545 150 L590 160" stroke="#10b981" stroke-width="1" marker-end="url(#arrow-green)"/>
+          <path d="M545 162 L590 205" stroke="#10b981" stroke-width="1" marker-end="url(#arrow-green)"/>
+          <path d="M545 175 L590 250" stroke="#10b981" stroke-width="1" marker-end="url(#arrow-green)"/>
+
+          <!-- Target agents -->
+          <text x="695" y="30" text-anchor="middle" fill="#facc15" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="0.05em">EXECUTION AGENTS</text>
+
+          <polygon points="695,42 720,42 732,60 720,78 695,78 683,60" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.4)" stroke-width="0.8"/>
+          <text x="708" y="57" text-anchor="middle" fill="#93c5fd" font-size="6" font-weight="600" font-family="system-ui">FORAGER</text>
+          <text x="708" y="69" text-anchor="middle" fill="white" font-size="8" font-weight="700" font-family="system-ui">PO</text>
+
+          <polygon points="695,88 720,88 732,106 720,124 695,124 683,106" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.4)" stroke-width="0.8"/>
+          <text x="708" y="103" text-anchor="middle" fill="#6ee7b7" font-size="6" font-weight="600" font-family="system-ui">SCOUT</text>
+          <text x="708" y="115" text-anchor="middle" fill="white" font-size="8" font-weight="700" font-family="system-ui">ATP</text>
+
+          <polygon points="695,133 720,133 732,151 720,169 695,169 683,151" fill="rgba(239,68,68,0.08)" stroke="rgba(239,68,68,0.4)" stroke-width="0.8"/>
+          <text x="708" y="148" text-anchor="middle" fill="#fca5a5" font-size="6" font-weight="600" font-family="system-ui">GUARD</text>
+          <text x="708" y="160" text-anchor="middle" fill="white" font-size="8" font-weight="700" font-family="system-ui">Quality</text>
+
+          <polygon points="695,178 720,178 732,196 720,214 695,214 683,196" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="0.8"/>
+          <text x="708" y="193" text-anchor="middle" fill="#d8b4fe" font-size="6" font-weight="600" font-family="system-ui">BUILDER</text>
+          <text x="708" y="205" text-anchor="middle" fill="white" font-size="8" font-weight="700" font-family="system-ui">TO</text>
+
+          <polygon points="695,223 720,223 732,241 720,259 695,259 683,241" fill="rgba(245,158,11,0.08)" stroke="rgba(245,158,11,0.4)" stroke-width="0.8"/>
+          <text x="708" y="238" text-anchor="middle" fill="#fcd34d" font-size="6" font-weight="600" font-family="system-ui">FORAGER</text>
+          <text x="708" y="250" text-anchor="middle" fill="white" font-size="8" font-weight="700" font-family="system-ui">PO</text>
+
+          <!-- Agent labels -->
+          <text x="748" y="63" fill="#6b7280" font-size="7" font-family="system-ui">Lead time</text>
+          <text x="748" y="109" fill="#6b7280" font-size="7" font-family="system-ui">Demand</text>
+          <text x="748" y="154" fill="#6b7280" font-size="7" font-family="system-ui">Quality</text>
+          <text x="748" y="199" fill="#6b7280" font-size="7" font-family="system-ui">Logistics</text>
+          <text x="748" y="244" fill="#6b7280" font-size="7" font-family="system-ui">Pricing</text>
+
+          <!-- Privacy note -->
+          <rect x="200" y="270" width="400" height="50" rx="8" fill="rgba(16,185,129,0.06)" stroke="#10b981" stroke-width="0.8"/>
+          <text x="400" y="290" text-anchor="middle" fill="#6ee7b7" font-size="9" font-weight="600" font-family="system-ui">Privacy by Design</text>
+          <text x="400" y="305" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Signals extracted, content never stored. Opt-in, revocable consent. Original emails untouched.</text>
+        </svg>
+      </div>
+
+      <!-- 12 Signal Types Grid -->
+      <div class="mx-auto mt-10 max-w-3xl">
+        <h3 class="text-center text-xl font-semibold text-white">12 Signal Types</h3>
+        <div class="mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">Demand Increase</div>
+            <div class="text-[10px] text-gray-500">Forecast uplift, new orders</div>
+          </div>
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">Demand Decrease</div>
+            <div class="text-[10px] text-gray-500">Order cancellation, downturn</div>
+          </div>
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">Supply Disruption</div>
+            <div class="text-[10px] text-gray-500">Force majeure, shortages</div>
+          </div>
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">Lead Time Change</div>
+            <div class="text-[10px] text-gray-500">Extension, compression</div>
+          </div>
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">Price Change</div>
+            <div class="text-[10px] text-gray-500">Increases, surcharges, discounts</div>
+          </div>
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">Quality Issue</div>
+            <div class="text-[10px] text-gray-500">Complaints, non-conformance</div>
+          </div>
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">New Product</div>
+            <div class="text-[10px] text-gray-500">Launches, substitutions</div>
+          </div>
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">Discontinuation</div>
+            <div class="text-[10px] text-gray-500">EOL notices, phase-outs</div>
+          </div>
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">Order Exception</div>
+            <div class="text-[10px] text-gray-500">Delays, partial shipments</div>
+          </div>
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">Capacity Change</div>
+            <div class="text-[10px] text-gray-500">Plant shifts, expansions</div>
+          </div>
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">Regulatory</div>
+            <div class="text-[10px] text-gray-500">Compliance, tariffs, sanctions</div>
+          </div>
+          <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+            <div class="text-xs font-semibold text-white">General Inquiry</div>
+            <div class="text-[10px] text-gray-500">Status requests, information</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Agentic AI Adoption Stats -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Email Signal Intelligence</h2>
-      <p>
-        Critical supply chain signals arrive by email hours or days before they
-        appear in transactional systems. A supplier mentions lead time extension
-        in a reply. A customer hints at a large order. A logistics provider flags
-        port congestion. Email Signal Intelligence captures these signals
-        automatically so agents can act before the data hits ERP.
+    <div class="container-wide">
+      <h2 class="text-center text-3xl font-bold text-white">The Shift to Autonomous Decisions</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+        Industry research shows a clear trajectory toward AI agents that act on context,
+        not just report on data.
       </p>
 
-      <h3>Signal Classification</h3>
-      <p>
-        Inbound emails are classified into 12 signal types, each routed to the
-        agent best positioned to act:
-      </p>
-      <div class="not-prose mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">Demand Increase</div>
-          <div class="text-[10px] text-gray-500">Forecast uplift, new orders</div>
+      <div class="mx-auto mt-10 grid max-w-5xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl border border-white/[0.08] bg-surface p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-primary-400">BCG, September 2025</p>
+          <p class="mt-1 text-3xl font-bold text-white">17%</p>
+          <p class="mt-1 text-sm text-gray-400">of total AI value already comes from agents, rising to 29% by 2028</p>
         </div>
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">Demand Decrease</div>
-          <div class="text-[10px] text-gray-500">Order cancellation, downturn</div>
+        <div class="rounded-xl border border-white/[0.08] bg-surface p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-primary-400">Deloitte, 2026</p>
+          <p class="mt-1 text-3xl font-bold text-white">74%</p>
+          <p class="mt-1 text-sm text-gray-400">of companies expect to use agentic AI at least moderately within two years</p>
         </div>
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">Supply Disruption</div>
-          <div class="text-[10px] text-gray-500">Force majeure, shortages</div>
+        <div class="rounded-xl border border-white/[0.08] bg-surface p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-primary-400">BCG, September 2025</p>
+          <p class="mt-1 text-3xl font-bold text-white">5%</p>
+          <p class="mt-1 text-sm text-gray-400">of companies are "future-built" for AI. 60% are laggards with minimal gains</p>
         </div>
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">Lead Time Change</div>
-          <div class="text-[10px] text-gray-500">Extension, compression</div>
-        </div>
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">Price Change</div>
-          <div class="text-[10px] text-gray-500">Increases, surcharges, discounts</div>
-        </div>
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">Quality Issue</div>
-          <div class="text-[10px] text-gray-500">Complaints, non-conformance</div>
-        </div>
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">New Product</div>
-          <div class="text-[10px] text-gray-500">Launches, substitutions</div>
-        </div>
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">Discontinuation</div>
-          <div class="text-[10px] text-gray-500">EOL notices, phase-outs</div>
-        </div>
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">Order Exception</div>
-          <div class="text-[10px] text-gray-500">Delays, partial shipments</div>
-        </div>
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">Capacity Change</div>
-          <div class="text-[10px] text-gray-500">Plant shifts, expansions</div>
-        </div>
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">Regulatory</div>
-          <div class="text-[10px] text-gray-500">Compliance, tariffs, sanctions</div>
-        </div>
-        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold text-white">General Inquiry</div>
-          <div class="text-[10px] text-gray-500">Status requests, information</div>
+        <div class="rounded-xl border border-white/[0.08] bg-surface p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-primary-400">Deloitte, 2026</p>
+          <p class="mt-1 text-3xl font-bold text-white">21%</p>
+          <p class="mt-1 text-sm text-gray-400">of companies have a mature governance model for autonomous agents</p>
         </div>
       </div>
 
-      <h3>Privacy by Design</h3>
-      <p>
-        Email Signal Intelligence extracts structured signals from email content
-        but never stores the full email body. Only the classified signal type,
-        extracted parameters (SKU, quantity, date, supplier), and confidence
-        score are retained. The original email content remains in the user's
-        inbox. Consent is explicit, opt-in, and revocable at any time.
-      </p>
-
-      <h3>Confidence-Based Routing</h3>
-      <p>
-        Each classified signal carries a confidence score. High-confidence
-        signals are routed directly to the relevant execution agent - a supply
-        disruption signal goes to the Purchase Order agent, a quality issue to
-        the Quality agent. Lower-confidence signals are surfaced for human
-        review before routing. This prevents false positives from triggering
-        automated actions while ensuring genuine signals reach agents fast.
-      </p>
+      <div class="mx-auto mt-8 grid max-w-4xl gap-6 sm:grid-cols-2">
+        <blockquote class="border-l-4 border-primary-500 bg-primary-500/10 p-5 italic text-gray-300">
+          "If you just take your existing workflow and try to apply advanced AI to it,
+          you're going to weaponize inefficiency."
+          <footer class="mt-2 text-sm not-italic text-gray-500">
+            - Deloitte,
+            <a href="https://www.deloitte.com/us/en/insights/topics/talent/human-capital-trends/2026/human-ai-interaction-design.html" class="text-primary-400 hover:underline" target="_blank" rel="noopener">Human-AI Interaction Design, 2026</a>
+          </footer>
+        </blockquote>
+        <blockquote class="border-l-4 border-accent-500 bg-accent-500/10 p-5 italic text-gray-300">
+          "Future-built firms see double the revenue increase and 40% greater cost
+          reductions than laggards."
+          <footer class="mt-2 text-sm not-italic text-gray-500">
+            - BCG,
+            <a href="https://www.bcg.com/publications/2025/are-you-generating-value-from-ai-the-widening-gap" class="text-primary-400 hover:underline" target="_blank" rel="noopener">The Widening AI Value Gap, September 2025</a>
+          </footer>
+        </blockquote>
+      </div>
     </div>
   </section>
 
@@ -320,7 +667,6 @@ import CTA from '../../components/sections/CTA.astro';
 
           <rect x="240" y="42" width="140" height="230" rx="8" fill="rgba(250,204,21,0.04)" stroke="#facc15" stroke-width="0.8" stroke-dasharray="4,3"/>
 
-          <!-- Chunk blocks -->
           <rect x="255" y="58" width="110" height="22" rx="3" fill="rgba(250,204,21,0.1)" stroke="#facc15" stroke-width="0.6"/>
           <text x="310" y="72" text-anchor="middle" fill="#fef3c7" font-size="8" font-family="system-ui">Semantic chunking</text>
 
@@ -330,7 +676,6 @@ import CTA from '../../components/sections/CTA.astro';
           <rect x="255" y="118" width="110" height="22" rx="3" fill="rgba(250,204,21,0.1)" stroke="#facc15" stroke-width="0.6"/>
           <text x="310" y="132" text-anchor="middle" fill="#fef3c7" font-size="8" font-family="system-ui">Entity extraction</text>
 
-          <!-- Embedding visualization -->
           <text x="310" y="162" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Vector embeddings</text>
           <circle cx="270" cy="180" r="2.5" fill="#facc15" opacity="0.6"/>
           <circle cx="290" cy="190" r="2.5" fill="#facc15" opacity="0.4"/>
@@ -358,18 +703,15 @@ import CTA from '../../components/sections/CTA.astro';
 
           <rect x="420" y="42" width="160" height="230" rx="8" fill="rgba(250,204,21,0.04)" stroke="#facc15" stroke-width="0.8" stroke-dasharray="4,3"/>
 
-          <!-- Query arrow -->
           <text x="500" y="62" text-anchor="middle" fill="#facc15" font-size="9" font-weight="500" font-family="system-ui">Agent decision query</text>
           <path d="M500 68 L500 85" stroke="#facc15" stroke-width="1" marker-end="url(#arrow-query)"/>
           <defs>
             <marker id="arrow-query" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto"><path d="M0,0 L6,2.5 L0,5" fill="#facc15"/></marker>
           </defs>
 
-          <!-- Similarity search -->
           <rect x="440" y="88" width="120" height="30" rx="4" fill="rgba(250,204,21,0.08)" stroke="#facc15" stroke-width="0.8"/>
           <text x="500" y="107" text-anchor="middle" fill="#fef9c3" font-size="9" font-family="system-ui">Similarity search</text>
 
-          <!-- Retrieved chunks -->
           <rect x="440" y="130" width="120" height="20" rx="3" fill="rgba(16,185,129,0.1)" stroke="#10b981" stroke-width="0.8"/>
           <text x="500" y="143" text-anchor="middle" fill="#6ee7b7" font-size="8" font-family="system-ui">&#9733; Top match (0.94)</text>
 
@@ -379,7 +721,6 @@ import CTA from '../../components/sections/CTA.astro';
           <rect x="440" y="182" width="120" height="20" rx="3" fill="rgba(16,185,129,0.05)" stroke="#10b981" stroke-width="0.5"/>
           <text x="500" y="195" text-anchor="middle" fill="#6ee7b7" font-size="8" font-family="system-ui">&#9733; Match 3 (0.81)</text>
 
-          <!-- Reranking -->
           <text x="500" y="222" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Reranking + filtering</text>
           <rect x="455" y="228" width="90" height="20" rx="3" fill="rgba(250,204,21,0.08)" stroke="#facc15" stroke-width="0.6"/>
           <text x="500" y="241" text-anchor="middle" fill="#fef3c7" font-size="8" font-family="system-ui">Context window</text>
@@ -392,41 +733,32 @@ import CTA from '../../components/sections/CTA.astro';
 
           <rect x="620" y="42" width="160" height="230" rx="8" fill="rgba(250,204,21,0.04)" stroke="#facc15" stroke-width="0.8" stroke-dasharray="4,3"/>
 
-          <!-- Agent decision context -->
           <rect x="640" y="60" width="120" height="70" rx="5" fill="rgba(192,132,252,0.08)" stroke="#c084fc" stroke-width="1"/>
           <text x="700" y="78" text-anchor="middle" fill="#e9d5ff" font-size="10" font-weight="600" font-family="system-ui">Agent Decision</text>
           <text x="700" y="92" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Transactional state</text>
           <text x="700" y="103" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">+ policy parameters</text>
           <text x="700" y="114" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">+ guardrails</text>
 
-          <!-- Plus sign -->
           <text x="700" y="145" text-anchor="middle" fill="#facc15" font-size="16" font-weight="bold" font-family="system-ui">+</text>
 
-          <!-- RAG context block -->
           <rect x="640" y="152" width="120" height="56" rx="5" fill="rgba(250,204,21,0.08)" stroke="#facc15" stroke-width="1"/>
           <text x="700" y="170" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="600" font-family="system-ui">RAG Context</text>
           <text x="700" y="184" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Strategic priorities</text>
           <text x="700" y="195" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">+ org constraints</text>
 
-          <!-- Equals -->
           <text x="700" y="224" text-anchor="middle" fill="#10b981" font-size="14" font-weight="bold" font-family="system-ui">=</text>
 
-          <!-- Result -->
           <rect x="640" y="232" width="120" height="30" rx="5" fill="rgba(16,185,129,0.1)" stroke="#10b981" stroke-width="1.2"/>
           <text x="700" y="251" text-anchor="middle" fill="#6ee7b7" font-size="10" font-weight="600" font-family="system-ui">Grounded Decision</text>
 
-          <!-- Bottom legend -->
           <text x="400" y="305" text-anchor="middle" fill="#6b7280" font-size="9" font-family="system-ui">Documents are re-indexed on change. Agents retrieve fresh context at decision time.</text>
 
-          <!-- Pipeline flow label -->
           <path d="M50 290 L750 290" stroke="#2A2A38" stroke-width="0.5" stroke-dasharray="4,4"/>
           <text x="400" y="318" text-anchor="middle" fill="#facc15" font-size="10" font-weight="500" font-family="system-ui" opacity="0.6">Continuous pipeline - documents flow left to right, freshness guaranteed</text>
 
-          <!-- Feedback loop arrow -->
           <path d="M720 275 Q720 340 400 350 Q80 340 80 275" stroke="#c084fc" stroke-width="0.8" stroke-dasharray="4,3" fill="none" opacity="0.3"/>
           <text x="400" y="365" text-anchor="middle" fill="#c084fc" font-size="8" font-family="system-ui" opacity="0.5">Decision outcomes inform future context relevance scoring</text>
 
-          <!-- Stage numbers -->
           <circle cx="110" cy="290" r="10" fill="rgba(250,204,21,0.15)" stroke="#facc15" stroke-width="0.8"/>
           <text x="110" y="293" text-anchor="middle" fill="#facc15" font-size="9" font-weight="bold" font-family="system-ui">1</text>
           <circle cx="310" cy="290" r="10" fill="rgba(250,204,21,0.15)" stroke="#facc15" stroke-width="0.8"/>
@@ -443,68 +775,203 @@ import CTA from '../../components/sections/CTA.astro';
 
   <!-- Collaboration & Approval Workflows -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Collaboration &amp; Approval Workflows</h2>
-      <p>
-        Context doesn't just flow one way. When agents make decisions that require
-        human oversight, the Collaboration layer provides the channels for
-        discussion, approval, and escalation.
-      </p>
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-3xl font-bold text-white">Collaboration &amp; Approval Workflows</h2>
+        <p class="mt-4 text-lg text-gray-400">
+          Context doesn't just flow one way. When agents make decisions that require
+          human oversight, the Collaboration layer provides the channels for
+          discussion, approval, and escalation.
+        </p>
+      </div>
 
-      <h3>Threaded Conversations</h3>
-      <p>
-        Every agent decision, order, and plan is a first-class object that
-        supports threaded comments. Planners can discuss a forecast override,
-        question a sourcing decision, or flag an anomaly - all in context,
-        attached to the specific decision rather than buried in email or chat.
-      </p>
+      <!-- Collaboration Workflow SVG -->
+      <div class="mx-auto mt-10 max-w-4xl">
+        <svg viewBox="0 0 800 260" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-lg" style="background:#13131A;">
+          <defs>
+            <marker id="arrow-cw" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto"><path d="M0,0 L6,2.5 L0,5" fill="#c084fc"/></marker>
+          </defs>
 
-      <h3>Configurable Approval Workflows</h3>
-      <p>
-        Organizations define approval rules that match their governance structure.
-        A purchase order above a threshold requires manager sign-off. An expedite
-        decision that exceeds cost guardrails escalates to the director. A new
-        supplier qualification routes through procurement and quality. These
-        workflows are configurable per decision type, value threshold,
-        and risk level.
-      </p>
+          <!-- Agent Decision -->
+          <rect x="30" y="60" width="140" height="60" rx="8" fill="rgba(250,204,21,0.08)" stroke="#facc15" stroke-width="1"/>
+          <text x="100" y="82" text-anchor="middle" fill="#facc15" font-size="10" font-weight="600" font-family="system-ui">Agent Decision</text>
+          <text x="100" y="97" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">PO #4821 - $142K</text>
+          <text x="100" y="110" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Expedite recommended</text>
 
-      <h3>Activity Feed</h3>
-      <p>
-        A unified activity feed surfaces agent decisions, human overrides,
-        approval requests, and context changes in a single stream. Users see
-        what happened, why, and what context informed the decision - providing
-        the transparency that autonomous systems need to earn trust.
-      </p>
+          <!-- Arrow to threshold check -->
+          <path d="M170 90 L210 90" stroke="#c084fc" stroke-width="1" marker-end="url(#arrow-cw)"/>
+
+          <!-- Threshold Check -->
+          <polygon points="280,55 320,90 280,125 240,90" fill="rgba(192,132,252,0.08)" stroke="#c084fc" stroke-width="1"/>
+          <text x="280" y="87" text-anchor="middle" fill="#e9d5ff" font-size="8" font-weight="500" font-family="system-ui">Threshold</text>
+          <text x="280" y="99" text-anchor="middle" fill="#e9d5ff" font-size="8" font-weight="500" font-family="system-ui">Check</text>
+
+          <!-- Below threshold - auto-execute -->
+          <path d="M280 125 L280 160" stroke="#10b981" stroke-width="1"/>
+          <text x="280" y="155" text-anchor="middle" fill="#10b981" font-size="7" font-family="system-ui">Below</text>
+          <rect x="220" y="165" width="120" height="30" rx="6" fill="rgba(16,185,129,0.1)" stroke="#10b981" stroke-width="0.8"/>
+          <text x="280" y="184" text-anchor="middle" fill="#6ee7b7" font-size="9" font-weight="500" font-family="system-ui">Auto-execute</text>
+
+          <!-- Above threshold - approval flow -->
+          <path d="M320 90 L380 90" stroke="#c084fc" stroke-width="1" marker-end="url(#arrow-cw)"/>
+          <text x="350" y="83" text-anchor="middle" fill="#c084fc" font-size="7" font-family="system-ui">Above</text>
+
+          <!-- Approval Request -->
+          <rect x="380" y="55" width="150" height="70" rx="8" fill="rgba(192,132,252,0.06)" stroke="#c084fc" stroke-width="1"/>
+          <text x="455" y="75" text-anchor="middle" fill="#e9d5ff" font-size="10" font-weight="600" font-family="system-ui">Approval Request</text>
+          <text x="455" y="92" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Threaded discussion</text>
+          <text x="455" y="104" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Context + rationale attached</text>
+          <text x="455" y="116" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Escalation if no response</text>
+
+          <!-- Arrow to human decision -->
+          <path d="M530 90 L580 90" stroke="#c084fc" stroke-width="1" marker-end="url(#arrow-cw)"/>
+
+          <!-- Human Decision -->
+          <rect x="580" y="45" width="100" height="35" rx="6" fill="rgba(16,185,129,0.08)" stroke="#10b981" stroke-width="0.8"/>
+          <text x="630" y="67" text-anchor="middle" fill="#6ee7b7" font-size="9" font-weight="500" font-family="system-ui">Approve</text>
+
+          <rect x="580" y="90" width="100" height="35" rx="6" fill="rgba(239,68,68,0.08)" stroke="#ef4444" stroke-width="0.8"/>
+          <text x="630" y="112" text-anchor="middle" fill="#fca5a5" font-size="9" font-weight="500" font-family="system-ui">Override</text>
+
+          <!-- Arrows to activity feed -->
+          <path d="M680 62 L720 62 L720 90 L740 90" stroke="#10b981" stroke-width="0.8" fill="none" marker-end="url(#arrow-cw)"/>
+          <path d="M680 107 L720 107 L720 90 L740 90" stroke="#ef4444" stroke-width="0.8" fill="none" marker-end="url(#arrow-cw)"/>
+
+          <!-- Activity Feed -->
+          <rect x="740" y="40" width="48" height="100" rx="6" fill="rgba(192,132,252,0.06)" stroke="#c084fc" stroke-width="0.8"/>
+          <text x="764" y="60" text-anchor="middle" fill="#e9d5ff" font-size="7" font-weight="600" font-family="system-ui" transform="rotate(90,764,60)">Activity Feed</text>
+
+          <!-- Labels -->
+          <text x="100" y="40" text-anchor="middle" fill="#facc15" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="0.05em">AGENT</text>
+          <text x="280" y="40" text-anchor="middle" fill="#c084fc" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="0.05em">GOVERNANCE</text>
+          <text x="455" y="40" text-anchor="middle" fill="#c084fc" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="0.05em">COLLABORATION</text>
+          <text x="630" y="35" text-anchor="middle" fill="#c084fc" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="0.05em">HUMAN</text>
+          <text x="764" y="35" text-anchor="middle" fill="#c084fc" font-size="9" font-weight="600" font-family="system-ui" letter-spacing="0.05em">AUDIT</text>
+
+          <!-- Bottom note -->
+          <text x="400" y="230" text-anchor="middle" fill="#6b7280" font-size="9" font-family="system-ui">Every decision, approval, override, and comment is logged. Full audit trail from agent recommendation to final action.</text>
+        </svg>
+      </div>
+
+      <div class="mx-auto mt-10 grid max-w-4xl gap-6 sm:grid-cols-3">
+        <div class="rounded-xl bg-white/[0.07] p-5 ring-1 ring-white/[0.08]">
+          <h3 class="text-base font-semibold text-white">Threaded Conversations</h3>
+          <p class="mt-2 text-sm text-gray-400">
+            Every agent decision supports threaded comments. Discuss forecast overrides,
+            question sourcing, or flag anomalies - in context, attached to the specific decision.
+          </p>
+        </div>
+        <div class="rounded-xl bg-white/[0.07] p-5 ring-1 ring-white/[0.08]">
+          <h3 class="text-base font-semibold text-white">Configurable Approvals</h3>
+          <p class="mt-2 text-sm text-gray-400">
+            Approval rules match your governance structure. Configurable per decision type,
+            value threshold, and risk level with automatic escalation paths.
+          </p>
+        </div>
+        <div class="rounded-xl bg-white/[0.07] p-5 ring-1 ring-white/[0.08]">
+          <h3 class="text-base font-semibold text-white">Activity Feed</h3>
+          <p class="mt-2 text-sm text-gray-400">
+            A unified stream of agent decisions, human overrides, approval requests,
+            and context changes - the transparency autonomous systems need to earn trust.
+          </p>
+        </div>
+      </div>
+
+      <blockquote class="mx-auto mt-10 max-w-3xl border-l-4 border-primary-500 bg-primary-500/10 p-5 italic text-gray-300">
+        "The real question for AI decisions isn't 'is it accurate?' It's 'who gets to
+        disagree with it, and how fast?'"
+        <footer class="mt-2 text-sm not-italic text-gray-500">
+          - Deloitte,
+          <a href="https://www.deloitte.com/global/en/issues/generative-ai/state-of-ai-in-enterprise.html" class="text-primary-400 hover:underline" target="_blank" rel="noopener">State of AI in the Enterprise, 2026</a>
+        </footer>
+      </blockquote>
     </div>
   </section>
 
   <!-- What This Enables -->
   <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>What This Enables</h2>
-      <p>
-        With all three context channels active, agents make decisions that reflect
-        current organizational reality across every input mode:
-      </p>
-      <ul>
-        <li>A VP types "prioritize margin over volume for Q2" and the strategic layer
-          adjusts cost-service trade-offs across the entire network within minutes</li>
-        <li>An email from a supplier mentioning "extended lead times on component X"
-          is classified as a lead-time-change signal and routed to the PO agent,
-          which triggers alternate sourcing before the delay hits MRP</li>
-        <li>A board memo about a new market entry is ingested via RAG, and inventory
-          agents begin pre-positioning stock in the target region</li>
-        <li>A plant manager says "we're losing shift 3 next week" and the operational
-          layer redistributes production across remaining shifts and sister plants</li>
-        <li>A quality complaint email auto-routes to the Quality agent, which tightens
-          acceptance criteria and flags the supplier for inspection</li>
-      </ul>
-      <p>
-        Each of these decisions would be impossible with transactional data alone.
-        The Context Engine is what makes autonomous agents <em>organizationally aware</em>,
-        not just operationally efficient.
-      </p>
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-3xl font-bold text-white">What This Enables</h2>
+        <p class="mt-4 text-lg text-gray-400">
+          With all three context channels active, agents make decisions that reflect
+          current organizational reality across every input mode.
+        </p>
+      </div>
+
+      <div class="mx-auto mt-10 grid max-w-5xl gap-4 sm:grid-cols-2">
+        <div class="rounded-xl bg-white/[0.05] p-5 ring-1 ring-white/[0.08]">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400/70">Talk to Me</div>
+          <p class="mt-2 text-sm text-gray-300">
+            A VP types "prioritize margin over volume for Q2" and the strategic layer
+            adjusts cost-service trade-offs across the entire network within minutes.
+          </p>
+        </div>
+        <div class="rounded-xl bg-white/[0.05] p-5 ring-1 ring-white/[0.08]">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400/70">Email Signals</div>
+          <p class="mt-2 text-sm text-gray-300">
+            A supplier email mentioning "extended lead times on component X" is classified
+            and routed to the PO agent, triggering alternate sourcing before the delay hits MRP.
+          </p>
+        </div>
+        <div class="rounded-xl bg-white/[0.05] p-5 ring-1 ring-white/[0.08]">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400/70">Documents &amp; RAG</div>
+          <p class="mt-2 text-sm text-gray-300">
+            A board memo about a new market entry is ingested via RAG, and inventory
+            agents begin pre-positioning stock in the target region.
+          </p>
+        </div>
+        <div class="rounded-xl bg-white/[0.05] p-5 ring-1 ring-white/[0.08]">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400/70">Talk to Me</div>
+          <p class="mt-2 text-sm text-gray-300">
+            A plant manager says "we're losing shift 3 next week" and the operational
+            layer redistributes production across remaining shifts and sister plants.
+          </p>
+        </div>
+        <div class="rounded-xl bg-white/[0.05] p-5 ring-1 ring-white/[0.08]">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400/70">Email Signals</div>
+          <p class="mt-2 text-sm text-gray-300">
+            A quality complaint email auto-routes to the Quality agent, which tightens
+            acceptance criteria and flags the supplier for inspection.
+          </p>
+        </div>
+        <div class="rounded-xl bg-white/[0.05] p-5 ring-1 ring-white/[0.08]">
+          <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400/70">Collaboration</div>
+          <p class="mt-2 text-sm text-gray-300">
+            An expedite decision exceeding $100K triggers an approval workflow. The
+            director inspects the agent's rationale, discusses in-thread, and approves in 4 minutes.
+          </p>
+        </div>
+      </div>
+
+      <div class="mx-auto mt-10 max-w-3xl">
+        <blockquote class="border-l-4 border-accent-500 bg-accent-500/10 p-5 italic text-gray-300">
+          "AI can have insights into a container on a ship somewhere in the Atlantic and know
+          in advance whether it will arrive on time. No human can do that at scale."
+          <footer class="mt-2 text-sm not-italic text-gray-500">
+            - Knut Alicke, McKinsey Partner, Supply Chain Practice
+          </footer>
+        </blockquote>
+      </div>
+
+      <!-- Impact stats -->
+      <div class="mx-auto mt-10 grid max-w-4xl gap-4 sm:grid-cols-3">
+        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-400">20-30%</p>
+          <p class="mt-1 text-sm text-gray-400">Inventory reduction with AI-driven planning</p>
+          <p class="mt-1 text-xs text-gray-600">McKinsey, 2024</p>
+        </div>
+        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-400">15-45%</p>
+          <p class="mt-1 text-sm text-gray-400">Cost reduction in procurement via GenAI</p>
+          <p class="mt-1 text-xs text-gray-600">BCG, February 2025</p>
+        </div>
+        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-400">2x</p>
+          <p class="mt-1 text-sm text-gray-400">Revenue growth for AI-leading firms vs. laggards</p>
+          <p class="mt-1 text-xs text-gray-600">BCG, September 2025</p>
+        </div>
+      </div>
     </div>
   </section>
 
