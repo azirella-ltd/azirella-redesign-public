@@ -1,0 +1,229 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Stop Using Averages for Safety Stock"
+  description="A supplier with a 10-day average lead time that varies from 5 to 25 days is not the same as one that consistently delivers in 9-11 days. Distribution fitting changes everything."
+>
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/blog" class="text-sm font-medium text-gray-400 hover:text-white">&larr; Back to Blog</a>
+        <div class="mt-4 flex items-center gap-3">
+          <span class="inline-flex rounded-full bg-primary-500/10 px-3 py-1 text-xs font-medium text-primary-700">Technical</span>
+          <span class="text-sm text-gray-500">March 2026</span>
+        </div>
+        <h1 class="mt-3 text-4xl font-bold tracking-tight text-white">Stop Using Averages for Safety Stock</h1>
+        <p class="mt-4 text-lg text-gray-400">
+          A supplier with a 10-day average lead time that varies from 5 to 25 days is not the same as one that consistently delivers in 9-11 days. Distribution fitting changes everything.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+
+      <h2>The Lie of Averages</h2>
+      <p>Consider two suppliers, both with a <strong>10-day average lead time</strong>:</p>
+
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 not-prose">
+        <div class="rounded-xl border border-green-500/30 bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-semibold text-green-400">Supplier A: Consistent</p>
+          <div class="mt-3 text-center">
+            <div class="text-3xl font-bold text-green-400">9-11</div>
+            <p class="text-sm text-gray-400">days delivery range</p>
+          </div>
+          <p class="mt-3 text-sm text-gray-400">Normal distribution, &sigma; = 0.5 days</p>
+          <p class="mt-1 text-xs font-semibold text-green-400">Minimal buffer needed</p>
+        </div>
+        <div class="rounded-xl border border-red-500/30 bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-semibold text-red-400">Supplier B: Volatile</p>
+          <div class="mt-3 text-center">
+            <div class="text-3xl font-bold text-red-400">5-25</div>
+            <p class="text-sm text-gray-400">days delivery range</p>
+          </div>
+          <p class="mt-3 text-sm text-gray-400">Lognormal distribution, heavy right tail</p>
+          <p class="mt-1 text-xs font-semibold text-red-400">Large buffer required</p>
+        </div>
+      </div>
+
+      <div class="mt-6 mb-8 not-prose">
+        <svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif">
+          <rect width="700" height="200" rx="12" fill="rgba(15,15,25,0.85)" stroke="rgba(168,85,247,0.25)" stroke-width="1"/>
+          <text x="350" y="22" text-anchor="middle" fill="rgba(250,204,21,0.95)" font-size="12" font-weight="600">Same average: 10 days. Very different risk.</text>
+          <line x1="350" y1="30" x2="350" y2="190" stroke="rgba(168,85,247,0.3)" stroke-width="1" stroke-dasharray="4,3"/>
+          <text x="175" y="44" text-anchor="middle" fill="rgba(59,130,246,0.95)" font-size="11" font-weight="600">Supplier A: Normal</text>
+          <path d="M115,145 C115,145 130,143 140,135 C150,125 158,80 165,58 C170,45 173,40 175,38 C177,40 180,45 185,58 C192,80 200,125 210,135 C220,143 235,145 235,145" fill="rgba(59,130,246,0.2)" stroke="rgba(59,130,246,0.8)" stroke-width="1.5"/>
+          <path d="M115,145 C115,145 130,143 140,135 C150,125 158,80 165,58 C170,45 173,40 175,38 C177,40 180,45 185,58 C192,80 200,125 210,135 C220,143 235,145 235,145 L235,145 L115,145 Z" fill="rgba(59,130,246,0.15)"/>
+          <line x1="100" y1="145" x2="250" y2="145" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+          <text x="125" y="158" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="9">9</text>
+          <text x="175" y="158" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="9">10</text>
+          <text x="225" y="158" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="9">11 days</text>
+          <text x="175" y="173" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="9">Minimal buffer needed</text>
+          <rect x="155" y="180" width="40" height="6" rx="3" fill="rgba(16,185,129,0.5)" stroke="rgba(16,185,129,0.7)" stroke-width="0.5"/>
+          <text x="200" y="188" fill="rgba(16,185,129,0.7)" font-size="7">safety stock</text>
+          <text x="525" y="44" text-anchor="middle" fill="rgba(239,68,68,0.95)" font-size="11" font-weight="600">Supplier B: Lognormal</text>
+          <path d="M400,145 C400,145 410,142 420,130 C428,118 435,70 442,48 C446,38 450,35 453,34 C457,38 465,60 475,85 C490,115 510,130 530,137 C550,141 575,143 600,144 C620,144.5 640,145 650,145" fill="rgba(239,68,68,0.2)" stroke="rgba(239,68,68,0.8)" stroke-width="1.5"/>
+          <path d="M400,145 C400,145 410,142 420,130 C428,118 435,70 442,48 C446,38 450,35 453,34 C457,38 465,60 475,85 C490,115 510,130 530,137 C550,141 575,143 600,144 C620,144.5 640,145 650,145 L650,145 L400,145 Z" fill="rgba(239,68,68,0.1)"/>
+          <line x1="390" y1="145" x2="660" y2="145" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+          <text x="410" y="158" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="9">7</text>
+          <text x="460" y="158" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="9">10</text>
+          <text x="510" y="158" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="9">15</text>
+          <text x="565" y="158" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="9">20</text>
+          <text x="625" y="158" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="9">25 days</text>
+          <text x="525" y="173" text-anchor="middle" fill="rgba(255,255,255,0.6)" font-size="9">Large buffer needed</text>
+          <rect x="460" y="180" width="130" height="6" rx="3" fill="rgba(239,68,68,0.4)" stroke="rgba(239,68,68,0.7)" stroke-width="0.5"/>
+          <text x="595" y="188" fill="rgba(239,68,68,0.7)" font-size="7">safety stock</text>
+        </svg>
+      </div>
+
+      <p>
+        A traditional planning system treats them identically: average lead time, 10 days. But the safety stock required for 95% service level is dramatically different.
+      </p>
+      <p>
+        Using the average for both means you're either <strong>over-investing in buffer for Supplier A</strong> or <strong>under-protecting against Supplier B</strong>. Both waste money.
+      </p>
+
+      <h2>The Problem with "Safety Stock"</h2>
+      <p>In traditional MRP, safety stock is treated as a <strong>hard demand target</strong>:</p>
+
+      <div class="mt-6 mb-8 not-prose rounded-xl border border-amber-500/30 bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-sm font-semibold text-amber-400">The MRP Safety Stock Trap</p>
+        <ol class="mt-3 space-y-2 text-sm text-gray-400">
+          <li>1. System generates planned orders to maintain safety stock level</li>
+          <li>2. These planned orders <strong class="text-white">compete with real customer demand</strong> for upstream capacity</li>
+          <li>3. When capacity is constrained, you choose between serving customers and maintaining safety stock</li>
+          <li>4. <strong class="text-white">This defeats the entire purpose of having safety stock</strong></li>
+        </ol>
+      </div>
+
+      <h2>Inventory Buffers: A Different Concept</h2>
+      <p>
+        What we actually need is an <strong>uncertainty absorber</strong>: a buffer that provides protection against demand and supply variability without generating hard demand signals that distort the planning system.
+      </p>
+
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 not-prose">
+        <div class="rounded-xl border border-red-500/30 bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <p class="text-sm font-semibold text-red-400">Safety Stock (Traditional)</p>
+          <p class="mt-3 text-sm text-gray-400">Hard demand target &rarr; generates planned orders &rarr; competes with real demand &rarr; distorts system</p>
+        </div>
+        <div class="rounded-xl border border-green-500/30 bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <p class="text-sm font-semibold text-green-400">Inventory Buffers (Autonomy)</p>
+          <p class="mt-3 text-sm text-gray-400">Uncertainty absorber &rarr; soft netting &rarr; replenishes when capacity allows &rarr; protects real demand</p>
+        </div>
+      </div>
+
+      <p>
+        The key difference: buffer-replenishment planned orders get <strong>lower priority</strong> than demand-driven orders. Soft-buffer netting means the system replenishes buffers when capacity is available, not at the expense of real demand. Learn more about <a href="/learn/inventory-buffers">inventory buffers</a>.
+      </p>
+
+      <h2>Distribution Fitting: The Technical Foundation</h2>
+      <p>
+        Autonomy fits actual distributions to operational variables automatically. Instead of assuming one distribution shape fits all, the system identifies the <strong>best-fit distribution</strong> for each variable from your historical data.
+      </p>
+
+      <div class="mt-6 mb-8 not-prose rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-sm font-semibold text-accent-400">Why Distribution Shape Matters</p>
+        <p class="mt-2 text-sm text-gray-400">If lead times follow a <strong class="text-white">Weibull distribution</strong> rather than a <strong class="text-white">Normal distribution</strong>, the buffer calculation changes significantly. Using the wrong distribution leads to either excess inventory or unacceptable stockout risk.</p>
+        <div class="mt-4 grid grid-cols-3 gap-3 text-center">
+          <div>
+            <p class="text-sm font-bold text-blue-400">Normal</p>
+            <p class="text-xs text-gray-500">Symmetric, thin tails</p>
+          </div>
+          <div>
+            <p class="text-sm font-bold text-red-400">Lognormal</p>
+            <p class="text-xs text-gray-500">Right-skewed, heavy tail</p>
+          </div>
+          <div>
+            <p class="text-sm font-bold text-purple-400">Weibull</p>
+            <p class="text-xs text-gray-500">Flexible shape parameter</p>
+          </div>
+        </div>
+      </div>
+
+      <p>
+        This changes <strong>every downstream calculation</strong>: safety stock, reorder points, ATP availability, and capacity requirements all become more accurate when they use the right distribution instead of a Normal approximation. See <a href="/learn/stochastic-planning">stochastic planning</a> for the full technical treatment.
+      </p>
+
+      <h2>Dynamic Buffer Management</h2>
+      <p>Rather than a fixed safety stock quantity, the Inventory Buffer agent continuously adjusts buffer parameters based on:</p>
+
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 not-prose">
+        <div class="rounded-xl border-l-4 border-blue-500 bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-semibold text-blue-400">Actual Demand Variability</p>
+          <p class="mt-2 text-sm text-gray-400">Not assumptions: real observed patterns from your data</p>
+        </div>
+        <div class="rounded-xl border-l-4 border-purple-500 bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-semibold text-purple-400">Realized Lead Time Distributions</p>
+          <p class="mt-2 text-sm text-gray-400">Fitted, not averaged: capturing the true shape of variability</p>
+        </div>
+        <div class="rounded-xl border-l-4 border-green-500 bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-semibold text-green-400">Service Level Targets by Segment</p>
+          <p class="mt-2 text-sm text-gray-400">Different customer segments get different service commitments</p>
+        </div>
+        <div class="rounded-xl border-l-4 border-amber-500 bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-semibold text-amber-400">Current Inventory Position</p>
+          <p class="mt-2 text-sm text-gray-400">Relative to the demand pipeline, not a static target</p>
+        </div>
+      </div>
+
+      <h2>From "What's the Plan?" to "What's the Probability?"</h2>
+
+      <h3>Monte Carlo Simulation</h3>
+      <p>
+        Monte Carlo simulation propagates uncertainty through the entire planning engine, generating the scenario data on which agents train and the calibration sets that power <a href="/autonomy/conformal-prediction">conformal prediction</a>.
+      </p>
+
+      <h3>Conformal Prediction: Distribution-Free Guarantees</h3>
+      <p>Conformal prediction wraps the simulation output in <strong>distribution-free coverage guarantees</strong>. Instead of raw percentiles, every statement carries a mathematical guarantee:</p>
+
+      <div class="mt-6 space-y-3 not-prose">
+        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-bold text-green-400">P50 cost: $2.4M, P90 cost: $2.8M</p>
+          <p class="mt-1 text-xs text-gray-500">with guaranteed 90% coverage</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-bold text-amber-400">85% probability OTIF exceeds 95%</p>
+          <p class="mt-1 text-xs text-gray-500">a calibrated bound, not an estimate</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-bold text-red-400">Service level risk: 12% chance of dropping below 90% in Q3</p>
+          <p class="mt-1 text-xs text-gray-500">holds regardless of distribution</p>
+        </div>
+      </div>
+
+      <p>
+        This transforms the planning conversation. Instead of debating whether the plan is "right," you discuss whether the <strong>guaranteed probability distribution of outcomes</strong> is acceptable, and every agent's likelihood score is trustworthy by construction.
+      </p>
+
+      <h2>The Bottom Line</h2>
+
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 not-prose">
+        <div class="rounded-xl border border-red-500/30 bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-semibold text-red-400">Stop doing this:</p>
+          <ul class="mt-3 space-y-1 text-sm text-gray-400">
+            <li>&bull; Using averages for lead time calculations</li>
+            <li>&bull; Treating safety stock as a hard demand target</li>
+            <li>&bull; Assuming Normal distributions everywhere</li>
+            <li>&bull; Debating whether the plan is "right"</li>
+          </ul>
+        </div>
+        <div class="rounded-xl border border-green-500/30 bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-semibold text-green-400">Start doing this:</p>
+          <ul class="mt-3 space-y-1 text-sm text-gray-400">
+            <li>&bull; Fitting actual distributions to your data</li>
+            <li>&bull; Using inventory buffers as uncertainty absorbers</li>
+            <li>&bull; Applying Monte Carlo simulation for scenarios</li>
+            <li>&bull; Asking "what's the probability the plan works?"</li>
+          </ul>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <CTA title="See stochastic planning in action" description="Run Monte Carlo simulation on your data, see conformal prediction intervals, and explore the probabilistic scorecard." />
+</PageLayout>

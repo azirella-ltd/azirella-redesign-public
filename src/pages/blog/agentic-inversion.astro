@@ -1,0 +1,186 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="The Agentic Inversion in Supply Chain"
+  description="Jordi Visser's thesis on how digital economic activity transitions from human-constrained labor to machine-driven execution - and what it means for planners."
+>
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/blog" class="text-sm font-medium text-gray-400 hover:text-white">&larr; Back to Blog</a>
+        <div class="mt-4 flex items-center gap-3">
+          <span class="inline-flex rounded-full bg-primary-500/10 px-3 py-1 text-xs font-medium text-primary-700">Industry</span>
+          <span class="text-sm text-gray-500">March 2026</span>
+        </div>
+        <h1 class="mt-3 text-4xl font-bold tracking-tight text-white">The Agentic Inversion in Supply Chain</h1>
+        <p class="mt-4 text-lg text-gray-400">
+          Jordi Visser's thesis on how digital economic activity transitions from human-constrained labor to machine-driven execution, and what it means for planners.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+
+      <h2>The Agentic Inversion</h2>
+      <p>
+        In February 2026, Jordi Visser published "The Agentic Inversion": a thesis on how digital economic activity transitions from human-constrained labor to machine-driven execution.
+      </p>
+
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">
+          "This is not automation (same tasks, faster). It's inversion: the structural shift in who performs economic work."
+        </p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">Jordi Visser</span>, "The Agentic Inversion"
+          <span class="ml-2 text-xs text-gray-600">(February 2026)</span>
+        </footer>
+      </blockquote>
+
+      <h3>The Key Variables of Inversion</h3>
+
+      <div class="mt-6 grid gap-4 sm:grid-cols-3 not-prose">
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <p class="text-xs text-gray-500">Traditional</p>
+          <p class="text-lg font-bold text-red-400">Labor</p>
+          <p class="my-2 text-gray-500">&darr;</p>
+          <p class="text-lg font-bold text-green-400">Compute</p>
+          <p class="text-xs text-gray-500">Inverted</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <p class="text-xs text-gray-500">Traditional</p>
+          <p class="text-lg font-bold text-red-400">Human Time</p>
+          <p class="my-2 text-gray-500">&darr;</p>
+          <p class="text-lg font-bold text-green-400">Machine Time</p>
+          <p class="text-xs text-gray-500">Inverted</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <p class="text-xs text-gray-500">Traditional</p>
+          <p class="text-lg font-bold text-red-400">Fatigue</p>
+          <p class="my-2 text-gray-500">&darr;</p>
+          <p class="text-lg font-bold text-green-400">Continuous</p>
+          <p class="text-xs text-gray-500">Inverted</p>
+        </div>
+      </div>
+
+      <p>When the cost of running an agent approaches zero, you deploy thousands.</p>
+
+      <h2>From Copilot to Autonomous</h2>
+      <p>The transition to autonomous planning is deliberate, not a switch flip:</p>
+
+      <div class="mt-6 space-y-3 not-prose">
+        <div class="flex items-start gap-4 rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-sm font-bold text-primary-400">1</span>
+          <div>
+            <p class="font-semibold text-accent-400">Copilot Mode</p>
+            <p class="mt-1 text-sm text-gray-400">AI recommends, human decides. Every recommendation comes with reasoning. Every human decision is recorded. <strong class="text-white">This is the training signal.</strong></p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4 rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-sm font-bold text-primary-400">2</span>
+          <div>
+            <p class="font-semibold text-accent-400">Supervised Autonomous</p>
+            <p class="mt-1 text-sm text-gray-400">AI decides within guardrails, human inspects. Guardrails tighten as confidence grows. <strong class="text-white">Override patterns reveal where human judgment adds value.</strong></p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4 rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-sm font-bold text-primary-400">3</span>
+          <div>
+            <p class="font-semibold text-accent-400">Fully Autonomous</p>
+            <p class="mt-1 text-sm text-gray-400">AI decides within expanded guardrails. <strong class="text-white">Humans focus on governance, exception inspection, and strategic decisions</strong> that require creativity and judgment.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>The Judgment Layer &amp; Reinforcement Learning</h2>
+
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">
+          "The competitive moat is not the technology. It's the judgment layer. When human overrides are captured with reasoning, scored against outcomes, and fed back into agent training, the result is a self-reinforcing knowledge asset unique to each organization."
+        </p>
+      </blockquote>
+
+      <p>
+        This is reinforcement learning in practice: agents take actions, observe outcomes, and adjust their policies to maximize decision quality over time.
+      </p>
+      <p>
+        Unlike traditional planning systems that run the same logic regardless of results, Autonomy's agents learn from every cycle:
+      </p>
+
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 not-prose">
+        <div class="rounded-xl border-l-4 border-red-500 bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-semibold text-red-400">A purchase order arrived late</p>
+          <p class="mt-2 text-sm text-gray-400">&rarr; Teaches the lead time model</p>
+        </div>
+        <div class="rounded-xl border-l-4 border-green-500 bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+          <p class="text-sm font-semibold text-green-400">A safety stock override prevented a stockout</p>
+          <p class="mt-2 text-sm text-gray-400">&rarr; Recalibrates the buffer policy</p>
+        </div>
+      </div>
+
+      <p><strong>The system gets measurably better every day.</strong></p>
+
+      <h3>Override Quality Tracking</h3>
+      <p>Each user's override quality is tracked per decision type:</p>
+      <ul>
+        <li>Overrides that <strong>consistently improve outcomes</strong> get higher training weight</li>
+        <li>Overrides that <strong>hurt outcomes</strong> are surfaced for coaching</li>
+        <li>The system learns not just <em>what</em> to decide, but <strong>whose judgment to trust on which decisions</strong></li>
+      </ul>
+
+      <h2>The Overlap Moment</h2>
+
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">
+          "We are in the 'overlap moment': the unstable period where human and machine economies merge."
+        </p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">Jordi Visser</span>, "The Agentic Inversion"
+          <span class="ml-2 text-xs text-gray-600">(February 2026)</span>
+        </footer>
+      </blockquote>
+
+      <p>
+        Humans remain as overseers, but the gravitational center shifts to autonomous execution. <strong>The organizations that capture human judgment during this overlap will have the strongest autonomous systems when the transition completes.</strong>
+      </p>
+
+      <h3>The Asymmetry That Makes This Irreversible</h3>
+
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 not-prose">
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-4xl font-bold text-gray-400">40 hrs</div>
+          <p class="mt-2 text-sm font-semibold text-white">Human planner per week</p>
+          <p class="mt-1 text-xs text-gray-500">Needs sleep, holidays, lunch</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-4xl font-bold text-amber-400">168 hrs</div>
+          <p class="mt-2 text-sm font-semibold text-white">Agent per week</p>
+          <p class="mt-1 text-xs text-gray-500">Continuous, tireless, consistent</p>
+        </div>
+      </div>
+
+      <p>
+        While your planners rest, agents are observing, learning, and acting. They take care of the repetitive and mundane tasks so that when your team arrives each morning, they can focus entirely on the decisions that truly need human insight: the novel, the ambiguous, the strategic.
+      </p>
+
+      <h2>Implications for Supply Chain Leaders</h2>
+      <p>
+        The agentic inversion is not a future prediction: it's happening now. The question for supply chain leaders is not whether to adopt autonomous agents, but how to capture the maximum institutional knowledge during the transition.
+      </p>
+      <p><strong>The playbook is clear:</strong></p>
+      <ol>
+        <li><strong>Start in copilot mode</strong> - capture every human decision as training data</li>
+        <li><strong>Measure override quality</strong> - learn whose judgment adds value where</li>
+        <li><strong>Expand autonomy progressively</strong> - governed by measured decision quality, not arbitrary trust</li>
+        <li><strong>Build the judgment layer</strong> - this becomes your unique, non-replicable competitive advantage</li>
+      </ol>
+
+    </div>
+  </section>
+
+  <CTA title="Start building your judgment layer" description="See how Autonomy captures human expertise and transforms it into autonomous decision-making capability." />
+</PageLayout>
