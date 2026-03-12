@@ -56,25 +56,6 @@ import Card from '../ui/Card.astro';
         </ul>
       </Card>
 
-      <Card href="/autonomy/stochastic" class="group">
-        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-accent-500/10 text-3xl transition-colors group-hover:bg-accent-500/20">
-          <svg class="h-7 w-7 text-accent-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-          </svg>
-        </div>
-        <h3 class="mt-4 text-xl font-semibold text-white">Stochastic Planning</h3>
-        <p class="mt-2 text-gray-400">
-          Plan with uncertainty, not despite it. Monte Carlo simulation
-          across 1,000+ scenarios generates the training data for agents
-          and the calibration sets that power conformal prediction guarantees.
-        </p>
-        <ul class="mt-4 space-y-1.5 text-sm text-gray-500">
-          <li>20 distribution types</li>
-          <li>Monte Carlo scenario generation</li>
-          <li>Feeds conformal prediction calibration</li>
-        </ul>
-      </Card>
-
       <Card href="/autonomy/conformal-prediction" class="group">
         <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-emerald-500/10 text-3xl transition-colors group-hover:bg-emerald-500/20">
           <svg class="h-7 w-7 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
@@ -82,14 +63,35 @@ import Card from '../ui/Card.astro';
         <h3 class="mt-4 text-xl font-semibold text-white">Conformal Prediction</h3>
         <p class="mt-2 text-gray-400">
           Every agent decision carries a distribution-free likelihood guarantee.
-          When the system says 90% likely, it means the true outcome falls
-          within bounds at least 90% of the time — no distributional assumptions required.
+          Stochastic planning generates the calibration data; conformal prediction
+          wraps it in mathematical coverage bounds that hold regardless of distribution.
         </p>
         <ul class="mt-4 space-y-1.5 text-sm text-gray-500">
           <li>Distribution-free coverage guarantees</li>
-          <li>Model-agnostic — wraps any predictor</li>
+          <li>Powered by stochastic simulation data</li>
           <li>Adaptive for non-stationary data</li>
           <li>Principled human escalation</li>
+        </ul>
+      </Card>
+
+      <Card href="/autonomy/simulation" class="group">
+        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-accent-500/10 text-3xl transition-colors group-hover:bg-accent-500/20">
+          <svg class="h-7 w-7 text-accent-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+          </svg>
+        </div>
+        <h3 class="mt-4 text-xl font-semibold text-white">Digital Twin</h3>
+        <p class="mt-2 text-gray-400">
+          A complete simulation of your supply chain that generates the data
+          everything else depends on. Monte Carlo simulation across 1,000+
+          scenarios produces training data for agents and calibration sets
+          for conformal prediction.
+        </p>
+        <ul class="mt-4 space-y-1.5 text-sm text-gray-500">
+          <li>20 distribution types</li>
+          <li>Monte Carlo scenario generation</li>
+          <li>Agent training data &amp; counterfactual simulation</li>
+          <li>Conformal prediction calibration sets</li>
         </ul>
       </Card>
     </div>
