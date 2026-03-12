@@ -5,7 +5,7 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Context Engine"
-  description="How Autonomy absorbs organizational knowledge from strategy documents, annual reports, market analysis, and executive directives to set agent context via RAG."
+  description="Three input channels - documents, natural language directives, and email signal intelligence - give Autonomy agents the organizational context they need to make grounded decisions."
 >
   <section class="section-padding bg-surface">
     <div class="container-wide">
@@ -13,20 +13,272 @@ import CTA from '../../components/sections/CTA.astro';
         <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
         <h1 class="mt-4 text-4xl font-bold tracking-tight text-white">Context Engine</h1>
         <p class="mt-4 text-lg text-gray-400">
-          Agents don't operate in a vacuum. Every decision happens within a strategic
-          context that comes from outside the transactional system: annual reports,
-          strategy documents, operating models, market analysis, executive directives.
-          The Context Engine turns unstructured organizational knowledge into actionable
-          agent context via Retrieval-Augmented Generation (RAG).
+          Agents don't operate in a vacuum. Every decision happens within an
+          organizational context that comes from outside the transactional system.
+          The Context Engine absorbs that context through three channels -
+          documents, natural language directives, and email signals - and routes
+          it to the right agents at the right layer.
         </p>
       </div>
+    </div>
+  </section>
+
+  <!-- Three Channels Overview -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <h2 class="text-center text-3xl font-bold text-white">Three Input Channels</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+        Each channel captures a different type of organizational signal, processes it through
+        language understanding, and routes context to the appropriate decision layer.
+      </p>
+
+      <div class="mx-auto mt-12 grid max-w-5xl gap-6 lg:grid-cols-3">
+        <!-- Channel 1: Documents -->
+        <div class="rounded-xl bg-white/[0.07] p-6 ring-1 ring-white/[0.08]">
+          <div class="flex items-center gap-3">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-500/15 ring-1 ring-accent-500/30">
+              <svg class="h-5 w-5 text-accent-400" viewBox="0 0 16 16" fill="currentColor"><path d="M4 1h8a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V2a1 1 0 011-1zm1 2v2h6V3H5zm0 4v1h6V7H5zm0 3v1h4v-1H5z"/></svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-white">Documents &amp; RAG</h3>
+              <div class="text-[10px] font-medium uppercase tracking-wider text-accent-400/70">Passive strategic context</div>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-gray-400">
+            Annual reports, strategy documents, operating models, market analysis,
+            and executive memos are ingested, chunked, embedded, and retrieved at
+            decision time via RAG. This gives agents the strategic backdrop they
+            need without explicit human intervention.
+          </p>
+          <div class="mt-4 space-y-1.5">
+            <div class="flex items-center gap-2 text-xs text-gray-400">
+              <span class="h-1 w-1 rounded-full bg-accent-400/50"></span>
+              Change-triggered re-indexing
+            </div>
+            <div class="flex items-center gap-2 text-xs text-gray-400">
+              <span class="h-1 w-1 rounded-full bg-accent-400/50"></span>
+              Time-decay weighting for freshness
+            </div>
+            <div class="flex items-center gap-2 text-xs text-gray-400">
+              <span class="h-1 w-1 rounded-full bg-accent-400/50"></span>
+              Routes context to all decision layers
+            </div>
+          </div>
+        </div>
+
+        <!-- Channel 2: Talk to Me -->
+        <div class="rounded-xl bg-white/[0.07] p-6 ring-1 ring-white/[0.08]">
+          <div class="flex items-center gap-3">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-500/15 ring-1 ring-accent-500/30">
+              <svg class="h-5 w-5 text-accent-400" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H6l-3 3V12H4a2 2 0 01-2-2V2zm3 2v1h6V4H5zm0 3v1h4V7H5z"/></svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-white">Talk to Me</h3>
+              <div class="text-[10px] font-medium uppercase tracking-wider text-accent-400/70">Active human directives</div>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-gray-400">
+            Users issue directives in plain language. The system parses intent,
+            classifies urgency, asks smart clarifying questions when needed,
+            and routes the directive to the correct decision layer based on
+            the user's organizational role.
+          </p>
+          <div class="mt-4 space-y-1.5">
+            <div class="flex items-center gap-2 text-xs text-gray-400">
+              <span class="h-1 w-1 rounded-full bg-accent-400/50"></span>
+              Role-based routing (VP, Director, Manager, Analyst)
+            </div>
+            <div class="flex items-center gap-2 text-xs text-gray-400">
+              <span class="h-1 w-1 rounded-full bg-accent-400/50"></span>
+              Auto-apply when confidence is high enough
+            </div>
+            <div class="flex items-center gap-2 text-xs text-gray-400">
+              <span class="h-1 w-1 rounded-full bg-accent-400/50"></span>
+              Smart clarification when intent is ambiguous
+            </div>
+          </div>
+        </div>
+
+        <!-- Channel 3: Email Signals -->
+        <div class="rounded-xl bg-white/[0.07] p-6 ring-1 ring-white/[0.08]">
+          <div class="flex items-center gap-3">
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-500/15 ring-1 ring-accent-500/30">
+              <svg class="h-5 w-5 text-accent-400" viewBox="0 0 16 16" fill="currentColor"><path d="M1 3a1 1 0 011-1h12a1 1 0 011 1v10a1 1 0 01-1 1H2a1 1 0 01-1-1V3zm1 0l6 4.5L14 3H2zm0 1.5V13h12V4.5L8 9 2 4.5z"/></svg>
+            </div>
+            <div>
+              <h3 class="text-lg font-semibold text-white">Email Signals</h3>
+              <div class="text-[10px] font-medium uppercase tracking-wider text-accent-400/70">Automated signal intelligence</div>
+            </div>
+          </div>
+          <p class="mt-4 text-sm text-gray-400">
+            Automated inbox monitoring classifies inbound emails into signal
+            types - demand changes, supply disruptions, lead time shifts, price
+            changes, quality issues - and routes each signal to the appropriate
+            execution agent for immediate action.
+          </p>
+          <div class="mt-4 space-y-1.5">
+            <div class="flex items-center gap-2 text-xs text-gray-400">
+              <span class="h-1 w-1 rounded-full bg-accent-400/50"></span>
+              12 signal types with auto-classification
+            </div>
+            <div class="flex items-center gap-2 text-xs text-gray-400">
+              <span class="h-1 w-1 rounded-full bg-accent-400/50"></span>
+              Routes directly to specific execution agents
+            </div>
+            <div class="flex items-center gap-2 text-xs text-gray-400">
+              <span class="h-1 w-1 rounded-full bg-accent-400/50"></span>
+              Privacy-safe - extracts signals, not content
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Talk to Me Detail -->
+  <section class="section-padding bg-surface">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+      <h2>Talk to Me - Natural Language Directives</h2>
+      <p>
+        Supply chain decisions are shaped by context that lives in people's heads -
+        a VP who just left a board meeting, a category manager who heard pricing
+        rumors, a plant director managing a labor constraint. Talk to Me gives
+        these stakeholders a direct channel to influence agent behavior without
+        writing rules or filing tickets.
+      </p>
+
+      <h3>How It Works</h3>
+      <p>
+        A user types or speaks a directive in plain language. The system parses the
+        intent, extracts structured parameters (products, regions, time horizons,
+        constraints), and classifies the directive by type and urgency. If anything
+        is ambiguous, the system asks a targeted clarifying question rather than
+        guessing wrong.
+      </p>
+
+      <h3>Role-Based Routing</h3>
+      <p>
+        Directives are routed to decision layers based on the user's organizational role,
+        ensuring that influence matches authority:
+      </p>
+      <ul>
+        <li><strong>VP / C-suite</strong> - Routes to the strategic layer. Directives affect
+          policy parameters, risk tolerances, and cross-functional priorities across the
+          entire network.</li>
+        <li><strong>Director</strong> - Routes to the tactical layer. Directives adjust
+          demand/supply planning parameters, sourcing preferences, and inventory
+          policies within a business unit or region.</li>
+        <li><strong>Manager</strong> - Routes to the operational layer. Directives influence
+          site-level coordination, shift priorities, and cross-function trade-offs.</li>
+        <li><strong>Analyst</strong> - Routes to the execution layer. Directives adjust
+          specific agent behaviors for individual orders, suppliers, or products.</li>
+      </ul>
+
+      <h3>Confidence Gating</h3>
+      <p>
+        Not every directive is auto-applied. The system evaluates confidence in its
+        understanding of the user's intent. High-confidence directives are applied
+        automatically with a notification. Lower-confidence interpretations are
+        presented back to the user for confirmation before taking effect. Over time,
+        Bayesian effectiveness tracking learns which directive patterns produce good
+        outcomes and adjusts confidence thresholds accordingly.
+      </p>
+    </div>
+  </section>
+
+  <!-- Email Signals Detail -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+      <h2>Email Signal Intelligence</h2>
+      <p>
+        Critical supply chain signals arrive by email hours or days before they
+        appear in transactional systems. A supplier mentions lead time extension
+        in a reply. A customer hints at a large order. A logistics provider flags
+        port congestion. Email Signal Intelligence captures these signals
+        automatically so agents can act before the data hits ERP.
+      </p>
+
+      <h3>Signal Classification</h3>
+      <p>
+        Inbound emails are classified into 12 signal types, each routed to the
+        agent best positioned to act:
+      </p>
+      <div class="not-prose mt-6 grid gap-2 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">Demand Increase</div>
+          <div class="text-[10px] text-gray-500">Forecast uplift, new orders</div>
+        </div>
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">Demand Decrease</div>
+          <div class="text-[10px] text-gray-500">Order cancellation, downturn</div>
+        </div>
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">Supply Disruption</div>
+          <div class="text-[10px] text-gray-500">Force majeure, shortages</div>
+        </div>
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">Lead Time Change</div>
+          <div class="text-[10px] text-gray-500">Extension, compression</div>
+        </div>
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">Price Change</div>
+          <div class="text-[10px] text-gray-500">Increases, surcharges, discounts</div>
+        </div>
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">Quality Issue</div>
+          <div class="text-[10px] text-gray-500">Complaints, non-conformance</div>
+        </div>
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">New Product</div>
+          <div class="text-[10px] text-gray-500">Launches, substitutions</div>
+        </div>
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">Discontinuation</div>
+          <div class="text-[10px] text-gray-500">EOL notices, phase-outs</div>
+        </div>
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">Order Exception</div>
+          <div class="text-[10px] text-gray-500">Delays, partial shipments</div>
+        </div>
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">Capacity Change</div>
+          <div class="text-[10px] text-gray-500">Plant shifts, expansions</div>
+        </div>
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">Regulatory</div>
+          <div class="text-[10px] text-gray-500">Compliance, tariffs, sanctions</div>
+        </div>
+        <div class="rounded-lg bg-white/[0.05] px-3 py-2 ring-1 ring-white/[0.08]">
+          <div class="text-xs font-semibold text-white">General Inquiry</div>
+          <div class="text-[10px] text-gray-500">Status requests, information</div>
+        </div>
+      </div>
+
+      <h3>Privacy by Design</h3>
+      <p>
+        Email Signal Intelligence extracts structured signals from email content
+        but never stores the full email body. Only the classified signal type,
+        extracted parameters (SKU, quantity, date, supplier), and confidence
+        score are retained. The original email content remains in the user's
+        inbox. Consent is explicit, opt-in, and revocable at any time.
+      </p>
+
+      <h3>Confidence-Based Routing</h3>
+      <p>
+        Each classified signal carries a confidence score. High-confidence
+        signals are routed directly to the relevant execution agent - a supply
+        disruption signal goes to the Purchase Order agent, a quality issue to
+        the Quality agent. Lower-confidence signals are surfaced for human
+        review before routing. This prevents false positives from triggering
+        automated actions while ensuring genuine signals reach agents fast.
+      </p>
     </div>
   </section>
 
   <!-- RAG Pipeline Visualization -->
   <section class="section-padding bg-surface">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-bold text-white">From Documents to Decisions</h2>
+      <h2 class="text-center text-3xl font-bold text-white">Document Pipeline - From Text to Decisions</h2>
       <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
         Unstructured knowledge flows through four stages before reaching agents as grounded, relevant context.
       </p>
@@ -34,86 +286,86 @@ import CTA from '../../components/sections/CTA.astro';
         <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-lg" style="background:#13131A;">
 
           <!-- Stage 1: Sources -->
-          <text x="110" y="30" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="0.05em">INGEST</text>
+          <text x="110" y="30" text-anchor="middle" fill="#facc15" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="0.05em">INGEST</text>
 
-          <rect x="30" y="42" width="160" height="36" rx="6" fill="rgba(56,189,248,0.06)" stroke="#38bdf8" stroke-width="1"/>
-          <text x="110" y="62" text-anchor="middle" fill="#7dd3fc" font-size="10" font-weight="500" font-family="system-ui">Annual Reports</text>
+          <rect x="30" y="42" width="160" height="36" rx="6" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1"/>
+          <text x="110" y="62" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="500" font-family="system-ui">Annual Reports</text>
           <text x="110" y="73" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">PDF, 10-K, Earnings</text>
 
-          <rect x="30" y="86" width="160" height="36" rx="6" fill="rgba(56,189,248,0.06)" stroke="#38bdf8" stroke-width="1"/>
-          <text x="110" y="106" text-anchor="middle" fill="#7dd3fc" font-size="10" font-weight="500" font-family="system-ui">Strategy Documents</text>
+          <rect x="30" y="86" width="160" height="36" rx="6" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1"/>
+          <text x="110" y="106" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="500" font-family="system-ui">Strategy Documents</text>
           <text x="110" y="117" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">3-year plan, OKRs, priorities</text>
 
-          <rect x="30" y="130" width="160" height="36" rx="6" fill="rgba(56,189,248,0.06)" stroke="#38bdf8" stroke-width="1"/>
-          <text x="110" y="150" text-anchor="middle" fill="#7dd3fc" font-size="10" font-weight="500" font-family="system-ui">Operating Model</text>
+          <rect x="30" y="130" width="160" height="36" rx="6" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1"/>
+          <text x="110" y="150" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="500" font-family="system-ui">Operating Model</text>
           <text x="110" y="161" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Org structure, RACI, policies</text>
 
-          <rect x="30" y="174" width="160" height="36" rx="6" fill="rgba(56,189,248,0.06)" stroke="#38bdf8" stroke-width="1"/>
-          <text x="110" y="194" text-anchor="middle" fill="#7dd3fc" font-size="10" font-weight="500" font-family="system-ui">Market Analysis</text>
+          <rect x="30" y="174" width="160" height="36" rx="6" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1"/>
+          <text x="110" y="194" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="500" font-family="system-ui">Market Analysis</text>
           <text x="110" y="205" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Competitors, trends, risk</text>
 
-          <rect x="30" y="218" width="160" height="36" rx="6" fill="rgba(56,189,248,0.06)" stroke="#38bdf8" stroke-width="1"/>
-          <text x="110" y="238" text-anchor="middle" fill="#7dd3fc" font-size="10" font-weight="500" font-family="system-ui">Executive Directives</text>
+          <rect x="30" y="218" width="160" height="36" rx="6" fill="rgba(250,204,21,0.06)" stroke="#facc15" stroke-width="1"/>
+          <text x="110" y="238" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="500" font-family="system-ui">Executive Directives</text>
           <text x="110" y="249" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Board decisions, memos</text>
 
-          <!-- Arrows: Sources → Chunk -->
-          <path d="M190 80 L240 155" stroke="#38bdf8" stroke-width="0.8" opacity="0.3"/>
-          <path d="M190 105 L240 155" stroke="#38bdf8" stroke-width="0.8" opacity="0.4"/>
-          <path d="M190 148 L240 158" stroke="#38bdf8" stroke-width="0.8" opacity="0.5"/>
-          <path d="M190 192 L240 165" stroke="#38bdf8" stroke-width="0.8" opacity="0.4"/>
-          <path d="M190 236 L240 170" stroke="#38bdf8" stroke-width="0.8" opacity="0.3"/>
+          <!-- Arrows: Sources to Chunk -->
+          <path d="M190 80 L240 155" stroke="#facc15" stroke-width="0.8" opacity="0.3"/>
+          <path d="M190 105 L240 155" stroke="#facc15" stroke-width="0.8" opacity="0.4"/>
+          <path d="M190 148 L240 158" stroke="#facc15" stroke-width="0.8" opacity="0.5"/>
+          <path d="M190 192 L240 165" stroke="#facc15" stroke-width="0.8" opacity="0.4"/>
+          <path d="M190 236 L240 170" stroke="#facc15" stroke-width="0.8" opacity="0.3"/>
 
           <!-- Stage 2: Chunk & Embed -->
-          <text x="310" y="30" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="0.05em">CHUNK &amp; EMBED</text>
+          <text x="310" y="30" text-anchor="middle" fill="#facc15" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="0.05em">CHUNK &amp; EMBED</text>
 
-          <rect x="240" y="42" width="140" height="230" rx="8" fill="rgba(56,189,248,0.04)" stroke="#38bdf8" stroke-width="0.8" stroke-dasharray="4,3"/>
+          <rect x="240" y="42" width="140" height="230" rx="8" fill="rgba(250,204,21,0.04)" stroke="#facc15" stroke-width="0.8" stroke-dasharray="4,3"/>
 
           <!-- Chunk blocks -->
-          <rect x="255" y="58" width="110" height="22" rx="3" fill="rgba(56,189,248,0.1)" stroke="#38bdf8" stroke-width="0.6"/>
-          <text x="310" y="72" text-anchor="middle" fill="#7dd3fc" font-size="8" font-family="system-ui">Semantic chunking</text>
+          <rect x="255" y="58" width="110" height="22" rx="3" fill="rgba(250,204,21,0.1)" stroke="#facc15" stroke-width="0.6"/>
+          <text x="310" y="72" text-anchor="middle" fill="#fef3c7" font-size="8" font-family="system-ui">Semantic chunking</text>
 
-          <rect x="255" y="88" width="110" height="22" rx="3" fill="rgba(56,189,248,0.1)" stroke="#38bdf8" stroke-width="0.6"/>
-          <text x="310" y="102" text-anchor="middle" fill="#7dd3fc" font-size="8" font-family="system-ui">Metadata tagging</text>
+          <rect x="255" y="88" width="110" height="22" rx="3" fill="rgba(250,204,21,0.1)" stroke="#facc15" stroke-width="0.6"/>
+          <text x="310" y="102" text-anchor="middle" fill="#fef3c7" font-size="8" font-family="system-ui">Metadata tagging</text>
 
-          <rect x="255" y="118" width="110" height="22" rx="3" fill="rgba(56,189,248,0.1)" stroke="#38bdf8" stroke-width="0.6"/>
-          <text x="310" y="132" text-anchor="middle" fill="#7dd3fc" font-size="8" font-family="system-ui">Entity extraction</text>
+          <rect x="255" y="118" width="110" height="22" rx="3" fill="rgba(250,204,21,0.1)" stroke="#facc15" stroke-width="0.6"/>
+          <text x="310" y="132" text-anchor="middle" fill="#fef3c7" font-size="8" font-family="system-ui">Entity extraction</text>
 
-          <!-- Embedding visualization: dots in vector space -->
+          <!-- Embedding visualization -->
           <text x="310" y="162" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Vector embeddings</text>
-          <circle cx="270" cy="180" r="2.5" fill="#38bdf8" opacity="0.6"/>
-          <circle cx="290" cy="190" r="2.5" fill="#38bdf8" opacity="0.4"/>
-          <circle cx="310" cy="175" r="2.5" fill="#38bdf8" opacity="0.7"/>
-          <circle cx="325" cy="195" r="2.5" fill="#38bdf8" opacity="0.5"/>
-          <circle cx="345" cy="182" r="2.5" fill="#38bdf8" opacity="0.6"/>
-          <circle cx="280" cy="205" r="2.5" fill="#38bdf8" opacity="0.3"/>
-          <circle cx="305" cy="210" r="2.5" fill="#38bdf8" opacity="0.5"/>
-          <circle cx="335" cy="215" r="2.5" fill="#38bdf8" opacity="0.4"/>
-          <circle cx="260" cy="220" r="2.5" fill="#38bdf8" opacity="0.3"/>
-          <circle cx="350" cy="205" r="2.5" fill="#38bdf8" opacity="0.35"/>
-          <circle cx="295" cy="230" r="2.5" fill="#38bdf8" opacity="0.4"/>
-          <circle cx="320" cy="240" r="2.5" fill="#38bdf8" opacity="0.3"/>
-          <circle cx="270" cy="245" r="2.5" fill="#38bdf8" opacity="0.25"/>
-          <circle cx="345" cy="238" r="2.5" fill="#38bdf8" opacity="0.35"/>
+          <circle cx="270" cy="180" r="2.5" fill="#facc15" opacity="0.6"/>
+          <circle cx="290" cy="190" r="2.5" fill="#facc15" opacity="0.4"/>
+          <circle cx="310" cy="175" r="2.5" fill="#facc15" opacity="0.7"/>
+          <circle cx="325" cy="195" r="2.5" fill="#facc15" opacity="0.5"/>
+          <circle cx="345" cy="182" r="2.5" fill="#facc15" opacity="0.6"/>
+          <circle cx="280" cy="205" r="2.5" fill="#facc15" opacity="0.3"/>
+          <circle cx="305" cy="210" r="2.5" fill="#facc15" opacity="0.5"/>
+          <circle cx="335" cy="215" r="2.5" fill="#facc15" opacity="0.4"/>
+          <circle cx="260" cy="220" r="2.5" fill="#facc15" opacity="0.3"/>
+          <circle cx="350" cy="205" r="2.5" fill="#facc15" opacity="0.35"/>
+          <circle cx="295" cy="230" r="2.5" fill="#facc15" opacity="0.4"/>
+          <circle cx="320" cy="240" r="2.5" fill="#facc15" opacity="0.3"/>
+          <circle cx="270" cy="245" r="2.5" fill="#facc15" opacity="0.25"/>
+          <circle cx="345" cy="238" r="2.5" fill="#facc15" opacity="0.35"/>
 
-          <!-- Arrow: Embed → Retrieve -->
-          <path d="M380 158 L420 158" stroke="#38bdf8" stroke-width="1.2" marker-end="url(#arrow-rag)"/>
+          <!-- Arrow: Embed to Retrieve -->
+          <path d="M380 158 L420 158" stroke="#facc15" stroke-width="1.2" marker-end="url(#arrow-rag)"/>
           <defs>
-            <marker id="arrow-rag" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#38bdf8"/></marker>
+            <marker id="arrow-rag" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="#facc15"/></marker>
           </defs>
 
           <!-- Stage 3: Retrieve -->
-          <text x="500" y="30" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="0.05em">RETRIEVE</text>
+          <text x="500" y="30" text-anchor="middle" fill="#facc15" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="0.05em">RETRIEVE</text>
 
-          <rect x="420" y="42" width="160" height="230" rx="8" fill="rgba(56,189,248,0.04)" stroke="#38bdf8" stroke-width="0.8" stroke-dasharray="4,3"/>
+          <rect x="420" y="42" width="160" height="230" rx="8" fill="rgba(250,204,21,0.04)" stroke="#facc15" stroke-width="0.8" stroke-dasharray="4,3"/>
 
-          <!-- Query arrow coming in -->
+          <!-- Query arrow -->
           <text x="500" y="62" text-anchor="middle" fill="#facc15" font-size="9" font-weight="500" font-family="system-ui">Agent decision query</text>
           <path d="M500 68 L500 85" stroke="#facc15" stroke-width="1" marker-end="url(#arrow-query)"/>
           <defs>
             <marker id="arrow-query" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto"><path d="M0,0 L6,2.5 L0,5" fill="#facc15"/></marker>
           </defs>
 
-          <!-- Similarity search visualization -->
+          <!-- Similarity search -->
           <rect x="440" y="88" width="120" height="30" rx="4" fill="rgba(250,204,21,0.08)" stroke="#facc15" stroke-width="0.8"/>
           <text x="500" y="107" text-anchor="middle" fill="#fef9c3" font-size="9" font-family="system-ui">Similarity search</text>
 
@@ -129,16 +381,16 @@ import CTA from '../../components/sections/CTA.astro';
 
           <!-- Reranking -->
           <text x="500" y="222" text-anchor="middle" fill="#6b7280" font-size="8" font-family="system-ui">Reranking + filtering</text>
-          <rect x="455" y="228" width="90" height="20" rx="3" fill="rgba(56,189,248,0.08)" stroke="#38bdf8" stroke-width="0.6"/>
-          <text x="500" y="241" text-anchor="middle" fill="#7dd3fc" font-size="8" font-family="system-ui">Context window</text>
+          <rect x="455" y="228" width="90" height="20" rx="3" fill="rgba(250,204,21,0.08)" stroke="#facc15" stroke-width="0.6"/>
+          <text x="500" y="241" text-anchor="middle" fill="#fef3c7" font-size="8" font-family="system-ui">Context window</text>
 
-          <!-- Arrow: Retrieve → Inject -->
-          <path d="M580 158 L620 158" stroke="#38bdf8" stroke-width="1.2" marker-end="url(#arrow-rag)"/>
+          <!-- Arrow: Retrieve to Inject -->
+          <path d="M580 158 L620 158" stroke="#facc15" stroke-width="1.2" marker-end="url(#arrow-rag)"/>
 
-          <!-- Stage 4: Inject into Agent -->
-          <text x="710" y="30" text-anchor="middle" fill="#38bdf8" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="0.05em">CONTEXT INJECTION</text>
+          <!-- Stage 4: Inject -->
+          <text x="710" y="30" text-anchor="middle" fill="#facc15" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="0.05em">CONTEXT INJECTION</text>
 
-          <rect x="620" y="42" width="160" height="230" rx="8" fill="rgba(56,189,248,0.04)" stroke="#38bdf8" stroke-width="0.8" stroke-dasharray="4,3"/>
+          <rect x="620" y="42" width="160" height="230" rx="8" fill="rgba(250,204,21,0.04)" stroke="#facc15" stroke-width="0.8" stroke-dasharray="4,3"/>
 
           <!-- Agent decision context -->
           <rect x="640" y="60" width="120" height="70" rx="5" fill="rgba(192,132,252,0.08)" stroke="#c084fc" stroke-width="1"/>
@@ -148,11 +400,11 @@ import CTA from '../../components/sections/CTA.astro';
           <text x="700" y="114" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">+ guardrails</text>
 
           <!-- Plus sign -->
-          <text x="700" y="145" text-anchor="middle" fill="#38bdf8" font-size="16" font-weight="bold" font-family="system-ui">+</text>
+          <text x="700" y="145" text-anchor="middle" fill="#facc15" font-size="16" font-weight="bold" font-family="system-ui">+</text>
 
           <!-- RAG context block -->
-          <rect x="640" y="152" width="120" height="56" rx="5" fill="rgba(56,189,248,0.08)" stroke="#38bdf8" stroke-width="1"/>
-          <text x="700" y="170" text-anchor="middle" fill="#7dd3fc" font-size="10" font-weight="600" font-family="system-ui">RAG Context</text>
+          <rect x="640" y="152" width="120" height="56" rx="5" fill="rgba(250,204,21,0.08)" stroke="#facc15" stroke-width="1"/>
+          <text x="700" y="170" text-anchor="middle" fill="#fef3c7" font-size="10" font-weight="600" font-family="system-ui">RAG Context</text>
           <text x="700" y="184" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">Strategic priorities</text>
           <text x="700" y="195" text-anchor="middle" fill="#9ca3af" font-size="8" font-family="system-ui">+ org constraints</text>
 
@@ -168,137 +420,85 @@ import CTA from '../../components/sections/CTA.astro';
 
           <!-- Pipeline flow label -->
           <path d="M50 290 L750 290" stroke="#2A2A38" stroke-width="0.5" stroke-dasharray="4,4"/>
-          <text x="400" y="318" text-anchor="middle" fill="#38bdf8" font-size="10" font-weight="500" font-family="system-ui" opacity="0.6">Continuous pipeline - documents flow left to right, freshness guaranteed</text>
+          <text x="400" y="318" text-anchor="middle" fill="#facc15" font-size="10" font-weight="500" font-family="system-ui" opacity="0.6">Continuous pipeline - documents flow left to right, freshness guaranteed</text>
 
-          <!-- Feedback loop arrow at bottom -->
+          <!-- Feedback loop arrow -->
           <path d="M720 275 Q720 340 400 350 Q80 340 80 275" stroke="#c084fc" stroke-width="0.8" stroke-dasharray="4,3" fill="none" opacity="0.3"/>
           <text x="400" y="365" text-anchor="middle" fill="#c084fc" font-size="8" font-family="system-ui" opacity="0.5">Decision outcomes inform future context relevance scoring</text>
 
           <!-- Stage numbers -->
-          <circle cx="110" cy="290" r="10" fill="rgba(56,189,248,0.15)" stroke="#38bdf8" stroke-width="0.8"/>
-          <text x="110" y="293" text-anchor="middle" fill="#38bdf8" font-size="9" font-weight="bold" font-family="system-ui">1</text>
-          <circle cx="310" cy="290" r="10" fill="rgba(56,189,248,0.15)" stroke="#38bdf8" stroke-width="0.8"/>
-          <text x="310" y="293" text-anchor="middle" fill="#38bdf8" font-size="9" font-weight="bold" font-family="system-ui">2</text>
-          <circle cx="500" cy="290" r="10" fill="rgba(56,189,248,0.15)" stroke="#38bdf8" stroke-width="0.8"/>
-          <text x="500" y="293" text-anchor="middle" fill="#38bdf8" font-size="9" font-weight="bold" font-family="system-ui">3</text>
-          <circle cx="700" cy="290" r="10" fill="rgba(56,189,248,0.15)" stroke="#38bdf8" stroke-width="0.8"/>
-          <text x="700" y="293" text-anchor="middle" fill="#38bdf8" font-size="9" font-weight="bold" font-family="system-ui">4</text>
+          <circle cx="110" cy="290" r="10" fill="rgba(250,204,21,0.15)" stroke="#facc15" stroke-width="0.8"/>
+          <text x="110" y="293" text-anchor="middle" fill="#facc15" font-size="9" font-weight="bold" font-family="system-ui">1</text>
+          <circle cx="310" cy="290" r="10" fill="rgba(250,204,21,0.15)" stroke="#facc15" stroke-width="0.8"/>
+          <text x="310" y="293" text-anchor="middle" fill="#facc15" font-size="9" font-weight="bold" font-family="system-ui">2</text>
+          <circle cx="500" cy="290" r="10" fill="rgba(250,204,21,0.15)" stroke="#facc15" stroke-width="0.8"/>
+          <text x="500" y="293" text-anchor="middle" fill="#facc15" font-size="9" font-weight="bold" font-family="system-ui">3</text>
+          <circle cx="700" cy="290" r="10" fill="rgba(250,204,21,0.15)" stroke="#facc15" stroke-width="0.8"/>
+          <text x="700" y="293" text-anchor="middle" fill="#facc15" font-size="9" font-weight="bold" font-family="system-ui">4</text>
 
         </svg>
       </div>
     </div>
   </section>
 
+  <!-- Collaboration & Approval Workflows -->
   <section class="section-padding bg-surface-50">
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Why Agents Need Organizational Context</h2>
+      <h2>Collaboration &amp; Approval Workflows</h2>
       <p>
-        An agent deciding whether to expedite a purchase order has access to transactional
-        data: current inventory, demand forecast, supplier lead times. But it doesn't
-        inherently know that the CEO announced a margin improvement initiative last quarter,
-        that the board approved a new market entry requiring inventory pre-positioning,
-        or that a key competitor just filed for bankruptcy creating an acquisition opportunity.
-      </p>
-      <p>
-        This strategic context changes how the agent should weigh cost versus speed,
-        which products to prioritize, and what risk tolerance to apply. Without it,
-        agents optimize locally against stale assumptions. With it, every decision
-        aligns to current organizational intent.
+        Context doesn't just flow one way. When agents make decisions that require
+        human oversight, the Collaboration layer provides the channels for
+        discussion, approval, and escalation.
       </p>
 
-      <h2>What Gets Ingested</h2>
+      <h3>Threaded Conversations</h3>
       <p>
-        The Context Engine ingests five categories of organizational knowledge:
-      </p>
-      <ul>
-        <li><strong>Annual Reports &amp; Earnings</strong> - Financial targets, margin goals, growth expectations, capital allocation priorities</li>
-        <li><strong>Strategy Documents</strong> - 3-year plans, OKRs, strategic initiatives, market positioning, M&A activity</li>
-        <li><strong>Operating Model</strong> - Organizational structure, RACI matrices, approval authorities, escalation paths, policy documents</li>
-        <li><strong>Market Analysis</strong> - Competitive intelligence, demand trends, commodity forecasts, regulatory changes, geopolitical risk</li>
-        <li><strong>Executive Directives</strong> - Board decisions, C-suite memos, steering committee outcomes, ad-hoc priority changes</li>
-      </ul>
-
-      <h2>How It Works</h2>
-
-      <h3>1. Ingestion</h3>
-      <p>
-        Documents are uploaded or synced from connected sources (SharePoint, Google Drive,
-        Confluence, email). The system extracts text, tables, and structured data from
-        PDFs, presentations, spreadsheets, and documents. Change detection ensures
-        re-indexing happens automatically when source documents are updated.
+        Every agent decision, order, and plan is a first-class object that
+        supports threaded comments. Planners can discuss a forecast override,
+        question a sourcing decision, or flag an anomaly - all in context,
+        attached to the specific decision rather than buried in email or chat.
       </p>
 
-      <h3>2. Chunking &amp; Embedding</h3>
+      <h3>Configurable Approval Workflows</h3>
       <p>
-        Documents are split into semantically coherent chunks, not arbitrary fixed-size
-        blocks. Each chunk is tagged with metadata: source document, date, author,
-        document type, and extracted entities (products, regions, suppliers, KPIs).
-        Chunks are then embedded into a vector space where semantically similar
-        content clusters together.
+        Organizations define approval rules that match their governance structure.
+        A purchase order above a threshold requires manager sign-off. An expedite
+        decision that exceeds cost guardrails escalates to the director. A new
+        supplier qualification routes through procurement and quality. These
+        workflows are configurable per decision type, value threshold,
+        and risk level.
       </p>
 
-      <h3>3. Retrieval</h3>
+      <h3>Activity Feed</h3>
       <p>
-        When an agent faces a decision, the Context Engine formulates a query from
-        the decision context (product, location, decision type, current state) and
-        retrieves the most relevant chunks via similarity search. A reranking step
-        filters for recency, source authority, and relevance to the specific decision
-        type. Only the most pertinent context makes it into the agent's decision window.
+        A unified activity feed surfaces agent decisions, human overrides,
+        approval requests, and context changes in a single stream. Users see
+        what happened, why, and what context informed the decision - providing
+        the transparency that autonomous systems need to earn trust.
       </p>
+    </div>
+  </section>
 
-      <h3>4. Context Injection</h3>
-      <p>
-        Retrieved context is injected alongside the agent's transactional state,
-        policy parameters, and guardrails. The agent now has both the operational
-        data (what's happening) and the strategic context (what the organization
-        cares about) to make a grounded decision.
-      </p>
-
-      <h2>Context Freshness</h2>
-      <p>
-        Strategic context is not static. The Context Engine maintains freshness through:
-      </p>
-      <ul>
-        <li><strong>Change-triggered re-indexing</strong> - When source documents are updated, affected chunks are re-embedded within minutes</li>
-        <li><strong>Time-decay weighting</strong> - Recent directives carry more weight than older strategy documents when both are relevant</li>
-        <li><strong>Relevance feedback</strong> - Decision outcomes are tracked. Context chunks that consistently appear in high-quality decisions are boosted; those that correlate with poor outcomes are demoted</li>
-        <li><strong>Conflict resolution</strong> - When a new executive directive contradicts an older strategy document, the system flags the conflict and prioritizes the more recent, higher-authority source</li>
-      </ul>
-
-      <h2>Two Modes of Context Setting</h2>
-      <p>
-        Not all context flows through RAG. The Context Engine supports two complementary modes:
-      </p>
-      <ul>
-        <li>
-          <strong>Direct context setting</strong> - Explicit rules and parameters entered
-          by executives or planners. "Prioritize margin over volume in Q2."
-          "Cap expediting spend at $50K/week." These are deterministic guardrails
-          that agents must follow unconditionally.
-        </li>
-        <li>
-          <strong>RAG-retrieved context</strong> - Nuanced, unstructured knowledge that
-          shapes agent judgment within the guardrails. "The CEO emphasized supply
-          resilience in the last earnings call" influences how an agent weighs
-          dual-sourcing options, but doesn't override explicit cost ceilings.
-        </li>
-      </ul>
-      <p>
-        Direct context always takes precedence. RAG context influences within bounds.
-        This separation ensures that agent decisions are both strategically aligned
-        and governance-compliant.
-      </p>
-
+  <!-- What This Enables -->
+  <section class="section-padding bg-surface">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
       <h2>What This Enables</h2>
       <p>
-        With the Context Engine active, agents make decisions that reflect current
-        organizational reality:
+        With all three context channels active, agents make decisions that reflect
+        current organizational reality across every input mode:
       </p>
       <ul>
-        <li>A PO agent accelerates procurement of critical components after ingesting a board memo about a new product launch timeline</li>
-        <li>An inventory agent increases safety stock in a region after market analysis flags a competitor exit creating demand surge risk</li>
-        <li>A quality agent tightens acceptance criteria after an annual report emphasizes brand quality as a strategic differentiator</li>
-        <li>A maintenance agent defers non-critical work after an executive directive to minimize capex in the current quarter</li>
+        <li>A VP types "prioritize margin over volume for Q2" and the strategic layer
+          adjusts cost-service trade-offs across the entire network within minutes</li>
+        <li>An email from a supplier mentioning "extended lead times on component X"
+          is classified as a lead-time-change signal and routed to the PO agent,
+          which triggers alternate sourcing before the delay hits MRP</li>
+        <li>A board memo about a new market entry is ingested via RAG, and inventory
+          agents begin pre-positioning stock in the target region</li>
+        <li>A plant manager says "we're losing shift 3 next week" and the operational
+          layer redistributes production across remaining shifts and sister plants</li>
+        <li>A quality complaint email auto-routes to the Quality agent, which tightens
+          acceptance criteria and flags the supplier for inspection</li>
       </ul>
       <p>
         Each of these decisions would be impossible with transactional data alone.
@@ -310,6 +510,6 @@ import CTA from '../../components/sections/CTA.astro';
 
   <CTA
     title="See the Context Engine"
-    description="Upload your strategy documents and watch agents incorporate organizational context into real-time decisions."
+    description="Watch agents incorporate real-time context from documents, directives, and email signals into live decisions."
   />
 </PageLayout>

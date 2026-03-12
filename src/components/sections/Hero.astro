@@ -64,57 +64,54 @@ import Button from '../ui/Button.astro';
           <!-- TIER CONTENT -->
           <div class="mx-auto max-w-3xl">
 
-            <!-- EXTERNAL CONTEXT → RAG → S&OP -->
+            <!-- CONTEXT ENGINE — Three Input Channels -->
             <div class="mb-2">
-              <!-- Source pills -->
-              <div class="flex flex-wrap items-center justify-center gap-1.5">
-                <span class="inline-flex items-center gap-1 rounded-full bg-white/[0.05] px-2.5 py-1 text-[9px] font-medium text-gray-300 ring-1 ring-white/[0.08]">
-                  <svg class="h-2.5 w-2.5 text-accent-400/70" viewBox="0 0 16 16" fill="currentColor"><path d="M4 1h8a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V2a1 1 0 011-1zm1 2v2h6V3H5zm0 4v1h6V7H5zm0 3v1h4v-1H5z"/></svg>
-                  Annual Reports
-                </span>
-                <span class="inline-flex items-center gap-1 rounded-full bg-white/[0.05] px-2.5 py-1 text-[9px] font-medium text-gray-300 ring-1 ring-white/[0.08]">
-                  <svg class="h-2.5 w-2.5 text-accent-400/70" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2a2 2 0 012-2h8a2 2 0 012 2v12a2 2 0 01-2 2H4a2 2 0 01-2-2V2zm5 1v3H4l4 4.5L12 6H9V3H7z"/></svg>
-                  Strategy Docs
-                </span>
-                <span class="inline-flex items-center gap-1 rounded-full bg-white/[0.05] px-2.5 py-1 text-[9px] font-medium text-gray-300 ring-1 ring-white/[0.08]">
-                  <svg class="h-2.5 w-2.5 text-accent-400/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8 1a7 7 0 100 14A7 7 0 008 1zm0 2a1 1 0 011 1v3.586l2.707 2.707a1 1 0 01-1.414 1.414l-3-3A1 1 0 017 8V4a1 1 0 011-1z"/></svg>
-                  Market Analysis
-                </span>
-                <span class="inline-flex items-center gap-1 rounded-full bg-white/[0.05] px-2.5 py-1 text-[9px] font-medium text-gray-300 ring-1 ring-white/[0.08]">
-                  <svg class="h-2.5 w-2.5 text-accent-400/70" viewBox="0 0 16 16" fill="currentColor"><path d="M2 4a2 2 0 012-2h8a2 2 0 012 2v1H2V4zm0 3h12v5a2 2 0 01-2 2H4a2 2 0 01-2-2V7zm3 2v2h2V9H5zm4 0v2h2V9H9z"/></svg>
-                  Operating Model
-                </span>
-                <span class="inline-flex items-center gap-1 rounded-full bg-white/[0.05] px-2.5 py-1 text-[9px] font-medium text-gray-300 ring-1 ring-white/[0.08]">
-                  <svg class="h-2.5 w-2.5 text-accent-400/70" viewBox="0 0 16 16" fill="currentColor"><path d="M8 0l2 5h5l-4 3.5 1.5 5L8 10.5 3.5 13.5 5 8.5 1 5h5z"/></svg>
-                  Executive Directives
-                </span>
-              </div>
-
-              <!-- Converging arrows into RAG engine -->
-              <div class="flex justify-center py-1">
-                <svg class="h-6 w-64" viewBox="0 0 256 24" fill="none">
-                  <path d="M40 0 L100 18" stroke="rgba(250,204,21,0.2)" stroke-width="1" />
-                  <path d="M80 0 L115 18" stroke="rgba(250,204,21,0.25)" stroke-width="1" />
-                  <path d="M128 0 L128 18" stroke="rgba(250,204,21,0.3)" stroke-width="1" />
-                  <path d="M176 0 L141 18" stroke="rgba(250,204,21,0.25)" stroke-width="1" />
-                  <path d="M216 0 L156 18" stroke="rgba(250,204,21,0.2)" stroke-width="1" />
-                </svg>
-              </div>
-
-              <!-- RAG Context Engine node -->
-              <div class="flex justify-center">
-                <div class="rounded-xl bg-white/[0.07] px-5 py-2 text-center ring-1 ring-white/[0.08]">
-                  <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Context &middot; Continuous</div>
-                  <div class="mt-0.5 text-sm font-bold text-white">RAG Context Engine</div>
-                  <div class="mt-0.5 text-[9px] text-gray-400">Ingest &middot; Embed &middot; Retrieve &middot; Inject</div>
+              <!-- Channel cards -->
+              <div class="grid grid-cols-3 gap-2">
+                <div class="rounded-lg bg-white/[0.05] px-2 py-2 text-center ring-1 ring-white/[0.08]">
+                  <svg class="mx-auto h-3.5 w-3.5 text-accent-400/70" viewBox="0 0 16 16" fill="currentColor"><path d="M4 1h8a1 1 0 011 1v12a1 1 0 01-1 1H4a1 1 0 01-1-1V2a1 1 0 011-1zm1 2v2h6V3H5zm0 4v1h6V7H5zm0 3v1h4v-1H5z"/></svg>
+                  <div class="mt-1 text-[10px] font-semibold text-white">Documents</div>
+                  <div class="text-[8px] text-gray-500">Strategy &middot; Reports &middot; Policies</div>
+                </div>
+                <div class="rounded-lg bg-white/[0.05] px-2 py-2 text-center ring-1 ring-white/[0.08]">
+                  <svg class="mx-auto h-3.5 w-3.5 text-accent-400/70" viewBox="0 0 16 16" fill="currentColor"><path d="M2 2a2 2 0 012-2h8a2 2 0 012 2v8a2 2 0 01-2 2H6l-3 3V12H4a2 2 0 01-2-2V2zm3 2v1h6V4H5zm0 3v1h4V7H5z"/></svg>
+                  <div class="mt-1 text-[10px] font-semibold text-white">Talk to Me</div>
+                  <div class="text-[8px] text-gray-500">Natural language directives</div>
+                </div>
+                <div class="rounded-lg bg-white/[0.05] px-2 py-2 text-center ring-1 ring-white/[0.08]">
+                  <svg class="mx-auto h-3.5 w-3.5 text-accent-400/70" viewBox="0 0 16 16" fill="currentColor"><path d="M1 3a1 1 0 011-1h12a1 1 0 011 1v10a1 1 0 01-1 1H2a1 1 0 01-1-1V3zm1 0l6 4.5L14 3H2zm0 1.5V13h12V4.5L8 9 2 4.5z"/></svg>
+                  <div class="mt-1 text-[10px] font-semibold text-white">Email Signals</div>
+                  <div class="text-[8px] text-gray-500">Automated signal intelligence</div>
                 </div>
               </div>
 
-              <!-- Arrow from RAG into S&OP -->
+              <!-- Converging arrows into Context Engine -->
+              <div class="flex justify-center py-1">
+                <svg class="h-5 w-64" viewBox="0 0 256 20" fill="none">
+                  <path d="M42 0 L100 16" stroke="rgba(250,204,21,0.25)" stroke-width="1" />
+                  <path d="M128 0 L128 16" stroke="rgba(250,204,21,0.3)" stroke-width="1" />
+                  <path d="M214 0 L156 16" stroke="rgba(250,204,21,0.25)" stroke-width="1" />
+                </svg>
+              </div>
+
+              <!-- Context Engine node -->
+              <div class="flex justify-center">
+                <div class="rounded-xl bg-white/[0.07] px-5 py-2 text-center ring-1 ring-white/[0.08]">
+                  <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Continuous &middot; Multi-channel</div>
+                  <div class="mt-0.5 text-sm font-bold text-white">Context Engine</div>
+                  <div class="mt-0.5 text-[9px] text-gray-400">Parse &middot; Classify &middot; Route &middot; Inject</div>
+                </div>
+              </div>
+
+              <!-- Arrows fanning to multiple layers -->
               <div class="flex justify-center py-0.5">
-                <svg class="h-5 w-12" viewBox="0 0 48 20" fill="none">
-                  <path d="M24 0 L24 14" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" />
-                  <path d="M20 10 L24 17 L28 10" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" fill="none" />
+                <svg class="h-5 w-48" viewBox="0 0 192 20" fill="none">
+                  <!-- Main arrow down to S&OP -->
+                  <path d="M96 0 L96 14" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" />
+                  <path d="M92 10 L96 17 L100 10" stroke="rgba(250,204,21,0.45)" stroke-width="1.5" fill="none" />
+                  <!-- Side arrows indicating multi-layer routing -->
+                  <path d="M96 4 L50 16" stroke="rgba(250,204,21,0.2)" stroke-width="0.8" stroke-dasharray="2 2" />
+                  <path d="M96 4 L142 16" stroke="rgba(250,204,21,0.2)" stroke-width="0.8" stroke-dasharray="2 2" />
                 </svg>
               </div>
             </div>
@@ -343,7 +340,7 @@ import Button from '../ui/Button.astro';
               </span>
               <span class="flex items-center gap-1.5">
                 <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent-400/70"></span>
-                External context via RAG
+                Context engine (docs &middot; talk &middot; email)
               </span>
               <span class="flex items-center gap-1.5">
                 <svg class="h-3 w-5" viewBox="0 0 20 12" fill="none"><path d="M2 6 L18 6" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" /><path d="M14 3 L18 6 L14 9" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" fill="none" /><path d="M6 3 L2 6 L6 9" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" fill="none" /></svg>
