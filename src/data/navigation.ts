@@ -16,6 +16,7 @@ export const mainNav: NavItem[] = [
       { label: 'Execution', href: '/autonomy/execution' },
       { label: 'Stochastic Planning', href: '/autonomy/stochastic' },
       { label: 'Conformal Prediction', href: '/autonomy/conformal-prediction' },
+      { label: 'Causal AI', href: '/autonomy/causal-ai' },
       { label: 'Simulation', href: '/autonomy/simulation' },
     ],
   },
@@ -54,6 +55,7 @@ export const footerNav = {
     { label: 'Execution', href: '/autonomy/execution' },
     { label: 'Stochastic Planning', href: '/autonomy/stochastic' },
     { label: 'Conformal Prediction', href: '/autonomy/conformal-prediction' },
+    { label: 'Causal AI', href: '/autonomy/causal-ai' },
     { label: 'Simulation', href: '/autonomy/simulation' },
   ],
   solutions: [

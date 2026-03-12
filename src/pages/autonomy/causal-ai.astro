@@ -1,0 +1,212 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Causal AI"
+  description="The only rigorous way to know whether a decision worked. Counterfactual reasoning separates decisions that caused good outcomes from decisions that got lucky."
+>
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
+        <h1 class="mt-4 text-4xl font-bold tracking-tight text-white">Causal AI</h1>
+        <p class="mt-4 text-lg text-gray-400">
+          Correlation tells you what happened. Causal AI tells you <em>why</em> it happened
+          — and whether your decision actually caused the outcome. This is the only
+          rigorous way to know if a decision worked.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Core Problem -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+      <h2>The Attribution Problem</h2>
+      <p>
+        An agent raises a purchase order and the customer receives their delivery on time.
+        Did the PO cause the on-time delivery? Or would it have arrived on time anyway
+        from existing stock? Without answering this question, you can't know whether
+        the agent made a good decision — you only know the outcome was good.
+      </p>
+      <p>
+        This is the fundamental problem with measuring decision quality by outcomes alone.
+        Good outcomes can follow bad decisions (luck), and bad outcomes can follow good
+        decisions (variance). The only way to separate skill from luck is to ask:
+        <strong>what would have happened if the agent had decided differently?</strong>
+      </p>
+      <p>
+        This is counterfactual reasoning — the foundation of causal AI — and it changes
+        everything about how Autonomy evaluates, learns from, and improves decisions.
+      </p>
+
+      <h2>Why Correlation Fails</h2>
+      <p>
+        Consider a simple scenario: an agent expedites a shipment whenever inventory
+        drops below a threshold. Service levels stay high. A correlation-based system
+        would conclude: "expediting works, keep doing it." But the causal question is
+        different: <em>of the expedites the agent triggered, how many actually prevented
+        a stockout?</em>
+      </p>
+      <p>
+        Causal analysis might reveal that 70% of those expedites were unnecessary —
+        normal replenishment would have arrived in time. The agent was spending money
+        without causing better outcomes. Only causal reasoning can distinguish the
+        30% of expedites that genuinely prevented stockouts from the 70% that were
+        wasteful.
+      </p>
+    </div>
+  </section>
+
+  <!-- How It Works — Visual -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-3xl font-bold text-white">Counterfactual Decision Evaluation</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+          Every agent decision is evaluated against what would have happened without it.
+        </p>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6 text-center">
+            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary-500/10 ring-2 ring-primary-500/30">
+              <svg class="h-6 w-6 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-sm font-semibold text-white">1. Record the Decision</h3>
+            <p class="mt-2 text-xs text-gray-400">
+              The agent makes a decision and records the full context: what it saw, what it considered, and what it chose.
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6 text-center">
+            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-amber-500/10 ring-2 ring-amber-500/30">
+              <svg class="h-6 w-6 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-sm font-semibold text-white">2. Simulate the Counterfactual</h3>
+            <p class="mt-2 text-xs text-gray-400">
+              The system models what would have happened if the agent had chosen differently — or not acted at all.
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6 text-center">
+            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500/10 ring-2 ring-emerald-500/30">
+              <svg class="h-6 w-6 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
+              </svg>
+            </div>
+            <h3 class="mt-4 text-sm font-semibold text-white">3. Measure Causal Impact</h3>
+            <p class="mt-2 text-xs text-gray-400">
+              Compare actual outcome vs. counterfactual. The difference is the causal effect — the value the decision actually created.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Three Applications -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+      <h2>How Autonomy Uses Causal AI</h2>
+
+      <h3>Agent Learning</h3>
+      <p>
+        Agents don't just learn from outcomes — they learn from <em>causal impact</em>.
+        A decision that caused a $50K cost saving gets high training weight. A decision
+        that preceded a good outcome but didn't cause it gets low weight. This prevents
+        agents from reinforcing lucky decisions and ignoring skillful ones that happened
+        to coincide with bad luck.
+      </p>
+
+      <h3>Override Evaluation</h3>
+      <p>
+        When a human overrides an agent, the system tracks both what actually happened
+        (the override outcome) and what <em>would</em> have happened (the agent's
+        original decision, simulated forward). This is the only honest way to evaluate
+        overrides. Did the human's judgment actually improve the outcome, or would the
+        agent's decision have worked just as well?
+      </p>
+      <p>
+        Overrides that causally improve outcomes increase the human's override
+        effectiveness score. Overrides that don't are surfaced — not as criticism,
+        but as learning opportunities for both the human and the agent.
+      </p>
+
+      <h3>Guardrail Calibration</h3>
+      <p>
+        Autonomy boundaries — the guardrails within which agents act autonomously —
+        expand or contract based on causal evidence. If an agent consistently makes
+        decisions that cause positive outcomes within a domain, its authority boundary
+        widens. If causal analysis reveals that outcomes in a domain are driven more
+        by external factors than agent decisions, boundaries stay tight and human
+        inspection is maintained.
+      </p>
+    </div>
+  </section>
+
+  <!-- The Closed Loop -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-3xl font-bold text-white">The Causal Learning Loop</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+          Causal AI closes the loop between decisions and outcomes, creating a system
+          that gets genuinely smarter — not just more confident in its habits.
+        </p>
+
+        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-xl bg-primary-500/10 p-5 ring-1 ring-primary-500/30">
+            <p class="text-sm font-semibold text-primary-400">Decide</p>
+            <p class="mt-2 text-sm text-gray-400">Agent makes a decision based on current state, likelihood score, and policy.</p>
+          </div>
+          <div class="rounded-xl bg-amber-500/10 p-5 ring-1 ring-amber-500/30">
+            <p class="text-sm font-semibold text-amber-400">Observe</p>
+            <p class="mt-2 text-sm text-gray-400">Track the actual outcome and simulate the counterfactual — what would have happened otherwise.</p>
+          </div>
+          <div class="rounded-xl bg-emerald-500/10 p-5 ring-1 ring-emerald-500/30">
+            <p class="text-sm font-semibold text-emerald-400">Attribute</p>
+            <p class="mt-2 text-sm text-gray-400">Measure the causal effect: did the decision cause the outcome, or was it incidental?</p>
+          </div>
+          <div class="rounded-xl bg-blue-500/10 p-5 ring-1 ring-blue-500/30">
+            <p class="text-sm font-semibold text-blue-400">Learn</p>
+            <p class="mt-2 text-sm text-gray-400">Weight training data by causal impact. Agents improve from skill, not luck.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why This Matters -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+      <h2>Without Causal AI, Autonomous Agents Are Dangerous</h2>
+      <p>
+        An autonomous system that learns from correlation will eventually reinforce
+        the wrong behaviors. It will keep expediting when it shouldn't, keep building
+        safety stock that isn't needed, keep making decisions that look good in
+        hindsight but don't actually cause better outcomes.
+      </p>
+      <p>
+        Causal AI is what makes autonomy trustworthy. It ensures that when we say
+        an agent is improving, we mean it is making decisions that <em>cause</em>
+        better outcomes — not decisions that happen to coincide with them.
+      </p>
+      <p>
+        This is why causal reasoning is a foundational pillar of the Autonomy platform,
+        not an optional add-on. Without it, you have automation. With it, you have
+        intelligence.
+      </p>
+    </div>
+  </section>
+
+  <CTA
+    title="See causal AI in action"
+    description="Watch how counterfactual reasoning evaluates every agent decision and drives genuine improvement."
+  />
+</PageLayout>

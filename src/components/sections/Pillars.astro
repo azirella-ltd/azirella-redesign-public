@@ -6,14 +6,14 @@ import Card from '../ui/Card.astro';
   <div class="container-wide">
     <div class="mx-auto max-w-2xl text-center">
       <h2 class="text-3xl font-bold tracking-tight text-white sm:text-4xl">
-        Three Pillars of Autonomous Planning
+        Four Pillars of Autonomous Planning
       </h2>
       <p class="mt-4 text-lg text-gray-400">
         Each capability reinforces the others, creating a self-reinforcing advantage that gets stronger with every decision.
       </p>
     </div>
 
-    <div class="mt-16 grid gap-8 lg:grid-cols-3">
+    <div class="mt-16 grid gap-8 lg:grid-cols-2">
       <Card href="/autonomy/ai-agents" class="group">
         <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-primary-500/10 text-3xl transition-colors group-hover:bg-primary-500/20">
           <svg class="h-7 w-7 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
@@ -32,6 +32,27 @@ import Card from '../ui/Card.astro';
           <li>&lt;10ms inference latency</li>
           <li>Reinforcement learning from outcomes</li>
           <li>24/7 operation — agents never sleep</li>
+        </ul>
+      </Card>
+
+      <Card href="/autonomy/causal-ai" class="group">
+        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-amber-500/10 text-3xl transition-colors group-hover:bg-amber-500/20">
+          <svg class="h-7 w-7 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
+          </svg>
+        </div>
+        <h3 class="mt-4 text-xl font-semibold text-white">Causal AI</h3>
+        <p class="mt-2 text-gray-400">
+          The only rigorous way to know if a decision worked. Counterfactual
+          reasoning compares what happened to what <em>would</em> have happened,
+          separating decisions that caused good outcomes from decisions that
+          got lucky.
+        </p>
+        <ul class="mt-4 space-y-1.5 text-sm text-gray-500">
+          <li>Counterfactual decision evaluation</li>
+          <li>Causal override effectiveness</li>
+          <li>Learn from skill, not luck</li>
+          <li>Evidence-based guardrail calibration</li>
         </ul>
       </Card>
 
