@@ -31,13 +31,19 @@ const capabilities = [
   },
   {
     title: 'Stochastic Planning',
-    description: '20 distribution types, Monte Carlo simulation across 1,000+ scenarios, and a probabilistic balanced scorecard.',
+    description: '20 distribution types and Monte Carlo simulation generate the scenario data for agent training and the calibration sets for conformal prediction.',
     href: '/autonomy/stochastic',
     icon: '🎲',
   },
   {
+    title: 'Conformal Prediction',
+    description: 'Distribution-free likelihood guarantees for every agent decision. Calibrated coverage that holds regardless of data distribution or model quality.',
+    href: '/autonomy/conformal-prediction',
+    icon: '🛡️',
+  },
+  {
     title: 'Digital Twin Simulation',
-    description: 'The Beer Game module for training, validation, and confidence building. Multi-user scenarios with mixed human-AI teams.',
+    description: 'Simulation and validation environment for training agents and building team confidence.',
     href: '/autonomy/simulation',
     icon: '🎮',
   },
@@ -46,7 +52,7 @@ const capabilities = [
 
 <PageLayout
   title="Autonomy Platform"
-  description="A complete supply chain planning and execution platform with autonomous AI agents, stochastic optimization, and digital twin simulation."
+  description="A complete supply chain planning and execution platform with autonomous AI agents, stochastic optimization, and conformal prediction."
 >
   <!-- Hero -->
   <section class="section-padding bg-surface">

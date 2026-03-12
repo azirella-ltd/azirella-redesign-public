@@ -14,8 +14,9 @@ export const mainNav: NavItem[] = [
       { label: 'Planning', href: '/autonomy/planning' },
       { label: 'AI Agents', href: '/autonomy/ai-agents' },
       { label: 'Execution', href: '/autonomy/execution' },
-      { label: 'Simulation', href: '/autonomy/simulation' },
       { label: 'Stochastic Planning', href: '/autonomy/stochastic' },
+      { label: 'Conformal Prediction', href: '/autonomy/conformal-prediction' },
+      { label: 'Simulation', href: '/autonomy/simulation' },
     ],
   },
   {
@@ -51,8 +52,9 @@ export const footerNav = {
     { label: 'Planning', href: '/autonomy/planning' },
     { label: 'AI Agents', href: '/autonomy/ai-agents' },
     { label: 'Execution', href: '/autonomy/execution' },
-    { label: 'Simulation', href: '/autonomy/simulation' },
     { label: 'Stochastic Planning', href: '/autonomy/stochastic' },
+    { label: 'Conformal Prediction', href: '/autonomy/conformal-prediction' },
+    { label: 'Simulation', href: '/autonomy/simulation' },
   ],
   solutions: [
     { label: 'Manufacturer', href: '/solutions/manufacturer' },

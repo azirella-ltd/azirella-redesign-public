@@ -70,17 +70,28 @@ import CTA from '../components/sections/CTA.astro';
         outperform models thousands of times their size on structured reasoning tasks.
       </p>
 
-      <h2>Confidence Guarantees</h2>
+      <h2>Conformal Prediction — Confidence Guarantees</h2>
       <p>
         Every AI decision carries a distribution-free confidence guarantee via
-        a distribution-free confidence framework. Unlike heuristic confidence scores,
-        this approach provides mathematically calibrated coverage:
-        "P(loss &gt; threshold) &le; &alpha;" with guaranteed validity.
+        <strong>conformal prediction</strong> (Vovk, Gammerman &amp; Shafer, 2005).
+        Unlike heuristic confidence scores or Bayesian credible intervals that require
+        distributional assumptions, conformal prediction provides mathematically
+        calibrated coverage: the true outcome falls within the prediction set with
+        probability &ge; 1 &minus; &alpha;, regardless of the underlying data distribution.
       </p>
       <p>
-        Confidence calibration runs hourly from historical decision-outcome pairs.
-        When confidence drops below the escalation threshold, decisions automatically
-        route to higher reasoning tiers.
+        This guarantee holds even when the model is wrong — misspecification widens
+        the prediction set (making the agent less precise) but never breaks the coverage
+        guarantee. For supply chain decisions, this means an agent's stated confidence
+        is trustworthy by construction, not by assumption.
+      </p>
+      <p>
+        Confidence calibration runs hourly from historical decision-outcome pairs using
+        split conformal inference on a rolling calibration window. When prediction set
+        size grows (indicating uncertainty), decisions automatically route to higher
+        reasoning tiers. Adaptive conformal methods (ACI) maintain valid coverage even
+        under the distribution shifts that are routine in supply chains — seasonal
+        demand changes, supplier disruptions, and market volatility.
       </p>
 
       <h2>Agentic Authorization Protocol</h2>

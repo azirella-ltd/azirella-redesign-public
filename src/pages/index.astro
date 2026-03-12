@@ -69,10 +69,10 @@ const stats = [
           Agents surface decisions.<br />You provide judgment.
         </h2>
         <p class="mt-4 text-lg text-gray-400">
-          The Decision Stream is your command center. Every decision an agent has made —
-          or needs your input on — is ranked by two dimensions: how urgently it needs
-          to be acted upon, and how confident the agent is that its recommendation
-          will deliver the desired outcome.
+          The Decision Stream is your command center. Every agent decision is scored on
+          two dimensions: urgency and likelihood. Decisions where the clock is ticking
+          and the agent's best answer has low likelihood of resolving the issue rise
+          to the top — because that's where human judgment creates real value.
         </p>
       </div>
 
@@ -111,7 +111,7 @@ const stats = [
           </div>
           <h3 class="mt-3 font-semibold text-white">Likelihood Score</h3>
           <p class="mt-1 text-sm text-gray-400">
-            Calibrated confidence that the agent's recommendation will achieve the desired outcome. Low confidence routes automatically to human review.
+            Calibrated likelihood that the agent's decision will achieve the desired outcome. Low likelihood on urgent decisions surfaces them for human inspection and override.
           </p>
         </div>
 
@@ -133,9 +133,9 @@ const stats = [
               <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
             </svg>
           </div>
-          <h3 class="mt-3 font-semibold text-white">Human Attention on What Matters</h3>
+          <h3 class="mt-3 font-semibold text-white">Smart Triage</h3>
           <p class="mt-1 text-sm text-gray-400">
-            High-urgency, high-likelihood decisions execute autonomously. What reaches you are the cross-functional trade-offs and strategic calls where judgment creates real value.
+            High likelihood + any urgency = agent acts autonomously. Low urgency + low likelihood = agent abandons. High urgency + low likelihood = surfaces for human inspection. Your time goes only where it matters.
           </p>
         </div>
 
@@ -168,9 +168,14 @@ const stats = [
 
           <div class="mt-8 grid gap-4 sm:grid-cols-4">
             <div class="rounded-xl bg-green-500/10 p-5 text-center">
-              <p class="text-3xl font-bold text-green-400">780</p>
+              <p class="text-3xl font-bold text-green-400">612</p>
               <p class="mt-1 text-sm font-medium text-green-400">Auto-Resolved</p>
-              <p class="mt-1 text-xs text-gray-500">Within guardrails, no human needed</p>
+              <p class="mt-1 text-xs text-gray-500">High likelihood — agent acted</p>
+            </div>
+            <div class="rounded-xl bg-gray-500/10 p-5 text-center">
+              <p class="text-3xl font-bold text-gray-400">168</p>
+              <p class="mt-1 text-sm font-medium text-gray-400">Abandoned</p>
+              <p class="mt-1 text-xs text-gray-500">Low urgency + low likelihood</p>
             </div>
             <div class="rounded-xl bg-blue-500/10 p-5 text-center">
               <p class="text-3xl font-bold text-blue-400">53</p>
@@ -179,21 +184,17 @@ const stats = [
             </div>
             <div class="rounded-xl bg-amber-500/10 p-5 text-center">
               <p class="text-3xl font-bold text-amber-400">14</p>
-              <p class="mt-1 text-sm font-medium text-amber-400">Need Judgment</p>
-              <p class="mt-1 text-xs text-gray-500">Ranked with trade-off analysis</p>
-            </div>
-            <div class="rounded-xl bg-white/[0.04] p-5 text-center">
-              <p class="text-3xl font-bold text-gray-300">0</p>
-              <p class="mt-1 text-sm font-medium text-gray-400">Missed</p>
-              <p class="mt-1 text-xs text-gray-500">Every exception evaluated</p>
+              <p class="mt-1 text-sm font-medium text-amber-400">Inspect &amp; Override</p>
+              <p class="mt-1 text-xs text-gray-500">High urgency + low likelihood</p>
             </div>
           </div>
 
           <p class="mt-8 text-gray-400">
-            She spends her morning on the 14 decisions that actually need human expertise —
-            cross-functional trade-offs, novel supplier situations, strategic pivots.
-            Each one arrives pre-analyzed with ranked options and full balanced scorecard impact.
-            Every override she makes teaches the system for next time.
+            She spends her morning on the 14 decisions where the agent needs help most —
+            high urgency, low likelihood. The agent already made its best decision, but
+            it's not confident enough. She inspects each one, sees the agent's reasoning,
+            and overrides where her judgment is better. Every override teaches the system
+            for next time.
           </p>
           <p class="mt-4 text-gray-400">
             While she was sleeping, the agents weren't. They don't take holidays, don't
@@ -291,13 +292,11 @@ const stats = [
           </p>
         </div>
 
-        <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-          <h3 class="font-semibold text-white">Confidence Guarantees</h3>
-          <p class="mt-1 text-sm font-medium text-primary-400">Distribution-Free Bounds</p>
+        <div class="rounded-xl bg-emerald-500/10 p-6 ring-2 ring-emerald-500/30">
+          <h3 class="font-semibold text-white">Conformal Prediction</h3>
+          <p class="mt-1 text-sm font-medium text-primary-400">Distribution-Free Likelihood Guarantees</p>
           <p class="mt-2 text-sm text-gray-400">
-            Every agent decision carries a calibrated confidence interval.
-            When confidence is low, decisions route to higher-tier
-            reasoning automatically.
+            Every agent decision carries a calibrated likelihood score via conformal prediction — a distribution-free, model-agnostic framework. Coverage guarantees hold even when the model is wrong.
           </p>
         </div>
 

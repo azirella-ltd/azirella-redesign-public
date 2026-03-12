@@ -217,20 +217,20 @@ const roleColors: Record<string, string> = {
                 <div class="text-sm font-bold text-accent-300">ORIENT</div>
                 <p class="mt-2 text-xs text-gray-400">
                   Apply context from higher layers: policy parameters, priority allocations,
-                  authority boundaries, confidence thresholds. This is where guardrails shape judgment.
+                  authority boundaries, likelihood thresholds. This is where guardrails shape judgment.
                 </p>
               </div>
               <div class="rounded-xl bg-primary-500/20 p-5 ring-1 ring-primary-400/30">
                 <div class="text-sm font-bold text-gray-400">DECIDE</div>
                 <p class="mt-2 text-xs text-gray-400">
                   Select action within authority boundaries. The deterministic engine provides
-                  a baseline; the learned agent adjusts. Confidence checks gate autonomy.
+                  a baseline; the learned agent adjusts. Likelihood checks gate autonomy.
                 </p>
               </div>
               <div class="rounded-xl bg-emerald-500/20 p-5 ring-1 ring-emerald-400/30">
                 <div class="text-sm font-bold text-emerald-300">ACT</div>
                 <p class="mt-2 text-xs text-gray-400">
-                  Execute the decision. Record the action, the reasoning, the confidence level,
+                  Execute the decision. Record the action, the reasoning, the likelihood score,
                   and the counterfactual. Feed outcomes back up the hierarchy.
                 </p>
               </div>
@@ -356,7 +356,7 @@ const roleColors: Record<string, string> = {
       <h2 class="text-center text-2xl font-bold text-white">How a Decision Flows</h2>
       <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
         Every decision follows the same path: deterministic baseline, learned adjustment,
-        confidence check, and outcome recording. No black boxes.
+        likelihood check, and outcome recording. No black boxes.
       </p>
 
       <div class="mx-auto mt-10 max-w-5xl">
@@ -389,7 +389,7 @@ const roleColors: Record<string, string> = {
           </div>
           <!-- Confidence -->
           <div class="w-40 rounded-lg border-2 border-amber-500/20 bg-amber-500/10 p-3 text-center">
-            <div class="text-xs font-bold text-amber-400">CONFIDENCE</div>
+            <div class="text-xs font-bold text-amber-400">LIKELIHOOD</div>
             <div class="mt-1 text-[13px] text-white">
               <span class="font-medium text-accent-700">High &rarr;</span> Auto-execute<br/>
               <span class="font-medium text-orange-600">Low &rarr;</span> Escalate
@@ -522,18 +522,20 @@ const roleColors: Record<string, string> = {
   <!-- Confidence & Override -->
   <section class="section-padding bg-surface">
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Confidence & Escalation</h2>
+      <h2>Likelihood & Escalation</h2>
       <p>
-        Every agent decision carries a calibrated confidence score.
-        Confidence is calibrated continuously from historical decision-outcome pairs — not
-        a heuristic score, but a mathematical guarantee.
+        Every agent decision carries a calibrated likelihood score.
+        Likelihood is calibrated continuously from historical decision-outcome pairs
+        using split conformal inference on a rolling calibration window — powered by
+        conformal prediction, a distribution-free framework that provides mathematically
+        guaranteed coverage.
       </p>
       <p>
-        Three checks govern routing: agent confidence below threshold (default 0.6),
+        Three checks govern routing: agent likelihood below threshold (default 0.6),
         risk bound above threshold, or prediction interval width exceeding 50% of
         the value range. When any triggers, the decision escalates to higher
         reasoning — first to an exception handler with decision memory context,
-        then to human review with ranked options and trade-off analysis.
+        then to human inspection with ranked options and trade-off analysis.
       </p>
 
       <h2>Override Effectiveness Tracking</h2>

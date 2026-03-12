@@ -54,21 +54,28 @@ import CTA from '../../components/sections/CTA.astro';
       <h2>From "What's the Plan?" to "What's the Probability?"</h2>
       <p>
         Monte Carlo simulation propagates uncertainty through the entire planning
-        engine. Instead of a single-point supply plan, you get a distribution
-        of outcomes:
+        engine, generating the scenario data on which agents train and the
+        calibration sets that power
+        <a href="/autonomy/conformal-prediction">conformal prediction</a>.
+      </p>
+      <p>
+        Conformal prediction then wraps the simulation output in distribution-free
+        coverage guarantees. Instead of raw percentiles, every statement carries
+        a mathematical guarantee:
       </p>
       <ul>
-        <li>"P50 cost: $2.4M, P90 cost: $2.8M"</li>
-        <li>"85% probability OTIF exceeds 95%"</li>
-        <li>"Service level risk: 12% chance of dropping below 90% in Q3"</li>
+        <li>"P50 cost: $2.4M, P90 cost: $2.8M" — with guaranteed 90% coverage</li>
+        <li>"85% probability OTIF exceeds 95%" — a calibrated bound, not an estimate</li>
+        <li>"Service level risk: 12% chance of dropping below 90% in Q3" — holds regardless of distribution</li>
       </ul>
       <p>
         This transforms the planning conversation. Instead of debating whether
-        the plan is "right," you discuss whether the probability distribution
-        of outcomes is acceptable.
+        the plan is "right," you discuss whether the <em>guaranteed probability
+        distribution</em> of outcomes is acceptable — and every agent's likelihood
+        score is trustworthy by construction.
       </p>
     </div>
   </section>
 
-  <CTA title="See stochastic planning in action" description="Run a Monte Carlo simulation on your data and see the probabilistic scorecard." />
+  <CTA title="See stochastic planning in action" description="Run Monte Carlo simulation on your data, see conformal prediction intervals, and explore the probabilistic scorecard." />
 </PageLayout>

@@ -5,7 +5,7 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Stochastic Planning"
-  description="Plan with uncertainty using 20+ distribution types, Monte Carlo simulation, and probabilistic balanced scorecards."
+  description="Plan with uncertainty using 20+ distribution types, Monte Carlo simulation, and conformal prediction for calibrated likelihood guarantees."
 >
   <section class="section-padding bg-surface">
     <div class="container-wide">
@@ -56,21 +56,33 @@ import CTA from '../../components/sections/CTA.astro';
         variable.
       </p>
 
-      <h2>Monte Carlo Simulation</h2>
+      <h2>Monte Carlo Simulation — The Data Engine</h2>
       <p>
         Run 1,000+ scenarios through the full planning engine with variance reduction
         techniques (common random numbers, antithetic variates, Latin hypercube sampling)
         for stable results with fewer samples.
       </p>
       <p>
-        The output is not a single plan but a <strong>distribution of outcomes</strong>.
-        Instead of "projected cost: $2.4M," you see "P50 cost: $2.4M, P90 cost: $2.8M,
-        85% probability cost stays under $2.6M."
+        Monte Carlo serves two critical purposes: it generates the rich scenario data
+        on which agents train, and it produces the calibration sets that power
+        <a href="/autonomy/conformal-prediction">conformal prediction</a>. The simulation
+        output is not an end in itself — it is the foundation for calibrated,
+        distribution-free likelihood guarantees on every agent decision.
+      </p>
+
+      <h2>From Simulation to Calibrated Likelihood</h2>
+      <p>
+        The output of Monte Carlo simulation feeds directly into conformal prediction.
+        Instead of raw percentiles, every KPI carries a <strong>mathematically guaranteed
+        coverage bound</strong>: "P(cost &lt; $2.6M) &ge; 85%" is not an estimate — it is
+        a distribution-free guarantee that holds regardless of the underlying distribution.
+        This is what makes autonomous agent decisions trustworthy.
       </p>
 
       <h2>Probabilistic Balanced Scorecard</h2>
       <p>
-        Every KPI is a probability distribution, organized into four perspectives:
+        Every KPI is a probability distribution with conformal coverage guarantees,
+        organized into four perspectives:
       </p>
       <ul>
         <li><strong>Financial</strong> — E[Total Cost], P(Cost &lt; Budget), P10/P50/P90 cost distribution</li>
@@ -87,6 +99,6 @@ import CTA from '../../components/sections/CTA.astro';
 
   <CTA
     title="See stochastic planning in action"
-    description="Run a Monte Carlo simulation on your supply chain data and see the probabilistic scorecard."
+    description="Run Monte Carlo simulation on your supply chain data, see calibrated conformal prediction intervals, and explore the probabilistic scorecard."
   />
 </PageLayout>
