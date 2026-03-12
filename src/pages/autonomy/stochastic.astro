@@ -113,7 +113,7 @@ import CTA from '../../components/sections/CTA.astro';
         Traditional planning systems use point estimates: average demand, standard
         lead time, nominal yield. But averages lie. A supplier with a 10-day average
         lead time that varies from 5 to 25 days behaves very differently from one
-        that consistently delivers in 9-11 days — even though the averages are identical.
+        that consistently delivers in 9-11 days, even though the averages are identical.
       </p>
       <p>
         Autonomy distinguishes between <strong>operational variables</strong> (inherently
@@ -128,20 +128,20 @@ import CTA from '../../components/sections/CTA.astro';
         actually match real-world supply chain behavior:
       </p>
       <ul>
-        <li><strong>Normal / Lognormal</strong> — Demand with symmetrical or right-skewed variation</li>
-        <li><strong>Gamma / Weibull</strong> — Lead times, time-to-failure</li>
-        <li><strong>Beta</strong> — Yields and fill rates (bounded 0-1)</li>
-        <li><strong>Exponential</strong> — Inter-arrival times</li>
-        <li><strong>Triangular</strong> — Expert estimates (min, most likely, max)</li>
-        <li><strong>Mixture models</strong> — Bimodal patterns, seasonal shifts</li>
-        <li><strong>Empirical</strong> — When no parametric distribution fits, use the actual histogram</li>
+        <li><strong>Normal / Lognormal</strong> - Demand with symmetrical or right-skewed variation</li>
+        <li><strong>Gamma / Weibull</strong> - Lead times, time-to-failure</li>
+        <li><strong>Beta</strong> - Yields and fill rates (bounded 0-1)</li>
+        <li><strong>Exponential</strong> - Inter-arrival times</li>
+        <li><strong>Triangular</strong> - Expert estimates (min, most likely, max)</li>
+        <li><strong>Mixture models</strong> - Bimodal patterns, seasonal shifts</li>
+        <li><strong>Empirical</strong> - When no parametric distribution fits, use the actual histogram</li>
       </ul>
       <p>
         The system automatically selects the best-fit distribution for each
         variable from your historical data.
       </p>
 
-      <h2>Monte Carlo Simulation — The Data Engine</h2>
+      <h2>Monte Carlo Simulation - The Data Engine</h2>
       <p>
         Run 1,000+ scenarios through the full planning engine for stable,
         statistically reliable results.
@@ -150,7 +150,7 @@ import CTA from '../../components/sections/CTA.astro';
         Monte Carlo serves two critical purposes: it generates the rich scenario data
         on which agents train, and it produces the calibration sets that power
         <a href="/autonomy/conformal-prediction">conformal prediction</a>. The simulation
-        output is not an end in itself — it is the foundation for calibrated,
+        output is not an end in itself - it is the foundation for calibrated,
         distribution-free likelihood guarantees on every agent decision.
       </p>
 
@@ -158,7 +158,7 @@ import CTA from '../../components/sections/CTA.astro';
       <p>
         The output of Monte Carlo simulation feeds directly into conformal prediction.
         Instead of raw percentiles, every KPI carries a <strong>mathematically guaranteed
-        coverage bound</strong>: "P(cost &lt; $2.6M) &ge; 85%" is not an estimate — it is
+        coverage bound</strong>: "P(cost &lt; $2.6M) &ge; 85%" is not an estimate - it is
         a distribution-free guarantee that holds regardless of the underlying distribution.
         This is what makes autonomous agent decisions trustworthy.
       </p>
@@ -169,10 +169,10 @@ import CTA from '../../components/sections/CTA.astro';
         organized into four perspectives:
       </p>
       <ul>
-        <li><strong>Financial</strong> — E[Total Cost], P(Cost &lt; Budget), P10/P50/P90 cost distribution</li>
-        <li><strong>Customer</strong> — E[OTIF], P(OTIF &gt; 95%), fill rate likelihood</li>
-        <li><strong>Operational</strong> — E[Inventory Turns], E[Days of Supply], bullwhip ratio distribution</li>
-        <li><strong>Strategic</strong> — Flexibility scores, supplier reliability, concentration risk</li>
+        <li><strong>Financial</strong> - E[Total Cost], P(Cost &lt; Budget), P10/P50/P90 cost distribution</li>
+        <li><strong>Customer</strong> - E[OTIF], P(OTIF &gt; 95%), fill rate likelihood</li>
+        <li><strong>Operational</strong> - E[Inventory Turns], E[Days of Supply], bullwhip ratio distribution</li>
+        <li><strong>Strategic</strong> - Flexibility scores, supplier reliability, concentration risk</li>
       </ul>
       <p>
         This transforms planning conversations from "what's the plan?" to "what's the
