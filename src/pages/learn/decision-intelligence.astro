@@ -21,6 +21,80 @@ import CTA from '../../components/sections/CTA.astro';
     </div>
   </section>
 
+  <!-- Convergence -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl text-center">
+        <h2 class="text-3xl font-bold tracking-tight text-white">The Convergence</h2>
+        <p class="mt-4 text-lg text-gray-400">
+          Every major research firm and consultancy has arrived at the same conclusion.
+        </p>
+      </div>
+
+      <div class="mt-8 mb-8">
+        <svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+          <!-- Dashed lines from outer circles to center -->
+          <line x1="175" y1="50" x2="350" y2="100" stroke="rgba(59,130,246,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
+          <line x1="525" y1="50" x2="350" y2="100" stroke="rgba(168,85,247,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
+          <line x1="100" y1="140" x2="350" y2="100" stroke="rgba(250,204,21,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
+          <line x1="600" y1="140" x2="350" y2="100" stroke="rgba(16,185,129,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
+          <line x1="200" y1="180" x2="350" y2="100" stroke="rgba(244,114,182,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
+          <line x1="500" y1="180" x2="350" y2="100" stroke="rgba(251,146,60,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
+          <!-- Center circle -->
+          <circle cx="350" cy="100" r="42" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.7)" stroke-width="1.5"/>
+          <text x="350" y="95" text-anchor="middle" fill="rgba(255,255,255,0.95)" font-size="10" font-weight="bold">Decision</text>
+          <text x="350" y="109" text-anchor="middle" fill="rgba(255,255,255,0.95)" font-size="10" font-weight="bold">Intelligence</text>
+          <!-- Outer circles -->
+          <!-- Google -->
+          <circle cx="175" cy="50" r="30" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.6)" stroke-width="1"/>
+          <text x="175" y="54" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="11" font-weight="600">Google</text>
+          <!-- Gartner -->
+          <circle cx="525" cy="50" r="30" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.6)" stroke-width="1"/>
+          <text x="525" y="54" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="11" font-weight="600">Gartner</text>
+          <!-- BCG/MIT -->
+          <circle cx="100" cy="140" r="30" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.5)" stroke-width="1"/>
+          <text x="100" y="144" text-anchor="middle" fill="rgba(250,204,21,1)" font-size="11" font-weight="600">BCG/MIT</text>
+          <!-- McKinsey -->
+          <circle cx="600" cy="140" r="30" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.6)" stroke-width="1"/>
+          <text x="600" y="144" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="11" font-weight="600">McKinsey</text>
+          <!-- Deloitte -->
+          <circle cx="200" cy="180" r="30" fill="rgba(244,114,182,0.15)" stroke="rgba(244,114,182,0.5)" stroke-width="1"/>
+          <text x="200" y="184" text-anchor="middle" fill="rgba(244,114,182,1)" font-size="11" font-weight="600">Deloitte</text>
+          <!-- Accenture -->
+          <circle cx="500" cy="180" r="30" fill="rgba(251,146,60,0.15)" stroke="rgba(251,146,60,0.5)" stroke-width="1"/>
+          <text x="500" y="184" text-anchor="middle" fill="rgba(251,146,60,1)" font-size="11" font-weight="600">Accenture</text>
+        </svg>
+      </div>
+
+      <div class="mx-auto mt-12 grid max-w-4xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">Google Research</p>
+          <p class="mt-2 text-white">Decisions as the unit of value. Instrument decision quality, not just data.</p>
+        </div>
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">Gartner</p>
+          <p class="mt-2 text-white">Decision Intelligence Platform as a new software category with four lifecycle capabilities.</p>
+        </div>
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">BCG &amp; MIT Sloan</p>
+          <p class="mt-2 text-white">AI shifting from instrument to actor. 76% of executives see AI as coworker.</p>
+        </div>
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">McKinsey</p>
+          <p class="mt-2 text-white">Quantified impact: +4% revenue, -20% inventory, -10% supply chain costs.</p>
+        </div>
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">Deloitte</p>
+          <p class="mt-2 text-white">Trust as the gateway. 10x value correlation with systematic trust-building.</p>
+        </div>
+        <div class="glass-card">
+          <p class="text-sm font-medium text-accent-400">Accenture</p>
+          <p class="mt-2 text-white">16% median autonomy maturity. Leaders earn 23% higher margins.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Google Research / Kozyrkov -->
   <section class="section-padding bg-surface-50">
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
@@ -308,80 +382,6 @@ import CTA from '../../components/sections/CTA.astro';
         The convergence is clear: the industry's most respected voices agree that the future
         belongs to platforms that make decisions (not just insights) their primary output.
       </p>
-    </div>
-  </section>
-
-  <!-- Convergence -->
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl text-center">
-        <h2 class="text-3xl font-bold tracking-tight text-white">The Convergence</h2>
-        <p class="mt-4 text-lg text-gray-400">
-          Every major research firm and consultancy has arrived at the same conclusion.
-        </p>
-      </div>
-
-      <div class="mt-8 mb-8">
-        <svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
-          <!-- Dashed lines from outer circles to center -->
-          <line x1="175" y1="50" x2="350" y2="100" stroke="rgba(59,130,246,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
-          <line x1="525" y1="50" x2="350" y2="100" stroke="rgba(168,85,247,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
-          <line x1="100" y1="140" x2="350" y2="100" stroke="rgba(250,204,21,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
-          <line x1="600" y1="140" x2="350" y2="100" stroke="rgba(16,185,129,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
-          <line x1="200" y1="180" x2="350" y2="100" stroke="rgba(244,114,182,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
-          <line x1="500" y1="180" x2="350" y2="100" stroke="rgba(251,146,60,0.4)" stroke-width="1" stroke-dasharray="5,4"/>
-          <!-- Center circle -->
-          <circle cx="350" cy="100" r="42" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.7)" stroke-width="1.5"/>
-          <text x="350" y="95" text-anchor="middle" fill="rgba(255,255,255,0.95)" font-size="10" font-weight="bold">Decision</text>
-          <text x="350" y="109" text-anchor="middle" fill="rgba(255,255,255,0.95)" font-size="10" font-weight="bold">Intelligence</text>
-          <!-- Outer circles -->
-          <!-- Google -->
-          <circle cx="175" cy="50" r="30" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.6)" stroke-width="1"/>
-          <text x="175" y="54" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="11" font-weight="600">Google</text>
-          <!-- Gartner -->
-          <circle cx="525" cy="50" r="30" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.6)" stroke-width="1"/>
-          <text x="525" y="54" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="11" font-weight="600">Gartner</text>
-          <!-- BCG/MIT -->
-          <circle cx="100" cy="140" r="30" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.5)" stroke-width="1"/>
-          <text x="100" y="144" text-anchor="middle" fill="rgba(250,204,21,1)" font-size="11" font-weight="600">BCG/MIT</text>
-          <!-- McKinsey -->
-          <circle cx="600" cy="140" r="30" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.6)" stroke-width="1"/>
-          <text x="600" y="144" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="11" font-weight="600">McKinsey</text>
-          <!-- Deloitte -->
-          <circle cx="200" cy="180" r="30" fill="rgba(244,114,182,0.15)" stroke="rgba(244,114,182,0.5)" stroke-width="1"/>
-          <text x="200" y="184" text-anchor="middle" fill="rgba(244,114,182,1)" font-size="11" font-weight="600">Deloitte</text>
-          <!-- Accenture -->
-          <circle cx="500" cy="180" r="30" fill="rgba(251,146,60,0.15)" stroke="rgba(251,146,60,0.5)" stroke-width="1"/>
-          <text x="500" y="184" text-anchor="middle" fill="rgba(251,146,60,1)" font-size="11" font-weight="600">Accenture</text>
-        </svg>
-      </div>
-
-      <div class="mx-auto mt-12 grid max-w-4xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">Google Research</p>
-          <p class="mt-2 text-white">Decisions as the unit of value. Instrument decision quality, not just data.</p>
-        </div>
-        <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">Gartner</p>
-          <p class="mt-2 text-white">Decision Intelligence Platform as a new software category with four lifecycle capabilities.</p>
-        </div>
-        <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">BCG &amp; MIT Sloan</p>
-          <p class="mt-2 text-white">AI shifting from instrument to actor. 76% of executives see AI as coworker.</p>
-        </div>
-        <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">McKinsey</p>
-          <p class="mt-2 text-white">Quantified impact: +4% revenue, -20% inventory, -10% supply chain costs.</p>
-        </div>
-        <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">Deloitte</p>
-          <p class="mt-2 text-white">Trust as the gateway. 10x value correlation with systematic trust-building.</p>
-        </div>
-        <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">Accenture</p>
-          <p class="mt-2 text-white">16% median autonomy maturity. Leaders earn 23% higher margins.</p>
-        </div>
-      </div>
     </div>
   </section>
 
