@@ -34,50 +34,40 @@ import CTA from '../components/sections/CTA.astro';
         <li><strong>Decision Governance</strong> — Override effectiveness tracking, confidence bounds, and escalation arbiter</li>
       </ul>
       <p>
-        Three foundational decision science frameworks inform the architecture:
-        Google's former Chief Decision Scientist provides the
-        unifying definition — DI as the discipline of turning information into better
-        actions. Causal Decision Diagrams (CDDs) map
-        decision levers through intermediaries to outcomes. A sequential decision
-        framework provides the mathematical foundation for decisions under uncertainty.
+        The architecture is informed by decision science research — turning
+        information into better actions, mapping decision levers through
+        intermediaries to outcomes, and providing a mathematical foundation
+        for decisions under uncertainty.
       </p>
 
       <h2>Sequential Decision Framework</h2>
       <p>
         A unified sequential decision framework provides
         the theoretical foundation for Autonomy's decision architecture.
-        The framework defines five core elements — State, Decision, Exogenous Information,
-        Transition Function, Objective — and four policy classes that map directly
-        to our three-tier AI:
+        The framework maps directly to our three-tier AI architecture,
+        from deterministic rules to agent-driven learning to simulation-based
+        scenario planning.
       </p>
-      <ul>
-        <li><strong>Rule-based policies</strong> — Direct state-to-action mapping. The deterministic engine's base-stock rules.</li>
-        <li><strong>Parameterized optimization</strong> — Strategic analysis computes policy parameters for network-wide coordination.</li>
-        <li><strong>Learned value functions</strong> — Execution agents learn state values from outcomes via reinforcement learning.</li>
-        <li><strong>Simulation-based lookahead</strong> — Monte Carlo simulation for scenario evaluation and planning.</li>
-      </ul>
 
       <h2>Execution Agent Architecture</h2>
       <p>
-        Based on peer-reviewed research in compact recursive architectures, each agent
-        uses a compact recursive architecture that achieves 90-95% of optimal policy
-        performance while running at &lt;10ms per decision.
+        Each agent uses a compact, purpose-built architecture that achieves
+        near-optimal performance while running at &lt;10ms per decision.
       </p>
       <p>
-        The key insight: recursion multiplies compute without multiplying parameters.
-        Rather than scaling model size (which leads to memorization), recursion
-        forces the model to learn generalizable rules. Compact recursive models
-        outperform models thousands of times their size on structured reasoning tasks.
+        The key design principle: small, focused models that learn generalizable
+        rules rather than memorizing patterns. This keeps agents fast, explainable,
+        and reliable in production.
       </p>
 
       <h2>Conformal Prediction — Confidence Guarantees</h2>
       <p>
         Every AI decision carries a distribution-free confidence guarantee via
-        <strong>conformal prediction</strong> (Vovk, Gammerman &amp; Shafer, 2005).
-        Unlike heuristic confidence scores or Bayesian credible intervals that require
-        distributional assumptions, conformal prediction provides mathematically
-        calibrated coverage: the true outcome falls within the prediction set with
-        probability &ge; 1 &minus; &alpha;, regardless of the underlying data distribution.
+        <strong>conformal prediction</strong>. Unlike heuristic confidence scores
+        that require distributional assumptions, conformal prediction provides
+        mathematically calibrated coverage: the true outcome falls within the
+        prediction set with guaranteed probability, regardless of the underlying
+        data distribution.
       </p>
       <p>
         This guarantee holds even when the model is wrong — misspecification widens
@@ -86,12 +76,11 @@ import CTA from '../components/sections/CTA.astro';
         is trustworthy by construction, not by assumption.
       </p>
       <p>
-        Confidence calibration runs hourly from historical decision-outcome pairs using
-        split conformal inference on a rolling calibration window. When prediction set
-        size grows (indicating uncertainty), decisions automatically route to higher
-        reasoning tiers. Adaptive conformal methods (ACI) maintain valid coverage even
-        under the distribution shifts that are routine in supply chains — seasonal
-        demand changes, supplier disruptions, and market volatility.
+        Confidence calibration runs continuously from historical decision-outcome pairs.
+        When prediction set size grows (indicating uncertainty), decisions automatically
+        route to higher reasoning tiers. Coverage remains valid even under the
+        distribution shifts that are routine in supply chains — seasonal demand changes,
+        supplier disruptions, and market volatility.
       </p>
 
       <h2>Agentic Authorization Protocol</h2>

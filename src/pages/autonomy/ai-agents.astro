@@ -525,10 +525,9 @@ const roleColors: Record<string, string> = {
       <h2>Likelihood & Escalation</h2>
       <p>
         Every agent decision carries a calibrated likelihood score.
-        Likelihood is calibrated continuously from historical decision-outcome pairs
-        using split conformal inference on a rolling calibration window — powered by
-        conformal prediction, a distribution-free framework that provides mathematically
-        guaranteed coverage.
+        Likelihood is calibrated continuously from historical decision-outcome pairs,
+        powered by conformal prediction — a distribution-free framework that provides
+        mathematically guaranteed coverage.
       </p>
       <p>
         Three checks govern routing: agent likelihood below threshold (default 0.6),

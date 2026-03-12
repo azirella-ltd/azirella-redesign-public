@@ -182,7 +182,7 @@ import CTA from '../../components/sections/CTA.astro';
             </div>
             <h3 class="mt-4 text-sm font-semibold text-white">Train Any Model</h3>
             <p class="mt-2 text-xs text-gray-400">
-              Train any predictive model on historical data. XGBoost, neural net, ensemble &mdash; conformal prediction is model-agnostic.
+              Train any predictive model on historical data. Conformal prediction is model-agnostic — it works with any underlying model.
             </p>
           </div>
 
@@ -190,9 +190,9 @@ import CTA from '../../components/sections/CTA.astro';
             <div class="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-primary-500/10 ring-2 ring-primary-500/30">
               <span class="text-sm font-bold text-primary-400">2</span>
             </div>
-            <h3 class="mt-4 text-sm font-semibold text-white">Compute Nonconformity Scores</h3>
+            <h3 class="mt-4 text-sm font-semibold text-white">Measure Prediction Errors</h3>
             <p class="mt-2 text-xs text-gray-400">
-              On a held-out calibration set, compute how "wrong" each prediction is. These scores quantify the model's residual error.
+              On a calibration set, measure how far off each prediction is. These error scores quantify the model's uncertainty.
             </p>
           </div>
 
@@ -200,9 +200,9 @@ import CTA from '../../components/sections/CTA.astro';
             <div class="mx-auto flex h-10 w-10 items-center justify-center rounded-full bg-primary-500/10 ring-2 ring-primary-500/30">
               <span class="text-sm font-bold text-primary-400">3</span>
             </div>
-            <h3 class="mt-4 text-sm font-semibold text-white">Find Coverage Quantile</h3>
+            <h3 class="mt-4 text-sm font-semibold text-white">Set Coverage Level</h3>
             <p class="mt-2 text-xs text-gray-400">
-              Sort the scores, pick the quantile matching your desired coverage (e.g., 90th percentile). One line of code.
+              Choose your desired coverage level (e.g., 90%). The system determines the corresponding prediction bounds automatically.
             </p>
           </div>
 
@@ -212,7 +212,7 @@ import CTA from '../../components/sections/CTA.astro';
             </div>
             <h3 class="mt-4 text-sm font-semibold text-white">Guaranteed Coverage</h3>
             <p class="mt-2 text-xs text-gray-400">
-              At inference: prediction &plusmn; quantile = prediction set with guaranteed coverage. Mathematically proven.
+              Every prediction comes with bounds that carry a mathematical coverage guarantee. Not an estimate — a proof.
             </p>
           </div>
         </div>
@@ -279,37 +279,9 @@ import CTA from '../../components/sections/CTA.astro';
       <div class="mx-auto max-w-3xl">
         <h2 class="text-2xl font-bold text-white">Research Foundation</h2>
         <p class="mt-4 text-gray-400">
-          Conformal prediction rests on decades of peer-reviewed research in machine learning
-          theory and statistical inference.
+          Conformal prediction is backed by decades of peer-reviewed research in
+          machine learning theory, statistical inference, and time-series forecasting.
         </p>
-
-        <div class="mt-8 space-y-4">
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-5">
-            <p class="text-sm text-gray-300 font-medium">Algorithmic Learning in a Random World</p>
-            <p class="mt-1 text-xs text-gray-500">
-              Vovk, V., Gammerman, A., &amp; Shafer, G. (2005). <em>Algorithmic Learning in a Random World.</em>
-              Springer. The foundational text establishing conformal prediction theory and its
-              finite-sample coverage guarantees.
-            </p>
-          </div>
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-5">
-            <p class="text-sm text-gray-300 font-medium">Conformal Decision Theory</p>
-            <p class="mt-1 text-xs text-gray-500">
-              Angelopoulos, A. N., Bates, S., Jordan, M. I., &amp; Malik, J. (2023).
-              "Conformal Risk Control." <em>International Conference on Learning Representations.</em>
-              Extends conformal prediction to decision-theoretic settings with controlled risk guarantees.
-            </p>
-          </div>
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-5">
-            <p class="text-sm text-gray-300 font-medium">Conformal Prediction for Time Series</p>
-            <p class="mt-1 text-xs text-gray-500">
-              Stankeviciute, K., Alaa, A. M., &amp; van der Schaar, M. (2021).
-              "Conformal Time-Series Forecasting." <em>Advances in Neural Information Processing Systems.</em>
-              Adapts conformal methods to sequential, non-exchangeable data &mdash; critical for
-              supply chain forecasting under distribution shift.
-            </p>
-          </div>
-        </div>
       </div>
     </div>
   </section>
