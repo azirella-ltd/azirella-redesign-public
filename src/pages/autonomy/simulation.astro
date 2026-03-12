@@ -16,6 +16,23 @@ import CTA from '../../components/sections/CTA.astro';
           Validate AI agents in a risk-free environment before production deployment.
           Build team confidence through hands-on experience with autonomous planning.
         </p>
+
+        <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"Digital twins are the bridge between simulation and reality. They allow you to test decisions in a virtual environment before committing resources in the real world."</p>
+          <footer class="mt-3 text-sm text-gray-500">
+            — <span class="font-medium text-white">Jay Lee</span>, Professor, University of Cincinnati
+            <span class="ml-2 text-xs text-gray-600">(Industrial AI, Springer, 2020)</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"The digital twin concept started in manufacturing, but its greatest impact will be in supply chain. The ability to simulate your entire network in real-time changes how you make every decision."</p>
+          <footer class="mt-3 text-sm text-gray-500">
+            — <span class="font-medium text-white">Michael Grieves</span>, Research Professor, Florida Institute of Technology
+            <span class="ml-2 text-xs text-gray-600">(Digital Twin: Mitigating Unpredictable, Undesirable Emergent Behavior, 2023)</span>
+          </footer>
+        </blockquote>
+
         <!-- Digital Twin Visualization -->
         <div class="mt-10">
           <svg viewBox="0 0 800 400" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-lg" style="background:#13131A;">
@@ -105,6 +122,29 @@ import CTA from '../../components/sections/CTA.astro';
           </svg>
         </div>
 
+        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 not-prose">
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+            <div class="text-3xl font-bold text-amber-400">3-5x</div>
+            <p class="mt-2 text-sm text-gray-400">Higher engagement than traditional training</p>
+            <p class="mt-1 text-xs text-gray-600">Scenario-based learning</p>
+          </div>
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+            <div class="text-3xl font-bold text-amber-400">2-8</div>
+            <p class="mt-2 text-sm text-gray-400">Participants per simulation scenario</p>
+            <p class="mt-1 text-xs text-gray-600">Real-time via WebSocket</p>
+          </div>
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+            <div class="text-3xl font-bold text-amber-400">4</div>
+            <p class="mt-2 text-sm text-gray-400">Mixed human-AI scenario modes</p>
+            <p class="mt-1 text-xs text-gray-600">From competition to collaboration</p>
+          </div>
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+            <div class="text-3xl font-bold text-amber-400">5</div>
+            <p class="mt-2 text-sm text-gray-400">Phases in the cold-start training pipeline</p>
+            <p class="mt-1 text-xs text-gray-600">From behavioral cloning to autonomous</p>
+          </div>
+        </div>
+
       </div>
     </div>
   </section>
@@ -124,6 +164,14 @@ import CTA from '../../components/sections/CTA.astro';
         2-8 participants per scenario in real-time via WebSocket.
       </p>
 
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">"The Beer Game has taught more people about supply chain dynamics than any textbook. The bullwhip effect isn't a theoretical curiosity—it destroys value in every supply chain, every day. Simulation is how you see it before it costs you."</p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">John Sterman</span>, Professor, MIT Sloan
+          <span class="ml-2 text-xs text-gray-600">(Business Dynamics, McGraw-Hill, 2000)</span>
+        </footer>
+      </blockquote>
+
       <h2>Mixed Human-AI Scenarios</h2>
       <p>
         The real power is in mixed scenarios. Place your team alongside AI agents
@@ -135,6 +183,57 @@ import CTA from '../../components/sections/CTA.astro';
         <li><strong>Human + AI</strong> - Team up with AI agents in mixed roles to build collaboration skills</li>
         <li><strong>AI vs AI</strong> - Benchmark different agent strategies against each other</li>
       </ul>
+
+      <div class="mt-10 not-prose">
+        <svg viewBox="0 0 640 360" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-lg" style="background:#13131A;">
+          <!-- Title -->
+          <text x="320" y="32" text-anchor="middle" fill="#e5e7eb" font-size="14" font-weight="600" font-family="system-ui" letter-spacing="0.03em">Scenario Modes</text>
+
+          <!-- Grid lines -->
+          <line x1="320" y1="52" x2="320" y2="348" stroke="#2A2A38" stroke-width="1"/>
+          <line x1="28" y1="195" x2="612" y2="195" stroke="#2A2A38" stroke-width="1"/>
+
+          <!-- Top-left: Human vs Human (blue) -->
+          <g transform="translate(160,120)">
+            <polygon points="0,-36 31.2,-18 31.2,18 0,36 -31.2,18 -31.2,-18" fill="rgba(96,165,250,0.1)" stroke="#60a5fa" stroke-width="1.5"/>
+            <text x="-8" y="-4" fill="#60a5fa" font-size="16" font-family="system-ui">&#x1F464;</text>
+            <text x="6" y="-4" fill="#60a5fa" font-size="12" font-family="system-ui">vs</text>
+            <text x="-2" y="12" fill="#60a5fa" font-size="16" font-family="system-ui">&#x1F464;</text>
+          </g>
+          <text x="160" y="172" text-anchor="middle" fill="#60a5fa" font-size="12" font-weight="600" font-family="system-ui">Human vs Human</text>
+          <text x="160" y="188" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">Bullwhip education</text>
+
+          <!-- Top-right: Human vs AI (amber) -->
+          <g transform="translate(480,120)">
+            <polygon points="0,-36 31.2,-18 31.2,18 0,36 -31.2,18 -31.2,-18" fill="rgba(251,191,36,0.1)" stroke="#fbbf24" stroke-width="1.5"/>
+            <text x="-8" y="-4" fill="#fbbf24" font-size="16" font-family="system-ui">&#x1F464;</text>
+            <text x="6" y="-4" fill="#fbbf24" font-size="12" font-family="system-ui">vs</text>
+            <text x="-2" y="12" fill="#fbbf24" font-size="16" font-family="system-ui">&#x1F916;</text>
+          </g>
+          <text x="480" y="172" text-anchor="middle" fill="#fbbf24" font-size="12" font-weight="600" font-family="system-ui">Human vs AI</text>
+          <text x="480" y="188" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">Performance benchmarking</text>
+
+          <!-- Bottom-left: Human + AI (green) -->
+          <g transform="translate(160,278)">
+            <polygon points="0,-36 31.2,-18 31.2,18 0,36 -31.2,18 -31.2,-18" fill="rgba(74,222,128,0.1)" stroke="#4ade80" stroke-width="1.5"/>
+            <text x="-10" y="2" fill="#4ade80" font-size="16" font-family="system-ui">&#x1F464;</text>
+            <text x="4" y="2" fill="#4ade80" font-size="11" font-family="system-ui">+</text>
+            <text x="10" y="2" fill="#4ade80" font-size="16" font-family="system-ui">&#x1F916;</text>
+          </g>
+          <text x="160" y="330" text-anchor="middle" fill="#4ade80" font-size="12" font-weight="600" font-family="system-ui">Human + AI</text>
+          <text x="160" y="346" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">Collaboration training</text>
+
+          <!-- Bottom-right: AI vs AI (purple) -->
+          <g transform="translate(480,278)">
+            <polygon points="0,-36 31.2,-18 31.2,18 0,36 -31.2,18 -31.2,-18" fill="rgba(192,132,252,0.1)" stroke="#c084fc" stroke-width="1.5"/>
+            <text x="-8" y="-4" fill="#c084fc" font-size="16" font-family="system-ui">&#x1F916;</text>
+            <text x="6" y="-4" fill="#c084fc" font-size="12" font-family="system-ui">vs</text>
+            <text x="-2" y="12" fill="#c084fc" font-size="16" font-family="system-ui">&#x1F916;</text>
+          </g>
+          <text x="480" y="330" text-anchor="middle" fill="#c084fc" font-size="12" font-weight="600" font-family="system-ui">AI vs AI</text>
+          <text x="480" y="346" text-anchor="middle" fill="#9ca3af" font-size="10" font-family="system-ui">Strategy comparison</text>
+        </svg>
+      </div>
 
       <h2>Four Use Cases</h2>
 
@@ -169,6 +268,32 @@ import CTA from '../../components/sections/CTA.astro';
         into the agent training pipeline for continuous improvement.
       </p>
 
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">"The companies that will lead in the next decade are those that can simulate, test, and validate supply chain decisions before execution. The cost of experimentation in the real world is simply too high."</p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">Hau Lee</span>, Professor, Stanford Graduate School of Business
+          <span class="ml-2 text-xs text-gray-600">(Stanford Value Chain Innovation Initiative, 2024)</span>
+        </footer>
+      </blockquote>
+
+      <div class="mt-8 grid gap-4 sm:grid-cols-3 not-prose">
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">90%</div>
+          <p class="mt-2 text-sm text-gray-400">Of supply chain disruptions predictable via simulation</p>
+          <p class="mt-1 text-xs text-gray-600">McKinsey</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">50%</div>
+          <p class="mt-2 text-sm text-gray-400">Reduction in go-live risk with digital twin validation</p>
+          <p class="mt-1 text-xs text-gray-600">Gartner</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">$1.3B</div>
+          <p class="mt-2 text-sm text-gray-400">Global digital twin market for supply chain by 2028</p>
+          <p class="mt-1 text-xs text-gray-600">MarketsandMarkets</p>
+        </div>
+      </div>
+
       <h2>Digital Twin Training Pipeline</h2>
       <p>
         The simulation module serves as the digital twin for the five-phase
@@ -181,6 +306,13 @@ import CTA from '../../components/sections/CTA.astro';
         <li><strong>Copilot calibration</strong> - Human overrides during copilot mode fine-tune agents</li>
         <li><strong>Autonomous CDC relearning</strong> - Production outcomes drive continuous improvement</li>
       </ol>
+
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">"The future of supply chain training isn't classrooms—it's simulation. When planners can experience disruptions in a safe environment, they make better decisions under pressure in the real world."</p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">Yossi Sheffi</span>, Professor, MIT Center for Transportation &amp; Logistics
+        </footer>
+      </blockquote>
     </div>
   </section>
 

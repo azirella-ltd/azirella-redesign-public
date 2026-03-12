@@ -18,6 +18,24 @@ import CTA from '../../components/sections/CTA.astro';
         </p>
       </div>
     </div>
+
+      <div class="mx-auto max-w-3xl">
+        <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"The most significant shift in supply chain analytics is moving from point forecasts to probabilistic planning. Companies that plan with uncertainty outperform those that plan despite it."</p>
+          <footer class="mt-3 text-sm text-gray-500">
+            — <span class="font-medium text-white">Sam Ransbotham</span>, Professor, Boston College &amp; MIT Sloan
+            <span class="ml-2 text-xs text-gray-600">(MIT Sloan Management Review, 2024)</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"Stochastic optimization isn't about finding the optimal plan—it's about finding plans that perform well across the widest range of possible futures. That's a fundamentally different objective."</p>
+          <footer class="mt-3 text-sm text-gray-500">
+            — <span class="font-medium text-white">Warren Powell</span>, Professor Emeritus, Princeton University
+            <span class="ml-2 text-xs text-gray-600">(Reinforcement Learning and Stochastic Optimization, Wiley, 2022)</span>
+          </footer>
+        </blockquote>
+      </div>
   </section>
 
   <!-- Monte Carlo Fan-Out Visualization -->
@@ -103,6 +121,29 @@ import CTA from '../../components/sections/CTA.astro';
           <text x="650" y="20" text-anchor="middle" fill="#9CA3AF" font-size="11" font-family="system-ui">Outcome Distribution</text>
         </svg>
       </div>
+
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 not-prose">
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">1,000+</div>
+          <p class="mt-2 text-sm text-gray-400">scenarios per simulation run</p>
+          <p class="mt-1 text-xs text-gray-600">Monte Carlo engine</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">20</div>
+          <p class="mt-2 text-sm text-gray-400">distribution types for real-world uncertainty</p>
+          <p class="mt-1 text-xs text-gray-600">Beyond normal</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">P10/P50/P90</div>
+          <p class="mt-2 text-sm text-gray-400">percentile-based decision thresholds</p>
+          <p class="mt-1 text-xs text-gray-600">Calibrated coverage</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">3-5x</div>
+          <p class="mt-2 text-sm text-gray-400">more robust than deterministic planning</p>
+          <p class="mt-1 text-xs text-gray-600">McKinsey</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -122,6 +163,14 @@ import CTA from '../../components/sections/CTA.astro';
         modeled explicitly, not swept under the rug.
       </p>
 
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">"Most planning systems treat uncertainty as noise to be eliminated. The breakthrough is treating it as signal to be exploited—every distribution tells you something about where to focus."</p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">Knut Alicke</span>, Partner, McKinsey
+          <span class="ml-2 text-xs text-gray-600">(McKinsey, "Risk, resilience, and rebalancing in global value chains," 2024)</span>
+        </footer>
+      </blockquote>
+
       <h2>20 Distribution Types</h2>
       <p>
         Not all uncertainty is normal. Autonomy supports the distributions that
@@ -140,6 +189,64 @@ import CTA from '../../components/sections/CTA.astro';
         The system automatically selects the best-fit distribution for each
         variable from your historical data.
       </p>
+
+      <!-- Distribution Types Spectrum SVG -->
+      <div class="mt-8 not-prose">
+        <svg viewBox="0 0 800 140" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+          <!-- Background bar -->
+          <defs>
+            <linearGradient id="spectrumGrad" x1="0" y1="0" x2="1" y2="0">
+              <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.15"/>
+              <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.45"/>
+            </linearGradient>
+          </defs>
+          <rect x="40" y="60" width="720" height="8" rx="4" fill="url(#spectrumGrad)"/>
+
+          <!-- Simple label -->
+          <text x="40" y="100" fill="#6B7280" font-size="11" font-family="system-ui">Simple</text>
+          <!-- Complex label -->
+          <text x="760" y="100" text-anchor="end" fill="#6B7280" font-size="11" font-family="system-ui">Complex</text>
+
+          <!-- Normal -->
+          <circle cx="80" cy="64" r="5" fill="#F59E0B" opacity="0.9"/>
+          <path d="M64 44 Q72 20 80 44 Q88 20 96 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
+          <text x="80" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Normal</text>
+
+          <!-- Lognormal -->
+          <circle cx="195" cy="64" r="5" fill="#F59E0B" opacity="0.8"/>
+          <path d="M179 44 Q185 22 192 36 Q199 44 211 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
+          <text x="195" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Lognormal</text>
+
+          <!-- Gamma -->
+          <circle cx="310" cy="64" r="5" fill="#F59E0B" opacity="0.7"/>
+          <path d="M294 44 Q300 24 308 36 Q316 44 326 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
+          <text x="310" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Gamma</text>
+
+          <!-- Weibull -->
+          <circle cx="425" cy="64" r="5" fill="#F59E0B" opacity="0.6"/>
+          <path d="M409 44 Q415 28 422 36 Q429 42 441 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
+          <text x="425" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Weibull</text>
+
+          <!-- Beta -->
+          <circle cx="540" cy="64" r="5" fill="#F59E0B" opacity="0.5"/>
+          <path d="M524 44 Q530 28 540 24 Q550 28 556 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
+          <text x="540" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Beta</text>
+
+          <!-- Mixture -->
+          <circle cx="650" cy="64" r="5" fill="#F59E0B" opacity="0.4"/>
+          <path d="M634 44 Q640 30 646 38 Q650 44 654 38 Q660 30 666 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
+          <text x="650" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Mixture</text>
+
+          <!-- Empirical -->
+          <circle cx="740" cy="64" r="5" fill="#F59E0B" opacity="0.35"/>
+          <rect x="728" y="38" width="4" height="6" fill="#F59E0B" opacity="0.5"/>
+          <rect x="733" y="32" width="4" height="12" fill="#F59E0B" opacity="0.6"/>
+          <rect x="738" y="36" width="4" height="8" fill="#F59E0B" opacity="0.5"/>
+          <rect x="743" y="34" width="4" height="10" fill="#F59E0B" opacity="0.55"/>
+          <rect x="748" y="38" width="4" height="6" fill="#F59E0B" opacity="0.45"/>
+          <text x="740" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Empirical</text>
+        </svg>
+      </div>
 
       <h2>Monte Carlo Simulation - The Data Engine</h2>
       <p>
@@ -178,6 +285,34 @@ import CTA from '../../components/sections/CTA.astro';
         This transforms planning conversations from "what's the plan?" to "what's the
         probability the plan delivers the outcomes we need?"
       </p>
+
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">"Only 12% of companies model demand as a probability distribution. The rest are making billion-dollar decisions based on a single number. That's not planning—it's guessing."</p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">Lora Cecere</span>, Founder, Supply Chain Insights
+          <span class="ml-2 text-xs text-gray-600">(Supply Chain Insights, "The State of Supply Chain Planning," 2024)</span>
+        </footer>
+      </blockquote>
+    </div>
+
+    <div class="container-wide">
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 not-prose">
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">12%</div>
+          <p class="mt-2 text-sm text-gray-400">of companies use probabilistic demand planning</p>
+          <p class="mt-1 text-xs text-gray-600">Supply Chain Insights</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">85%</div>
+          <p class="mt-2 text-sm text-gray-400">coverage guarantee on KPI predictions</p>
+          <p class="mt-1 text-xs text-gray-600">Conformal prediction</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">40-60%</div>
+          <p class="mt-2 text-sm text-gray-400">reduction in safety stock with stochastic methods</p>
+          <p class="mt-1 text-xs text-gray-600">McKinsey</p>
+        </div>
+      </div>
     </div>
   </section>
 

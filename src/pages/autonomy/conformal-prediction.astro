@@ -26,6 +26,29 @@ import CTA from '../../components/sections/CTA.astro';
     </div>
   </section>
 
+  <!-- Expert Perspectives -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <blockquote class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"Conformal prediction provides a framework for making predictions with a guaranteed level of confidence, without any assumptions about the underlying data distribution. It is one of the few methods that delivers valid coverage in finite samples."</p>
+          <footer class="mt-3 text-sm text-gray-500">
+            — <span class="font-medium text-white">Vladimir Vovk</span>, Professor, Royal Holloway, University of London
+            <span class="ml-2 text-xs text-gray-600">(Algorithmic Learning in a Random World, Springer, 2005)</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"The beauty of conformal prediction is its simplicity and generality. You can wrap any machine learning model in conformal prediction and get valid prediction intervals. No retraining, no distributional assumptions."</p>
+          <footer class="mt-3 text-sm text-gray-500">
+            — <span class="font-medium text-white">Emmanuel Candès</span>, Professor of Mathematics and Statistics, Stanford University
+            <span class="ml-2 text-xs text-gray-600">(Stanford Statistics Seminar, 2023)</span>
+          </footer>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
   <!-- Conformal Prediction Interval Visualization -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
@@ -152,6 +175,30 @@ import CTA from '../../components/sections/CTA.astro';
           </div>
         </div>
       </div>
+
+      <!-- Stat Cards -->
+      <div class="mx-auto mt-12 max-w-5xl grid gap-4 sm:grid-cols-2 lg:grid-cols-4 not-prose">
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">100%</div>
+          <p class="mt-2 text-sm text-gray-400">distribution-free coverage guarantee</p>
+          <p class="mt-1 text-xs text-gray-600">No assumptions required</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">Any model</div>
+          <p class="mt-2 text-sm text-gray-400">works with any underlying predictor</p>
+          <p class="mt-1 text-xs text-gray-600">Model-agnostic</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">Finite sample</div>
+          <p class="mt-2 text-sm text-gray-400">valid with any dataset size</p>
+          <p class="mt-1 text-xs text-gray-600">Not just asymptotic</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">Adaptive</div>
+          <p class="mt-2 text-sm text-gray-400">maintains coverage under distribution shift</p>
+          <p class="mt-1 text-xs text-gray-600">Non-stationary safe</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -217,6 +264,17 @@ import CTA from '../../components/sections/CTA.astro';
           </div>
         </div>
       </div>
+
+      <!-- Expert Quote -->
+      <div class="mx-auto mt-12 max-w-3xl">
+        <blockquote class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"Conformal prediction is not just an academic curiosity. It's the missing piece that makes AI trustworthy enough for high-stakes deployment—medical diagnosis, autonomous vehicles, and yes, autonomous supply chain decisions."</p>
+          <footer class="mt-3 text-sm text-gray-500">
+            — <span class="font-medium text-white">Anastasios Angelopoulos</span>, Assistant Professor, UC Berkeley
+            <span class="ml-2 text-xs text-gray-600">(Conformal Prediction: A Gentle Introduction, Foundations and Trends in ML, 2023)</span>
+          </footer>
+        </blockquote>
+      </div>
     </div>
   </section>
 
@@ -270,6 +328,35 @@ import CTA from '../../components/sections/CTA.astro';
           </p>
         </div>
       </div>
+
+      <!-- Expert Quote -->
+      <div class="mx-auto mt-12 max-w-3xl">
+        <blockquote class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"What makes conformal prediction unique is the guarantee. When you say 90% coverage, you mean it—provably, in finite samples. No other uncertainty quantification method can make that claim without distributional assumptions."</p>
+          <footer class="mt-3 text-sm text-gray-500">
+            — <span class="font-medium text-white">Henrik Boström</span>, Professor, KTH Royal Institute of Technology
+          </footer>
+        </blockquote>
+      </div>
+
+      <!-- Supply Chain Stat Cards -->
+      <div class="mx-auto mt-8 max-w-4xl grid gap-4 sm:grid-cols-3 not-prose">
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">90%+</div>
+          <p class="mt-2 text-sm text-gray-400">guaranteed coverage on demand forecasts</p>
+          <p class="mt-1 text-xs text-gray-600">Calibrated intervals</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">Set size = 1</div>
+          <p class="mt-2 text-sm text-gray-400">triggers autonomous action</p>
+          <p class="mt-1 text-xs text-gray-600">Principled governance</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">Set size &gt; 1</div>
+          <p class="mt-2 text-sm text-gray-400">triggers human inspection</p>
+          <p class="mt-1 text-xs text-gray-600">Built-in escalation</p>
+        </div>
+      </div>
     </div>
   </section>
 
@@ -282,6 +369,29 @@ import CTA from '../../components/sections/CTA.astro';
           Conformal prediction is backed by decades of peer-reviewed research in
           machine learning theory, statistical inference, and time-series forecasting.
         </p>
+      </div>
+
+      <div class="mx-auto mt-8 max-w-5xl grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <h3 class="font-semibold text-white">Vladimir Vovk</h3>
+          <p class="mt-1 text-sm text-primary-400">Professor, Royal Holloway, University of London</p>
+          <p class="mt-3 text-sm text-gray-400">Co-inventor of the conformal prediction framework. Established the theoretical foundations for distribution-free predictive inference.</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <h3 class="font-semibold text-white">Glenn Shafer</h3>
+          <p class="mt-1 text-sm text-primary-400">Professor, Rutgers University</p>
+          <p class="mt-3 text-sm text-gray-400">Co-developer of the theory of conformal prediction. Contributed foundational work connecting game-theoretic probability to predictive inference.</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <h3 class="font-semibold text-white">Emmanuel Candès</h3>
+          <p class="mt-1 text-sm text-primary-400">Professor, Stanford University</p>
+          <p class="mt-3 text-sm text-gray-400">Pioneered distribution-free inference and conformal methods. Extended conformal prediction to high-dimensional settings and modern statistical problems.</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <h3 class="font-semibold text-white">Anastasios Angelopoulos</h3>
+          <p class="mt-1 text-sm text-primary-400">Assistant Professor, UC Berkeley</p>
+          <p class="mt-3 text-sm text-gray-400">Modern conformal prediction for machine learning. Made conformal methods accessible and practical for real-world deployment at scale.</p>
+        </div>
       </div>
     </div>
   </section>

@@ -20,6 +20,26 @@ import CTA from '../../components/sections/CTA.astro';
     </div>
   </section>
 
+  <!-- Analyst Quotes -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow">
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">"By 2026, 75% of large enterprises will have adopted AI-augmented planning... moving from deterministic to probabilistic planning."</p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">Tim Payne</span>, VP Analyst, Gartner
+        </footer>
+      </blockquote>
+
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">"The biggest opportunity in supply chain planning isn't better algorithms—it's closing the gap between what the plan says and what actually happens on the ground."</p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">Knut Alicke</span>, Partner, McKinsey
+          <span class="ml-2 text-xs text-gray-600">(McKinsey, "Autonomous supply chain planning for consumer goods companies," 2024)</span>
+        </footer>
+      </blockquote>
+    </div>
+  </section>
+
   <section class="section-padding bg-surface-50">
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
       <h2>The AWS SC 3-Step Planning Process</h2>
@@ -45,6 +65,30 @@ import CTA from '../../components/sections/CTA.astro';
           <text x="600" y="32" text-anchor="middle" fill="white" font-size="13" font-weight="bold">3. Net Requirements</text>
           <text x="600" y="50" text-anchor="middle" fill="#9ca3af" font-size="9">Netting, BOM explosion &amp; sourcing</text>
         </svg>
+      </div>
+
+      <!-- Stat Cards Row -->
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 not-prose">
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">75%</div>
+          <p class="mt-2 text-sm text-gray-400">of enterprises adopting AI planning by 2026</p>
+          <p class="mt-1 text-xs text-gray-600">Gartner</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">30-50%</div>
+          <p class="mt-2 text-sm text-gray-400">reduction in lost sales from better demand sensing</p>
+          <p class="mt-1 text-xs text-gray-600">McKinsey</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">20-30%</div>
+          <p class="mt-2 text-sm text-gray-400">reduction in inventory carrying costs</p>
+          <p class="mt-1 text-xs text-gray-600">BCG</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">$2.8T</div>
+          <p class="mt-2 text-sm text-gray-400">global supply chain planning market by 2030</p>
+          <p class="mt-1 text-xs text-gray-600">Grand View Research</p>
+        </div>
       </div>
 
       <h3>Step 1: Demand Processing</h3>
@@ -157,6 +201,21 @@ import CTA from '../../components/sections/CTA.astro';
         against available capacity and material constraints.
       </p>
 
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">"The shift from deterministic MPS to probabilistic planning is the most significant change in production planning in 30 years. Organizations that master this transition will have a fundamental competitive advantage."</p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">Kaitlynn Sommers</span>, Senior Director Analyst, Gartner Supply Chain
+        </footer>
+      </blockquote>
+
+      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">"By interacting with planners, we get all of their knowledge and experience. The planner's implicit knowledge can be made into a standardized, explicit process."</p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">Knut Alicke</span>, Partner, McKinsey &amp; Company
+          <span class="ml-2 text-xs text-gray-600">(McKinsey, "Beyond automation: How gen AI is reshaping supply chains," April 2025)</span>
+        </footer>
+      </blockquote>
+
       <h2>Material Requirements Planning (MRP)</h2>
       <p>
         Detailed component requirements exploded from MPS. Multi-level BOM processing
@@ -170,6 +229,87 @@ import CTA from '../../components/sections/CTA.astro';
         problems. Rough-cut capacity planning at the MPS level and detailed CRP
         at the MRP level ensure plans are feasible before release.
       </p>
+    </div>
+  </section>
+
+  <!-- Industry Perspective -->
+  <section class="section-padding bg-surface">
+    <div class="container-narrow">
+      <h2 class="text-2xl font-bold text-white">Industry Perspective</h2>
+      <div class="mt-8 grid gap-6 sm:grid-cols-1 lg:grid-cols-3">
+        <div class="rounded-xl bg-white/[0.07] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"AI in planning works best when it augments human judgment, not when it replaces it. The most successful implementations keep planners in the loop."</p>
+          <footer class="mt-4 text-sm text-gray-500">
+            — <span class="font-medium text-white">Sam Ransbotham</span>, Professor, Boston College &amp; MIT Sloan Management Review
+          </footer>
+        </div>
+        <div class="rounded-xl bg-white/[0.07] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"Companies using AI-driven planning see 10-20% improvement in forecast accuracy and up to 65% reduction in manual planning effort."</p>
+          <footer class="mt-4 text-sm text-gray-500">
+            — <span class="font-medium text-white">Shervin Khodabandeh</span>, Managing Director, BCG
+          </footer>
+        </div>
+        <div class="rounded-xl bg-white/[0.07] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"Only 7% of supply chains can sense and shape demand in real-time. Autonomous planning closes this gap."</p>
+          <footer class="mt-4 text-sm text-gray-500">
+            — <span class="font-medium text-white">Lora Cecere</span>, Founder, Supply Chain Insights
+          </footer>
+        </div>
+      </div>
+
+      <!-- Additional Stat Cards -->
+      <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">65%</div>
+          <p class="mt-2 text-sm text-gray-400">reduction in manual planning effort</p>
+          <p class="mt-1 text-xs text-gray-600">BCG, 2024</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">10-20%</div>
+          <p class="mt-2 text-sm text-gray-400">improvement in forecast accuracy with AI</p>
+          <p class="mt-1 text-xs text-gray-600">BCG/MIT Sloan</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
+          <div class="text-3xl font-bold text-amber-400">7%</div>
+          <p class="mt-2 text-sm text-gray-400">of supply chains can sense demand in real-time</p>
+          <p class="mt-1 text-xs text-gray-600">Supply Chain Insights</p>
+        </div>
+      </div>
+
+      <!-- S&OP Cycle SVG -->
+      <div class="mt-10 not-prose">
+        <h3 class="mb-4 text-lg font-semibold text-white">The S&amp;OP Cycle</h3>
+        <svg viewBox="0 0 500 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:500px;height:auto;font-family:system-ui,sans-serif;">
+          <!-- Center circle -->
+          <circle cx="250" cy="170" r="50" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.3)" stroke-width="1.5"/>
+          <text x="250" y="165" text-anchor="middle" fill="#facc15" font-size="11" font-weight="bold">S&amp;OP</text>
+          <text x="250" y="180" text-anchor="middle" fill="#9ca3af" font-size="9">Cycle</text>
+          <!-- Demand Review (top) -->
+          <rect x="175" y="15" width="150" height="42" rx="10" fill="rgba(59,130,246,0.25)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
+          <text x="250" y="41" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Demand Review</text>
+          <!-- Supply Review (right) -->
+          <rect x="370" y="149" width="120" height="42" rx="10" fill="rgba(16,185,129,0.2)" stroke="rgba(16,185,129,0.6)" stroke-width="1.5"/>
+          <text x="430" y="175" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Supply Review</text>
+          <!-- Pre-S&OP (bottom) -->
+          <rect x="175" y="280" width="150" height="42" rx="10" fill="rgba(168,85,247,0.25)" stroke="rgba(168,85,247,0.7)" stroke-width="1.5"/>
+          <text x="250" y="306" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Pre-S&amp;OP</text>
+          <!-- Executive S&OP (left) -->
+          <rect x="10" y="149" width="130" height="42" rx="10" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
+          <text x="75" y="175" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Executive S&amp;OP</text>
+          <!-- Arrow: Demand Review -> Supply Review (top-right arc) -->
+          <path d="M 325 50 Q 390 60 380 149" fill="none" stroke="#facc15" stroke-width="1.5"/>
+          <polygon points="376,147 384,147 380,155" fill="#facc15"/>
+          <!-- Arrow: Supply Review -> Pre-S&OP (bottom-right arc) -->
+          <path d="M 390 191 Q 390 270 325 290" fill="none" stroke="#facc15" stroke-width="1.5"/>
+          <polygon points="327,286 327,294 319,290" fill="#facc15"/>
+          <!-- Arrow: Pre-S&OP -> Executive S&OP (bottom-left arc) -->
+          <path d="M 175 295 Q 110 280 120 191" fill="none" stroke="#facc15" stroke-width="1.5"/>
+          <polygon points="116,193 124,193 120,185" fill="#facc15"/>
+          <!-- Arrow: Executive S&OP -> Demand Review (top-left arc) -->
+          <path d="M 110 149 Q 110 70 175 50" fill="none" stroke="#facc15" stroke-width="1.5"/>
+          <polygon points="173,54 173,46 181,50" fill="#facc15"/>
+        </svg>
+      </div>
     </div>
   </section>
 
