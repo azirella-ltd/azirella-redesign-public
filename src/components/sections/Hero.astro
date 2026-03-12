@@ -141,22 +141,32 @@ import Button from '../ui/Button.astro';
               </svg>
             </div>
 
-            <!-- LAYER 3: Tactical — Network -->
-            <div class="grid grid-cols-3 gap-3">
-              <div class="rounded-xl bg-white/[0.07] p-3 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Network &middot; Daily</div>
-                <div class="mt-1 text-sm font-bold text-white">Demand Planning</div>
-                <div class="mt-0.5 text-[10px] text-gray-400">Forecasting &middot; Sensing</div>
+            <!-- LAYER 3: Tactical — Network (with horizontal integration) -->
+            <div class="flex items-center gap-1">
+              <div class="flex-1 rounded-xl bg-white/[0.07] px-2 py-2.5 text-center ring-1 ring-white/[0.08]">
+                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Daily</div>
+                <div class="mt-0.5 text-sm font-bold text-white">Demand Planning</div>
+                <div class="mt-0.5 text-[9px] text-gray-400">Forecasting &middot; Sensing</div>
               </div>
-              <div class="rounded-xl bg-white/[0.07] p-3 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Network &middot; Daily</div>
-                <div class="mt-1 text-sm font-bold text-white">Supply Planning</div>
-                <div class="mt-0.5 text-[10px] text-gray-400">MPS &middot; MRP &middot; Sourcing</div>
+              <svg class="h-4 w-6 shrink-0" viewBox="0 0 24 16" fill="none">
+                <path d="M2 8 L18 8" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" />
+                <path d="M14 4 L20 8 L14 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" fill="none" />
+                <path d="M10 4 L4 8 L10 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" fill="none" />
+              </svg>
+              <div class="flex-1 rounded-xl bg-white/[0.07] px-2 py-2.5 text-center ring-1 ring-white/[0.08]">
+                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Daily</div>
+                <div class="mt-0.5 text-sm font-bold text-white">Supply Planning</div>
+                <div class="mt-0.5 text-[9px] text-gray-400">MPS &middot; MRP &middot; Sourcing</div>
               </div>
-              <div class="rounded-xl bg-white/[0.07] p-3 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Network &middot; Daily</div>
-                <div class="mt-1 text-sm font-bold text-white">Inventory Optimization</div>
-                <div class="mt-0.5 text-[10px] text-gray-400">Buffers &middot; Rebalancing</div>
+              <svg class="h-4 w-6 shrink-0" viewBox="0 0 24 16" fill="none">
+                <path d="M2 8 L18 8" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" />
+                <path d="M14 4 L20 8 L14 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" fill="none" />
+                <path d="M10 4 L4 8 L10 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" fill="none" />
+              </svg>
+              <div class="flex-1 rounded-xl bg-white/[0.07] px-2 py-2.5 text-center ring-1 ring-white/[0.08]">
+                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Daily</div>
+                <div class="mt-0.5 text-sm font-bold text-white">Inventory</div>
+                <div class="mt-0.5 text-[9px] text-gray-400">Buffers &middot; Rebalancing</div>
               </div>
             </div>
 
@@ -224,35 +234,101 @@ import Button from '../ui/Button.astro';
               </svg>
             </div>
 
-            <!-- LAYER 1: Execution — Function/Job -->
-            <div class="grid grid-cols-7 gap-1.5">
-              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
-                <div class="mt-0.5 text-[11px] font-semibold text-white">ATP</div>
+            <!-- LAYER 1: Execution — Agent Hive -->
+            <div class="relative">
+              <!-- Hive label -->
+              <div class="mb-1.5 flex items-center justify-center gap-1.5">
+                <svg class="h-3 w-3 text-amber-400/70" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l5.196 3v6L12 14 6.804 11V5L12 2zm-6.5 9.5L.304 14.5v6L5.5 23.5l5.196-3v-6L5.5 11.5zm13 0l-5.196 3v6l5.196 3 5.196-3v-6l-5.196-3z"/></svg>
+                <span class="text-[9px] font-semibold uppercase tracking-widest text-amber-400/70">Agent Hive &middot; &lt;10ms &middot; A2A Protocol</span>
               </div>
-              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
-                <div class="mt-0.5 text-[11px] font-semibold text-white">PO</div>
-              </div>
-              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
-                <div class="mt-0.5 text-[11px] font-semibold text-white">MO</div>
-              </div>
-              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
-                <div class="mt-0.5 text-[11px] font-semibold text-white">TO</div>
-              </div>
-              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
-                <div class="mt-0.5 text-[11px] font-semibold text-white">Quality</div>
-              </div>
-              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
-                <div class="mt-0.5 text-[11px] font-semibold text-white">Maint.</div>
-              </div>
-              <div class="rounded-lg bg-white/[0.04] px-1.5 py-2 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[8px] font-bold uppercase text-accent-400/80">Execution &middot; &lt;10ms</div>
-                <div class="mt-0.5 text-[11px] font-semibold text-white">+5 more</div>
+
+              <!-- Hive SVG: hexagonal agents with signal mesh -->
+              <div class="relative mx-auto max-w-2xl">
+                <svg viewBox="0 0 700 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+                  <!-- Signal mesh lines (behind hexagons) -->
+                  <line x1="80" y1="55" x2="170" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
+                  <line x1="170" y1="55" x2="260" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
+                  <line x1="260" y1="55" x2="350" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
+                  <line x1="350" y1="55" x2="440" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
+                  <line x1="440" y1="55" x2="530" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
+                  <line x1="530" y1="55" x2="620" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
+                  <!-- Cross-connections for mesh effect -->
+                  <line x1="80" y1="55" x2="260" y2="55" stroke="rgba(245,158,11,0.08)" stroke-width="0.5" stroke-dasharray="3,4"/>
+                  <line x1="170" y1="55" x2="350" y2="55" stroke="rgba(245,158,11,0.08)" stroke-width="0.5" stroke-dasharray="3,4"/>
+                  <line x1="260" y1="55" x2="440" y2="55" stroke="rgba(245,158,11,0.08)" stroke-width="0.5" stroke-dasharray="3,4"/>
+                  <line x1="350" y1="55" x2="530" y2="55" stroke="rgba(245,158,11,0.08)" stroke-width="0.5" stroke-dasharray="3,4"/>
+                  <line x1="440" y1="55" x2="620" y2="55" stroke="rgba(245,158,11,0.08)" stroke-width="0.5" stroke-dasharray="3,4"/>
+                  <!-- Diagonal mesh lines -->
+                  <line x1="80" y1="35" x2="170" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+                  <line x1="170" y1="35" x2="260" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+                  <line x1="260" y1="35" x2="350" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+                  <line x1="350" y1="35" x2="440" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+                  <line x1="440" y1="35" x2="530" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+                  <line x1="530" y1="35" x2="620" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+                  <line x1="170" y1="75" x2="80" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+                  <line x1="260" y1="75" x2="170" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+                  <line x1="350" y1="75" x2="260" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+                  <line x1="440" y1="75" x2="350" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+                  <line x1="530" y1="75" x2="440" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+                  <line x1="620" y1="75" x2="530" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
+
+                  <!-- Signal pulses (small dots on mesh) -->
+                  <circle cx="125" cy="55" r="1.5" fill="#f59e0b" opacity="0.4"/>
+                  <circle cx="305" cy="55" r="1.5" fill="#f59e0b" opacity="0.3"/>
+                  <circle cx="485" cy="55" r="1.5" fill="#f59e0b" opacity="0.4"/>
+                  <circle cx="575" cy="55" r="1.5" fill="#f59e0b" opacity="0.3"/>
+
+                  <!-- Hexagonal agents -->
+                  <!-- ATP -->
+                  <polygon points="80,20 110,20 125,45 110,70 80,70 65,45" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.4)" stroke-width="1"/>
+                  <text x="95" y="41" text-anchor="middle" fill="#93c5fd" font-size="7" font-weight="600" font-family="system-ui">SCOUT</text>
+                  <text x="95" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">ATP</text>
+
+                  <!-- PO -->
+                  <polygon points="170,20 200,20 215,45 200,70 170,70 155,45" fill="rgba(245,158,11,0.08)" stroke="rgba(245,158,11,0.4)" stroke-width="1"/>
+                  <text x="185" y="41" text-anchor="middle" fill="#fcd34d" font-size="7" font-weight="600" font-family="system-ui">FORAGER</text>
+                  <text x="185" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">PO</text>
+
+                  <!-- MO -->
+                  <polygon points="260,20 290,20 305,45 290,70 260,70 245,45" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="275" y="41" text-anchor="middle" fill="#d8b4fe" font-size="7" font-weight="600" font-family="system-ui">BUILDER</text>
+                  <text x="275" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">MO</text>
+
+                  <!-- TO -->
+                  <polygon points="350,20 380,20 395,45 380,70 350,70 335,45" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="365" y="41" text-anchor="middle" fill="#d8b4fe" font-size="7" font-weight="600" font-family="system-ui">BUILDER</text>
+                  <text x="365" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">TO</text>
+
+                  <!-- Quality -->
+                  <polygon points="440,20 470,20 485,45 470,70 440,70 425,45" fill="rgba(239,68,68,0.08)" stroke="rgba(239,68,68,0.4)" stroke-width="1"/>
+                  <text x="455" y="41" text-anchor="middle" fill="#fca5a5" font-size="7" font-weight="600" font-family="system-ui">GUARD</text>
+                  <text x="455" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">Quality</text>
+
+                  <!-- Maint -->
+                  <polygon points="530,20 560,20 575,45 560,70 530,70 515,45" fill="rgba(239,68,68,0.08)" stroke="rgba(239,68,68,0.4)" stroke-width="1"/>
+                  <text x="545" y="41" text-anchor="middle" fill="#fca5a5" font-size="7" font-weight="600" font-family="system-ui">GUARD</text>
+                  <text x="545" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">Maint.</text>
+
+                  <!-- +5 more -->
+                  <polygon points="620,20 650,20 665,45 650,70 620,70 605,45" fill="rgba(107,114,128,0.06)" stroke="rgba(107,114,128,0.3)" stroke-width="1" stroke-dasharray="3,2"/>
+                  <text x="635" y="49" text-anchor="middle" fill="#9ca3af" font-size="10" font-weight="600" font-family="system-ui">+5</text>
+
+                  <!-- Role legend below -->
+                  <circle cx="115" cy="95" r="3" fill="rgba(59,130,246,0.3)" stroke="#3b82f6" stroke-width="0.8"/>
+                  <text x="125" y="98" fill="#6b7280" font-size="8" font-family="system-ui">Scout</text>
+                  <circle cx="195" cy="95" r="3" fill="rgba(245,158,11,0.3)" stroke="#f59e0b" stroke-width="0.8"/>
+                  <text x="205" y="98" fill="#6b7280" font-size="8" font-family="system-ui">Forager</text>
+                  <circle cx="290" cy="95" r="3" fill="rgba(16,185,129,0.3)" stroke="#10b981" stroke-width="0.8"/>
+                  <text x="300" y="98" fill="#6b7280" font-size="8" font-family="system-ui">Nurse</text>
+                  <circle cx="370" cy="95" r="3" fill="rgba(239,68,68,0.3)" stroke="#ef4444" stroke-width="0.8"/>
+                  <text x="380" y="98" fill="#6b7280" font-size="8" font-family="system-ui">Guard</text>
+                  <circle cx="445" cy="95" r="3" fill="rgba(168,85,247,0.3)" stroke="#a855f7" stroke-width="0.8"/>
+                  <text x="455" y="98" fill="#6b7280" font-size="8" font-family="system-ui">Builder</text>
+                  <!-- Signal legend -->
+                  <line x1="530" y1="95" x2="560" y2="95" stroke="rgba(245,158,11,0.3)" stroke-width="1"/>
+                  <circle cx="545" cy="95" r="1.5" fill="#f59e0b" opacity="0.4"/>
+                  <text x="568" y="98" fill="#6b7280" font-size="8" font-family="system-ui">A2A signals</text>
+                </svg>
               </div>
             </div>
 
@@ -269,6 +345,10 @@ import Button from '../ui/Button.astro';
               <span class="flex items-center gap-1.5">
                 <span class="inline-block h-1.5 w-1.5 rounded-full bg-sky-400"></span>
                 External context via RAG
+              </span>
+              <span class="flex items-center gap-1.5">
+                <svg class="h-3 w-5" viewBox="0 0 20 12" fill="none"><path d="M2 6 L18 6" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" /><path d="M14 3 L18 6 L14 9" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" fill="none" /><path d="M6 3 L2 6 L6 9" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" fill="none" /></svg>
+                Horizontal integration
               </span>
               <span class="flex items-center gap-1.5">
               <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent-400"></span>
