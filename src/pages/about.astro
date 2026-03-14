@@ -67,33 +67,33 @@ import CTA from '../components/sections/CTA.astro';
           </defs>
 
           <!-- Stage 1: Decision Support -->
-          <rect x="10" y="30" width="170" height="80" rx="12" fill="rgba(55,65,81,1)" stroke="rgba(107,114,128,1)" stroke-width="1.5"/>
-          <text x="95" y="62" text-anchor="middle" fill="white" font-size="13" font-weight="600">Decision Support</text>
-          <text x="95" y="82" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="10">Human in the loop</text>
+          <rect x="10" y="30" width="150" height="80" rx="12" fill="rgba(55,65,81,1)" stroke="rgba(107,114,128,1)" stroke-width="1.5"/>
+          <text x="85" y="62" text-anchor="middle" fill="white" font-size="13" font-weight="600">Decision Support</text>
+          <text x="85" y="82" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="10">Human in the loop</text>
 
           <!-- Arrow 1→2 -->
-          <line x1="185" y1="70" x2="238" y2="70" stroke="url(#arrowGrad1)" stroke-width="2" marker-end="url(#ah1)"/>
-          <text x="212" y="56" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="7.5">Overrides =</text>
-          <text x="212" y="65" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="7.5">training signal</text>
+          <line x1="165" y1="70" x2="230" y2="70" stroke="url(#arrowGrad1)" stroke-width="2" marker-end="url(#ah1)"/>
+          <text x="198" y="54" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="8">Overrides =</text>
+          <text x="198" y="65" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="8">training signal</text>
 
           <!-- Stage 2: Decision Augmentation -->
-          <rect x="245" y="30" width="190" height="80" rx="12" fill="rgba(88,28,135,0.45)" stroke="rgba(168,85,247,1)" stroke-width="1.5"/>
-          <text x="340" y="62" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="13" font-weight="600">Decision Augmentation</text>
-          <text x="340" y="82" text-anchor="middle" fill="rgba(196,148,255,1)" font-size="10">Human on the loop</text>
+          <rect x="237" y="30" width="170" height="80" rx="12" fill="rgba(88,28,135,0.45)" stroke="rgba(168,85,247,1)" stroke-width="1.5"/>
+          <text x="322" y="62" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="13" font-weight="600">Decision Augmentation</text>
+          <text x="322" y="82" text-anchor="middle" fill="rgba(196,148,255,1)" font-size="10">Human on the loop</text>
 
           <!-- Arrow 2→3 -->
-          <line x1="440" y1="70" x2="493" y2="70" stroke="url(#arrowGrad2)" stroke-width="2" marker-end="url(#ah2)"/>
-          <text x="467" y="56" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="7.5">Measured quality</text>
-          <text x="467" y="65" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="7.5">governs expansion</text>
+          <line x1="412" y1="70" x2="480" y2="70" stroke="url(#arrowGrad2)" stroke-width="2" marker-end="url(#ah2)"/>
+          <text x="446" y="54" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="8">Measured quality</text>
+          <text x="446" y="65" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="8">governs expansion</text>
 
           <!-- Stage 3: Decision Automation -->
-          <rect x="500" y="30" width="185" height="80" rx="12" fill="rgba(113,63,18,0.35)" stroke="rgba(250,204,21,1)" stroke-width="1.5"/>
-          <text x="592" y="62" text-anchor="middle" fill="rgba(250,204,21,1)" font-size="13" font-weight="600">Decision Automation</text>
-          <text x="592" y="82" text-anchor="middle" fill="rgba(253,224,113,1)" font-size="10">Human out of the loop</text>
+          <rect x="487" y="30" width="165" height="80" rx="12" fill="rgba(113,63,18,0.35)" stroke="rgba(250,204,21,1)" stroke-width="1.5"/>
+          <text x="570" y="62" text-anchor="middle" fill="rgba(250,204,21,1)" font-size="13" font-weight="600">Decision Automation</text>
+          <text x="570" y="82" text-anchor="middle" fill="rgba(253,224,113,1)" font-size="10">Human out of the loop</text>
 
           <!-- Self-reinforcing loop arrow (curved from stage 3 back toward middle) -->
-          <path d="M550,112 Q550,135 420,135 Q290,135 290,112" fill="none" stroke="rgba(16,185,129,1)" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#ah3)"/>
-          <text x="420" y="132" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="8.5" font-weight="500">Self-reinforcing loop</text>
+          <path d="M530,112 Q530,135 400,135 Q270,135 270,112" fill="none" stroke="rgba(16,185,129,1)" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#ah3)"/>
+          <text x="400" y="132" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="8.5" font-weight="500">Self-reinforcing loop</text>
         </svg>
       </div>
 
