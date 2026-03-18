@@ -18,8 +18,6 @@ export const mainNav: NavItem[] = [
       { label: 'Conformal Prediction', href: '/autonomy/conformal-prediction' },
       { label: 'Causal AI', href: '/autonomy/causal-ai' },
       { label: 'Simulation', href: '/autonomy/simulation' },
-      { label: 'Integration', href: '/autonomy/integration' },
-      { label: 'How Agents Learn', href: '/autonomy/how-agents-learn' },
     ],
   },
   {
@@ -38,6 +36,11 @@ export const mainNav: NavItem[] = [
   {
     label: 'Technology',
     href: '/technology',
+    children: [
+      { label: 'Overview', href: '/technology' },
+      { label: 'Integration', href: '/autonomy/integration' },
+      { label: 'How Agents Learn', href: '/autonomy/how-agents-learn' },
+    ],
   },
   {
     label: 'Blog',
@@ -59,8 +62,6 @@ export const footerNav = {
     { label: 'Conformal Prediction', href: '/autonomy/conformal-prediction' },
     { label: 'Causal AI', href: '/autonomy/causal-ai' },
     { label: 'Simulation', href: '/autonomy/simulation' },
-    { label: 'Integration', href: '/autonomy/integration' },
-    { label: 'How Agents Learn', href: '/autonomy/how-agents-learn' },
   ],
   solutions: [
     { label: 'Manufacturer', href: '/solutions/manufacturer' },
@@ -70,6 +71,8 @@ export const footerNav = {
   resources: [
     { label: 'Learn', href: '/learn' },
     { label: 'Technology', href: '/technology' },
+    { label: 'Integration', href: '/autonomy/integration' },
+    { label: 'How Agents Learn', href: '/autonomy/how-agents-learn' },
     { label: 'Blog', href: '/blog' },
     { label: 'Contact', href: '/contact' },
   ],
