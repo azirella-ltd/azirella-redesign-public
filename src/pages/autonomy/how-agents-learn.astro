@@ -14,13 +14,24 @@ import CTA from '../../components/sections/CTA.astro';
         <h1 class="mt-4 text-xl font-medium text-gray-300 sm:text-2xl">How Agents Learn</h1>
         <p class="mt-4 text-lg text-gray-400">
           Autonomy agents don't ship with generic, pre-trained models. Each agent goes through a
-          structured three-stage learning lifecycle tailored to your supply chain data. The result
-          is an agent that starts competent, improves continuously, and becomes increasingly
-          specific to your business over time.
+          structured three-stage learning lifecycle tailored to your supply chain data — and each
+          stage moves your organization further along the
+          <a href="/blog/agentic-inversion" class="text-primary-300 hover:text-white">agentic inversion</a>:
+          from human-in-the-loop to human-on-the-loop to human-out-of-the-loop. The result
+          is agents that start competent, improve continuously, and progressively take ownership
+          of decisions while humans shift from execution to governance.
         </p>
       </div>
 
       <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <p class="text-base italic text-gray-300">"This is not automation (same tasks, faster). It's inversion: the structural shift in who performs economic work."</p>
+        <footer class="mt-3 text-sm text-gray-500">
+          — <span class="font-medium text-white">Jordi Visser</span>,
+          <span class="ml-1 text-xs text-gray-600">"The Agentic Inversion" (2026)</span>
+        </footer>
+      </blockquote>
+
+      <blockquote class="mt-4 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
         <p class="text-base italic text-gray-300">"A smaller model with sufficient data outperforms a larger model with insufficient data on rule learning and generalization."</p>
         <footer class="mt-3 text-sm text-gray-500">
           — <span class="font-medium text-white">Niklas Stöckl</span>,
@@ -66,8 +77,9 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="135" y="141" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">BASE_STOCK &middot; CONSERVATIVE</text>
             <text x="135" y="154" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">PID &middot; EOQ</text>
 
-            <rect x="60" y="166" width="150" height="18" rx="4" fill="rgba(74,222,128,0.1)" stroke="rgba(74,222,128,0.2)" stroke-width="0.75"/>
-            <text x="135" y="179" text-anchor="middle" fill="rgba(74,222,128,0.8)" font-size="8" font-weight="600">450,000+ scenarios</text>
+            <rect x="60" y="162" width="150" height="14" rx="4" fill="rgba(74,222,128,0.1)" stroke="rgba(74,222,128,0.2)" stroke-width="0.75"/>
+            <text x="135" y="173" text-anchor="middle" fill="rgba(74,222,128,0.8)" font-size="8" font-weight="600">450,000+ scenarios</text>
+            <text x="135" y="188" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7" font-style="italic">Human in the loop</text>
 
             <!-- Arrow 1→2 -->
             <line x1="255" y1="110" x2="285" y2="110" stroke="rgba(74,222,128,0.5)" stroke-width="2" marker-end="url(#learn-arrow-amber)"/>
@@ -83,8 +95,9 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="405" y="128" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">Feedback Horizons:</text>
             <text x="405" y="141" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">ATP 4h &middot; Buffer 24h &middot; PO 7d</text>
 
-            <rect x="330" y="154" width="150" height="18" rx="4" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.2)" stroke-width="0.75"/>
-            <text x="405" y="167" text-anchor="middle" fill="rgba(251,191,36,0.8)" font-size="8" font-weight="600">Exceeds human baseline</text>
+            <rect x="330" y="154" width="150" height="14" rx="4" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.2)" stroke-width="0.75"/>
+            <text x="405" y="165" text-anchor="middle" fill="rgba(251,191,36,0.8)" font-size="8" font-weight="600">Exceeds human baseline</text>
+            <text x="405" y="180" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7" font-style="italic">Human on the loop</text>
 
             <!-- Arrow 2→3 -->
             <line x1="525" y1="110" x2="555" y2="110" stroke="rgba(251,191,36,0.5)" stroke-width="2" marker-end="url(#learn-arrow-purple)"/>
@@ -101,8 +114,9 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="670" y="142" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">Retrains every 6h when drift</text>
             <text x="670" y="155" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">exceeds threshold</text>
 
-            <rect x="595" y="166" width="150" height="18" rx="4" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.2)" stroke-width="0.75"/>
-            <text x="670" y="179" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-size="8" font-weight="600">Zero maintenance</text>
+            <rect x="595" y="162" width="150" height="14" rx="4" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.2)" stroke-width="0.75"/>
+            <text x="670" y="173" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-size="8" font-weight="600">Zero maintenance</text>
+            <text x="670" y="188" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7" font-style="italic">Human out of the loop</text>
 
             <!-- CDC Feedback Loop (curved from Stage 3 back to Stage 1) -->
             <path d="M670,195 Q670,260 400,260 Q135,260 135,195" fill="none" stroke="rgba(16,185,129,0.5)" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#learn-arrow-teal)"/>
@@ -129,11 +143,12 @@ import CTA from '../../components/sections/CTA.astro';
   <!-- Stage 1: Study -->
   <section class="section-padding bg-surface">
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Stage 1: Study — Learning by Watching</h2>
+      <h2>Stage 1: Study — Human in the Loop</h2>
       <p>
-        Before an agent makes a single live decision, it studies your supply chain. This works
-        the same way a chess AI learns: by observing hundreds of thousands of expert games before
-        playing its first tournament match.
+        Before an agent makes a single live decision, it studies your supply chain. At this stage
+        agents are fully supervised — <strong>human in the loop</strong>. Planners retain full
+        control while agents learn by watching, the same way a chess AI learns: by observing
+        hundreds of thousands of expert games before playing its first tournament match.
       </p>
       <p>
         Autonomy generates <strong>450,000+ synthetic supply chain scenarios</strong> from your
@@ -187,11 +202,12 @@ import CTA from '../../components/sections/CTA.astro';
   <!-- Stage 2: On the Job -->
   <section class="section-padding bg-surface-50">
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Stage 2: On the Job — Outcome-Driven Improvement</h2>
+      <h2>Stage 2: On the Job — Human on the Loop</h2>
       <p>
-        Once agents are live, every decision becomes a data point for improvement. The agent makes
-        a recommendation — create a purchase order, adjust a safety stock buffer, allocate
-        inventory. The planner reviews it. Time passes. Then the actual outcome is measured.
+        This is where the <a href="/blog/agentic-inversion" class="text-primary-300 hover:text-white">inversion</a>
+        begins. Agents start making decisions within guardrails — <strong>human on the loop</strong>.
+        Planners shift from making every decision to reviewing, adjusting, and overriding agent
+        recommendations. Every decision becomes a data point for improvement.
       </p>
       <p>
         Each decision type has its own feedback horizon:
@@ -240,11 +256,17 @@ import CTA from '../../components/sections/CTA.astro';
   <!-- Stage 3: Continuous Improvement -->
   <section class="section-padding bg-surface">
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Stage 3: Continuous Improvement — Autonomous Adaptation</h2>
+      <h2>Stage 3: Continuous Improvement — Human out of the Loop</h2>
+      <p>
+        The inversion completes. Agents operate autonomously — <strong>human out of the loop</strong>
+        for routine decisions. Planners focus on governance, exception handling, and strategic
+        judgment. The system monitors itself and retrains automatically when it detects that
+        agent performance is drifting. No data science team required.
+      </p>
       <p>
         Supply chains change. Suppliers shift lead times, demand patterns evolve seasonally,
         new products are introduced. An agent trained on last year's data will gradually become
-        less accurate. Autonomy detects this drift and retrains automatically.
+        less accurate. Autonomy detects this drift and adapts.
       </p>
 
       <h3>Data Drift Detection</h3>
@@ -403,10 +425,12 @@ import CTA from '../../components/sections/CTA.astro';
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
       <h2>The Compounding Advantage</h2>
       <p>
-        Each stage builds on the previous one. After warm-start, the agent matches historical
-        performance. After on-the-job learning, it exceeds it. After continuous improvement,
-        it stays current as conditions change — while capturing planner expertise as overrides
-        and becoming increasingly specific to your supply chain.
+        Each stage builds on the previous one — and each stage deepens the
+        <a href="/blog/agentic-inversion" class="text-primary-300 hover:text-white">agentic inversion</a>.
+        After warm-start, agents match historical performance and planners retain full control.
+        After on-the-job learning, agents exceed human baseline and planners shift to governance.
+        After continuous improvement, agents operate autonomously while staying current — capturing
+        planner expertise as overrides and becoming increasingly specific to your supply chain.
       </p>
       <p>
         The longer the system runs, the harder this advantage is to replicate. A competitor
@@ -419,19 +443,19 @@ import CTA from '../../components/sections/CTA.astro';
       <div class="mt-6 mb-6 not-prose">
         <div class="flex flex-col gap-2">
           <div class="flex items-center gap-3">
-            <div class="w-24 text-right text-sm font-medium text-green-400">Study</div>
+            <div class="w-32 text-right text-sm font-medium text-green-400">Study</div>
             <div class="h-3 flex-1 rounded-full bg-green-500/20" style="max-width: 40%"></div>
-            <span class="text-xs text-gray-500">As good as historical data</span>
+            <span class="text-xs text-gray-500">Human in the loop</span>
           </div>
           <div class="flex items-center gap-3">
-            <div class="w-24 text-right text-sm font-medium text-amber-400">On the Job</div>
+            <div class="w-32 text-right text-sm font-medium text-amber-400">On the Job</div>
             <div class="h-3 flex-1 rounded-full bg-amber-500/20" style="max-width: 65%"></div>
-            <span class="text-xs text-gray-500">Exceeds historical performance</span>
+            <span class="text-xs text-gray-500">Human on the loop</span>
           </div>
           <div class="flex items-center gap-3">
-            <div class="w-24 text-right text-sm font-medium text-purple-400">Continuous</div>
+            <div class="w-32 text-right text-sm font-medium text-purple-400">Continuous</div>
             <div class="h-3 flex-1 rounded-full bg-purple-500/20" style="max-width: 90%"></div>
-            <span class="text-xs text-gray-500">Stays current + captures expertise</span>
+            <span class="text-xs text-gray-500">Human out of the loop</span>
           </div>
         </div>
       </div>
