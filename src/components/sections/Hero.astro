@@ -47,9 +47,9 @@ import Button from '../ui/Button.astro';
       <div class="mx-auto mt-16 max-w-4xl">
         <div class="relative">
 
-          <!-- LEFT: Context & Guardrails flowing DOWN -->
-          <div class="pointer-events-none absolute -left-2 top-0 bottom-0 hidden w-28 lg:block">
-            <svg class="absolute left-12 top-4 h-[calc(100%-40px)]" width="20" viewBox="0 0 20 500" preserveAspectRatio="none" fill="none">
+          <!-- LEFT: Context & Guardrails flowing DOWN (Context Engine middle → Data Model middle) -->
+          <div class="pointer-events-none absolute -left-2 hidden w-28 lg:block" style="top: 14%; bottom: 22%;">
+            <svg class="absolute left-12 top-0 h-full" width="20" viewBox="0 0 20 500" preserveAspectRatio="none" fill="none">
               <path d="M10 0 L10 490" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" />
               <path d="M4 482 L10 496 L16 482" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none" />
             </svg>
@@ -58,9 +58,9 @@ import Button from '../ui/Button.astro';
             </div>
           </div>
 
-          <!-- RIGHT: Feedback & Outcomes flowing UP -->
-          <div class="pointer-events-none absolute -right-2 top-0 bottom-0 hidden w-28 lg:block">
-            <svg class="absolute right-12 top-4 h-[calc(100%-40px)]" width="20" viewBox="0 0 20 500" preserveAspectRatio="none" fill="none">
+          <!-- RIGHT: Feedback & Outcomes flowing UP (Data Model middle → Context Engine middle) -->
+          <div class="pointer-events-none absolute -right-2 hidden w-28 lg:block" style="top: 14%; bottom: 22%;">
+            <svg class="absolute right-12 top-0 h-full" width="20" viewBox="0 0 20 500" preserveAspectRatio="none" fill="none">
               <path d="M10 496 L10 6" stroke="rgba(196,181,253,0.35)" stroke-width="1.5" />
               <path d="M4 14 L10 0 L16 14" stroke="rgba(196,181,253,0.5)" stroke-width="1.5" fill="none" />
             </svg>
@@ -124,12 +124,18 @@ import Button from '../ui/Button.astro';
               </div>
             </div>
 
-            <!-- LAYER 4: S&OP — Strategic -->
-            <div class="flex justify-center">
-              <div class="glass-card w-full max-w-lg text-center">
-                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Strategic &middot; Weekly</div>
-                <div class="mt-1 text-lg font-bold text-white">S&OP</div>
-                <div class="mt-1 text-xs text-gray-400">Policy parameters &theta; &middot; Cross-functional alignment &middot; Risk scoring &middot; Demand-supply balancing</div>
+            <!-- LAYER 4: Design/IBP/S&OP — Strategic -->
+            <div class="rounded-xl bg-white/[0.05] p-3 ring-1 ring-white/[0.08]">
+              <div class="text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Strategic &middot; Network &middot; Weekly</div>
+              </div>
+              <div class="mt-2 flex items-baseline justify-center gap-3 text-xs font-bold text-white">
+                <span>Design</span><span class="text-gray-500">&middot;</span>
+                <span>IBP</span><span class="text-gray-500">&middot;</span>
+                <span>S&amp;OP</span>
+              </div>
+              <div class="mt-1 text-center text-[9px] text-gray-400">
+                Policies &middot; Guardrails &middot; Cross-functional alignment &middot; Risk scoring &middot; Portfolio optimization &middot; KPI Targets
               </div>
             </div>
 
@@ -145,32 +151,38 @@ import Button from '../ui/Button.astro';
               </svg>
             </div>
 
-            <!-- LAYER 3: Tactical — Network (with horizontal integration) -->
-            <div class="flex items-center gap-1">
-              <div class="flex-1 rounded-xl bg-white/[0.07] px-2 py-2.5 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Daily</div>
-                <div class="mt-0.5 text-sm font-bold text-white">Demand Planning</div>
-                <div class="mt-0.5 text-[9px] text-gray-400">Forecasting &middot; Sensing</div>
+            <!-- LAYER 3: Tactical — Network -->
+            <div class="rounded-xl bg-white/[0.05] p-3 ring-1 ring-white/[0.08]">
+              <div class="text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Network &middot; Daily</div>
               </div>
-              <svg class="h-4 w-6 shrink-0" viewBox="0 0 24 16" fill="none">
-                <path d="M2 8 L18 8" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" />
-                <path d="M14 4 L20 8 L14 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" fill="none" />
-                <path d="M10 4 L4 8 L10 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" fill="none" />
-              </svg>
-              <div class="flex-1 rounded-xl bg-white/[0.07] px-2 py-2.5 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Daily</div>
-                <div class="mt-0.5 text-sm font-bold text-white">Supply Planning</div>
-                <div class="mt-0.5 text-[9px] text-gray-400">MPS &middot; MRP &middot; Sourcing</div>
-              </div>
-              <svg class="h-4 w-6 shrink-0" viewBox="0 0 24 16" fill="none">
-                <path d="M2 8 L18 8" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" />
-                <path d="M14 4 L20 8 L14 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" fill="none" />
-                <path d="M10 4 L4 8 L10 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.2" fill="none" />
-              </svg>
-              <div class="flex-1 rounded-xl bg-white/[0.07] px-2 py-2.5 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Daily</div>
-                <div class="mt-0.5 text-sm font-bold text-white">Inventory</div>
-                <div class="mt-0.5 text-[9px] text-gray-400">Buffers &middot; Rebalancing</div>
+              <div class="mt-2 flex items-stretch gap-2">
+                <!-- Forecast box (20% width) -->
+                <div class="w-[20%] shrink-0 rounded-lg bg-white/[0.07] px-2 py-2.5 text-center ring-1 ring-white/[0.08]">
+                  <div class="text-xs font-bold text-white">Forecast</div>
+                  <div class="mt-1 text-[9px] text-gray-400">ML Baseline</div>
+                </div>
+                <!-- Demand - Supply - Inventory - Capacity in one box -->
+                <div class="flex-1 rounded-lg bg-white/[0.07] px-4 py-2 ring-1 ring-white/[0.08]">
+                  <div class="grid grid-cols-4 gap-1 text-center">
+                    <div>
+                      <div class="text-xs font-bold text-white">Demand</div>
+                      <div class="mt-1 text-[9px] text-gray-400">Shaping &middot; Sensing</div>
+                    </div>
+                    <div>
+                      <div class="text-xs font-bold text-white">Supply</div>
+                      <div class="mt-1 text-[9px] text-gray-400">MPS &middot; MRP &middot; Sourcing</div>
+                    </div>
+                    <div>
+                      <div class="text-xs font-bold text-white">Inventory</div>
+                      <div class="mt-1 text-[9px] text-gray-400">Rebalancing &middot; Buffers</div>
+                    </div>
+                    <div>
+                      <div class="text-xs font-bold text-white">Capacity</div>
+                      <div class="mt-1 text-[9px] text-gray-400">Shifts &middot; Buffers</div>
+                    </div>
+                  </div>
+                </div>
               </div>
             </div>
 
@@ -191,148 +203,269 @@ import Button from '../ui/Button.astro';
             </div>
 
             <!-- LAYER 2: Operational — Site -->
-            <div class="grid grid-cols-5 gap-2">
-              <div class="rounded-xl bg-white/[0.06] p-2.5 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Shift</div>
-                <div class="mt-0.5 text-xs font-bold text-white">Plant A</div>
-                <div class="mt-0.5 text-[9px] text-gray-400">Cross-function trade-offs</div>
+            <div class="rounded-xl bg-white/[0.05] p-3 ring-1 ring-white/[0.08]">
+              <div class="text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Site &middot; Shift</div>
               </div>
-              <div class="rounded-xl bg-white/[0.06] p-2.5 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Shift</div>
-                <div class="mt-0.5 text-xs font-bold text-white">DC West</div>
-                <div class="mt-0.5 text-[9px] text-gray-400">Urgency modulation</div>
+              <div class="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-1 text-[9px] text-gray-400">
+                <span>Cross-Function Trade-Offs</span>
+                <span>&middot;</span>
+                <span>Urgency Modulation</span>
+                <span>&middot;</span>
+                <span>Causal Coordination</span>
+                <span>&middot;</span>
+                <span>Likelihood Calibration</span>
+                <span>&middot;</span>
+                <span>Bottleneck Detection</span>
+                <span>&middot;</span>
+                <span>Synergy Signals</span>
               </div>
-              <div class="rounded-xl bg-white/[0.06] p-2.5 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Shift</div>
-                <div class="mt-0.5 text-xs font-bold text-white">DC East</div>
-                <div class="mt-0.5 text-[9px] text-gray-400">Causal coordination</div>
-              </div>
-              <div class="rounded-xl bg-white/[0.06] p-2.5 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Shift</div>
-                <div class="mt-0.5 text-xs font-bold text-white">Plant B</div>
-                <div class="mt-0.5 text-[9px] text-gray-400">Bottleneck detection</div>
-              </div>
-              <div class="rounded-xl bg-white/[0.06] p-2.5 text-center ring-1 ring-white/[0.08]">
-                <div class="text-[9px] font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Shift</div>
-                <div class="mt-0.5 text-xs font-bold text-white">DC Central</div>
-                <div class="mt-0.5 text-[9px] text-gray-400">Synergy signals</div>
+              <!-- Site boxes -->
+              <div class="mt-2 grid grid-cols-5 gap-1.5">
+                <div class="rounded-lg bg-white/[0.07] py-1.5 text-center ring-1 ring-white/[0.08]">
+                  <div class="text-[10px] font-bold text-white">Plant A</div>
+                </div>
+                <div class="rounded-lg bg-white/[0.07] py-1.5 text-center ring-1 ring-white/[0.08]">
+                  <div class="text-[10px] font-bold text-white">DC West</div>
+                </div>
+                <div class="rounded-lg bg-white/[0.07] py-1.5 text-center ring-1 ring-white/[0.08]">
+                  <div class="text-[10px] font-bold text-white">DC East</div>
+                </div>
+                <div class="rounded-lg bg-white/[0.07] py-1.5 text-center ring-1 ring-white/[0.08]">
+                  <div class="text-[10px] font-bold text-white">Plant B</div>
+                </div>
+                <div class="rounded-lg bg-white/[0.07] py-1.5 text-center ring-1 ring-white/[0.08]">
+                  <div class="text-[10px] font-bold text-white">DC Central</div>
+                </div>
               </div>
             </div>
 
-            <!-- Bidirectional: Site Coordination <-> Execution -->
-            <div class="flex justify-center py-0.5">
-              <svg class="h-7 w-80" viewBox="0 0 320 28" fill="none">
-                <path d="M27 0 L27 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M24 15 L27 22 L30 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
-                <path d="M75 0 L75 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M72 15 L75 22 L78 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
-                <path d="M123 0 L123 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M120 15 L123 22 L126 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
-                <path d="M160 0 L160 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M157 15 L160 22 L163 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
-                <path d="M197 0 L197 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M194 15 L197 22 L200 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
-                <path d="M245 0 L245 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M242 15 L245 22 L248 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
-                <path d="M293 0 L293 20" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M290 15 L293 22 L296 15" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
-                <path d="M40 28 L40 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M37 13 L40 6 L43 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
-                <path d="M88 28 L88 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M85 13 L88 6 L91 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
-                <path d="M136 28 L136 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M133 13 L136 6 L139 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
-                <path d="M184 28 L184 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M181 13 L184 6 L187 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
-                <path d="M232 28 L232 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M229 13 L232 6 L235 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
-                <path d="M280 28 L280 8" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M277 13 L280 6 L283 13" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
-              </svg>
+            <!-- Bidirectional: Site Coordination <-> Execution (one pair per site) -->
+            <div class="grid grid-cols-5 gap-1.5 py-0.5">
+              <div class="flex justify-center">
+                <svg class="h-6 w-10" viewBox="0 0 40 24" fill="none">
+                  <path d="M15 0 L15 18" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" /><path d="M12 13 L15 20 L18 13" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" fill="none" />
+                  <path d="M25 24 L25 6" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M22 11 L25 4 L28 11" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                </svg>
+              </div>
+              <div class="flex justify-center">
+                <svg class="h-6 w-10" viewBox="0 0 40 24" fill="none">
+                  <path d="M15 0 L15 18" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" /><path d="M12 13 L15 20 L18 13" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" fill="none" />
+                  <path d="M25 24 L25 6" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M22 11 L25 4 L28 11" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                </svg>
+              </div>
+              <div class="flex justify-center">
+                <svg class="h-6 w-10" viewBox="0 0 40 24" fill="none">
+                  <path d="M15 0 L15 18" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" /><path d="M12 13 L15 20 L18 13" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" fill="none" />
+                  <path d="M25 24 L25 6" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M22 11 L25 4 L28 11" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                </svg>
+              </div>
+              <div class="flex justify-center">
+                <svg class="h-6 w-10" viewBox="0 0 40 24" fill="none">
+                  <path d="M15 0 L15 18" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" /><path d="M12 13 L15 20 L18 13" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" fill="none" />
+                  <path d="M25 24 L25 6" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M22 11 L25 4 L28 11" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                </svg>
+              </div>
+              <div class="flex justify-center">
+                <svg class="h-6 w-10" viewBox="0 0 40 24" fill="none">
+                  <path d="M15 0 L15 18" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" /><path d="M12 13 L15 20 L18 13" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" fill="none" />
+                  <path d="M25 24 L25 6" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M22 11 L25 4 L28 11" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                </svg>
+              </div>
             </div>
 
             <!-- LAYER 1: Execution — Agent Hive -->
-            <div class="relative">
-              <!-- Hive label -->
-              <div class="mb-1.5 flex items-center justify-center gap-1.5">
+            <div class="rounded-xl bg-white/[0.05] p-3 ring-1 ring-white/[0.08]">
+              <div class="text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Execution &middot; Function &middot; Hour</div>
+              </div>
+              <div class="mt-2 flex items-center justify-center gap-1.5">
                 <svg class="h-3 w-3 text-amber-400/70" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l5.196 3v6L12 14 6.804 11V5L12 2zm-6.5 9.5L.304 14.5v6L5.5 23.5l5.196-3v-6L5.5 11.5zm13 0l-5.196 3v6l5.196 3 5.196-3v-6l-5.196-3z"/></svg>
-                <span class="text-[9px] font-semibold uppercase tracking-widest text-amber-400/70">Agent Hive &middot; &lt;10ms &middot; A2A Protocol</span>
+                <div class="flex items-baseline gap-3 text-xs font-bold text-white">
+                  <span>Agent Hive per Site</span>
+                </div>
+              </div>
+              <div class="mt-1 text-center text-[9px] text-gray-400">
+                &lt;10ms &middot; A2A Protocol
               </div>
 
-              <!-- Hive SVG: hexagonal agents with signal mesh -->
-              <div class="relative mx-auto max-w-2xl">
-                <svg viewBox="0 0 700 120" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
-                  <!-- Signal mesh lines (behind hexagons) -->
-                  <line x1="80" y1="55" x2="170" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
-                  <line x1="170" y1="55" x2="260" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
-                  <line x1="260" y1="55" x2="350" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
-                  <line x1="350" y1="55" x2="440" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
-                  <line x1="440" y1="55" x2="530" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
-                  <line x1="530" y1="55" x2="620" y2="55" stroke="rgba(245,158,11,0.15)" stroke-width="0.8"/>
-                  <!-- Cross-connections for mesh effect -->
-                  <line x1="80" y1="55" x2="260" y2="55" stroke="rgba(245,158,11,0.08)" stroke-width="0.5" stroke-dasharray="3,4"/>
-                  <line x1="170" y1="55" x2="350" y2="55" stroke="rgba(245,158,11,0.08)" stroke-width="0.5" stroke-dasharray="3,4"/>
-                  <line x1="260" y1="55" x2="440" y2="55" stroke="rgba(245,158,11,0.08)" stroke-width="0.5" stroke-dasharray="3,4"/>
-                  <line x1="350" y1="55" x2="530" y2="55" stroke="rgba(245,158,11,0.08)" stroke-width="0.5" stroke-dasharray="3,4"/>
-                  <line x1="440" y1="55" x2="620" y2="55" stroke="rgba(245,158,11,0.08)" stroke-width="0.5" stroke-dasharray="3,4"/>
-                  <!-- Diagonal mesh lines -->
-                  <line x1="80" y1="35" x2="170" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-                  <line x1="170" y1="35" x2="260" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-                  <line x1="260" y1="35" x2="350" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-                  <line x1="350" y1="35" x2="440" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-                  <line x1="440" y1="35" x2="530" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-                  <line x1="530" y1="35" x2="620" y2="75" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-                  <line x1="170" y1="75" x2="80" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-                  <line x1="260" y1="75" x2="170" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-                  <line x1="350" y1="75" x2="260" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-                  <line x1="440" y1="75" x2="350" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-                  <line x1="530" y1="75" x2="440" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-                  <line x1="620" y1="75" x2="530" y2="35" stroke="rgba(245,158,11,0.06)" stroke-width="0.5"/>
-
-                  <!-- Signal pulses (small dots on mesh) -->
-                  <circle cx="125" cy="55" r="1.5" fill="#f59e0b" opacity="0.4"/>
-                  <circle cx="305" cy="55" r="1.5" fill="#f59e0b" opacity="0.3"/>
-                  <circle cx="485" cy="55" r="1.5" fill="#f59e0b" opacity="0.4"/>
-                  <circle cx="575" cy="55" r="1.5" fill="#f59e0b" opacity="0.3"/>
-
-                  <!-- Hexagonal agents -->
+              <!-- Hive SVG: touching honeycomb TRM agents -->
+              <div class="relative mx-auto mt-2 max-w-2xl">
+                <svg viewBox="0 0 700 80" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+                  <!-- Row 1: 6 pointy-top hexagons (y=23), sharing edges -->
                   <!-- ATP -->
-                  <polygon points="80,20 110,20 125,45 110,70 80,70 65,45" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.4)" stroke-width="1"/>
-                  <text x="95" y="41" text-anchor="middle" fill="#93c5fd" font-size="7" font-weight="600" font-family="system-ui">SCOUT</text>
-                  <text x="95" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">ATP</text>
-
+                  <polygon points="255,1 274,12 274,34 255,45 236,34 236,12" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="255" y="27" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="9" font-weight="400" font-family="system-ui">AATP</text>
                   <!-- PO -->
-                  <polygon points="170,20 200,20 215,45 200,70 170,70 155,45" fill="rgba(245,158,11,0.08)" stroke="rgba(245,158,11,0.4)" stroke-width="1"/>
-                  <text x="185" y="41" text-anchor="middle" fill="#fcd34d" font-size="7" font-weight="600" font-family="system-ui">FORAGER</text>
-                  <text x="185" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">PO</text>
-
+                  <polygon points="293,1 312,12 312,34 293,45 274,34 274,12" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="293" y="27" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="9" font-weight="400" font-family="system-ui">PO</text>
                   <!-- MO -->
-                  <polygon points="260,20 290,20 305,45 290,70 260,70 245,45" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
-                  <text x="275" y="41" text-anchor="middle" fill="#d8b4fe" font-size="7" font-weight="600" font-family="system-ui">BUILDER</text>
-                  <text x="275" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">MO</text>
-
+                  <polygon points="331,1 350,12 350,34 331,45 312,34 312,12" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="331" y="27" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="9" font-weight="400" font-family="system-ui">MO</text>
                   <!-- TO -->
-                  <polygon points="350,20 380,20 395,45 380,70 350,70 335,45" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
-                  <text x="365" y="41" text-anchor="middle" fill="#d8b4fe" font-size="7" font-weight="600" font-family="system-ui">BUILDER</text>
-                  <text x="365" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">TO</text>
-
+                  <polygon points="369,1 388,12 388,34 369,45 350,34 350,12" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="369" y="27" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="9" font-weight="400" font-family="system-ui">TO</text>
                   <!-- Quality -->
-                  <polygon points="440,20 470,20 485,45 470,70 440,70 425,45" fill="rgba(239,68,68,0.08)" stroke="rgba(239,68,68,0.4)" stroke-width="1"/>
-                  <text x="455" y="41" text-anchor="middle" fill="#fca5a5" font-size="7" font-weight="600" font-family="system-ui">GUARD</text>
-                  <text x="455" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">Quality</text>
+                  <polygon points="407,1 426,12 426,34 407,45 388,34 388,12" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="407" y="27" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="9" font-weight="400" font-family="system-ui">Quality</text>
+                  <!-- Maint. -->
+                  <polygon points="445,1 464,12 464,34 445,45 426,34 426,12" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="445" y="27" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="9" font-weight="400" font-family="system-ui">Maint.</text>
 
-                  <!-- Maint -->
-                  <polygon points="530,20 560,20 575,45 560,70 530,70 515,45" fill="rgba(239,68,68,0.08)" stroke="rgba(239,68,68,0.4)" stroke-width="1"/>
-                  <text x="545" y="41" text-anchor="middle" fill="#fca5a5" font-size="7" font-weight="600" font-family="system-ui">GUARD</text>
-                  <text x="545" y="55" text-anchor="middle" fill="white" font-size="10" font-weight="700" font-family="system-ui">Maint.</text>
-
-                  <!-- +5 more -->
-                  <polygon points="620,20 650,20 665,45 650,70 620,70 605,45" fill="rgba(107,114,128,0.06)" stroke="rgba(107,114,128,0.3)" stroke-width="1" stroke-dasharray="3,2"/>
-                  <text x="635" y="49" text-anchor="middle" fill="#9ca3af" font-size="10" font-weight="600" font-family="system-ui">+5</text>
-
-                  <!-- Role legend below -->
-                  <circle cx="115" cy="95" r="3" fill="rgba(59,130,246,0.3)" stroke="#3b82f6" stroke-width="0.8"/>
-                  <text x="125" y="98" fill="#6b7280" font-size="8" font-family="system-ui">Scout</text>
-                  <circle cx="195" cy="95" r="3" fill="rgba(245,158,11,0.3)" stroke="#f59e0b" stroke-width="0.8"/>
-                  <text x="205" y="98" fill="#6b7280" font-size="8" font-family="system-ui">Forager</text>
-                  <circle cx="290" cy="95" r="3" fill="rgba(16,185,129,0.3)" stroke="#10b981" stroke-width="0.8"/>
-                  <text x="300" y="98" fill="#6b7280" font-size="8" font-family="system-ui">Nurse</text>
-                  <circle cx="370" cy="95" r="3" fill="rgba(239,68,68,0.3)" stroke="#ef4444" stroke-width="0.8"/>
-                  <text x="380" y="98" fill="#6b7280" font-size="8" font-family="system-ui">Guard</text>
-                  <circle cx="445" cy="95" r="3" fill="rgba(168,85,247,0.3)" stroke="#a855f7" stroke-width="0.8"/>
-                  <text x="455" y="98" fill="#6b7280" font-size="8" font-family="system-ui">Builder</text>
-                  <!-- Signal legend -->
-                  <line x1="530" y1="95" x2="560" y2="95" stroke="rgba(245,158,11,0.3)" stroke-width="1"/>
-                  <circle cx="545" cy="95" r="1.5" fill="#f59e0b" opacity="0.4"/>
-                  <text x="568" y="98" fill="#6b7280" font-size="8" font-family="system-ui">A2A signals</text>
+                  <!-- Row 2: 5 hexagons (y=56), nestled into row 1, sharing edges -->
+                  <!-- Rebal. -->
+                  <polygon points="274,34 293,45 293,67 274,78 255,67 255,45" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="274" y="60" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="9" font-weight="400" font-family="system-ui">Rebal.</text>
+                  <!-- OrdTrk -->
+                  <polygon points="312,34 331,45 331,67 312,78 293,67 293,45" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="312" y="60" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="9" font-weight="400" font-family="system-ui">OrdTrk</text>
+                  <!-- SubCon -->
+                  <polygon points="350,34 369,45 369,67 350,78 331,67 331,45" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="350" y="60" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="9" font-weight="400" font-family="system-ui">SubCon</text>
+                  <!-- FcstAdj -->
+                  <polygon points="388,34 407,45 407,67 388,78 369,67 369,45" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="388" y="60" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="9" font-weight="400" font-family="system-ui">FcstAdj</text>
+                  <!-- Buffer -->
+                  <polygon points="426,34 445,45 445,67 426,78 407,67 407,45" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1"/>
+                  <text x="426" y="60" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="9" font-weight="400" font-family="system-ui">Buffer</text>
                 </svg>
+              </div>
+            </div>
+
+            <!-- Bidirectional: Execution <-> Data Model -->
+            <div class="flex justify-center py-0.5">
+              <svg class="h-5 w-48" viewBox="0 0 192 20" fill="none">
+                <path d="M48 0 L48 14" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M44 10 L48 17 L52 10" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M96 0 L96 14" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M92 10 L96 17 L100 10" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M144 0 L144 14" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M140 10 L144 17 L148 10" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M64 20 L64 6" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M60 11 L64 4 L68 11" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M112 20 L112 6" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M108 11 L112 4 L116 11" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M160 20 L160 6" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M156 11 L160 4 L164 11" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+              </svg>
+            </div>
+
+            <!-- LAYER 0b: Data Model -->
+            <div class="rounded-xl bg-white/[0.05] p-3 ring-1 ring-white/[0.08]">
+              <div class="text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Data Model</div>
+              </div>
+              <div class="mt-1 text-center text-[9px] text-gray-400">
+                Multi-tenant &middot; Sites &middot; Products &middot; BOM &middot; Inventory &middot; Supply Plans &middot; Demand Plans &middot; Purchase Orders &middot; Sales Orders &middot; Shipments &middot; Vendors &middot; Customers
+              </div>
+            </div>
+
+            <!-- Bidirectional: Data Model <-> Integration -->
+            <div class="flex justify-center py-0.5">
+              <svg class="h-5 w-64" viewBox="0 0 256 20" fill="none">
+                <!-- Solid arrows UP from ERP → Autonomy (data extraction) -->
+                <path d="M40 20 L40 6" stroke="rgba(59,130,246,0.5)" stroke-width="1" /><path d="M36 11 L40 4 L44 11" stroke="rgba(59,130,246,0.5)" stroke-width="1" fill="none" />
+                <path d="M88 20 L88 6" stroke="rgba(59,130,246,0.5)" stroke-width="1" /><path d="M84 11 L88 4 L92 11" stroke="rgba(59,130,246,0.5)" stroke-width="1" fill="none" />
+                <path d="M136 20 L136 6" stroke="rgba(59,130,246,0.5)" stroke-width="1" /><path d="M132 11 L136 4 L140 11" stroke="rgba(59,130,246,0.5)" stroke-width="1" fill="none" />
+                <path d="M184 20 L184 6" stroke="rgba(59,130,246,0.5)" stroke-width="1" /><path d="M180 11 L184 4 L188 11" stroke="rgba(59,130,246,0.5)" stroke-width="1" fill="none" />
+                <!-- Dashed arrows DOWN from Autonomy → ERP (plan write-back) -->
+                <path d="M56 0 L56 14" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M52 10 L56 17 L60 10" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M112 0 L112 14" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M108 10 L112 17 L116 10" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M168 0 L168 14" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M164 10 L168 17 L172 10" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M216 0 L216 14" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M212 10 L216 17 L220 10" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+              </svg>
+            </div>
+
+            <!-- LAYER 0a: Integration -->
+            <div class="rounded-xl bg-white/[0.05] p-3 ring-1 ring-white/[0.08]">
+              <div class="text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Integration</div>
+              </div>
+              <div class="mt-1 text-center text-[9px] text-gray-400">
+                Master Data &middot; Transactional Data &middot; Delta/Net Change Loading &middot; Fuzzy Table &amp; Field Matching &middot; AI Schema Validation &middot; Z-Field Interpretation &middot; Auto-Fixing
+              </div>
+              <!-- ERP vendor icons - multi-instance stacked -->
+              <div class="mt-3 flex items-center justify-center gap-3 flex-wrap">
+                <!-- SAP S/4HANA (blue - complete) -->
+                <div class="flex flex-col items-center gap-1">
+                  <div class="relative">
+                    <div class="absolute left-[3px] top-[3px] h-9 w-12 rounded-lg bg-blue-500/10 ring-1 ring-blue-400/20"></div>
+                    <div class="relative flex h-9 w-12 flex-col items-center justify-center rounded-lg bg-blue-500/20 ring-1 ring-blue-400/40">
+                      <span class="text-[6px] text-blue-300">Acme Co</span>
+                      <span class="text-[7px] font-bold text-blue-400">SAP</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] text-blue-400">S/4HANA</span>
+                </div>
+                <!-- SAP ECC (blue - complete) -->
+                <div class="flex flex-col items-center gap-1">
+                  <div class="relative">
+                    <div class="absolute left-[3px] top-[3px] h-9 w-12 rounded-lg bg-blue-500/10 ring-1 ring-blue-400/20"></div>
+                    <div class="relative flex h-9 w-12 flex-col items-center justify-center rounded-lg bg-blue-500/20 ring-1 ring-blue-400/40">
+                      <span class="text-[6px] text-blue-300">Beta Inc</span>
+                      <span class="text-[7px] font-bold text-blue-400">SAP</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] text-blue-400">ECC</span>
+                </div>
+                <!-- Microsoft D365 (blue) -->
+                <div class="flex flex-col items-center gap-1">
+                  <div class="relative">
+                    <div class="absolute left-[3px] top-[3px] h-9 w-12 rounded-lg bg-blue-500/10 ring-1 ring-blue-400/20"></div>
+                    <div class="relative flex h-9 w-12 flex-col items-center justify-center rounded-lg bg-blue-500/20 ring-1 ring-blue-400/40">
+                      <span class="text-[6px] text-blue-300">Gamma Ltd</span>
+                      <span class="text-[7px] font-bold text-blue-400">D365</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] text-blue-400">Dynamics</span>
+                </div>
+                <!-- Odoo (blue) -->
+                <div class="flex flex-col items-center gap-1">
+                  <div class="relative">
+                    <div class="absolute left-[3px] top-[3px] h-9 w-12 rounded-lg bg-blue-500/10 ring-1 ring-blue-400/20"></div>
+                    <div class="relative flex h-9 w-12 flex-col items-center justify-center rounded-lg bg-blue-500/20 ring-1 ring-blue-400/40">
+                      <span class="text-[6px] text-blue-300">Delta Co</span>
+                      <span class="text-[7px] font-bold text-blue-400">Odoo</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] text-blue-400">v18</span>
+                </div>
+                <!-- Oracle (gray) -->
+                <div class="flex flex-col items-center gap-1">
+                  <div class="relative">
+                    <div class="absolute left-[3px] top-[3px] h-9 w-12 rounded-lg bg-white/[0.03] ring-1 ring-white/[0.08]"></div>
+                    <div class="relative flex h-9 w-12 flex-col items-center justify-center rounded-lg bg-white/[0.06] ring-1 ring-white/[0.15]">
+                      <span class="text-[6px] text-gray-500">Epsilon</span>
+                      <span class="text-[7px] font-bold text-gray-400">ORCL</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] text-gray-500">Oracle</span>
+                </div>
+                <!-- Logility (gray) -->
+                <div class="flex flex-col items-center gap-1">
+                  <div class="relative">
+                    <div class="absolute left-[3px] top-[3px] h-9 w-12 rounded-lg bg-white/[0.03] ring-1 ring-white/[0.08]"></div>
+                    <div class="relative flex h-9 w-12 flex-col items-center justify-center rounded-lg bg-white/[0.06] ring-1 ring-white/[0.15]">
+                      <span class="text-[6px] text-gray-500">Zeta Corp</span>
+                      <span class="text-[6px] font-bold text-gray-400">LOG</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] text-gray-500">Logility</span>
+                </div>
+                <!-- Kinaxis (gray) -->
+                <div class="flex flex-col items-center gap-1">
+                  <div class="relative">
+                    <div class="absolute left-[3px] top-[3px] h-9 w-12 rounded-lg bg-white/[0.03] ring-1 ring-white/[0.08]"></div>
+                    <div class="relative flex h-9 w-12 flex-col items-center justify-center rounded-lg bg-white/[0.06] ring-1 ring-white/[0.15]">
+                      <span class="text-[6px] text-gray-500">Eta Inc</span>
+                      <span class="text-[7px] font-bold text-gray-400">KNX</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] text-gray-500">Kinaxis</span>
+                </div>
+                <!-- More -->
+                <div class="flex flex-col items-center gap-1">
+                  <div class="relative">
+                    <div class="relative flex h-9 w-12 flex-col items-center justify-center rounded-lg bg-white/[0.06] ring-1 ring-white/[0.15] border border-dashed border-white/10">
+                      <span class="text-[7px] font-bold text-gray-500">+</span>
+                    </div>
+                  </div>
+                  <span class="text-[7px] text-gray-500">More</span>
+                </div>
               </div>
             </div>
 

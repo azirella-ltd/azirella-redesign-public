@@ -18,6 +18,8 @@ export const mainNav: NavItem[] = [
       { label: 'Conformal Prediction', href: '/autonomy/conformal-prediction' },
       { label: 'Causal AI', href: '/autonomy/causal-ai' },
       { label: 'Simulation', href: '/autonomy/simulation' },
+      { label: 'Integration', href: '/autonomy/integration' },
+      { label: 'How Agents Learn', href: '/autonomy/how-agents-learn' },
     ],
   },
   {
@@ -57,6 +59,8 @@ export const footerNav = {
     { label: 'Conformal Prediction', href: '/autonomy/conformal-prediction' },
     { label: 'Causal AI', href: '/autonomy/causal-ai' },
     { label: 'Simulation', href: '/autonomy/simulation' },
+    { label: 'Integration', href: '/autonomy/integration' },
+    { label: 'How Agents Learn', href: '/autonomy/how-agents-learn' },
   ],
   solutions: [
     { label: 'Manufacturer', href: '/solutions/manufacturer' },
