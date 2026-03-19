@@ -1,0 +1,355 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Agent Negotiation"
+  description="How Autonomy agents negotiate cross-boundary decisions at machine speed with full transparency and human override."
+>
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
+        <h1 class="mt-4 text-xl font-medium text-gray-300 sm:text-2xl">Agent Negotiation</h1>
+        <p class="mt-4 text-lg text-gray-400">
+          In enterprise supply chains, no single person or system controls everything. A demand
+          planner can't unilaterally increase production — that's the plant manager's domain. A
+          procurement analyst can't redirect logistics — that's the logistics team's call. Every
+          meaningful supply chain response crosses multiple authority boundaries.
+        </p>
+        <p class="mt-4 text-lg text-gray-400">
+          Traditional systems handle this with emails, meetings, and phone calls. A demand spike
+          triggers a week of cross-functional coordination before anyone acts. By then, the
+          opportunity — or the crisis — has moved on.
+        </p>
+        <p class="mt-4 text-lg text-gray-400">
+          Autonomy solves this with <strong>Agent-to-Agent authorization</strong> — autonomous
+          agents negotiate cross-boundary decisions in seconds, with full transparency and human
+          override at every step.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Bigmart Example -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">A Real Example: The Rush Order</h2>
+        <p class="mt-2 text-sm text-gray-500">From natural language request to cross-functional execution in 15 seconds</p>
+
+        <blockquote class="mt-6 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <p class="text-base italic text-gray-300">"Bigmart just called — they need 500 C900 bikes delivered to Detroit in 2 weeks. This is a new fleet deal we can't lose."</p>
+          <footer class="mt-3 text-sm text-gray-500">
+            — Demand planner, via Talk to Me
+          </footer>
+        </blockquote>
+
+        <!-- Step-by-step walkthrough -->
+        <div class="mt-8 space-y-4">
+          <!-- Step 1 -->
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+            <div class="flex items-center gap-3">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent-500/20 text-xs font-bold text-accent-400">1</span>
+              <div class="text-sm font-semibold text-gray-300">Compound Intent Detection <span class="ml-2 text-xs font-normal text-gray-600">&lt; 1 second</span></div>
+            </div>
+            <p class="mt-2 text-sm text-gray-400">
+              The system recognizes this as both a <strong class="text-gray-300">demand signal</strong>
+              (a new customer order) and an <strong class="text-gray-300">implicit directive</strong>
+              (do whatever it takes to fulfill it). It creates the order and checks feasibility.
+            </p>
+            <div class="mt-2 rounded-lg bg-red-500/10 px-4 py-2 text-sm text-red-300">
+              Current plan can only promise 320 of 500 units. Shortfall: 180 units.
+            </div>
+          </div>
+
+          <!-- Step 2 -->
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+            <div class="flex items-center gap-3">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent-500/20 text-xs font-bold text-accent-400">2</span>
+              <div class="text-sm font-semibold text-gray-300">Strategy Generation <span class="ml-2 text-xs font-normal text-gray-600">3-5 seconds</span></div>
+            </div>
+            <p class="mt-2 text-sm text-gray-400">
+              The AI strategist generates three candidate resolution strategies:
+            </p>
+            <div class="mt-3 space-y-2">
+              <div class="flex items-start gap-3 rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
+                <span class="mt-0.5 text-xs font-bold text-gray-500">A</span>
+                <div class="text-sm text-gray-400">
+                  <strong class="text-gray-300">Reprioritize ATP</strong> — Steal allocation from lower-priority orders
+                  <span class="ml-2 text-xs text-gray-600">→ 92% fill</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
+                <span class="mt-0.5 text-xs font-bold text-gray-500">B</span>
+                <div class="text-sm text-gray-400">
+                  <strong class="text-gray-300">Increase Production</strong> — Rush manufacturing order at Plant 1 for 80 additional units
+                  <span class="ml-2 text-xs text-gray-600">→ 95% fill</span>
+                </div>
+              </div>
+              <div class="flex items-start gap-3 rounded-lg bg-primary-500/10 px-4 py-2 ring-1 ring-primary-500/20">
+                <span class="mt-0.5 text-xs font-bold text-primary-400">C</span>
+                <div class="text-sm text-gray-400">
+                  <strong class="text-primary-300">Reprioritize + Expedite</strong> — Raise priority AND expedite component POs
+                  <span class="ml-2 text-xs text-primary-400">→ 100% fill ✓</span>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 3 -->
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+            <div class="flex items-center gap-3">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent-500/20 text-xs font-bold text-accent-400">3</span>
+              <div class="text-sm font-semibold text-gray-300">Authority Boundary Check <span class="ml-2 text-xs font-normal text-gray-600">&lt; 1 second</span></div>
+            </div>
+            <p class="mt-2 text-sm text-gray-400">
+              Strategy C has three actions. The demand planner's authority is checked for each:
+            </p>
+            <div class="mt-3 space-y-2">
+              <div class="flex items-center gap-3 rounded-lg bg-green-500/[0.06] px-4 py-2 ring-1 ring-green-500/20">
+                <span class="text-xs font-bold text-green-400">✓</span>
+                <span class="text-sm text-gray-400"><strong class="text-green-300">Raise order priority</strong> — Within authority. Executed immediately.</span>
+              </div>
+              <div class="flex items-center gap-3 rounded-lg bg-amber-500/[0.06] px-4 py-2 ring-1 ring-amber-500/20">
+                <span class="text-xs font-bold text-amber-400">→</span>
+                <span class="text-sm text-gray-400"><strong class="text-amber-300">Add 80-unit production order</strong> — Cross-boundary. Needs Plant agent authorization.</span>
+              </div>
+              <div class="flex items-center gap-3 rounded-lg bg-amber-500/[0.06] px-4 py-2 ring-1 ring-amber-500/20">
+                <span class="text-xs font-bold text-amber-400">→</span>
+                <span class="text-sm text-gray-400"><strong class="text-amber-300">Expedite component PO</strong> — Cross-boundary. Needs Procurement agent authorization.</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 4 -->
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+            <div class="flex items-center gap-3">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent-500/20 text-xs font-bold text-accent-400">4</span>
+              <div class="text-sm font-semibold text-gray-300">Agent-to-Agent Negotiation <span class="ml-2 text-xs font-normal text-gray-600">2-4 seconds</span></div>
+            </div>
+            <p class="mt-2 text-sm text-gray-400">
+              Cross-boundary actions are sent to the owning agents for evaluation. Each agent
+              checks its current domain state and responds:
+            </p>
+            <div class="mt-3 space-y-3">
+              <div class="rounded-lg bg-green-500/[0.06] p-4 ring-1 ring-green-500/20">
+                <div class="text-sm font-medium text-green-300">Plant Agent → AUTHORIZE</div>
+                <div class="mt-1 text-sm text-gray-400">
+                  "Plant capacity at 78% — 22% spare capacity sufficient for 80 units."
+                </div>
+              </div>
+              <div class="rounded-lg bg-blue-500/[0.06] p-4 ring-1 ring-blue-500/20">
+                <div class="text-sm font-medium text-blue-300">Procurement Agent → COUNTER-OFFER</div>
+                <div class="mt-1 text-sm text-gray-400">
+                  "4 active expedites out of 5 allowed. Can offer 5-day delivery instead of 3-day."
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 5 -->
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+            <div class="flex items-center gap-3">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent-500/20 text-xs font-bold text-accent-400">5</span>
+              <div class="text-sm font-semibold text-gray-300">Execution <span class="ml-2 text-xs font-normal text-gray-600">&lt; 1 second</span></div>
+            </div>
+            <div class="mt-2 space-y-1 text-sm text-gray-400">
+              <div class="flex items-start gap-2">
+                <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-green-400"></span>
+                <span><strong class="text-green-300">Priority raised:</strong> Order updated to P1 — ATP re-consumption makes 320 units available immediately</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-green-400"></span>
+                <span><strong class="text-green-300">Production order created:</strong> 80 units of C900 at Plant 1 — authorized by Plant agent</span>
+              </div>
+              <div class="flex items-start gap-2">
+                <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-blue-400"></span>
+                <span><strong class="text-blue-300">PO expedited:</strong> Component delivery moved to 5-day (tweaked from 3-day by Procurement) — counter-offer accepted</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Step 6 -->
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+            <div class="flex items-center gap-3">
+              <span class="flex h-7 w-7 shrink-0 items-center justify-center rounded-full bg-accent-500/20 text-xs font-bold text-accent-400">6</span>
+              <div class="text-sm font-semibold text-gray-300">Decision Stream <span class="ml-2 text-xs font-normal text-gray-600">recorded</span></div>
+            </div>
+            <p class="mt-2 text-sm text-gray-400">
+              The entire decision — all three strategies evaluated, the winner selected, the
+              agent-to-agent conversation, the counter-offer from Procurement — is recorded as
+              a single decision in the Decision Stream. Any stakeholder can <strong class="text-gray-300">inspect</strong>
+              the reasoning or <strong class="text-gray-300">override</strong> any action.
+            </p>
+          </div>
+        </div>
+
+        <!-- Total time callout -->
+        <div class="mt-6 rounded-xl bg-accent-500/10 p-5 text-center ring-1 ring-accent-500/20">
+          <div class="text-2xl font-bold text-accent-400">~15 seconds</div>
+          <div class="mt-1 text-sm text-gray-400">What takes 3-5 days of cross-functional meetings in traditional planning</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The AIIO Decision Model -->
+  <section class="section-padding bg-surface">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+      <h2>The AIIO Decision Model</h2>
+      <p>
+        Every decision in Autonomy follows four states. This is the governance model that makes
+        autonomous operation safe — agents act first (speed), but humans always have the final say
+        (governance).
+      </p>
+
+      <div class="mt-4 mb-6 not-prose grid gap-3 sm:grid-cols-2">
+        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+          <div class="text-sm font-semibold text-accent-400">Actioned</div>
+          <p class="mt-1 text-sm text-gray-400">System auto-selects the best strategy and executes within-authority actions. No human delay for routine decisions.</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+          <div class="text-sm font-semibold text-blue-400">Informed</div>
+          <p class="mt-1 text-sm text-gray-400">Decision recorded to the Decision Stream with full reasoning, strategy comparison, and agent-to-agent conversation.</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+          <div class="text-sm font-semibold text-purple-400">Inspected</div>
+          <p class="mt-1 text-sm text-gray-400">Planner reviews the comparison table, authority boundaries crossed, and agent reasoning. Full audit trail.</p>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+          <div class="text-sm font-semibold text-red-400">Overridden</div>
+          <p class="mt-1 text-sm text-gray-400">Human selects a different strategy or rejects an action. The override reason feeds back into agent training — teaching agents which overrides improve outcomes.</p>
+        </div>
+      </div>
+
+      <p>
+        This mirrors Kahneman's insight about fast and slow thinking applied to organizations.
+        The agents are System 1 — fast, pattern-matched, handling routine decisions automatically.
+        Human planners are System 2 — slow, deliberate, activated when something looks wrong.
+        The AIIO model ensures System 2 always has visibility and veto power, without requiring
+        it to process every decision.
+      </p>
+    </div>
+  </section>
+
+  <!-- Authority Boundaries -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+      <h2>Authority Boundaries</h2>
+      <p>
+        Every agent has three categories of actions. These boundaries mirror how real organizations
+        work — a demand planner can adjust priorities (their domain), but requesting a production
+        increase crosses into the plant manager's domain and requires authorization.
+      </p>
+
+      <div class="mt-4 mb-6 not-prose space-y-2">
+        <div class="flex items-center gap-3 rounded-lg bg-green-500/[0.06] px-4 py-3 ring-1 ring-green-500/20">
+          <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-500/20 text-xs font-bold text-green-400">✓</span>
+          <div>
+            <div class="text-sm font-medium text-green-300">Unilateral</div>
+            <div class="text-sm text-gray-400">Can execute without asking anyone. Example: ATP analyst raises order priority.</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 rounded-lg bg-amber-500/[0.06] px-4 py-3 ring-1 ring-amber-500/20">
+          <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-amber-500/20 text-xs font-bold text-amber-400">→</span>
+          <div>
+            <div class="text-sm font-medium text-amber-300">Requires Authorization</div>
+            <div class="text-sm text-gray-400">Must get approval from the domain owner. Example: Demand planner requests production increase.</div>
+          </div>
+        </div>
+        <div class="flex items-center gap-3 rounded-lg bg-red-500/[0.06] px-4 py-3 ring-1 ring-red-500/20">
+          <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-red-500/20 text-xs font-bold text-red-400">✕</span>
+          <div>
+            <div class="text-sm font-medium text-red-300">Forbidden</div>
+            <div class="text-sm text-gray-400">Cannot request under any circumstances. Example: Analyst overrides strategic policy parameters.</div>
+          </div>
+        </div>
+      </div>
+
+      <p>
+        15 agent roles span the supply chain: Sales/ATP, Supply, Allocation, Logistics, Inventory,
+        Plant, Quality, Maintenance, Procurement, Supplier, Channel, Demand, Finance, Service, and
+        Risk. The authority boundary map is exhaustive — every action type is mapped to exactly one
+        domain owner. Unknown actions default to requires-authorization (pessimistic safety).
+      </p>
+    </div>
+  </section>
+
+  <!-- A2A Response Types -->
+  <section class="section-padding bg-surface">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+      <h2>How Agents Respond</h2>
+      <p>
+        When an agent receives an authorization request, it evaluates against its current domain
+        state — inventory levels, capacity utilization, active commitments — and responds:
+      </p>
+
+      <div class="mt-4 mb-6 not-prose grid gap-3 sm:grid-cols-2">
+        <div class="rounded-xl bg-green-500/[0.06] p-4 ring-1 ring-green-500/20">
+          <div class="text-sm font-semibold text-green-300">AUTHORIZE</div>
+          <p class="mt-1 text-sm text-gray-400">Feasible, no contention. Action executed as-is.</p>
+        </div>
+        <div class="rounded-xl bg-blue-500/[0.06] p-4 ring-1 ring-blue-500/20">
+          <div class="text-sm font-semibold text-blue-300">COUNTER-OFFER</div>
+          <p class="mt-1 text-sm text-gray-400">Feasible with modifications. "I can do 60 units instead of 80 without overtime."</p>
+        </div>
+        <div class="rounded-xl bg-red-500/[0.06] p-4 ring-1 ring-red-500/20">
+          <div class="text-sm font-semibold text-red-300">DENY</div>
+          <p class="mt-1 text-sm text-gray-400">Infeasible or constraint violation. Action skipped, reason recorded.</p>
+        </div>
+        <div class="rounded-xl bg-purple-500/[0.06] p-4 ring-1 ring-purple-500/20">
+          <div class="text-sm font-semibold text-purple-300">ESCALATE</div>
+          <p class="mt-1 text-sm text-gray-400">Agent uncertain. Pushed to Decision Stream for human review.</p>
+        </div>
+      </div>
+
+      <p>
+        Counter-offers are the most common outcome — agents rarely say "no" outright. Instead
+        they negotiate: "I can't do 80 units at standard cost, but I can do 60 without overtime."
+        This mirrors how real cross-functional teams work, but at machine speed.
+      </p>
+    </div>
+  </section>
+
+  <!-- Why This Matters -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+      <h2>The Agentic Operating Model</h2>
+      <p>
+        This is what the <a href="/blog/agentic-inversion" class="text-primary-300 hover:text-white">agentic inversion</a>
+        looks like in practice. Agents own decisions by default. Humans override with reasoning
+        captured. The more decisions flow through the system, the better the agents become, and
+        the less human effort is required for routine coordination.
+      </p>
+
+      <div class="mt-4 mb-6 not-prose grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08] text-center">
+          <div class="text-2xl font-bold text-accent-400">15s</div>
+          <div class="text-xs text-gray-500">vs. 3-5 days of meetings</div>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08] text-center">
+          <div class="text-2xl font-bold text-primary-400">100%</div>
+          <div class="text-xs text-gray-500">audit trail for every decision</div>
+        </div>
+        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08] text-center">
+          <div class="text-2xl font-bold text-green-400">15</div>
+          <div class="text-xs text-gray-500">agent roles with explicit authority boundaries</div>
+        </div>
+      </div>
+
+      <p>
+        The judgment layer — knowing when to override and why — becomes the organization's
+        competitive advantage. Override reasons feed back into the learning flywheel, teaching
+        agents which human judgments consistently improve outcomes. Over time, the agents
+        internalize the organization's decision culture.
+      </p>
+    </div>
+  </section>
+
+  <CTA
+    title="See Agent Negotiation Live"
+    description="Watch agents resolve a cross-functional crisis in real-time."
+  />
+</PageLayout>
