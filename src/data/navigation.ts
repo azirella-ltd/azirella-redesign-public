@@ -40,6 +40,7 @@ export const mainNav: NavItem[] = [
       { label: 'Overview', href: '/technology' },
       { label: 'Integration', href: '/autonomy/integration' },
       { label: 'How Agents Learn', href: '/autonomy/how-agents-learn' },
+      { label: 'Decision Architecture', href: '/autonomy/decision-architecture' },
     ],
   },
   {
@@ -73,6 +74,7 @@ export const footerNav = {
     { label: 'Technology', href: '/technology' },
     { label: 'Integration', href: '/autonomy/integration' },
     { label: 'How Agents Learn', href: '/autonomy/how-agents-learn' },
+    { label: 'Decision Architecture', href: '/autonomy/decision-architecture' },
     { label: 'Blog', href: '/blog' },
     { label: 'Contact', href: '/contact' },
   ],
