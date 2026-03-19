@@ -59,20 +59,20 @@ import CTA from '../../components/sections/CTA.astro';
 
             <!-- Tier 4: Strategic -->
             <rect x="140" y="92" width="520" height="80" rx="8" fill="rgba(168,85,247,0.06)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5"/>
-            <text x="400" y="108" text-anchor="middle" fill="rgba(168,85,247,0.9)" font-size="11" font-weight="700">Strategic — S&amp;OP GraphSAGE</text>
+            <text x="400" y="108" text-anchor="middle" fill="rgba(168,85,247,0.9)" font-size="11" font-weight="700">Strategic — Network Planning</text>
             <text x="400" y="122" text-anchor="middle" fill="rgba(168,85,247,0.6)" font-size="8">Weekly &middot; Network-wide &middot; Policy Optimization</text>
             <text x="400" y="140" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Outputs: Safety stock multipliers &middot; Service level targets &middot; Reorder points</text>
-            <text x="400" y="152" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Sourcing splits &middot; Allocation priorities &middot; 64-dim structural embeddings</text>
+            <text x="400" y="152" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Sourcing splits &middot; Allocation priorities &middot; Network risk profiles</text>
             <text x="400" y="166" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7">Sets the guardrails and KPI targets that constrain every layer below</text>
 
             <!-- Arrow: Strategic → Tactical -->
             <path d="M300,175 L300,200" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
             <path d="M500,175 L500,200" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <text x="400" y="192" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-size="7">Policy parameters &theta; + structural embeddings</text>
+            <text x="400" y="192" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-size="7">Policy parameters + network risk profiles</text>
 
             <!-- Tier 2: Tactical -->
             <rect x="140" y="204" width="520" height="80" rx="8" fill="rgba(59,130,246,0.06)" stroke="rgba(59,130,246,0.35)" stroke-width="1.5"/>
-            <text x="400" y="220" text-anchor="middle" fill="rgba(59,130,246,0.9)" font-size="11" font-weight="700">Tactical — Network tGNN</text>
+            <text x="400" y="220" text-anchor="middle" fill="rgba(59,130,246,0.9)" font-size="11" font-weight="700">Tactical — Demand / Supply / Inventory</text>
             <text x="400" y="234" text-anchor="middle" fill="rgba(59,130,246,0.6)" font-size="8">Daily &middot; Cross-site &middot; Demand/Supply/Inventory Planning</text>
             <text x="400" y="252" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Outputs: Site-specific directives &middot; Demand forecasts &middot; Exception probabilities</text>
             <text x="400" y="264" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Allocation adjustments &middot; Propagation impact scores &middot; Order recommendations</text>
@@ -82,11 +82,11 @@ import CTA from '../../components/sections/CTA.astro';
             <path d="M250,287 L250,312" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
             <path d="M400,287 L400,312" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
             <path d="M550,287 L550,312" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <text x="400" y="305" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-size="7">tGNNSiteDirective per site</text>
+            <text x="400" y="305" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-size="7">Site directive per site</text>
 
             <!-- Tier 1.5: Operational -->
             <rect x="140" y="316" width="520" height="80" rx="8" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.35)" stroke-width="1.5"/>
-            <text x="400" y="332" text-anchor="middle" fill="rgba(16,185,129,0.9)" font-size="11" font-weight="700">Operational — Site tGNN</text>
+            <text x="400" y="332" text-anchor="middle" fill="rgba(16,185,129,0.9)" font-size="11" font-weight="700">Operational — Site Coordinator</text>
             <text x="400" y="346" text-anchor="middle" fill="rgba(16,185,129,0.6)" font-size="8">Hourly &middot; Per site &middot; Cross-agent coordination</text>
             <text x="400" y="364" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Outputs: Urgency adjustments per execution agent &middot; Priority conflict resolution</text>
             <text x="400" y="376" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Resource arbitration across competing agents within a single site</text>
@@ -135,7 +135,7 @@ import CTA from '../../components/sections/CTA.astro';
           <div class="text-sm font-semibold text-accent-400">Documents</div>
           <p class="mt-2 text-sm text-gray-400">
             Strategy reports, policies, planning guidelines uploaded by leadership.
-            Parsed and converted into structured parameters that feed S&amp;OP policy optimization.
+            Parsed and converted into structured parameters that feed strategic policy optimization.
           </p>
         </div>
         <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
@@ -143,7 +143,7 @@ import CTA from '../../components/sections/CTA.astro';
           <p class="mt-2 text-sm text-gray-400">
             Natural language directives from planners and executives. "Increase safety stock
             for electronics by 20% for Q4" is parsed, validated, and routed to the right
-            Powell layer based on the speaker's role.
+            decision layer based on the speaker's role.
           </p>
         </div>
         <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
@@ -158,11 +158,11 @@ import CTA from '../../components/sections/CTA.astro';
 
       <p>
         The Context Engine doesn't just collect data — it <em>routes</em> it. An executive
-        directive about service level targets routes to the S&amp;OP GraphSAGE (Layer 4). A
-        supplier email about a delayed shipment routes to the site's execution agents (Layer 1).
-        A planner's instruction to prioritize a key customer routes to the tactical network
-        planner (Layer 2). The routing is role-aware: VPs and executives influence network-wide
-        policy; analysts influence individual execution decisions.
+        directive about service level targets routes to the strategic layer. A supplier email
+        about a delayed shipment routes to the site's execution agents. A planner's instruction
+        to prioritize a key customer routes to the tactical network planners. The routing is
+        role-aware: VPs and executives influence network-wide policy; analysts influence
+        individual execution decisions.
       </p>
     </div>
   </section>
@@ -172,7 +172,7 @@ import CTA from '../../components/sections/CTA.astro';
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
       <h2>Strategic Layer — Setting the Guardrails</h2>
       <p>
-        The S&amp;OP GraphSAGE agent operates on a weekly cadence across the entire network. It
+        The strategic planning agent operates on a weekly cadence across the entire network. It
         analyzes the supply chain topology — which sites are critical, where bottleneck risk
         concentrates, how resilient each node is — and produces <strong>policy parameters</strong>
         that constrain every layer below:
@@ -198,16 +198,15 @@ import CTA from '../../components/sections/CTA.astro';
       </div>
 
       <p>
-        These parameters are optimized via Differential Evolution across Monte Carlo scenarios —
-        exploring thousands of possible demand/supply futures to find the policy that performs
-        best on average. The output is a 64-dimensional structural embedding per site that
-        encodes the network's topology, risks, and priorities. This embedding flows down to
-        every tier below as context.
+        These parameters are optimized across thousands of Monte Carlo scenarios —
+        exploring a wide range of possible demand/supply futures to find the policy that performs
+        best on average. The output includes a network risk profile per site that encodes the
+        topology, risks, and priorities. This profile flows down to every tier below as context.
       </p>
 
       <p>
         When an executive says "optimize for service level this quarter," the Context Engine
-        routes that directive to the S&amp;OP layer, which adjusts the reward weights in its
+        routes that directive to the strategic layer, which adjusts the reward weights in its
         optimization — shifting the trade-off from cost toward fill rate. The updated policy
         parameters cascade downward, and within a day every agent in the network is operating
         under the new priorities. No manual reconfiguration required.
@@ -220,14 +219,14 @@ import CTA from '../../components/sections/CTA.astro';
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
       <h2>Tactical Layer — Translating Strategy to Sites</h2>
       <p>
-        The tactical Network tGNN agents (Demand, Supply, Inventory) run daily. They consume
+        The tactical planning agents (Demand, Supply, Inventory) run daily. They consume
         the strategic policy parameters and translate network-wide strategy into
-        <strong>site-specific directives</strong> — the tGNNSiteDirective:
+        <strong>site-specific directives</strong>:
       </p>
 
       <div class="mt-4 mb-6 not-prose">
         <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold uppercase tracking-wider text-blue-400">tGNNSiteDirective — What Each Site Receives Daily</div>
+          <div class="text-xs font-semibold uppercase tracking-wider text-blue-400">Site Directive — What Each Site Receives Daily</div>
           <div class="mt-3 grid gap-2 sm:grid-cols-2">
             <div class="text-sm text-gray-400"><span class="text-blue-300">Demand forecast</span> — 4-period ahead, specific to this site's products</div>
             <div class="text-sm text-gray-400"><span class="text-blue-300">Exception probability</span> — stockout, overstock, and normal likelihood</div>
@@ -260,15 +259,15 @@ import CTA from '../../components/sections/CTA.astro';
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
       <h2>Operational Layer — Coordinating Within a Site</h2>
       <p>
-        Each site has a Site tGNN agent that runs hourly. Its job is coordination: ensuring
-        that the 11 execution agents within a site don't work at cross-purposes.
+        Each site has a site coordinator agent that runs hourly. Its job is coordination:
+        ensuring that the 11 execution agents within a site don't work at cross-purposes.
       </p>
       <p>
         Consider a site where the ATP agent is committing inventory to new orders while the
         Rebalancing agent is trying to transfer that same inventory to a neighboring DC. Or
         where the PO agent is ordering more material while the Inventory Buffer agent is
         trying to reduce stock. These conflicts are natural — each agent optimizes for its
-        own objective. The Site tGNN resolves them.
+        own objective. The site coordinator resolves them.
       </p>
       <p>
         It does this through <strong>urgency adjustments</strong> — a vector of 11 values
@@ -414,21 +413,21 @@ import CTA from '../../components/sections/CTA.astro';
             <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-500/20 text-xs font-bold text-green-400">2</span>
             <div>
               <div class="text-sm font-medium text-green-300">Operational layer responds</div>
-              <div class="text-sm text-gray-400">Site tGNN increases Maintenance agent's urgency, decreases MO agent's production targets to allow maintenance window. Other agents at this site adjust to the reduced capacity.</div>
+              <div class="text-sm text-gray-400">Site coordinator increases Maintenance agent's urgency, decreases MO agent's production targets to allow maintenance window. Other agents at this site adjust to the reduced capacity.</div>
             </div>
           </div>
           <div class="flex items-start gap-3 rounded-lg bg-blue-500/[0.06] px-4 py-3 ring-1 ring-blue-500/20">
             <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-xs font-bold text-blue-400">3</span>
             <div>
               <div class="text-sm font-medium text-blue-300">Tactical layer adapts</div>
-              <div class="text-sm text-gray-400">Network tGNN detects reduced capacity at Plant B. Redirects some production load to Plant A and DC East via inter-hive signals. Adjusts demand fulfillment routing across the network.</div>
+              <div class="text-sm text-gray-400">Tactical planning agents detect reduced capacity at Plant B. Redirect some production load to Plant A and DC East via cross-site coordination. Adjust demand fulfillment routing across the network.</div>
             </div>
           </div>
           <div class="flex items-start gap-3 rounded-lg bg-purple-500/[0.06] px-4 py-3 ring-1 ring-purple-500/20">
             <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-xs font-bold text-purple-400">4</span>
             <div>
               <div class="text-sm font-medium text-purple-300">Strategic layer learns</div>
-              <div class="text-sm text-gray-400">If the pattern persists, the Escalation Arbiter triggers S&amp;OP re-optimization. Policy parameters are updated — perhaps Plant B's capacity assumption is permanently reduced, safety stock at downstream sites increased.</div>
+              <div class="text-sm text-gray-400">If the pattern persists, escalation triggers strategic re-optimization. Policy parameters are updated — perhaps Plant B's capacity assumption is permanently reduced, safety stock at downstream sites increased.</div>
             </div>
           </div>
         </div>
@@ -447,9 +446,9 @@ import CTA from '../../components/sections/CTA.astro';
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
       <h2>Escalation — When Lower Tiers Can't Fix It</h2>
       <p>
-        The system follows Kahneman's dual-process model. Execution agents are System 1 — fast,
-        pattern-matched, handling 95% of decisions automatically. The higher tiers are System 2 —
-        slower, analytical, activated only when System 1 fails.
+        The system follows a dual-process model. Execution agents are the fast track —
+        pattern-matched, handling 95% of decisions automatically. The higher tiers are the
+        slow track — analytical, activated only when the fast track fails.
       </p>
       <p>
         The <strong>Escalation Arbiter</strong> runs every 2 hours, watching for
@@ -468,15 +467,15 @@ import CTA from '../../components/sections/CTA.astro';
             </div>
             <div class="flex items-start gap-2 text-gray-400">
               <span class="mt-0.5 text-green-500">Single agent, &gt;48h:</span>
-              <span>Local policy drift — operational tGNN refresh</span>
+              <span>Local policy drift — operational site refresh</span>
             </div>
             <div class="flex items-start gap-2 text-gray-400">
               <span class="mt-0.5 text-blue-500">Multiple agents, same site:</span>
-              <span>Site-level issue — operational tGNN refresh + rebalance</span>
+              <span>Site-level issue — operational refresh + rebalance</span>
             </div>
             <div class="flex items-start gap-2 text-gray-400">
               <span class="mt-0.5 text-blue-500">2-3 sites, same direction:</span>
-              <span>Regional shift — tactical tGNN refresh</span>
+              <span>Regional shift — tactical planning refresh</span>
             </div>
             <div class="flex items-start gap-2 text-gray-400">
               <span class="mt-0.5 text-purple-500">&gt;30% of sites, same direction:</span>
@@ -496,7 +495,7 @@ import CTA from '../../components/sections/CTA.astro';
     </div>
   </section>
 
-  <!-- Dual-Process / OODA -->
+  <!-- Thinking Like an Organization -->
   <section class="section-padding bg-surface-50">
     <div class="container-narrow prose prose-invert prose-lg max-w-none">
       <h2>Thinking Like an Organization</h2>
@@ -506,7 +505,7 @@ import CTA from '../../components/sections/CTA.astro';
 
       <div class="mt-4 mb-6 not-prose grid gap-4 sm:grid-cols-2">
         <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-gray-300">Kahneman's Dual-Process Theory</div>
+          <div class="text-sm font-semibold text-gray-300">Dual-Process Decision Making</div>
           <p class="mt-2 text-sm text-gray-400">
             <strong class="text-amber-300">System 1</strong> (execution agents): Fast, intuitive, pattern-matched.
             Handles routine decisions in &lt;10ms. Only escalates when it can't cope.
@@ -517,15 +516,15 @@ import CTA from '../../components/sections/CTA.astro';
           </p>
         </div>
         <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-gray-300">Boyd's Nested OODA Loops</div>
+          <div class="text-sm font-semibold text-gray-300">Nested Observe-Orient-Decide-Act Loops</div>
           <p class="mt-2 text-sm text-gray-400">
-            <strong class="text-amber-300">Execution OODA</strong>: &lt;10ms. Observe local state → Orient via urgency vectors → Decide → Act immediately.
+            <strong class="text-amber-300">Execution loop</strong>: &lt;10ms. Observe local state → Orient via urgency vectors → Decide → Act immediately.
           </p>
           <p class="mt-2 text-sm text-gray-400">
-            <strong class="text-blue-300">Tactical OODA</strong>: Daily. Observe cross-site patterns → Orient via demand/supply models → Decide allocations → Push directives.
+            <strong class="text-blue-300">Tactical loop</strong>: Daily. Observe cross-site patterns → Orient via demand/supply models → Decide allocations → Push directives.
           </p>
           <p class="mt-2 text-sm text-gray-400">
-            <strong class="text-purple-300">Strategic OODA</strong>: Weekly. Observe network topology → Orient via risk analysis → Decide policy parameters → Propagate to all tiers.
+            <strong class="text-purple-300">Strategic loop</strong>: Weekly. Observe network topology → Orient via risk analysis → Decide policy parameters → Propagate to all tiers.
           </p>
         </div>
       </div>
