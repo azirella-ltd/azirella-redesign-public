@@ -32,8 +32,115 @@ import CTA from '../../components/sections/CTA.astro';
     </div>
   </section>
 
-  <!-- The Bigmart Example -->
+  <!-- Negotiation Flow Diagram -->
   <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-xl font-medium text-gray-300 sm:text-2xl">How Agent Negotiation Works</h2>
+        <p class="mt-2 text-center text-sm text-gray-500">From request to cross-functional resolution in seconds</p>
+
+        <div class="mt-8 not-prose">
+          <svg viewBox="0 0 800 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+            <defs>
+              <marker id="neg-arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(250,204,21,0.6)"/>
+              </marker>
+              <marker id="neg-arrow-green" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(74,222,128,0.7)"/>
+              </marker>
+              <marker id="neg-arrow-blue" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(96,165,250,0.7)"/>
+              </marker>
+              <marker id="neg-arrow-amber" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(251,191,36,0.7)"/>
+              </marker>
+              <marker id="neg-arrow-purple" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(168,85,247,0.7)"/>
+              </marker>
+            </defs>
+
+            <!-- Row 1: Natural Language Request -->
+            <rect x="250" y="10" width="300" height="40" rx="8" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.4)" stroke-width="1.5"/>
+            <text x="400" y="27" text-anchor="middle" fill="rgba(250,204,21,0.9)" font-size="9" font-weight="600">NATURAL LANGUAGE REQUEST</text>
+            <text x="400" y="42" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7">"500 C900 bikes to Detroit in 2 weeks"</text>
+
+            <!-- Arrow down -->
+            <line x1="400" y1="53" x2="400" y2="73" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#neg-arrow)"/>
+
+            <!-- Row 2: Strategy Generation -->
+            <rect x="250" y="77" width="300" height="36" rx="8" fill="rgba(168,85,247,0.06)" stroke="rgba(168,85,247,0.3)" stroke-width="1"/>
+            <text x="400" y="93" text-anchor="middle" fill="rgba(168,85,247,0.9)" font-size="9" font-weight="600">STRATEGY GENERATION</text>
+            <text x="400" y="106" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7">3 candidate strategies evaluated in parallel</text>
+
+            <!-- Arrow down -->
+            <line x1="400" y1="116" x2="400" y2="136" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#neg-arrow)"/>
+
+            <!-- Row 3: Authority Boundary Check - splits into 2 paths -->
+            <rect x="200" y="140" width="400" height="36" rx="8" fill="rgba(251,191,36,0.06)" stroke="rgba(251,191,36,0.3)" stroke-width="1"/>
+            <text x="400" y="156" text-anchor="middle" fill="rgba(251,191,36,0.9)" font-size="9" font-weight="600">AUTHORITY BOUNDARY CHECK</text>
+            <text x="400" y="169" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7">Partition actions: within authority vs. cross-boundary</text>
+
+            <!-- Split into two paths -->
+            <!-- Left path: Unilateral -->
+            <line x1="300" y1="179" x2="200" y2="215" stroke="rgba(74,222,128,0.4)" stroke-width="1.5" marker-end="url(#neg-arrow-green)"/>
+            <rect x="80" y="218" width="240" height="50" rx="8" fill="rgba(74,222,128,0.06)" stroke="rgba(74,222,128,0.3)" stroke-width="1"/>
+            <text x="200" y="237" text-anchor="middle" fill="rgba(74,222,128,0.9)" font-size="9" font-weight="600">WITHIN AUTHORITY</text>
+            <text x="200" y="252" text-anchor="middle" fill="rgba(74,222,128,0.6)" font-size="7.5">Execute immediately</text>
+            <text x="200" y="263" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7">e.g., Raise order priority to P1</text>
+
+            <!-- Right path: Cross-boundary -->
+            <line x1="500" y1="179" x2="600" y2="215" stroke="rgba(251,191,36,0.4)" stroke-width="1.5" marker-end="url(#neg-arrow-amber)"/>
+            <rect x="480" y="218" width="240" height="50" rx="8" fill="rgba(251,191,36,0.06)" stroke="rgba(251,191,36,0.3)" stroke-width="1"/>
+            <text x="600" y="237" text-anchor="middle" fill="rgba(251,191,36,0.9)" font-size="9" font-weight="600">CROSS-BOUNDARY</text>
+            <text x="600" y="252" text-anchor="middle" fill="rgba(251,191,36,0.6)" font-size="7.5">Requires agent-to-agent authorization</text>
+            <text x="600" y="263" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7">e.g., Production increase, PO expedite</text>
+
+            <!-- Arrow from cross-boundary down to negotiation -->
+            <line x1="600" y1="271" x2="600" y2="296" stroke="rgba(251,191,36,0.4)" stroke-width="1.5" marker-end="url(#neg-arrow-amber)"/>
+
+            <!-- Row 4: A2A Negotiation - shows two target agents -->
+            <rect x="350" y="300" width="370" height="70" rx="8" fill="rgba(59,130,246,0.06)" stroke="rgba(59,130,246,0.3)" stroke-width="1"/>
+            <text x="535" y="316" text-anchor="middle" fill="rgba(59,130,246,0.9)" font-size="9" font-weight="600">AGENT-TO-AGENT NEGOTIATION</text>
+
+            <!-- Plant agent -->
+            <rect x="370" y="324" width="130" height="36" rx="6" fill="rgba(74,222,128,0.08)" stroke="rgba(74,222,128,0.25)" stroke-width="0.75"/>
+            <text x="435" y="339" text-anchor="middle" fill="rgba(74,222,128,0.8)" font-size="8" font-weight="600">Plant Agent</text>
+            <text x="435" y="352" text-anchor="middle" fill="rgba(74,222,128,0.6)" font-size="7">AUTHORIZE ✓</text>
+
+            <!-- Procurement agent -->
+            <rect x="520" y="324" width="180" height="36" rx="6" fill="rgba(96,165,250,0.08)" stroke="rgba(96,165,250,0.25)" stroke-width="0.75"/>
+            <text x="610" y="339" text-anchor="middle" fill="rgba(96,165,250,0.8)" font-size="8" font-weight="600">Procurement Agent</text>
+            <text x="610" y="352" text-anchor="middle" fill="rgba(96,165,250,0.6)" font-size="7">COUNTER-OFFER: 5-day</text>
+
+            <!-- Both paths converge to execution -->
+            <line x1="200" y1="271" x2="200" y2="405" stroke="rgba(74,222,128,0.3)" stroke-width="1" stroke-dasharray="4,3"/>
+            <line x1="200" y1="405" x2="350" y2="405" stroke="rgba(74,222,128,0.3)" stroke-width="1" stroke-dasharray="4,3" marker-end="url(#neg-arrow-green)"/>
+
+            <line x1="535" y1="373" x2="535" y2="393" stroke="rgba(59,130,246,0.4)" stroke-width="1.5" marker-end="url(#neg-arrow-blue)"/>
+
+            <!-- Row 5: Execution -->
+            <rect x="250" y="393" width="300" height="36" rx="8" fill="rgba(74,222,128,0.06)" stroke="rgba(74,222,128,0.35)" stroke-width="1.5"/>
+            <text x="400" y="409" text-anchor="middle" fill="rgba(74,222,128,0.9)" font-size="9" font-weight="600">EXECUTE &amp; RECORD</text>
+            <text x="400" y="422" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7">Actions applied &middot; Full audit trail in Decision Stream</text>
+
+            <!-- Decision Stream label -->
+            <rect x="260" y="440" width="280" height="16" rx="4" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.2)" stroke-width="0.75"/>
+            <text x="400" y="452" text-anchor="middle" fill="rgba(168,85,247,0.6)" font-size="7">Human can Inspect or Override at any time</text>
+
+            <!-- Time annotations on right side -->
+            <text x="770" y="30" text-anchor="end" fill="rgba(156,163,175,0.3)" font-size="7">&lt; 1s</text>
+            <text x="770" y="95" text-anchor="end" fill="rgba(156,163,175,0.3)" font-size="7">3-5s</text>
+            <text x="770" y="155" text-anchor="end" fill="rgba(156,163,175,0.3)" font-size="7">&lt; 1s</text>
+            <text x="770" y="340" text-anchor="end" fill="rgba(156,163,175,0.3)" font-size="7">2-4s</text>
+            <text x="770" y="410" text-anchor="end" fill="rgba(156,163,175,0.3)" font-size="7">&lt; 1s</text>
+          </svg>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- The Bigmart Example -->
+  <section class="section-padding bg-surface">
     <div class="container-wide">
       <div class="mx-auto max-w-3xl">
         <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">A Real Example: The Rush Order</h2>
