@@ -42,6 +42,7 @@ export const mainNav: NavItem[] = [
       { label: 'How Agents Learn', href: '/autonomy/how-agents-learn' },
       { label: 'Decision Architecture', href: '/autonomy/decision-architecture' },
       { label: 'Agent Negotiation', href: '/autonomy/agent-negotiation' },
+      { label: 'Digital Twin', href: '/autonomy/digital-twin' },
     ],
   },
   {
@@ -77,6 +78,7 @@ export const footerNav = {
     { label: 'How Agents Learn', href: '/autonomy/how-agents-learn' },
     { label: 'Decision Architecture', href: '/autonomy/decision-architecture' },
     { label: 'Agent Negotiation', href: '/autonomy/agent-negotiation' },
+    { label: 'Digital Twin', href: '/autonomy/digital-twin' },
     { label: 'Blog', href: '/blog' },
     { label: 'Contact', href: '/contact' },
   ],
