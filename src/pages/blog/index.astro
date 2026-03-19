@@ -3,6 +3,13 @@ import PageLayout from '../../layouts/PageLayout.astro';
 
 const posts = [
   {
+    title: 'The Decision Flow Problem',
+    description: 'Why your supply chain planners spend 95% of their time not planning — and how BCG\'s Rules of Response apply to information flow.',
+    date: 'March 2026',
+    tag: 'Strategy',
+    href: '/blog/decision-flow-problem',
+  },
+  {
     title: 'Why We Built Autonomy',
     description: 'The supply chain planning industry is stuck. Here\'s our diagnosis, our guiding policy, and the coherent actions we\'re taking to fix it.',
     date: 'March 2026',
@@ -62,10 +69,12 @@ const posts = [
               <a href={post.href} class="text-sm font-medium text-primary-400 hover:text-primary-300 transition-colors">
                 Read article &rarr;
               </a>
-              <a href={post.pdf} download class="inline-flex items-center gap-1.5 text-sm font-medium text-gray-400 hover:text-white transition-colors">
-                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 3a1 1 0 011 1v7.586l2.293-2.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 111.414-1.414L9 11.586V4a1 1 0 011-1z"/><path d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"/></svg>
-                Download PDF
-              </a>
+              {post.pdf && (
+                <a href={post.pdf} download class="inline-flex items-center gap-1.5 text-sm font-medium text-gray-400 hover:text-white transition-colors">
+                  <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 3a1 1 0 011 1v7.586l2.293-2.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 111.414-1.414L9 11.586V4a1 1 0 011-1z"/><path d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"/></svg>
+                  Download PDF
+                </a>
+              )}
             </div>
           </article>
         ))}
