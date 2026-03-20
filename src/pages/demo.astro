@@ -1,0 +1,288 @@
+---
+import PageLayout from '../layouts/PageLayout.astro';
+---
+
+<PageLayout
+  title="Try the Demo"
+  description="Explore the Autonomy platform with a live demo. See how AI agents make supply chain decisions in real-time."
+>
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl text-center">
+        <h1 class="text-3xl font-medium tracking-tight text-gray-300 sm:text-4xl">Try the Live Demo</h1>
+        <p class="mt-6 text-lg text-gray-400">
+          Explore the Autonomy platform hands-on. The demo runs a fully provisioned supply chain
+          with trained AI agents making decisions in real-time. No signup required.
+        </p>
+        <div class="mt-8">
+          <a
+            href="https://demo.azirella.com/demo-welcome.html"
+            class="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-8 py-4 text-lg font-semibold text-white shadow-lg transition-all hover:bg-primary-500 hover:shadow-xl"
+          >
+            Launch Demo
+            <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" /></svg>
+          </a>
+        </div>
+        <p class="mt-3 text-sm text-gray-600">
+          You'll be automatically signed in with executive-level view access. No signup required.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What You'll See -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">Your Demo Access</h2>
+        <p class="mt-4 text-gray-400">
+          The demo uses the <strong class="text-gray-300">MZ Bikes</strong> supply chain — a bicycle
+          manufacturer with multiple plants, suppliers, and customers. AI agents have been trained
+          on this network and are actively making decisions.
+        </p>
+        <p class="mt-3 text-gray-400">
+          You'll have <strong class="text-gray-300">executive-level view access</strong> — you can
+          inspect every decision, explore the reasoning, and see the full agent conversation. You
+          can use Talk to Me to issue directives and ask questions. Override capabilities are
+          reserved for guided demos with our team.
+        </p>
+
+        <div class="mt-8 space-y-4">
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+            <div class="text-sm font-semibold text-primary-300">Decision Stream</div>
+            <p class="mt-2 text-sm text-gray-400">
+              Your landing page. This is the command center where all agent decisions are surfaced,
+              scored by urgency and likelihood. High-urgency decisions where the agent is less
+              confident appear at the top — these are the ones that benefit most from human judgment.
+              You can inspect the reasoning behind any decision and override it.
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+            <div class="text-sm font-semibold text-accent-400">Talk to Me</div>
+            <p class="mt-2 text-sm text-gray-400">
+              The prompt bar at the top of every page. Type natural language directives or questions.
+              The system parses your intent, checks authority boundaries, generates strategies, and
+              executes — all in seconds. If your directive is incomplete, it will ask clarifying
+              questions before proceeding.
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+            <div class="text-sm font-semibold text-green-400">Supply Chain Network</div>
+            <p class="mt-2 text-sm text-gray-400">
+              An interactive visualization of the entire network — suppliers, plants, distribution
+              centers, and customers — with material flows, inventory positions, and agent activity
+              overlaid.
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+            <div class="text-sm font-semibold text-blue-400">Agent Worklists</div>
+            <p class="mt-2 text-sm text-gray-400">
+              ATP allocation, purchase orders, manufacturing orders, inventory rebalancing — each
+              agent type has a worklist showing its pending decisions, confidence levels, and
+              recommended actions. Review, approve, or override any decision.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Things to Try -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">Things to Try</h2>
+        <p class="mt-4 text-gray-400">
+          Use the <strong class="text-gray-300">Talk to Me</strong> bar to type any of these
+          prompts. Watch how the system parses your intent, generates strategies, negotiates
+          across agent boundaries, and executes — all in real-time.
+        </p>
+
+        <div class="mt-8 space-y-6">
+          <!-- Rush Order -->
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-400">Rush Order</div>
+            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+              <p class="text-sm italic text-gray-300">
+                "Bigmart just called — they need 500 C900 bikes delivered to Detroit in 2 weeks.
+                This is a new fleet deal we can't lose."
+              </p>
+              <p class="mt-2 text-xs text-gray-500">
+                Watch the system create the order, detect a shortfall, generate three resolution
+                strategies, check authority boundaries, negotiate with the Plant and Procurement
+                agents, and execute — all in about 15 seconds.
+              </p>
+            </div>
+          </div>
+
+          <!-- Supply Disruption -->
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-red-400">Supply Disruption</div>
+            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+              <p class="text-sm italic text-gray-300">
+                "EV Parts Inc. just notified us that all open POs are delayed by 14 days due to
+                a fire at their Texas facility. We need to activate backup suppliers and expedite
+                critical components."
+              </p>
+              <p class="mt-2 text-xs text-gray-500">
+                See how the system propagates the disruption across the network, identifies
+                affected orders, and coordinates a multi-agent response.
+              </p>
+            </div>
+          </div>
+
+          <!-- Demand Spike -->
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-amber-400">Demand Spike</div>
+            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+              <p class="text-sm italic text-gray-300">
+                "Summer season demand for Mountain series bikes will be 25% above forecast for the
+                next 8 weeks across all East Coast customers. Adjust forecasts and increase buffer
+                levels accordingly."
+              </p>
+              <p class="mt-2 text-xs text-gray-500">
+                Watch agents adjust demand forecasts, increase safety stock targets, and
+                automatically place additional purchase orders to prepare.
+              </p>
+            </div>
+          </div>
+
+          <!-- Capacity Loss -->
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-orange-400">Capacity Loss</div>
+            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+              <p class="text-sm italic text-gray-300">
+                "Plant 1710 Assembly Line A is down for emergency repairs — we've lost 40% of
+                production capacity. Estimated 3-week recovery."
+              </p>
+              <p class="mt-2 text-xs text-gray-500">
+                See the system prioritize high-margin models, defer low-priority production, and
+                evaluate subcontracting options.
+              </p>
+            </div>
+          </div>
+
+          <!-- Executive Directive -->
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-purple-400">Executive Directive</div>
+            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+              <p class="text-sm italic text-gray-300">
+                "The CFO wants a 12% reduction in total inventory holding cost across all sites
+                over the next 6 months."
+              </p>
+              <p class="mt-2 text-xs text-gray-500">
+                Watch the strategic layer re-optimize policy parameters, cascading new buffer
+                targets and reorder points across the entire network.
+              </p>
+            </div>
+          </div>
+
+          <!-- Incomplete Prompt -->
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-gray-400">Incomplete Prompt</div>
+            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+              <p class="text-sm italic text-gray-300">
+                "Bigmart needs 500 bikes in 2 weeks — rush order."
+              </p>
+              <p class="mt-2 text-xs text-gray-500">
+                Try an intentionally vague prompt. Watch the system detect missing information
+                (which product? which plant?) and ask clarifying questions before proceeding.
+              </p>
+            </div>
+          </div>
+
+          <!-- Quick Questions -->
+          <div>
+            <div class="text-xs font-semibold uppercase tracking-wider text-green-400">Quick Questions</div>
+            <div class="mt-2 space-y-2">
+              <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
+                <p class="text-sm italic text-gray-300">"Show me all pending ATP decisions"</p>
+              </div>
+              <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
+                <p class="text-sm italic text-gray-300">"What's our inventory position on C900 bikes?"</p>
+              </div>
+              <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
+                <p class="text-sm italic text-gray-300">"Any overdue POs from EV Parts?"</p>
+              </div>
+              <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
+                <p class="text-sm italic text-gray-300">"What did the AI decide about the Bigmart order?"</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What to Look For -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">What to Look For</h2>
+
+        <div class="mt-6 space-y-4">
+          <div class="flex items-start gap-3">
+            <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">1</span>
+            <div>
+              <div class="text-sm font-medium text-gray-300">Speed</div>
+              <p class="text-sm text-gray-400">From natural language to executed cross-functional decision in ~15 seconds. Compare that to 3-5 days of meetings in traditional planning.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">2</span>
+            <div>
+              <div class="text-sm font-medium text-gray-300">Transparency</div>
+              <p class="text-sm text-gray-400">Every decision shows the alternatives considered, the agent-to-agent negotiation, and why this option was selected. Full audit trail.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">3</span>
+            <div>
+              <div class="text-sm font-medium text-gray-300">Authority Boundaries</div>
+              <p class="text-sm text-gray-400">Notice which actions execute immediately (within authority) vs. which require agent-to-agent authorization (cross-boundary). The system respects organizational roles.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">4</span>
+            <div>
+              <div class="text-sm font-medium text-gray-300">Counter-Offers</div>
+              <p class="text-sm text-gray-400">Watch agents negotiate. The Procurement agent might counter-offer with a longer lead time. The Plant agent might agree but suggest a smaller batch. Agents don't just say yes or no — they negotiate like real teams.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">5</span>
+            <div>
+              <div class="text-sm font-medium text-gray-300">Human Override</div>
+              <p class="text-sm text-gray-400">Override any agent decision. Select a different strategy. Reject a production increase. Your override reason is captured and feeds back into the learning system.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Launch CTA -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl text-center">
+        <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">Ready?</h2>
+        <p class="mt-4 text-gray-400">
+          The demo is fully self-service. Explore at your own pace. If you'd like a guided
+          walkthrough or have questions, <a href="/contact" class="text-primary-300 hover:text-white">get in touch</a>.
+        </p>
+        <div class="mt-6">
+          <a
+            href="https://demo.azirella.com/demo-welcome.html"
+            class="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-8 py-4 text-lg font-semibold text-white shadow-lg transition-all hover:bg-primary-500 hover:shadow-xl"
+          >
+            Launch Demo
+            <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" /></svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </section>
+</PageLayout>
