@@ -8,5 +8,4 @@
 /product /autonomy 301
 /product/* /autonomy/:splat 301
 /platform /autonomy 301
-/demo /contact 301
-/request-demo /contact 301
+/request-demo /demo 301

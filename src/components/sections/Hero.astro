@@ -1,5 +1,4 @@
 ---
-import Button from '../ui/Button.astro';
 ---
 
 <section class="relative overflow-hidden bg-surface">
@@ -34,13 +33,61 @@ import Button from '../ui/Button.astro';
         and human overrides result in 20-35% cost reduction.
       </p>
 
-      <div class="mt-10 flex flex-col items-center justify-center gap-4 sm:flex-row">
-        <Button href="/contact" variant="primary" size="lg">
-          Request a Demo
-        </Button>
-        <a href="/autonomy" class="inline-flex items-center justify-center rounded-lg border-2 border-white/20 px-6 py-3 text-base font-medium text-white transition-all duration-200 hover:bg-white/[0.06] hover:border-white/30">
-          See How It Works
-        </a>
+      <!-- Integration Logo Strip -->
+      <div class="mt-14">
+        <p class="text-[11px] font-semibold uppercase tracking-widest text-gray-500 mb-5">Integrates with your systems</p>
+        <div class="flex flex-wrap items-center justify-center gap-x-6 gap-y-4">
+          <!-- Live integrations (full opacity, blue tint) -->
+          <div class="flex flex-col items-center gap-1.5 opacity-90">
+            <img src="/images/logos/integrations/sap.svg" alt="SAP" class="h-6 brightness-0 invert" style="filter: brightness(0) invert(1) sepia(1) saturate(3) hue-rotate(190deg);" />
+            <span class="text-[9px] text-blue-400">S/4HANA</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 opacity-90">
+            <img src="/images/logos/integrations/sap.svg" alt="SAP ECC" class="h-6 brightness-0 invert" style="filter: brightness(0) invert(1) sepia(1) saturate(3) hue-rotate(190deg);" />
+            <span class="text-[9px] text-blue-400">ECC</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 opacity-90">
+            <img src="/images/logos/integrations/dynamics365.svg" alt="Microsoft Dynamics 365" class="h-5" style="filter: brightness(0) invert(1) sepia(1) saturate(3) hue-rotate(190deg);" />
+            <span class="text-[9px] text-blue-400">D365</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 opacity-90">
+            <img src="/images/logos/integrations/odoo.svg" alt="Odoo" class="h-5" style="filter: brightness(0) invert(1) sepia(1) saturate(3) hue-rotate(190deg);" />
+            <span class="text-[9px] text-blue-400">Odoo</span>
+          </div>
+
+          <!-- Divider -->
+          <div class="hidden sm:block h-8 w-px bg-white/10"></div>
+
+          <!-- WIP integrations (white, lower opacity) -->
+          <div class="flex flex-col items-center gap-1.5 opacity-30">
+            <img src="/images/logos/integrations/oracle.svg" alt="Oracle" class="h-5" />
+            <span class="text-[9px] text-gray-500">Oracle</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 opacity-30">
+            <img src="/images/logos/integrations/infor.svg" alt="Infor" class="h-5" />
+            <span class="text-[9px] text-gray-500">Infor</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 opacity-30">
+            <img src="/images/logos/integrations/blueyonder.svg" alt="Blue Yonder" class="h-5" />
+            <span class="text-[9px] text-gray-500">Blue Yonder</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 opacity-30">
+            <img src="/images/logos/integrations/omp.svg" alt="OMP" class="h-5" />
+            <span class="text-[9px] text-gray-500">OMP</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 opacity-30">
+            <img src="/images/logos/integrations/kinaxis.svg" alt="Kinaxis" class="h-5" />
+            <span class="text-[9px] text-gray-500">Kinaxis</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 opacity-30">
+            <img src="/images/logos/integrations/logility.svg" alt="Logility" class="h-5" />
+            <span class="text-[9px] text-gray-500">Logility</span>
+          </div>
+          <div class="flex flex-col items-center gap-1.5 opacity-30">
+            <img src="/images/logos/integrations/o9.svg" alt="o9 Solutions" class="h-5" />
+            <span class="text-[9px] text-gray-500">o9</span>
+          </div>
+        </div>
       </div>
 
       </div>

@@ -4,94 +4,60 @@ import PageLayout from '../layouts/PageLayout.astro';
 
 <PageLayout
   title="Contact"
-  description="Request a demo of Autonomy or get in touch with the Azirella team."
+  description="Get in touch with the Azirella team."
 >
   <section class="section-padding bg-surface">
     <div class="container-wide">
-      <div class="mx-auto max-w-3xl text-center">
-        <h1 class="text-4xl font-medium tracking-tight text-gray-300 sm:text-5xl">Get in Touch</h1>
-        <p class="mt-6 text-lg text-gray-400">
-          Request a demo, ask a question, or tell us about your supply chain challenges.
+      <div class="mx-auto max-w-lg text-center">
+        <h1 class="text-3xl font-medium tracking-tight text-gray-300 sm:text-4xl">Get in Touch</h1>
+        <p class="mt-4 text-gray-400">
+          Questions, partnership inquiries, or technical discussions.
         </p>
       </div>
-    </div>
-  </section>
 
-  <section class="section-padding bg-surface-50">
-    <div class="container-wide">
-      <div class="mx-auto max-w-xl">
+      <div class="mx-auto mt-8 max-w-lg">
         <form
           action="https://formspree.io/f/placeholder"
           method="POST"
-          class="space-y-6"
+          class="space-y-4"
         >
-          <div>
-            <label for="name" class="block text-sm font-medium text-gray-300">Name</label>
-            <input
-              type="text"
-              name="name"
-              id="name"
-              required
-              class="mt-1 block w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-4 py-3 text-white placeholder-gray-500 shadow-sm focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30"
-            />
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label for="name" class="block text-xs font-medium text-gray-400">Name</label>
+              <input type="text" name="name" id="name" required class="mt-1 block w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2.5 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+            </div>
+            <div>
+              <label for="email" class="block text-xs font-medium text-gray-400">Email</label>
+              <input type="email" name="email" id="email" required class="mt-1 block w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2.5 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+            </div>
+          </div>
+
+          <div class="grid grid-cols-2 gap-4">
+            <div>
+              <label for="company" class="block text-xs font-medium text-gray-400">Company</label>
+              <input type="text" name="company" id="company" class="mt-1 block w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2.5 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+            </div>
+            <div>
+              <label for="interest" class="block text-xs font-medium text-gray-400">Topic</label>
+              <select name="interest" id="interest" class="mt-1 block w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2.5 text-sm text-white focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30">
+                <option value="demo">Guided demo</option>
+                <option value="pricing">Pricing</option>
+                <option value="technical">Technical</option>
+                <option value="partnership">Partnership</option>
+                <option value="other">Other</option>
+              </select>
+            </div>
           </div>
 
           <div>
-            <label for="email" class="block text-sm font-medium text-gray-300">Email</label>
-            <input
-              type="email"
-              name="email"
-              id="email"
-              required
-              class="mt-1 block w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-4 py-3 text-white placeholder-gray-500 shadow-sm focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30"
-            />
+            <label for="message" class="block text-xs font-medium text-gray-400">Message</label>
+            <textarea name="message" id="message" rows="3" class="mt-1 block w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2.5 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30"></textarea>
           </div>
 
-          <div>
-            <label for="company" class="block text-sm font-medium text-gray-300">Company</label>
-            <input
-              type="text"
-              name="company"
-              id="company"
-              class="mt-1 block w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-4 py-3 text-white placeholder-gray-500 shadow-sm focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30"
-            />
-          </div>
-
-          <div>
-            <label for="interest" class="block text-sm font-medium text-gray-300">I'm interested in</label>
-            <select
-              name="interest"
-              id="interest"
-              class="mt-1 block w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-4 py-3 text-white placeholder-gray-500 shadow-sm focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30"
-            >
-              <option value="demo">Requesting a demo</option>
-              <option value="pricing">Pricing information</option>
-              <option value="technical">Technical discussion</option>
-              <option value="partnership">Partnership</option>
-              <option value="other">Other</option>
-            </select>
-          </div>
-
-          <div>
-            <label for="message" class="block text-sm font-medium text-gray-300">Message</label>
-            <textarea
-              name="message"
-              id="message"
-              rows="4"
-              class="mt-1 block w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-4 py-3 text-white placeholder-gray-500 shadow-sm focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30"
-            ></textarea>
-          </div>
-
-          <button
-            type="submit"
-            class="w-full rounded-lg bg-primary-600 px-6 py-3 text-sm font-medium text-white shadow-sm transition-colors hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2"
-          >
+          <button type="submit" class="w-full rounded-lg bg-primary-600 px-6 py-2.5 text-sm font-medium text-white shadow-sm transition-colors hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2">
             Send Message
           </button>
-
-          <p class="text-center text-xs text-gray-500">
-            We'll respond within one business day.
-          </p>
+          <p class="text-center text-xs text-gray-500">We'll respond within one business day.</p>
         </form>
       </div>
     </div>
