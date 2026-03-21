@@ -12,330 +12,451 @@ import PageLayout from '../layouts/PageLayout.astro';
         <h1 class="text-3xl font-medium tracking-tight text-gray-300 sm:text-4xl">Try the Live Demo</h1>
         <p class="mt-6 text-lg text-gray-400">
           Explore the Autonomy platform hands-on. The demo runs a fully provisioned supply chain
-          with trained AI agents making decisions in real-time. No signup required.
+          with trained AI agents making decisions in real-time.
         </p>
-        <div class="mt-8">
-          <a
-            href="https://demo.azirella.com/demo-welcome.html"
-            class="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-8 py-4 text-lg font-semibold text-white shadow-lg transition-all hover:bg-primary-500 hover:shadow-xl"
-          >
-            Launch Demo
-            <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" /></svg>
-          </a>
+
+        <!-- Step 1: Email check -->
+        <div id="email-gate" class="mt-8 mx-auto max-w-md">
+          <p class="text-sm text-gray-500 mb-4">Enter your email to get started</p>
+          <form id="email-check-form" class="flex gap-2">
+            <input type="email" id="demo-email" placeholder="you@company.com" required
+              class="flex-1 rounded-lg border bg-white/[0.04] border-white/[0.1] px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+            <button type="submit" id="email-check-btn"
+              class="rounded-lg bg-primary-600 px-6 py-3 text-sm font-semibold text-white shadow-lg transition-all hover:bg-primary-500">
+              Continue
+            </button>
+          </form>
+          <p id="email-status" class="mt-2 text-xs text-gray-600"></p>
         </div>
-        <p class="mt-3 text-sm text-gray-600">
-          You'll be automatically signed in with executive-level view access. No signup required.
-        </p>
-      </div>
-    </div>
-  </section>
 
-  <!-- What You'll See -->
-  <section class="section-padding bg-surface-50">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl">
-        <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">Your Demo Access</h2>
-        <p class="mt-4 text-gray-400">
-          The demo uses the <strong class="text-gray-300">MZ Bikes</strong> supply chain — a bicycle
-          manufacturer with multiple plants, suppliers, and customers. AI agents have been trained
-          on this network and are actively making decisions.
-        </p>
-        <p class="mt-3 text-gray-400">
-          You'll have <strong class="text-gray-300">executive-level view access</strong> — you can
-          inspect every decision, explore the reasoning, and see the full agent conversation. You
-          can use Azirella Assistant to issue directives and ask questions. Override capabilities are
-          reserved for guided demos with our team.
-        </p>
-
-        <div class="mt-8 space-y-4">
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-            <div class="text-sm font-semibold text-primary-300">Decision Stream</div>
-            <p class="mt-2 text-sm text-gray-400">
-              Your landing page. This is your Decision Stream where all agent decisions are surfaced,
-              scored by urgency and likelihood. High-urgency decisions where the agent is less
-              confident appear at the top — these are the ones that benefit most from human judgment.
-              You can inspect the reasoning behind any decision and override it.
-            </p>
-          </div>
-
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-            <div class="text-sm font-semibold text-accent-400">Azirella Assistant</div>
-            <p class="mt-2 text-sm text-gray-400">
-              The prompt bar at the top of every page. Type or speak natural language directives or questions.
-              The system parses your intent, checks authority boundaries, generates strategies, and
-              executes — all in seconds. If your directive is incomplete, it will ask clarifying
-              questions before proceeding. With voice mode activated, you can have a full spoken
-              conversation — ask questions, issue directives, and receive verbal feedback in real-time.
-            </p>
-          </div>
-
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-            <div class="text-sm font-semibold text-green-400">Supply Chain Network</div>
-            <p class="mt-2 text-sm text-gray-400">
-              An interactive visualization of the entire network — suppliers, plants, distribution
-              centers, and customers — with material flows, inventory positions, and agent activity
-              overlaid.
-            </p>
-          </div>
-
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-            <div class="text-sm font-semibold text-blue-400">Agent Worklists</div>
-            <p class="mt-2 text-sm text-gray-400">
-              ATP allocation, purchase orders, manufacturing orders, inventory rebalancing — each
-              agent type has a worklist showing its pending decisions, confidence levels, and
-              recommended actions. Review, approve, or override any decision.
-            </p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Things to Try -->
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl">
-        <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">Things to Try</h2>
-        <p class="mt-4 text-gray-400">
-          Use the <strong class="text-gray-300">Azirella Assistant</strong> bar to type any of these
-          prompts. Watch how the system parses your intent, generates strategies, negotiates
-          across agent boundaries, and executes — all in real-time.
-        </p>
-
-        <div class="mt-8 space-y-6">
-          <!-- Rush Order -->
-          <div>
-            <div class="text-xs font-semibold uppercase tracking-wider text-primary-400">Rush Order</div>
-            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-              <p class="text-sm italic text-gray-300">
-                "Bigmart just called — they need 500 C900 bikes delivered to Detroit in 2 weeks.
-                This is a new fleet deal we can't lose."
-              </p>
-              <p class="mt-2 text-xs text-gray-500">
-                Watch the system create the order, detect a shortfall, generate three resolution
-                strategies, check authority boundaries, negotiate with the Plant and Procurement
-                agents, and execute — all in about 15 seconds.
-              </p>
-            </div>
-          </div>
-
-          <!-- Supply Disruption -->
-          <div>
-            <div class="text-xs font-semibold uppercase tracking-wider text-red-400">Supply Disruption</div>
-            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-              <p class="text-sm italic text-gray-300">
-                "EV Parts Inc. just notified us that all open POs are delayed by 14 days due to
-                a fire at their Texas facility. We need to activate backup suppliers and expedite
-                critical components."
-              </p>
-              <p class="mt-2 text-xs text-gray-500">
-                See how the system propagates the disruption across the network, identifies
-                affected orders, and coordinates a multi-agent response.
-              </p>
-            </div>
-          </div>
-
-          <!-- Demand Spike -->
-          <div>
-            <div class="text-xs font-semibold uppercase tracking-wider text-amber-400">Demand Spike</div>
-            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-              <p class="text-sm italic text-gray-300">
-                "Summer season demand for Mountain series bikes will be 25% above forecast for the
-                next 8 weeks across all East Coast customers. Adjust forecasts and increase buffer
-                levels accordingly."
-              </p>
-              <p class="mt-2 text-xs text-gray-500">
-                Watch agents adjust demand forecasts, increase safety stock targets, and
-                automatically place additional purchase orders to prepare.
-              </p>
-            </div>
-          </div>
-
-          <!-- Capacity Loss -->
-          <div>
-            <div class="text-xs font-semibold uppercase tracking-wider text-orange-400">Capacity Loss</div>
-            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-              <p class="text-sm italic text-gray-300">
-                "Plant 1710 Assembly Line A is down for emergency repairs — we've lost 40% of
-                production capacity. Estimated 3-week recovery."
-              </p>
-              <p class="mt-2 text-xs text-gray-500">
-                See the system prioritize high-margin models, defer low-priority production, and
-                evaluate subcontracting options.
-              </p>
-            </div>
-          </div>
-
-          <!-- Executive Directive -->
-          <div>
-            <div class="text-xs font-semibold uppercase tracking-wider text-purple-400">Executive Directive</div>
-            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-              <p class="text-sm italic text-gray-300">
-                "The CFO wants a 12% reduction in total inventory holding cost across all sites
-                over the next 6 months."
-              </p>
-              <p class="mt-2 text-xs text-gray-500">
-                Watch the strategic layer re-optimize policy parameters, cascading new buffer
-                targets and reorder points across the entire network.
-              </p>
-            </div>
-          </div>
-
-          <!-- Incomplete Prompt -->
-          <div>
-            <div class="text-xs font-semibold uppercase tracking-wider text-gray-400">Incomplete Prompt</div>
-            <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-              <p class="text-sm italic text-gray-300">
-                "Bigmart needs 500 bikes in 2 weeks — rush order."
-              </p>
-              <p class="mt-2 text-xs text-gray-500">
-                Try an intentionally vague prompt. Watch the system detect missing information
-                (which product? which plant?) and ask clarifying questions before proceeding.
-              </p>
-            </div>
-          </div>
-
-          <!-- Quick Questions -->
-          <div>
-            <div class="text-xs font-semibold uppercase tracking-wider text-green-400">Quick Questions</div>
-            <div class="mt-2 space-y-2">
-              <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
-                <p class="text-sm italic text-gray-300">"Show me all pending ATP decisions"</p>
-              </div>
-              <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
-                <p class="text-sm italic text-gray-300">"What's our inventory position on C900 bikes?"</p>
-              </div>
-              <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
-                <p class="text-sm italic text-gray-300">"Any overdue POs from EV Parts?"</p>
-              </div>
-              <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
-                <p class="text-sm italic text-gray-300">"What did the AI decide about the Bigmart order?"</p>
-              </div>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- What to Look For -->
-  <section class="section-padding bg-surface-50">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl">
-        <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">What to Look For</h2>
-
-        <div class="mt-6 space-y-4">
-          <div class="flex items-start gap-3">
-            <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">1</span>
-            <div>
-              <div class="text-sm font-medium text-gray-300">Speed</div>
-              <p class="text-sm text-gray-400">From natural language to executed cross-functional decision in ~15 seconds. Compare that to 3-5 days of meetings in traditional planning.</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-3">
-            <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">2</span>
-            <div>
-              <div class="text-sm font-medium text-gray-300">Transparency</div>
-              <p class="text-sm text-gray-400">Every decision shows the alternatives considered, the agent-to-agent negotiation, and why this option was selected. Full audit trail.</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-3">
-            <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">3</span>
-            <div>
-              <div class="text-sm font-medium text-gray-300">Authority Boundaries</div>
-              <p class="text-sm text-gray-400">Notice which actions execute immediately (within authority) vs. which require agent-to-agent authorization (cross-boundary). The system respects organizational roles.</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-3">
-            <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">4</span>
-            <div>
-              <div class="text-sm font-medium text-gray-300">Counter-Offers</div>
-              <p class="text-sm text-gray-400">Watch agents negotiate. The Procurement agent might counter-offer with a longer lead time. The Plant agent might agree but suggest a smaller batch. Agents don't just say yes or no — they negotiate like real teams.</p>
-            </div>
-          </div>
-          <div class="flex items-start gap-3">
-            <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">5</span>
-            <div>
-              <div class="text-sm font-medium text-gray-300">Human Override</div>
-              <p class="text-sm text-gray-400">Override any agent decision. Select a different strategy. Reject a production increase. Your override reason is captured and feeds back into the learning system.</p>
-            </div>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- Request a Guided Demo -->
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl">
-        <div class="grid gap-8 sm:grid-cols-2">
-          <!-- Left: Self-service launch -->
-          <div class="flex flex-col justify-center text-center sm:text-left">
-            <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">Ready to explore?</h2>
-            <p class="mt-3 text-sm text-gray-400">
-              The demo is fully self-service. Explore at your own pace with executive-level view access.
-            </p>
-            <div class="mt-5">
-              <a
-                href="https://demo.azirella.com/demo-welcome.html"
-                class="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-6 py-3 text-sm font-semibold text-white shadow-lg transition-all hover:bg-primary-500 hover:shadow-xl"
-              >
-                Launch Demo
-                <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" /></svg>
-              </a>
-            </div>
-          </div>
-
-          <!-- Right: Compact contact form -->
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-            <h3 class="text-sm font-medium text-gray-300">Request a guided walkthrough</h3>
-            <form id="demo-form" class="mt-3 space-y-3">
+        <!-- Step 2: First-time user — collect details -->
+        <div id="first-time-gate" class="mt-8 mx-auto max-w-md hidden">
+          <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08] text-left">
+            <h3 class="text-sm font-semibold text-primary-300">Welcome! Tell us a bit about yourself</h3>
+            <form id="registration-form" class="mt-4 space-y-3">
+              <input type="hidden" id="reg-email" name="email" />
               <div class="grid grid-cols-2 gap-3">
-                <input type="text" name="name" placeholder="Name" required class="rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
-                <input type="email" name="email" placeholder="Email" required class="rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+                <div>
+                  <label class="block text-xs text-gray-500 mb-1">Name</label>
+                  <input type="text" name="name" required
+                    class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+                </div>
+                <div>
+                  <label class="block text-xs text-gray-500 mb-1">Company</label>
+                  <input type="text" name="company" required
+                    class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+                </div>
               </div>
-              <input type="text" name="company" placeholder="Company" class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
-              <textarea name="message" rows="2" placeholder="Questions or topics you'd like covered" class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30"></textarea>
-              <button type="submit" id="demo-submit" class="w-full rounded-lg bg-white/[0.08] px-4 py-2 text-sm font-medium text-white ring-1 ring-white/[0.15] transition-all hover:bg-white/[0.12]">
-                Request Walkthrough
+              <div>
+                <label class="block text-xs text-gray-500 mb-1">Role</label>
+                <input type="text" name="role" placeholder="e.g. VP Supply Chain"
+                  class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+              </div>
+              <button type="submit" id="reg-submit"
+                class="w-full rounded-lg bg-primary-600 px-4 py-3 text-sm font-semibold text-white shadow-lg transition-all hover:bg-primary-500">
+                Continue to Demo Guide
               </button>
             </form>
+          </div>
+        </div>
 
-            <script>
-              const DEMO_WEBHOOK = 'https://script.google.com/macros/s/AKfycbyXB8moS8rkrox8xTo0otYnyfJmjuTv8inC7zBYjKoU4BdpI2W-uZkjvY-bfjGSz6qsAA/exec';
-              document.getElementById('demo-form')?.addEventListener('submit', async function(e) {
-                e.preventDefault();
-                const form = /** @type {HTMLFormElement} */ (this);
-                const btn = /** @type {HTMLButtonElement} */ (document.getElementById('demo-submit'));
-                btn.disabled = true;
-                btn.textContent = 'Sending...';
-                try {
-                  const fd = new FormData(form);
-                  await fetch(DEMO_WEBHOOK, {
-                    method: 'POST',
-                    mode: 'no-cors',
-                    headers: { 'Content-Type': 'application/json' },
-                    body: JSON.stringify({
-                      timestamp: new Date().toISOString(),
-                      name: fd.get('name'),
-                      email: fd.get('email'),
-                      company: fd.get('company'),
-                      topic: 'demo',
-                      message: fd.get('message'),
-                      source: 'demo-page'
-                    })
-                  });
-                  btn.textContent = 'Sent!';
-                  btn.classList.add('bg-green-600/20');
-                  form.reset();
-                  setTimeout(() => { btn.textContent = 'Request Walkthrough'; btn.classList.remove('bg-green-600/20'); btn.disabled = false; }, 5000);
-                } catch { btn.textContent = 'Request Walkthrough'; btn.disabled = false; }
-              });
-            </script>
+        <!-- Capacity full — queue message -->
+        <div id="queue-gate" class="mt-8 mx-auto max-w-md hidden">
+          <div class="rounded-xl bg-amber-500/5 p-6 ring-1 ring-amber-500/20 text-center">
+            <div class="text-2xl font-bold text-amber-400" id="queue-position">Queue Position: 1</div>
+            <p class="mt-2 text-sm text-gray-400">
+              The demo is currently at capacity (<span id="queue-active">10</span>/10 users).
+            </p>
+            <p class="mt-1 text-sm text-gray-400">
+              Estimated wait: <span id="queue-wait" class="font-semibold text-amber-300">~5 minutes</span>
+            </p>
+            <p class="mt-4 text-xs text-gray-500">This page will automatically redirect when a slot opens.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
+
+  <!-- Demo Guide — shown for first-time users after registration -->
+  <section id="demo-guide" class="hidden">
+
+    <!-- What You'll See -->
+    <div class="section-padding bg-surface-50">
+      <div class="container-wide">
+        <div class="mx-auto max-w-3xl">
+          <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">Your Demo Access</h2>
+          <p class="mt-4 text-gray-400">
+            The demo uses the <strong class="text-gray-300">Food Distribution Network</strong> supply chain — a
+            multi-site food distributor with regional DCs, suppliers, and retail customers. AI agents have been
+            trained on this network and are actively making decisions.
+          </p>
+          <p class="mt-3 text-gray-400">
+            You'll have <strong class="text-gray-300">executive-level view access</strong> — you can
+            inspect every decision, explore the reasoning, and see the full agent conversation. You
+            can use Azirella Assistant to issue directives and ask questions.
+          </p>
+
+          <div class="mt-8 space-y-4">
+            <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+              <div class="text-sm font-semibold text-primary-300">Decision Stream</div>
+              <p class="mt-2 text-sm text-gray-400">
+                Your landing page. All agent decisions surfaced and scored by urgency and likelihood.
+                High-urgency decisions where the agent is less confident appear at the top — these are
+                the ones that benefit most from human judgment.
+              </p>
+            </div>
+
+            <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+              <div class="text-sm font-semibold text-accent-400">Azirella Assistant</div>
+              <p class="mt-2 text-sm text-gray-400">
+                The prompt bar at the top of every page. Type natural language directives or questions.
+                The system parses your intent, checks authority boundaries, generates strategies, and
+                executes — all in seconds.
+              </p>
+            </div>
+
+            <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+              <div class="text-sm font-semibold text-green-400">Supply Chain Network</div>
+              <p class="mt-2 text-sm text-gray-400">
+                An interactive visualization of the entire network — suppliers, plants, distribution
+                centers, and customers — with material flows, inventory positions, and agent activity.
+              </p>
+            </div>
+
+            <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
+              <div class="text-sm font-semibold text-blue-400">Agent Worklists</div>
+              <p class="mt-2 text-sm text-gray-400">
+                Each agent type has a worklist showing its pending decisions, confidence levels, and
+                recommended actions. Review, approve, or override any decision.
+              </p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Things to Try -->
+    <div class="section-padding bg-surface">
+      <div class="container-wide">
+        <div class="mx-auto max-w-3xl">
+          <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">Things to Try</h2>
+          <p class="mt-4 text-gray-400">
+            Use the <strong class="text-gray-300">Azirella Assistant</strong> bar to type any of these
+            prompts. Watch how the system parses your intent, generates strategies, negotiates
+            across agent boundaries, and executes — all in real-time.
+          </p>
+
+          <div class="mt-8 space-y-6">
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-primary-400">Rush Order</div>
+              <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+                <p class="text-sm italic text-gray-300">
+                  "Bigmart just called — they need 500 units of Chicken Breast IQF delivered to the
+                  Southwest region in 2 days. This is a new contract we can't lose."
+                </p>
+                <p class="mt-2 text-xs text-gray-500">
+                  Watch the system check inventory across DCs, generate resolution strategies,
+                  and coordinate rebalancing — all in about 15 seconds.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-red-400">Supply Disruption</div>
+              <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+                <p class="text-sm italic text-gray-300">
+                  "Our frozen protein supplier just notified us that all open POs are delayed by
+                  7 days due to a refrigeration failure at their facility."
+                </p>
+                <p class="mt-2 text-xs text-gray-500">
+                  See how the system propagates the disruption across the network and coordinates
+                  a multi-agent response.
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-amber-400">Demand Spike</div>
+              <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+                <p class="text-sm italic text-gray-300">
+                  "Summer grilling season demand will be 30% above forecast for the next 6 weeks
+                  across all regions. Adjust forecasts and increase buffer levels."
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-purple-400">Executive Directive</div>
+              <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
+                <p class="text-sm italic text-gray-300">
+                  "The CFO wants a 15% reduction in inventory holding cost across all DCs
+                  over the next quarter."
+                </p>
+              </div>
+            </div>
+
+            <div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-green-400">Quick Questions</div>
+              <div class="mt-2 space-y-2">
+                <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
+                  <p class="text-sm italic text-gray-300">"Show me all pending rebalancing decisions"</p>
+                </div>
+                <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
+                  <p class="text-sm italic text-gray-300">"What's our inventory position on Chicken Breast IQF?"</p>
+                </div>
+                <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
+                  <p class="text-sm italic text-gray-300">"Any overdue POs?"</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- What to Look For -->
+    <div class="section-padding bg-surface-50">
+      <div class="container-wide">
+        <div class="mx-auto max-w-3xl">
+          <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">What to Look For</h2>
+          <div class="mt-6 space-y-4">
+            <div class="flex items-start gap-3">
+              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">1</span>
+              <div>
+                <div class="text-sm font-medium text-gray-300">Speed</div>
+                <p class="text-sm text-gray-400">From natural language to executed cross-functional decision in ~15 seconds. Compare that to 3-5 days of meetings in traditional planning.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">2</span>
+              <div>
+                <div class="text-sm font-medium text-gray-300">Transparency</div>
+                <p class="text-sm text-gray-400">Every decision shows the alternatives considered, the agent-to-agent negotiation, and why this option was selected.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">3</span>
+              <div>
+                <div class="text-sm font-medium text-gray-300">Authority Boundaries</div>
+                <p class="text-sm text-gray-400">Notice which actions execute immediately vs. which require agent-to-agent authorization. The system respects organizational roles.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">4</span>
+              <div>
+                <div class="text-sm font-medium text-gray-300">Counter-Offers</div>
+                <p class="text-sm text-gray-400">Watch agents negotiate like real teams — not just approve/reject, but counter-offer with alternatives.</p>
+              </div>
+            </div>
+            <div class="flex items-start gap-3">
+              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">5</span>
+              <div>
+                <div class="text-sm font-medium text-gray-300">Financial Impact</div>
+                <p class="text-sm text-gray-400">Every decision shows the financial impact — transport cost, holding cost saved, stockout cost avoided, net benefit.</p>
+              </div>
+            </div>
+          </div>
+
+          <!-- Launch button at bottom of guide -->
+          <div class="mt-10 text-center">
+            <a id="guide-launch-btn"
+              href="https://demo.azirella.com/api/v1/auth/demo-token-redirect"
+              class="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-8 py-4 text-lg font-semibold text-white shadow-lg transition-all hover:bg-primary-500 hover:shadow-xl">
+              Launch Demo
+              <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" /></svg>
+            </a>
+            <p class="mt-3 text-xs text-gray-600">30-minute session. You'll be automatically signed in.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Request Guided Demo (always visible) -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-lg">
+        <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+          <h3 class="text-center text-sm font-medium text-gray-300">Prefer a guided walkthrough?</h3>
+          <form id="guided-form" class="mt-4 space-y-3">
+            <div class="grid grid-cols-2 gap-3">
+              <input type="text" name="name" placeholder="Name" required
+                class="rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+              <input type="email" name="email" placeholder="Email" required
+                class="rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+            </div>
+            <input type="text" name="company" placeholder="Company"
+              class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+            <textarea name="message" rows="2" placeholder="Questions or topics you'd like covered"
+              class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30"></textarea>
+            <button type="submit" id="guided-submit"
+              class="w-full rounded-lg bg-white/[0.08] px-4 py-2 text-sm font-medium text-white ring-1 ring-white/[0.15] transition-all hover:bg-white/[0.12]">
+              Request Walkthrough
+            </button>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <script>
+    const WEBHOOK = 'https://script.google.com/macros/s/AKfycbyXB8moS8rkrox8xTo0otYnyfJmjuTv8inC7zBYjKoU4BdpI2W-uZkjvY-bfjGSz6qsAA/exec';
+    const DEMO_URL = 'https://demo.azirella.com/api/v1/auth/demo-token-redirect';
+    const CAPACITY_URL = 'https://demo.azirella.com/api/v1/auth/demo-capacity';
+
+    // Step 1: Email check
+    document.getElementById('email-check-form')?.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const email = (document.getElementById('demo-email') as HTMLInputElement).value.trim();
+      const btn = document.getElementById('email-check-btn');
+      const status = document.getElementById('email-status');
+      if (!btn || !status) return;
+      btn.textContent = 'Checking...';
+      (btn as HTMLButtonElement).disabled = true;
+
+      try {
+        // Check capacity first
+        let capacityOk = true;
+        try {
+          const capRes = await fetch(CAPACITY_URL);
+          if (capRes.ok) {
+            const cap = await capRes.json();
+            if (!cap.available) {
+              capacityOk = false;
+              document.getElementById('email-gate')?.classList.add('hidden');
+              const queueGate = document.getElementById('queue-gate');
+              if (queueGate) {
+                queueGate.classList.remove('hidden');
+                const posEl = document.getElementById('queue-position');
+                const activeEl = document.getElementById('queue-active');
+                const waitEl = document.getElementById('queue-wait');
+                if (posEl) posEl.textContent = 'Queue Position: ' + (cap.queue_position || 1);
+                if (activeEl) activeEl.textContent = cap.active;
+                if (waitEl) waitEl.textContent = '~' + (cap.estimated_wait_minutes || 5) + ' minutes';
+              }
+              // Poll every 30s
+              const poll = setInterval(async () => {
+                try {
+                  const r = await fetch(CAPACITY_URL);
+                  if (r.ok) {
+                    const c = await r.json();
+                    if (c.available) {
+                      clearInterval(poll);
+                      queueGate?.classList.add('hidden');
+                      proceedWithEmail(email);
+                    }
+                  }
+                } catch {}
+              }, 30000);
+              return;
+            }
+          }
+        } catch {
+          // Capacity check failed — proceed anyway
+        }
+
+        if (capacityOk) {
+          proceedWithEmail(email);
+        }
+      } catch (err) {
+        status.textContent = 'Something went wrong. Please try again.';
+        status.classList.add('text-red-400');
+        btn.textContent = 'Continue';
+        (btn as HTMLButtonElement).disabled = false;
+      }
+    });
+
+    function proceedWithEmail(email: string) {
+      // Check if this email has visited before (lookup via Apps Script)
+      fetch(WEBHOOK + '?action=lookup&email=' + encodeURIComponent(email))
+        .then(r => r.json())
+        .then(data => {
+          if (data.found && data.login_count > 0) {
+            // Returning user — log visit and redirect straight to demo
+            fetch(WEBHOOK, {
+              method: 'POST',
+              mode: 'no-cors',
+              headers: { 'Content-Type': 'application/json' },
+              body: JSON.stringify({
+                action: 'return_visit',
+                email: email,
+                timestamp: new Date().toISOString()
+              })
+            });
+            window.location.href = DEMO_URL;
+          } else {
+            // First-time user — show registration form
+            document.getElementById('email-gate')?.classList.add('hidden');
+            document.getElementById('first-time-gate')?.classList.remove('hidden');
+            (document.getElementById('reg-email') as HTMLInputElement).value = email;
+          }
+        })
+        .catch(() => {
+          // If lookup fails, treat as first-time user
+          document.getElementById('email-gate')?.classList.add('hidden');
+          document.getElementById('first-time-gate')?.classList.remove('hidden');
+          (document.getElementById('reg-email') as HTMLInputElement).value = email;
+        });
+    }
+
+    // Step 2: First-time registration
+    document.getElementById('registration-form')?.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const form = this as HTMLFormElement;
+      const fd = new FormData(form);
+      const btn = document.getElementById('reg-submit') as HTMLButtonElement;
+      btn.disabled = true;
+      btn.textContent = 'Saving...';
+
+      // Write to Google Sheets
+      fetch(WEBHOOK, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'register',
+          timestamp: new Date().toISOString(),
+          name: fd.get('name'),
+          email: fd.get('email'),
+          company: fd.get('company'),
+          role: fd.get('role'),
+          source: 'demo-page'
+        })
+      });
+
+      // Show the demo guide
+      document.getElementById('first-time-gate')?.classList.add('hidden');
+      document.getElementById('demo-guide')?.classList.remove('hidden');
+      // Scroll to guide
+      document.getElementById('demo-guide')?.scrollIntoView({ behavior: 'smooth' });
+    });
+
+    // Guided walkthrough form
+    document.getElementById('guided-form')?.addEventListener('submit', async function(e) {
+      e.preventDefault();
+      const form = this as HTMLFormElement;
+      const fd = new FormData(form);
+      const btn = document.getElementById('guided-submit') as HTMLButtonElement;
+      btn.disabled = true;
+      btn.textContent = 'Sending...';
+      fetch(WEBHOOK, {
+        method: 'POST',
+        mode: 'no-cors',
+        headers: { 'Content-Type': 'application/json' },
+        body: JSON.stringify({
+          action: 'guided_request',
+          timestamp: new Date().toISOString(),
+          name: fd.get('name'),
+          email: fd.get('email'),
+          company: fd.get('company'),
+          message: fd.get('message'),
+          source: 'demo-guided'
+        })
+      });
+      btn.textContent = 'Sent!';
+      btn.classList.add('bg-green-600/20');
+      form.reset();
+      setTimeout(() => { btn.textContent = 'Request Walkthrough'; btn.classList.remove('bg-green-600/20'); btn.disabled = false; }, 5000);
+    });
+  </script>
 </PageLayout>
