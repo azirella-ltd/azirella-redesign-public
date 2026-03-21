@@ -290,18 +290,49 @@ import PageLayout from '../layouts/PageLayout.astro';
           <!-- Right: Compact contact form -->
           <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
             <h3 class="text-sm font-medium text-gray-300">Request a guided walkthrough</h3>
-            <form action="https://formspree.io/f/placeholder" method="POST" class="mt-3 space-y-3">
+            <form id="demo-form" class="mt-3 space-y-3">
               <div class="grid grid-cols-2 gap-3">
                 <input type="text" name="name" placeholder="Name" required class="rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
                 <input type="email" name="email" placeholder="Email" required class="rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
               </div>
               <input type="text" name="company" placeholder="Company" class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
-              <input type="hidden" name="interest" value="demo" />
               <textarea name="message" rows="2" placeholder="Questions or topics you'd like covered" class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30"></textarea>
-              <button type="submit" class="w-full rounded-lg bg-white/[0.08] px-4 py-2 text-sm font-medium text-white ring-1 ring-white/[0.15] transition-all hover:bg-white/[0.12]">
+              <button type="submit" id="demo-submit" class="w-full rounded-lg bg-white/[0.08] px-4 py-2 text-sm font-medium text-white ring-1 ring-white/[0.15] transition-all hover:bg-white/[0.12]">
                 Request Walkthrough
               </button>
             </form>
+
+            <script>
+              const DEMO_WEBHOOK = 'https://script.google.com/macros/s/PLACEHOLDER/exec';
+              document.getElementById('demo-form')?.addEventListener('submit', async function(e) {
+                e.preventDefault();
+                const form = /** @type {HTMLFormElement} */ (this);
+                const btn = /** @type {HTMLButtonElement} */ (document.getElementById('demo-submit'));
+                btn.disabled = true;
+                btn.textContent = 'Sending...';
+                try {
+                  const fd = new FormData(form);
+                  await fetch(DEMO_WEBHOOK, {
+                    method: 'POST',
+                    mode: 'no-cors',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                      timestamp: new Date().toISOString(),
+                      name: fd.get('name'),
+                      email: fd.get('email'),
+                      company: fd.get('company'),
+                      topic: 'demo',
+                      message: fd.get('message'),
+                      source: 'demo-page'
+                    })
+                  });
+                  btn.textContent = 'Sent!';
+                  btn.classList.add('bg-green-600/20');
+                  form.reset();
+                  setTimeout(() => { btn.textContent = 'Request Walkthrough'; btn.classList.remove('bg-green-600/20'); btn.disabled = false; }, 5000);
+                } catch { btn.textContent = 'Request Walkthrough'; btn.disabled = false; }
+              });
+            </script>
           </div>
         </div>
       </div>

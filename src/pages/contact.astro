@@ -16,11 +16,7 @@ import PageLayout from '../layouts/PageLayout.astro';
       </div>
 
       <div class="mx-auto mt-8 max-w-lg">
-        <form
-          action="https://formspree.io/f/placeholder"
-          method="POST"
-          class="space-y-4"
-        >
+        <form id="contact-form" class="space-y-4">
           <div class="grid grid-cols-2 gap-4">
             <div>
               <label for="name" class="block text-xs font-medium text-gray-400">Name</label>
@@ -54,11 +50,56 @@ import PageLayout from '../layouts/PageLayout.astro';
             <textarea name="message" id="message" rows="3" class="mt-1 block w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2.5 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30"></textarea>
           </div>
 
-          <button type="submit" class="w-full rounded-lg bg-primary-600 px-6 py-2.5 text-sm font-medium text-white shadow-sm transition-colors hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2">
+          <button type="submit" id="contact-submit" class="w-full rounded-lg bg-primary-600 px-6 py-2.5 text-sm font-medium text-white shadow-sm transition-colors hover:bg-primary-700 focus:outline-none focus:ring-2 focus:ring-primary-500 focus:ring-offset-2">
             Send Message
           </button>
-          <p class="text-center text-xs text-gray-500">We'll respond within one business day.</p>
+          <p id="contact-status" class="text-center text-xs text-gray-500">We'll respond within one business day.</p>
         </form>
+
+        <script>
+          const WEBHOOK_URL = 'https://script.google.com/macros/s/PLACEHOLDER/exec';
+          document.getElementById('contact-form').addEventListener('submit', async function(e) {
+            e.preventDefault();
+            const btn = document.getElementById('contact-submit');
+            const status = document.getElementById('contact-status');
+            btn.disabled = true;
+            btn.textContent = 'Sending...';
+            try {
+              const data = {
+                timestamp: new Date().toISOString(),
+                name: this.name.value,
+                email: this.email.value,
+                company: this.company.value,
+                topic: this.interest.value,
+                message: this.message.value,
+                source: 'contact-page'
+              };
+              await fetch(WEBHOOK_URL, {
+                method: 'POST',
+                mode: 'no-cors',
+                headers: { 'Content-Type': 'application/json' },
+                body: JSON.stringify(data)
+              });
+              btn.textContent = 'Sent!';
+              btn.classList.replace('bg-primary-600', 'bg-green-600');
+              status.textContent = 'Thank you! We\'ll respond within one business day.';
+              status.classList.replace('text-gray-500', 'text-green-400');
+              this.reset();
+              setTimeout(() => {
+                btn.textContent = 'Send Message';
+                btn.classList.replace('bg-green-600', 'bg-primary-600');
+                btn.disabled = false;
+                status.textContent = 'We\'ll respond within one business day.';
+                status.classList.replace('text-green-400', 'text-gray-500');
+              }, 5000);
+            } catch (err) {
+              btn.textContent = 'Send Message';
+              btn.disabled = false;
+              status.textContent = 'Something went wrong. Please email trevor.miles@azirella.com directly.';
+              status.classList.replace('text-gray-500', 'text-red-400');
+            }
+          });
+        </script>
       </div>
     </div>
   </section>
