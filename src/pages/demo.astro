@@ -393,8 +393,7 @@ import PageLayout from '../layouts/PageLayout.astro';
             // Returning user — log visit and show launch button
             fetch(WEBHOOK, {
               method: 'POST',
-              mode: 'no-cors',
-              headers: { 'Content-Type': 'application/json' },
+              redirect: 'follow',
               body: JSON.stringify({
                 action: 'return_visit',
                 email: email,
