@@ -5,11 +5,11 @@
   <div class="container-wide">
     <div class="mx-auto max-w-2xl text-center">
       <h2 class="text-3xl font-medium tracking-tight text-gray-300 sm:text-4xl">
-        Four Tiers of <span class="text-primary-400 font-semibold">Decision</span> Coordination
+        Five Tiers of <span class="text-primary-400 font-semibold">Decision</span> Coordination
       </h2>
       <p class="mt-4 text-lg text-gray-400">
-        Information flows down as policy and directives, back up as signals and
-        outcomes. Each layer operates at its natural time horizon.
+        Context, guardrails, and targets flow down as policy and directives. Feedback and
+        outcomes flow back up. Each tier operates at its natural time horizon.
       </p>
     </div>
 
@@ -18,15 +18,32 @@
         <!-- Connecting line -->
         <div class="absolute left-8 top-0 h-full w-0.5 bg-primary-500/20 sm:left-1/2 sm:-ml-px"></div>
 
-        <!-- Layer 4 -->
+        <!-- Tier 5: Strategic -->
         <div class="relative mb-12 flex items-start gap-8 sm:flex-row">
           <div class="flex-1 sm:pr-12 sm:text-right">
             <h3 class="text-lg font-semibold text-white">Strategic Consensus</h3>
-            <p class="mt-1 text-sm font-medium text-primary-400">Layer 4 &middot; Weekly</p>
+            <p class="mt-1 text-sm font-medium text-primary-400">Tier 5 &middot; Weekly / Monthly</p>
             <p class="mt-2 text-sm text-gray-400">
-              Analyzes supply chain topology (bottlenecks, concentration risk,
-              fragility) and computes policy parameters that shape all
-              downstream behavior.
+              Network-wide policy optimization. Sets guardrails, KPI targets, and
+              policy parameters that shape all downstream behavior. Design, IBP,
+              and S&amp;OP decisions.
+            </p>
+          </div>
+          <div class="relative z-10 flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full bg-primary-600 text-white shadow-glow">
+            <span class="text-lg font-bold">5</span>
+          </div>
+          <div class="hidden flex-1 sm:block"></div>
+        </div>
+
+        <!-- Tier 4: Network Coordination -->
+        <div class="relative mb-12 flex items-start gap-8 sm:flex-row-reverse">
+          <div class="flex-1 sm:pl-12">
+            <h3 class="text-lg font-semibold text-white">Network Coordination</h3>
+            <p class="mt-1 text-sm font-medium text-primary-400">Tier 4 &middot; Daily</p>
+            <p class="mt-2 text-sm text-gray-400">
+              Translates strategic directives into site-specific context. Generates
+              demand forecasts, priority allocations, and cross-site trade-offs.
+              Cross-functional negotiations resolve at machine speed.
             </p>
           </div>
           <div class="relative z-10 flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full bg-primary-600 text-white shadow-glow">
@@ -35,53 +52,54 @@
           <div class="hidden flex-1 sm:block"></div>
         </div>
 
-        <!-- Layer 2 + 3 -->
-        <div class="relative mb-12 flex items-start gap-8 sm:flex-row-reverse">
-          <div class="flex-1 sm:pl-12">
-            <h3 class="text-lg font-semibold text-white">Network Coordination + Cross-Authority</h3>
-            <p class="mt-1 text-sm font-medium text-primary-400">Layers 2-3 &middot; Daily + Ad Hoc</p>
-            <p class="mt-2 text-sm text-gray-400">
-              Generates daily site directives - demand forecasts, exception
-              probabilities, priority allocations. Cross-functional trade-offs
-              resolve at machine speed via the authorization protocol.
-            </p>
-          </div>
-          <div class="relative z-10 flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full bg-primary-600 text-white shadow-glow">
-            <span class="text-sm font-bold">2-3</span>
-          </div>
-          <div class="hidden flex-1 sm:block"></div>
-        </div>
-
-        <!-- Layer 1.5 -->
+        <!-- Tier 3: Site Coordination -->
         <div class="relative mb-12 flex items-start gap-8 sm:flex-row">
           <div class="flex-1 sm:pr-12 sm:text-right">
-            <h3 class="text-lg font-semibold text-white">Site Cross-Agent Coordination</h3>
-            <p class="mt-1 text-sm font-medium text-primary-400">Layer 1.5 &middot; Hourly</p>
+            <h3 class="text-lg font-semibold text-white">Site Coordination <span class="text-sm font-normal text-gray-500">(per site)</span></h3>
+            <p class="mt-1 text-sm font-medium text-accent-400">Tier 3 &middot; Hourly</p>
             <p class="mt-2 text-sm text-gray-400">
-              Learns causal relationships between 11 agents at each site.
-              Predicts cascade effects (a production spike will create quality
-              load hours later) and pre-adjusts urgency before the cascade unfolds.
+              Each site has its own coordination layer. Learns causal relationships
+              between the site's execution agents, predicts cascade effects (a production
+              spike will create quality load hours later), and pre-adjusts urgency
+              before cascades unfold.
             </p>
           </div>
           <div class="relative z-10 flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-full bg-accent-600 text-white shadow-glow-accent">
-            <span class="text-xs font-bold">1.5</span>
+            <span class="text-lg font-bold">3</span>
           </div>
           <div class="hidden flex-1 sm:block"></div>
         </div>
 
-        <!-- Layer 1 -->
-        <div class="relative flex items-start gap-8 sm:flex-row-reverse">
+        <!-- Tier 2: Execution -->
+        <div class="relative mb-12 flex items-start gap-8 sm:flex-row-reverse">
           <div class="flex-1 sm:pl-12">
-            <h3 class="text-lg font-semibold text-white">11 Execution Agents</h3>
-            <p class="mt-1 text-sm font-medium text-primary-400">Layer 1 &middot; &lt;10ms per decision</p>
+            <h3 class="text-lg font-semibold text-white">Execution — Agent Hive <span class="text-sm font-normal text-gray-500">(per site)</span></h3>
+            <p class="mt-1 text-sm font-medium text-primary-400">Tier 2 &middot; &lt;10ms per decision</p>
             <p class="mt-2 text-sm text-gray-400">
-              Specialized agents execute narrow decisions at machine speed:
-              ATP, purchase orders, rebalancing, manufacturing, quality,
-              maintenance, and more. Coordinated via biologically-inspired
-              signal propagation.
+              Each site runs its own hive of 11 specialized agents making narrow
+              decisions at machine speed: ATP, purchase orders, rebalancing,
+              manufacturing, quality, maintenance, and more. Each agent decides
+              within guardrails set by the tiers above.
             </p>
           </div>
           <div class="relative z-10 flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full bg-primary-600 text-white shadow-glow">
+            <span class="text-lg font-bold">2</span>
+          </div>
+          <div class="hidden flex-1 sm:block"></div>
+        </div>
+
+        <!-- Tier 1: Deterministic Planning Engine -->
+        <div class="relative flex items-start gap-8 sm:flex-row">
+          <div class="flex-1 sm:pr-12 sm:text-right">
+            <h3 class="text-lg font-semibold text-white">Deterministic Planning Engine</h3>
+            <p class="mt-1 text-sm font-medium text-primary-400">Tier 1 &middot; Always</p>
+            <p class="mt-2 text-sm text-gray-400">
+              Runs first. MPS/MRP, BOM explosion, safety stock calculation, net
+              requirements. The deterministic foundation that agents build upon
+              and refine.
+            </p>
+          </div>
+          <div class="relative z-10 flex h-16 w-16 flex-shrink-0 items-center justify-center rounded-full bg-gray-600 text-white">
             <span class="text-lg font-bold">1</span>
           </div>
           <div class="hidden flex-1 sm:block"></div>
@@ -89,5 +107,5 @@
       </div>
     </div>
   </div>
-        <p class="mt-6 text-center text-sm italic text-primary-400/70">Remember: Velocity creates value.</p>
+  <p class="mt-6 text-center text-sm italic text-primary-400/70">Remember: Velocity creates value.</p>
 </section>
