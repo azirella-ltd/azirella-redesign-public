@@ -187,33 +187,36 @@ const capabilities = [
       <h2 class="text-center text-3xl font-medium text-gray-300">Four-Tier Decision Architecture</h2>
       <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
         Each tier handles decisions at its natural time scale. Context and guardrails
-        cascade downward; feedback and outcomes flow upward — a continuous learning loop.
+        cascade downward; escalation and feedback flow upward — a continuous learning loop.
       </p>
 
       <div class="mt-8 mb-4">
         <svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg" class="mx-auto w-full max-w-3xl" role="img" aria-label="Four-tier decision architecture diagram">
           <defs>
-            <marker id="arrowGold" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+            <!-- Right-pointing arrow (gold) for context flowing right -->
+            <marker id="arrowRight" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto-start-reverse">
               <path d="M0,0 L8,3 L0,6" fill="rgba(250,204,21,0.9)" />
             </marker>
-            <marker id="arrowPurple" markerWidth="8" markerHeight="6" refX="0" refY="3" orient="auto">
-              <path d="M8,0 L0,3 L8,6" fill="rgba(168,85,247,0.7)" />
+            <!-- Left-pointing arrow (purple) for escalation/feedback flowing left -->
+            <marker id="arrowLeft" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto-start-reverse">
+              <path d="M0,0 L8,3 L0,6" fill="rgba(168,85,247,0.7)" />
             </marker>
           </defs>
 
-          <!-- Forward arrows (gold, solid) - Context & guardrails flowing RIGHT -->
-          <line x1="150" y1="85" x2="230" y2="85" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowGold)" />
-          <line x1="320" y1="85" x2="400" y2="85" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowGold)" />
-          <line x1="490" y1="85" x2="570" y2="85" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowGold)" />
+          <!-- Forward arrows (gold, solid) - Context & guardrails flowing RIGHT → -->
+          <line x1="150" y1="85" x2="230" y2="85" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowRight)" />
+          <line x1="320" y1="85" x2="400" y2="85" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowRight)" />
+          <line x1="490" y1="85" x2="570" y2="85" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowRight)" />
 
-          <!-- Backward arrows (purple, dashed) - Feedback flowing LEFT -->
-          <line x1="570" y1="115" x2="490" y2="115" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowPurple)" />
-          <line x1="400" y1="115" x2="320" y2="115" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowPurple)" />
-          <line x1="230" y1="115" x2="150" y2="115" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowPurple)" />
+          <!-- Backward arrows (purple, dashed) - Escalation & Feedback flowing ← LEFT -->
+          <!-- Lines drawn left-to-right with marker-start so arrowhead appears on left end -->
+          <line x1="490" y1="115" x2="570" y2="115" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-start="url(#arrowLeft)" />
+          <line x1="320" y1="115" x2="400" y2="115" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-start="url(#arrowLeft)" />
+          <line x1="150" y1="115" x2="230" y2="115" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-start="url(#arrowLeft)" />
 
           <!-- Labels above/below the diagram -->
           <text x="350" y="55" text-anchor="middle" fill="rgba(250,204,21,0.7)" font-family="system-ui" font-size="10" font-weight="500">Context &amp; guardrails &#8594;</text>
-          <text x="350" y="155" text-anchor="middle" fill="rgba(168,85,247,0.6)" font-family="system-ui" font-size="10" font-weight="500">&#8592; Feedback &amp; outcomes</text>
+          <text x="350" y="155" text-anchor="middle" fill="rgba(168,85,247,0.6)" font-family="system-ui" font-size="10" font-weight="500">&#8592; Escalation &amp; feedback</text>
 
           <!-- Tier 4: Strategic / Network (purple circle) -->
           <circle cx="105" cy="100" r="38" fill="rgba(168,85,247,0.12)" stroke="rgba(168,85,247,0.5)" stroke-width="2" />
