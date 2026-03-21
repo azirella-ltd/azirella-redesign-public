@@ -87,9 +87,10 @@ const capabilities = [
       <div class="mx-auto max-w-4xl">
         <h2 class="text-center text-3xl font-medium text-gray-300">Decision Velocity Creates Value</h2>
         <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
-          Autonomy applies the OODA loop — Observe, Orient, Decide, Act — to every supply
-          chain decision. The faster you cycle through this loop, the greater your competitive
-          advantage. Agents compress what takes days into seconds.
+          Every agent at every tier — from strategic network design to sub-second execution —
+          cycles through the same OODA loop: Observe, Orient, Decide, Act. The faster each
+          agent cycles, the greater your competitive advantage. Outcomes feed back as
+          reinforcement learning signal, making every cycle smarter than the last.
         </p>
 
         <!-- OODA Loop SVG -->
@@ -137,24 +138,32 @@ const capabilities = [
           </svg>
         </div>
 
-        <!-- OODA mapping to Autonomy -->
-        <div class="mx-auto mt-8 grid max-w-3xl gap-3 sm:grid-cols-4">
-          <div class="rounded-lg bg-blue-500/10 p-3 ring-1 ring-blue-500/20 text-center">
-            <div class="text-xs font-bold text-blue-400">OBSERVE</div>
-            <p class="mt-1 text-[10px] text-gray-400">Context Engine ingests signals from internal sources, external data, communication channels, and user directives — continuously.</p>
+        <!-- OODA applies to every agent at every tier -->
+        <div class="mx-auto mt-8 max-w-3xl">
+          <p class="text-center text-xs font-semibold uppercase tracking-widest text-gray-500 mb-4">Every agent, every tier, every cycle</p>
+          <div class="grid gap-3 sm:grid-cols-4">
+            <div class="rounded-lg bg-blue-500/10 p-3 ring-1 ring-blue-500/20 text-center">
+              <div class="text-xs font-bold text-blue-400">OBSERVE</div>
+              <p class="mt-1 text-[10px] text-gray-400">The agent reads its current state — inventory levels, demand signals, capacity, upstream decisions, and context from the tiers above.</p>
+            </div>
+            <div class="rounded-lg bg-purple-500/10 p-3 ring-1 ring-purple-500/20 text-center">
+              <div class="text-xs font-bold text-purple-400">ORIENT</div>
+              <p class="mt-1 text-[10px] text-gray-400">The agent evaluates alternatives, runs its learned policy, assesses trade-offs, and calibrates likelihood using conformal prediction.</p>
+            </div>
+            <div class="rounded-lg bg-emerald-500/10 p-3 ring-1 ring-emerald-500/20 text-center">
+              <div class="text-xs font-bold text-emerald-400">DECIDE</div>
+              <p class="mt-1 text-[10px] text-gray-400">The agent commits to its best action — or escalates for human inspection when likelihood is low and urgency is high.</p>
+            </div>
+            <div class="rounded-lg bg-accent-500/10 p-3 ring-1 ring-accent-500/20 text-center">
+              <div class="text-xs font-bold text-accent-400">ACT</div>
+              <p class="mt-1 text-[10px] text-gray-400">The agent executes. The outcome is measured against the balanced scorecard and fed back as reinforcement learning signal.</p>
+            </div>
           </div>
-          <div class="rounded-lg bg-purple-500/10 p-3 ring-1 ring-purple-500/20 text-center">
-            <div class="text-xs font-bold text-purple-400">ORIENT</div>
-            <p class="mt-1 text-[10px] text-gray-400">Strategic and Tactical tiers evaluate network-wide impact, run scenarios, and assess trade-offs using stochastic planning.</p>
-          </div>
-          <div class="rounded-lg bg-emerald-500/10 p-3 ring-1 ring-emerald-500/20 text-center">
-            <div class="text-xs font-bold text-emerald-400">DECIDE</div>
-            <p class="mt-1 text-[10px] text-gray-400">Operational tier coordinates across agents, calibrates likelihood with conformal prediction, and commits to the best strategy.</p>
-          </div>
-          <div class="rounded-lg bg-accent-500/10 p-3 ring-1 ring-accent-500/20 text-center">
-            <div class="text-xs font-bold text-accent-400">ACT</div>
-            <p class="mt-1 text-[10px] text-gray-400">Execution tier fires decisions in &lt;10ms. Outcomes feed back into the loop — every cycle makes agents smarter.</p>
-          </div>
+          <p class="mt-4 text-center text-xs text-gray-500">
+            Strategic agents cycle weekly. Tactical agents cycle daily. Operational agents cycle hourly.
+            Execution agents cycle in &lt;10ms. All four tiers learn from outcomes via reinforcement learning — human
+            overrides and coaching accelerate the improvement.
+          </p>
         </div>
 
         <div class="mx-auto mt-6 max-w-2xl rounded-xl bg-white/[0.04] px-6 py-4 ring-1 ring-white/[0.08]">
