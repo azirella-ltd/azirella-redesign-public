@@ -1,6 +1,5 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
-import Button from '../../components/ui/Button.astro';
 import Card from '../../components/ui/Card.astro';
 import CTA from '../../components/sections/CTA.astro';
 
@@ -19,7 +18,7 @@ const capabilities = [
   },
   {
     title: 'AI Agents',
-    description: '11 specialized agents execute narrow decisions at machine speed. Five-tier architecture from strategic consensus to deterministic planning.',
+    description: '11 specialized agents execute narrow decisions at machine speed. Four-tier architecture from strategic network design to site-level execution.',
     href: '/autonomy/ai-agents',
     icon: '🤖',
   },
@@ -55,7 +54,7 @@ const capabilities = [
   },
   {
     title: 'Context Engine',
-    description: 'Three input channels - documents via RAG, natural language directives, and email signal intelligence - ground every agent decision in organizational context.',
+    description: 'Five input channels — internal documents, external data, communication signals, voice/text directives, and IoT events — ground every agent decision in organizational context.',
     href: '/autonomy/rag',
     icon: '📡',
   },
@@ -82,17 +81,108 @@ const capabilities = [
     </div>
   </section>
 
-  <!-- Architecture Overview -->
+  <!-- OODA-Inspired Decision Velocity -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-medium text-gray-300">Five-Tier Architecture</h2>
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-3xl font-medium text-gray-300">Decision Velocity Creates Value</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+          Autonomy applies the OODA loop — Observe, Orient, Decide, Act — to every supply
+          chain decision. The faster you cycle through this loop, the greater your competitive
+          advantage. Agents compress what takes days into seconds.
+        </p>
+
+        <!-- OODA Loop SVG -->
+        <div class="mt-10">
+          <svg viewBox="0 0 700 340" xmlns="http://www.w3.org/2000/svg" class="mx-auto w-full max-w-2xl" role="img" aria-label="OODA Loop - Observe, Orient, Decide, Act">
+            <defs>
+              <marker id="ooda-arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
+                <path d="M0,0 L8,3 L0,6" fill="rgba(250,204,21,0.8)" />
+              </marker>
+            </defs>
+
+            <!-- Circular flow arrows -->
+            <path d="M350,40 A160,130 0 0,1 560,170" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
+            <path d="M560,170 A160,130 0 0,1 350,300" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
+            <path d="M350,300 A160,130 0 0,1 140,170" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
+            <path d="M140,170 A160,130 0 0,1 350,40" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
+
+            <!-- Center: Velocity label -->
+            <text x="350" y="164" text-anchor="middle" fill="rgba(250,204,21,0.6)" font-family="system-ui" font-size="11" font-weight="700" letter-spacing="3">VELOCITY</text>
+            <text x="350" y="182" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-family="system-ui" font-size="9" letter-spacing="1">CREATES VALUE</text>
+
+            <!-- Observe (top) -->
+            <rect x="280" y="10" width="140" height="55" rx="12" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5" />
+            <text x="350" y="34" text-anchor="middle" fill="rgba(59,130,246,1)" font-family="system-ui" font-size="14" font-weight="700">OBSERVE</text>
+            <text x="350" y="52" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-family="system-ui" font-size="9">Signals &middot; Data &middot; Context</text>
+
+            <!-- Orient (right) -->
+            <rect x="490" y="143" width="140" height="55" rx="12" fill="rgba(168,85,247,0.12)" stroke="rgba(168,85,247,0.5)" stroke-width="1.5" />
+            <text x="560" y="167" text-anchor="middle" fill="rgba(168,85,247,1)" font-family="system-ui" font-size="14" font-weight="700">ORIENT</text>
+            <text x="560" y="185" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-family="system-ui" font-size="9">Analyze &middot; Evaluate &middot; Predict</text>
+
+            <!-- Decide (bottom) -->
+            <rect x="280" y="275" width="140" height="55" rx="12" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.5)" stroke-width="1.5" />
+            <text x="350" y="299" text-anchor="middle" fill="rgba(16,185,129,1)" font-family="system-ui" font-size="14" font-weight="700">DECIDE</text>
+            <text x="350" y="317" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-family="system-ui" font-size="9">Strategy &middot; Trade-offs &middot; Commit</text>
+
+            <!-- Act (left) -->
+            <rect x="70" y="143" width="140" height="55" rx="12" fill="rgba(250,204,21,0.12)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" />
+            <text x="140" y="167" text-anchor="middle" fill="rgba(250,204,21,1)" font-family="system-ui" font-size="14" font-weight="700">ACT</text>
+            <text x="140" y="185" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-family="system-ui" font-size="9">Execute &middot; Measure &middot; Learn</text>
+
+            <!-- Feedback arrow (inner, purple dashed) -->
+            <path d="M175,155 Q350,130 525,155" fill="none" stroke="rgba(168,85,247,0.35)" stroke-width="1.5" stroke-dasharray="5,4" />
+            <text x="350" y="140" text-anchor="middle" fill="rgba(168,85,247,0.6)" font-family="system-ui" font-size="8" font-style="italic">Feedback &amp; coaching refine the loop</text>
+          </svg>
+        </div>
+
+        <!-- OODA mapping to Autonomy -->
+        <div class="mx-auto mt-8 grid max-w-3xl gap-3 sm:grid-cols-4">
+          <div class="rounded-lg bg-blue-500/10 p-3 ring-1 ring-blue-500/20 text-center">
+            <div class="text-xs font-bold text-blue-400">OBSERVE</div>
+            <p class="mt-1 text-[10px] text-gray-400">Context Engine ingests signals from internal sources, external data, communication channels, and user directives — continuously.</p>
+          </div>
+          <div class="rounded-lg bg-purple-500/10 p-3 ring-1 ring-purple-500/20 text-center">
+            <div class="text-xs font-bold text-purple-400">ORIENT</div>
+            <p class="mt-1 text-[10px] text-gray-400">Strategic and Tactical tiers evaluate network-wide impact, run scenarios, and assess trade-offs using stochastic planning.</p>
+          </div>
+          <div class="rounded-lg bg-emerald-500/10 p-3 ring-1 ring-emerald-500/20 text-center">
+            <div class="text-xs font-bold text-emerald-400">DECIDE</div>
+            <p class="mt-1 text-[10px] text-gray-400">Operational tier coordinates across agents, calibrates likelihood with conformal prediction, and commits to the best strategy.</p>
+          </div>
+          <div class="rounded-lg bg-accent-500/10 p-3 ring-1 ring-accent-500/20 text-center">
+            <div class="text-xs font-bold text-accent-400">ACT</div>
+            <p class="mt-1 text-[10px] text-gray-400">Execution tier fires decisions in &lt;10ms. Outcomes feed back into the loop — every cycle makes agents smarter.</p>
+          </div>
+        </div>
+
+        <div class="mx-auto mt-6 max-w-2xl rounded-xl bg-white/[0.04] px-6 py-4 ring-1 ring-white/[0.08]">
+          <p class="text-center text-sm text-gray-400">
+            <span class="font-semibold text-white">John Boyd's insight:</span> The competitor who cycles
+            through OODA faster doesn't just react quicker — they shape the environment. Autonomy
+            compresses the decision loop from days to seconds, turning your supply chain from reactive
+            to anticipatory.
+          </p>
+          <p class="mt-2 text-center text-xs text-gray-500 italic">
+            Colonel John Boyd, "Patterns of Conflict" (1986)
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Four-Tier Architecture -->
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <h2 class="text-center text-3xl font-medium text-gray-300">Four-Tier Decision Architecture</h2>
       <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
-        Each tier handles decisions at its natural time scale, from strategic
-        policy parameters to deterministic planning.
+        Each tier handles decisions at its natural time scale. Context and guardrails
+        cascade downward; feedback and outcomes flow upward — a continuous learning loop.
       </p>
 
       <div class="mt-8 mb-4">
-        <svg viewBox="0 0 850 200" xmlns="http://www.w3.org/2000/svg" class="mx-auto w-full max-w-4xl" role="img" aria-label="Five-tier architecture information flow diagram">
+        <svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg" class="mx-auto w-full max-w-3xl" role="img" aria-label="Four-tier decision architecture diagram">
           <defs>
             <marker id="arrowGold" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
               <path d="M0,0 L8,3 L0,6" fill="rgba(250,204,21,0.9)" />
@@ -102,102 +192,83 @@ const capabilities = [
             </marker>
           </defs>
 
-          <!-- Forward arrows (gold, solid) - Context & guardrails -->
-          <line x1="120" y1="88" x2="195" y2="88" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowGold)" />
-          <line x1="285" y1="88" x2="360" y2="88" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowGold)" />
-          <line x1="450" y1="88" x2="525" y2="88" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowGold)" />
-          <line x1="615" y1="88" x2="690" y2="88" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowGold)" />
+          <!-- Forward arrows (gold, solid) - Context & guardrails flowing RIGHT -->
+          <line x1="150" y1="85" x2="230" y2="85" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowGold)" />
+          <line x1="320" y1="85" x2="400" y2="85" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowGold)" />
+          <line x1="490" y1="85" x2="570" y2="85" stroke="rgba(250,204,21,0.9)" stroke-width="2" marker-end="url(#arrowGold)" />
 
-          <!-- Backward arrows (purple, dashed) - Feedback -->
-          <line x1="195" y1="112" x2="120" y2="112" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowPurple)" />
-          <line x1="360" y1="112" x2="285" y2="112" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowPurple)" />
-          <line x1="525" y1="112" x2="450" y2="112" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowPurple)" />
-          <line x1="690" y1="112" x2="615" y2="112" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowPurple)" />
+          <!-- Backward arrows (purple, dashed) - Feedback flowing LEFT -->
+          <line x1="570" y1="115" x2="490" y2="115" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowPurple)" />
+          <line x1="400" y1="115" x2="320" y2="115" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowPurple)" />
+          <line x1="230" y1="115" x2="150" y2="115" stroke="rgba(168,85,247,0.7)" stroke-width="2" stroke-dasharray="6,4" marker-end="url(#arrowPurple)" />
 
-          <!-- Labels above/below arrows -->
-          <text x="425" y="72" text-anchor="middle" fill="rgba(250,204,21,0.8)" font-family="system-ui" font-size="11" font-weight="500">Context &amp; guardrails &rarr;</text>
-          <text x="425" y="140" text-anchor="middle" fill="rgba(168,85,247,0.7)" font-family="system-ui" font-size="11" font-weight="500">&larr; Feedback &amp; outcomes</text>
+          <!-- Labels above/below the diagram -->
+          <text x="350" y="55" text-anchor="middle" fill="rgba(250,204,21,0.7)" font-family="system-ui" font-size="10" font-weight="500">Context &amp; guardrails &#8594;</text>
+          <text x="350" y="155" text-anchor="middle" fill="rgba(168,85,247,0.6)" font-family="system-ui" font-size="10" font-weight="500">&#8592; Feedback &amp; outcomes</text>
 
-          <!-- Tier 5: Strategic (purple circle) -->
-          <circle cx="85" cy="100" r="32" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.6)" stroke-width="2" />
-          <text x="85" y="96" text-anchor="middle" fill="rgba(168,85,247,1)" font-family="system-ui" font-size="10" font-weight="600">Strategic</text>
-          <text x="85" y="110" text-anchor="middle" fill="rgba(168,85,247,0.7)" font-family="system-ui" font-size="9">T5</text>
-          <text x="85" y="155" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-family="system-ui" font-size="9">Weekly</text>
+          <!-- Tier 4: Strategic / Network (purple circle) -->
+          <circle cx="105" cy="100" r="38" fill="rgba(168,85,247,0.12)" stroke="rgba(168,85,247,0.5)" stroke-width="2" />
+          <text x="105" y="95" text-anchor="middle" fill="rgba(168,85,247,1)" font-family="system-ui" font-size="11" font-weight="700">Strategic</text>
+          <text x="105" y="110" text-anchor="middle" fill="rgba(168,85,247,0.6)" font-family="system-ui" font-size="9">Network</text>
+          <text x="105" y="170" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-family="system-ui" font-size="9">Weekly</text>
 
-          <!-- Tier 4: Network Coordination (blue circle) -->
-          <circle cx="250" cy="100" r="32" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.6)" stroke-width="2" />
-          <text x="250" y="96" text-anchor="middle" fill="rgba(59,130,246,1)" font-family="system-ui" font-size="10" font-weight="600">Network</text>
-          <text x="250" y="110" text-anchor="middle" fill="rgba(59,130,246,0.7)" font-family="system-ui" font-size="9">T4</text>
-          <text x="250" y="155" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-family="system-ui" font-size="9">Daily</text>
+          <!-- Tier 3: Tactical / Network (blue circle) -->
+          <circle cx="275" cy="100" r="38" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.5)" stroke-width="2" />
+          <text x="275" y="95" text-anchor="middle" fill="rgba(59,130,246,1)" font-family="system-ui" font-size="11" font-weight="700">Tactical</text>
+          <text x="275" y="110" text-anchor="middle" fill="rgba(59,130,246,0.6)" font-family="system-ui" font-size="9">Network</text>
+          <text x="275" y="170" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-family="system-ui" font-size="9">Daily</text>
 
-          <!-- Tier 3: Site Coordination (green circle) -->
-          <circle cx="415" cy="100" r="32" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.6)" stroke-width="2" />
-          <text x="415" y="96" text-anchor="middle" fill="rgba(16,185,129,1)" font-family="system-ui" font-size="10" font-weight="600">Site Coord</text>
-          <text x="415" y="110" text-anchor="middle" fill="rgba(16,185,129,0.7)" font-family="system-ui" font-size="9">T3</text>
-          <text x="415" y="155" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-family="system-ui" font-size="9">Hourly</text>
+          <!-- Tier 2: Operational / Site Coord (green circle) -->
+          <circle cx="445" cy="100" r="38" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.5)" stroke-width="2" />
+          <text x="445" y="95" text-anchor="middle" fill="rgba(16,185,129,1)" font-family="system-ui" font-size="11" font-weight="700">Operational</text>
+          <text x="445" y="110" text-anchor="middle" fill="rgba(16,185,129,0.6)" font-family="system-ui" font-size="9">Site Coord</text>
+          <text x="445" y="170" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-family="system-ui" font-size="9">Hourly</text>
 
-          <!-- Tier 2: Execution (gold circle) -->
-          <circle cx="580" cy="100" r="32" fill="rgba(250,204,21,0.1)" stroke="rgba(250,204,21,0.6)" stroke-width="2" />
-          <text x="580" y="96" text-anchor="middle" fill="rgba(250,204,21,1)" font-family="system-ui" font-size="10" font-weight="600">Execution</text>
-          <text x="580" y="110" text-anchor="middle" fill="rgba(250,204,21,0.7)" font-family="system-ui" font-size="9">T2</text>
-          <text x="580" y="155" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-family="system-ui" font-size="9">&lt;10ms</text>
-
-          <!-- Tier 1: Deterministic (gray circle) -->
-          <circle cx="745" cy="100" r="32" fill="rgba(107,114,128,0.15)" stroke="rgba(107,114,128,0.6)" stroke-width="2" />
-          <text x="745" y="92" text-anchor="middle" fill="rgba(156,163,175,1)" font-family="system-ui" font-size="10" font-weight="600">Determin-</text>
-          <text x="745" y="104" text-anchor="middle" fill="rgba(156,163,175,1)" font-family="system-ui" font-size="10" font-weight="600">istic</text>
-          <text x="745" y="116" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-family="system-ui" font-size="9">T1</text>
-          <text x="745" y="155" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-family="system-ui" font-size="9">Always</text>
+          <!-- Tier 1: Execution / Site & Role (gold circle) -->
+          <circle cx="615" cy="100" r="38" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.5)" stroke-width="2" />
+          <text x="615" y="95" text-anchor="middle" fill="rgba(250,204,21,1)" font-family="system-ui" font-size="11" font-weight="700">Execution</text>
+          <text x="615" y="110" text-anchor="middle" fill="rgba(250,204,21,0.6)" font-family="system-ui" font-size="9">Site &amp; Role</text>
+          <text x="615" y="170" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-family="system-ui" font-size="9">&lt;10ms</text>
         </svg>
       </div>
 
-      <div class="mx-auto mt-12 max-w-4xl space-y-4">
+      <div class="mx-auto mt-10 max-w-4xl space-y-4">
         <div class="rounded-xl border-2 border-primary-500/20 bg-primary-500/10 p-6">
           <div class="flex items-center gap-4">
-            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-600 text-sm font-bold text-white">5</div>
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-600 text-sm font-bold text-white">4</div>
             <div>
-              <h3 class="font-semibold text-white">Tier 5: Strategic Consensus</h3>
-              <p class="text-sm text-gray-400">Weekly/monthly, network-wide. Policy parameters, risk scoring, bottleneck detection.</p>
+              <h3 class="font-semibold text-white">Strategic / Network</h3>
+              <p class="text-sm text-gray-400">Weekly/monthly, network-wide. Policy parameters, risk scoring, portfolio optimization, KPI targets, and bottleneck detection.</p>
             </div>
           </div>
         </div>
 
         <div class="rounded-xl border-2 border-blue-500/20 bg-blue-500/10 p-6">
           <div class="flex items-center gap-4">
-            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-600 text-sm font-bold text-white">4</div>
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-blue-600 text-sm font-bold text-white">3</div>
             <div>
-              <h3 class="font-semibold text-white">Tier 4: Network Coordination</h3>
-              <p class="text-sm text-gray-400">Daily, cross-site. Priority allocations, cross-site coordination, context for execution agents.</p>
+              <h3 class="font-semibold text-white">Tactical / Network</h3>
+              <p class="text-sm text-gray-400">Daily, cross-site. Demand &amp; supply balancing, priority allocations, cross-site coordination, and context for execution agents.</p>
             </div>
           </div>
         </div>
 
         <div class="rounded-xl border-2 border-emerald-500/20 bg-emerald-500/10 p-6">
           <div class="flex items-center gap-4">
-            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-600 text-sm font-bold text-white">3</div>
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-600 text-sm font-bold text-white">2</div>
             <div>
-              <h3 class="font-semibold text-white">Tier 3: Site Coordination</h3>
-              <p class="text-sm text-gray-400">Hourly, per site. Cross-agent coordination, cascade prediction, urgency adjustments.</p>
+              <h3 class="font-semibold text-white">Operational / Site Coordination</h3>
+              <p class="text-sm text-gray-400">Hourly, per site. Cross-agent coordination, cascade prediction, urgency adjustments, and cross-functional trade-offs.</p>
             </div>
           </div>
         </div>
 
         <div class="rounded-xl border-2 border-accent-500/20 bg-accent-500/10 p-6">
           <div class="flex items-center gap-4">
-            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-600 text-sm font-bold text-white">2</div>
+            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-600 text-sm font-bold text-white">1</div>
             <div>
-              <h3 class="font-semibold text-white">Tier 2: Execution (Agent Hive)</h3>
+              <h3 class="font-semibold text-white">Execution / Site &amp; Role</h3>
               <p class="text-sm text-gray-400">&lt;10ms, per site, 11 agents. Narrow decisions: ATP, purchase orders, rebalancing, manufacturing, quality, maintenance.</p>
-            </div>
-          </div>
-        </div>
-
-        <div class="rounded-xl border-2 border-white/[0.08] bg-surface-50 p-6">
-          <div class="flex items-center gap-4">
-            <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-gray-600 text-sm font-bold text-white">1</div>
-            <div>
-              <h3 class="font-semibold text-white">Tier 1: Deterministic Planning Engine</h3>
-              <p class="text-sm text-gray-400">Always runs. MPS/MRP, BOM explosion, safety stock calculation, net requirements.</p>
             </div>
           </div>
         </div>
