@@ -11,9 +11,27 @@ import PageLayout from '../layouts/PageLayout.astro';
       <div class="mx-auto max-w-3xl text-center">
         <h1 class="text-3xl font-medium tracking-tight text-gray-300 sm:text-4xl">Try the Live Demo</h1>
         <p class="mt-6 text-lg text-gray-400">
-          Explore the Autonomy platform hands-on. The demo runs a fully provisioned supply chain
-          with trained AI agents making decisions in real-time.
+          You'll be logged in as a senior executive (CEO) viewing a live food distribution
+          supply chain. AI agents are actively making decisions across the network.
         </p>
+
+        <div class="mt-6 mx-auto max-w-2xl text-left space-y-3">
+          <div class="flex items-start gap-3">
+            <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-[10px] font-bold text-blue-400">1</span>
+            <p class="text-sm text-gray-400"><strong class="text-gray-300">Executive Strategy Briefing</strong> — your landing page. An AI-generated briefing surfaces what changed, flags governance issues, and recommends where your attention will have the most impact.</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-[10px] font-bold text-primary-400">2</span>
+            <p class="text-sm text-gray-400"><strong class="text-gray-300">Decision Stream</strong> — click the tab to see every decision agents have made, scored by urgency and likelihood. Expand any decision to explore the agent's reasoning, alternatives considered, and financial impact.</p>
+          </div>
+          <div class="flex items-start gap-3">
+            <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-500/20 text-[10px] font-bold text-accent-400">3</span>
+            <p class="text-sm text-gray-400"><strong class="text-gray-300">Azirella Assistant</strong> — use the chat panel to ask questions about the supply chain in natural language. Ask what to focus on, drill into a metric, or explore a specific decision.</p>
+          </div>
+          <p class="text-xs text-gray-500 italic text-center pt-2">
+            As an executive viewer, you can inspect and explore everything but cannot override decisions — that's reserved for planners in their operational role.
+          </p>
+        </div>
 
         <!-- Step 1: Email check -->
         <div id="email-gate" class="mt-8 mx-auto max-w-md">
