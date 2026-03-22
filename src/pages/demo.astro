@@ -340,6 +340,69 @@ import PageLayout from '../layouts/PageLayout.astro';
     const DEMO_URL = 'https://demo.azirella.com/api/v1/auth/demo-token-redirect';
     const CAPACITY_URL = 'https://demo.azirella.com/api/v1/auth/demo-capacity';
 
+    // Check cooldown — if user used their session, they must wait
+    function checkCooldown(): { blocked: boolean; remainingMinutes: number } {
+      const sessionEnd = localStorage.getItem('demo_session_end');
+      const cooldownMins = parseInt(localStorage.getItem('demo_cooldown_minutes') || '120', 10);
+      if (!sessionEnd) return { blocked: false, remainingMinutes: 0 };
+      const endTime = parseInt(sessionEnd, 10);
+      const cooldownEnd = endTime + cooldownMins * 60 * 1000;
+      const now = Date.now();
+      if (now < cooldownEnd) {
+        return { blocked: true, remainingMinutes: Math.ceil((cooldownEnd - now) / 60000) };
+      }
+      localStorage.removeItem('demo_session_end');
+      localStorage.removeItem('demo_session_start');
+      localStorage.removeItem('demo_cooldown_minutes');
+      localStorage.removeItem('demo_session_minutes');
+      return { blocked: false, remainingMinutes: 0 };
+    }
+
+    // Record session start using values from the backend
+    function startDemoSession(sessionMinutes: number, cooldownMinutes: number) {
+      const now = Date.now();
+      localStorage.setItem('demo_session_start', now.toString());
+      localStorage.setItem('demo_session_end', (now + sessionMinutes * 60 * 1000).toString());
+      localStorage.setItem('demo_session_minutes', sessionMinutes.toString());
+      localStorage.setItem('demo_cooldown_minutes', cooldownMinutes.toString());
+    }
+
+    function showQueueUI(cap: any) {
+      document.getElementById('email-gate')?.classList.add('hidden');
+      const queueGate = document.getElementById('queue-gate');
+      if (!queueGate) return;
+      queueGate.classList.remove('hidden');
+      const posEl = document.getElementById('queue-position');
+      const activeEl = document.getElementById('queue-active');
+      const waitEl = document.getElementById('queue-wait');
+      if (posEl) posEl.textContent = 'Queue Position: ' + (cap.queue_position || 1);
+      if (activeEl) activeEl.textContent = cap.active + '/' + cap.max;
+      if (waitEl) waitEl.textContent = '~' + (cap.estimated_wait_minutes || 5) + ' minutes';
+    }
+
+    function showCooldownUI(remainingMinutes: number) {
+      document.getElementById('email-gate')?.classList.add('hidden');
+      const queueGate = document.getElementById('queue-gate');
+      if (!queueGate) return;
+      queueGate.classList.remove('hidden');
+      const posEl = document.getElementById('queue-position');
+      const activeEl = document.getElementById('queue-active');
+      const waitEl = document.getElementById('queue-wait');
+      const sessionMins = localStorage.getItem('demo_session_minutes') || '30';
+      if (posEl) posEl.textContent = 'Session Complete';
+      if (activeEl) activeEl.textContent = '';
+      if (waitEl) waitEl.textContent = '~' + remainingMinutes + ' minutes';
+      // Update the description text
+      const descEl = document.querySelector('#queue-gate p');
+      if (descEl) descEl.textContent = 'You\u2019ve used your ' + sessionMins + '-minute demo session. You can try again when the wait time expires.';
+    }
+
+    // Check on page load
+    const cooldown = checkCooldown();
+    if (cooldown.blocked) {
+      showCooldownUI(cooldown.remainingMinutes);
+    }
+
     // Step 1: Email check
     document.getElementById('email-check-form')?.addEventListener('submit', async function(e) {
       e.preventDefault();
@@ -350,26 +413,27 @@ import PageLayout from '../layouts/PageLayout.astro';
       btn.textContent = 'Checking...';
       (btn as HTMLButtonElement).disabled = true;
 
+      // Check cooldown first
+      const cd = checkCooldown();
+      if (cd.blocked) {
+        status.textContent = 'Your demo session has ended. Please wait ' + cd.remainingMinutes + ' minutes before trying again.';
+        status.classList.add('text-amber-400');
+        btn.textContent = 'Continue';
+        (btn as HTMLButtonElement).disabled = false;
+        return;
+      }
+
       try {
-        // Check capacity first
+        // Check capacity from the backend
         let capacityOk = true;
+        let capData: any = null;
         try {
           const capRes = await fetch(CAPACITY_URL);
           if (capRes.ok) {
-            const cap = await capRes.json();
-            if (!cap.available) {
+            capData = await capRes.json();
+            if (!capData.available) {
               capacityOk = false;
-              document.getElementById('email-gate')?.classList.add('hidden');
-              const queueGate = document.getElementById('queue-gate');
-              if (queueGate) {
-                queueGate.classList.remove('hidden');
-                const posEl = document.getElementById('queue-position');
-                const activeEl = document.getElementById('queue-active');
-                const waitEl = document.getElementById('queue-wait');
-                if (posEl) posEl.textContent = 'Queue Position: ' + (cap.queue_position || 1);
-                if (activeEl) activeEl.textContent = cap.active;
-                if (waitEl) waitEl.textContent = '~' + (cap.estimated_wait_minutes || 5) + ' minutes';
-              }
+              showQueueUI(capData);
               // Poll every 30s
               const poll = setInterval(async () => {
                 try {
@@ -378,8 +442,11 @@ import PageLayout from '../layouts/PageLayout.astro';
                     const c = await r.json();
                     if (c.available) {
                       clearInterval(poll);
-                      queueGate?.classList.add('hidden');
-                      proceedWithEmail(email);
+                      document.getElementById('queue-gate')?.classList.add('hidden');
+                      proceedWithEmail(email, c);
+                    } else {
+                      // Update queue display
+                      showQueueUI(c);
                     }
                   }
                 } catch {}
@@ -392,7 +459,7 @@ import PageLayout from '../layouts/PageLayout.astro';
         }
 
         if (capacityOk) {
-          proceedWithEmail(email);
+          proceedWithEmail(email, capData);
         }
       } catch (err) {
         status.textContent = 'Something went wrong. Please try again.';
@@ -402,7 +469,12 @@ import PageLayout from '../layouts/PageLayout.astro';
       }
     });
 
-    function proceedWithEmail(email: string) {
+    function proceedWithEmail(email: string, capData?: any) {
+      // Record session timing from backend capacity response
+      const sessMins = capData?.session_minutes || 30;
+      const cdMins = capData?.cooldown_minutes || 120;
+      startDemoSession(sessMins, cdMins);
+
       // Check if this email has visited before (lookup via Apps Script)
       fetch(WEBHOOK + '?action=lookup&email=' + encodeURIComponent(email))
         .then(r => r.json())
