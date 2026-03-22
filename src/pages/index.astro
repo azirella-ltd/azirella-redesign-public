@@ -158,8 +158,8 @@ const stats = [
       </div>
 
       <div class="mt-12 grid gap-8 lg:grid-cols-2">
-        <!-- Strategy Briefing Card -->
-        <div class="rounded-2xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <!-- Strategy Briefing Text -->
+        <div>
           <h3 class="text-lg font-semibold text-white">Strategy Briefing</h3>
           <p class="mt-2 text-sm text-gray-400">
             AI-generated executive briefings delivered on your cadence — weekly, daily, or
@@ -167,19 +167,10 @@ const stats = [
             what changed, flags governance failures, and recommends where leadership attention
             will have the most impact. No slides to build. No reports to chase.
           </p>
-          <div class="relative mt-4">
-            <div class="overflow-hidden rounded-xl ring-1 ring-white/[0.08]">
-              <img
-                src="/images/screenshots/StrategyBriefing.png"
-                alt="Strategy Briefing - AI-generated executive summary with governance tracking"
-                class="w-full"
-              />
-            </div>
-          </div>
         </div>
 
-        <!-- Azirella Assistant Card -->
-        <div class="rounded-2xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
+        <!-- Azirella Assistant Text -->
+        <div>
           <h3 class="text-lg font-semibold text-white">Azirella Assistant</h3>
           <p class="mt-2 text-sm text-gray-400">
             Ask what to focus on, drill into a metric, or issue a directive — the assistant
@@ -187,16 +178,19 @@ const stats = [
             voice mode for a full spoken conversation. Every question is answered in the context
             of your live data, agent decisions, and organizational role.
           </p>
-          <div class="relative mt-4">
-            <div class="overflow-hidden rounded-xl ring-1 ring-white/[0.08]">
-              <img
-                src="/images/screenshots/AzirellaAssistant.png"
-                alt="Azirella Assistant - conversational AI for supply chain questions and directives"
-                class="w-full"
-              />
-            </div>
-          </div>
         </div>
+      </div>
+
+      <!-- Full screenshot -->
+      <div class="relative mt-10 mx-auto max-w-[85%]">
+        <div class="overflow-hidden rounded-2xl ring-1 ring-white/[0.08] shadow-glow-lg">
+          <img
+            src="/images/screenshots/StrategyAndAssistant.png"
+            alt="Strategy Briefing with Azirella Assistant - executive view with AI-generated briefings and conversational AI"
+            class="w-full"
+          />
+        </div>
+        <div class="absolute -inset-4 -z-10 rounded-3xl bg-primary-600/10 blur-2xl"></div>
       </div>
     </div>
   </section>
