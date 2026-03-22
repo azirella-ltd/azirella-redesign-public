@@ -191,149 +191,145 @@ const capabilities = [
       </p>
 
       <div class="mt-8 mb-4">
-        <svg viewBox="0 0 1060 300" xmlns="http://www.w3.org/2000/svg" class="mx-auto w-full max-w-5xl" role="img" aria-label="Four-tier OODA decision architecture">
+        <svg viewBox="0 0 1100 520" xmlns="http://www.w3.org/2000/svg" class="mx-auto w-full max-w-5xl" role="img" aria-label="Four-tier OODA decision architecture">
+          <!-- Tier cx positions: 200, 420, 640, 860. Vertical center: 260. OODA r=26. Box 140x60. -->
+          <!-- OODA positions relative to cx,cy: Decide=top-left(cx-48,cy-55), Act=top-right(cx+48,cy-55), Orient=bot-left(cx-48,cy+55), Observe=bot-right(cx+48,cy+55) -->
           <defs>
-            <marker id="aR" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><path d="M0,0 L7,2.5 L0,5" fill="rgba(250,204,21,0.9)" /></marker>
-            <marker id="aP" markerWidth="7" markerHeight="5" refX="7" refY="2.5" orient="auto"><path d="M0,0 L7,2.5 L0,5" fill="rgba(168,85,247,0.8)" /></marker>
-            <marker id="aO" markerWidth="6" markerHeight="4" refX="6" refY="2" orient="auto"><path d="M0,0 L6,2 L0,4" fill="rgba(156,163,175,0.5)" /></marker>
+            <marker id="aR" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="rgba(250,204,21,0.9)" /></marker>
+            <marker id="aP" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto"><path d="M0,0 L8,3 L0,6" fill="rgba(168,85,247,0.8)" /></marker>
+            <marker id="aO" markerWidth="6" markerHeight="5" refX="6" refY="2.5" orient="auto"><path d="M0,0 L6,2.5 L0,5" fill="rgba(156,163,175,0.45)" /></marker>
           </defs>
 
           <!-- ═══ LEFT: Market & Corporate Implicit Guidance & Control ═══ -->
-          <rect x="10" y="60" width="4" height="180" rx="2" fill="rgba(250,204,21,0.6)" />
-          <line x1="14" y1="150" x2="80" y2="150" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" marker-end="url(#aR)" />
-          <text x="8" y="150" text-anchor="middle" fill="rgba(250,204,21,0.7)" font-family="system-ui" font-size="8" font-weight="600" transform="rotate(-90 8 150)">Market &amp; Corporate</text>
-          <text x="22" y="150" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-family="system-ui" font-size="7" transform="rotate(-90 22 150)">Implicit Guidance &amp; Control</text>
+          <rect x="12" y="100" width="5" height="320" rx="2.5" fill="rgba(250,204,21,0.5)" />
+          <line x1="17" y1="260" x2="90" y2="260" stroke="rgba(250,204,21,0.5)" stroke-width="2" marker-end="url(#aR)" />
+          <text x="6" y="260" text-anchor="middle" fill="rgba(250,204,21,0.7)" font-family="system-ui" font-size="12" font-weight="600" transform="rotate(-90 6 260)">Market &amp; Corporate</text>
+          <text x="28" y="260" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-family="system-ui" font-size="10" transform="rotate(-90 28 260)">Implicit Guidance &amp; Control</text>
 
           <!-- ═══ RIGHT: Transaction Systems ═══ -->
-          <rect x="1046" y="60" width="4" height="180" rx="2" fill="rgba(156,163,175,0.4)" />
-          <line x1="980" y1="115" x2="1046" y2="115" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" marker-end="url(#aR)" />
-          <line x1="1046" y1="185" x2="980" y2="185" stroke="rgba(168,85,247,0.6)" stroke-width="1.5" marker-end="url(#aP)" />
-          <text x="1052" y="150" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-family="system-ui" font-size="8" font-weight="600" transform="rotate(90 1052 150)">Transaction Systems</text>
+          <rect x="1083" y="100" width="5" height="320" rx="2.5" fill="rgba(156,163,175,0.35)" />
+          <line x1="990" y1="210" x2="1083" y2="210" stroke="rgba(250,204,21,0.5)" stroke-width="2" marker-end="url(#aR)" />
+          <line x1="1083" y1="310" x2="990" y2="310" stroke="rgba(168,85,247,0.6)" stroke-width="2" marker-end="url(#aP)" />
+          <text x="1094" y="260" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-family="system-ui" font-size="12" font-weight="600" transform="rotate(90 1094 260)">Transaction Systems</text>
 
-          <!-- ═══ INTER-TIER ARROWS ═══ -->
-          <!-- Gold (solid): Context, targets, and guardrails → -->
-          <line x1="305" y1="115" x2="370" y2="115" stroke="rgba(250,204,21,0.7)" stroke-width="2" marker-end="url(#aR)" />
-          <line x1="530" y1="115" x2="595" y2="115" stroke="rgba(250,204,21,0.7)" stroke-width="2" marker-end="url(#aR)" />
-          <line x1="755" y1="115" x2="820" y2="115" stroke="rgba(250,204,21,0.7)" stroke-width="2" marker-end="url(#aR)" />
+          <!-- ═══ INTER-TIER ARROWS (centered between tiers) ═══ -->
+          <!-- Gold: Context, targets, and guardrails → (y=210, between Act circles) -->
+          <line x1="330" y1="210" x2="390" y2="210" stroke="rgba(250,204,21,0.7)" stroke-width="2.5" marker-end="url(#aR)" />
+          <line x1="550" y1="210" x2="610" y2="210" stroke="rgba(250,204,21,0.7)" stroke-width="2.5" marker-end="url(#aR)" />
+          <line x1="770" y1="210" x2="830" y2="210" stroke="rgba(250,204,21,0.7)" stroke-width="2.5" marker-end="url(#aR)" />
 
-          <!-- Purple (solid): ← Escalation & feedback -->
-          <line x1="595" y1="185" x2="530" y2="185" stroke="rgba(168,85,247,0.7)" stroke-width="2" marker-end="url(#aP)" />
-          <line x1="820" y1="185" x2="755" y2="185" stroke="rgba(168,85,247,0.7)" stroke-width="2" marker-end="url(#aP)" />
-          <line x1="370" y1="185" x2="305" y2="185" stroke="rgba(168,85,247,0.7)" stroke-width="2" marker-end="url(#aP)" />
+          <!-- Purple: ← Escalation & feedback (y=310, between Observe circles) -->
+          <line x1="610" y1="310" x2="550" y2="310" stroke="rgba(168,85,247,0.7)" stroke-width="2.5" marker-end="url(#aP)" />
+          <line x1="830" y1="310" x2="770" y2="310" stroke="rgba(168,85,247,0.7)" stroke-width="2.5" marker-end="url(#aP)" />
+          <line x1="390" y1="310" x2="330" y2="310" stroke="rgba(168,85,247,0.7)" stroke-width="2.5" marker-end="url(#aP)" />
 
-          <!-- Arrow labels -->
-          <text x="530" y="100" text-anchor="middle" fill="rgba(250,204,21,0.6)" font-family="system-ui" font-size="9" font-weight="500">Context, targets, and guardrails &#8594;</text>
-          <text x="530" y="210" text-anchor="middle" fill="rgba(168,85,247,0.5)" font-family="system-ui" font-size="9" font-weight="500">&#8592; Escalation &amp; feedback</text>
+          <!-- Arrow labels (well above/below arrows) -->
+          <text x="550" y="185" text-anchor="middle" fill="rgba(250,204,21,0.6)" font-family="system-ui" font-size="12" font-weight="500">Context, targets, and guardrails &#8594;</text>
+          <text x="550" y="345" text-anchor="middle" fill="rgba(168,85,247,0.5)" font-family="system-ui" font-size="12" font-weight="500">&#8592; Escalation &amp; feedback</text>
 
-          <!-- ═══════════════════════════════════════════════════ -->
-          <!-- TIER 4: STRATEGIC / NETWORK  (cx=190) -->
-          <!-- ═══════════════════════════════════════════════════ -->
-          <rect x="130" y="125" width="120" height="50" rx="8" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.4)" stroke-width="1.5" />
-          <text x="190" y="148" text-anchor="middle" fill="rgba(168,85,247,1)" font-family="system-ui" font-size="11" font-weight="700">Strategic</text>
-          <text x="190" y="163" text-anchor="middle" fill="rgba(168,85,247,0.5)" font-family="system-ui" font-size="8">Network</text>
-          <text x="190" y="285" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-family="system-ui" font-size="9">Weekly</text>
-          <!-- OODA circles -->
-          <circle cx="155" cy="110" r="14" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.4)" stroke-width="1" />
-          <text x="155" y="113" text-anchor="middle" fill="rgba(59,130,246,0.8)" font-family="system-ui" font-size="7" font-weight="600">O</text>
-          <circle cx="225" cy="110" r="14" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.4)" stroke-width="1" />
-          <text x="225" y="113" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-family="system-ui" font-size="7" font-weight="600">O</text>
-          <circle cx="155" cy="190" r="14" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.4)" stroke-width="1" />
-          <text x="155" y="193" text-anchor="middle" fill="rgba(16,185,129,0.8)" font-family="system-ui" font-size="7" font-weight="600">D</text>
-          <circle cx="225" cy="190" r="14" fill="rgba(250,204,21,0.1)" stroke="rgba(250,204,21,0.4)" stroke-width="1" />
-          <text x="225" y="193" text-anchor="middle" fill="rgba(250,204,21,0.8)" font-family="system-ui" font-size="7" font-weight="600">A</text>
-          <!-- OODA loop arrows (clockwise: O→O→D→A→back) -->
-          <path d="M169,110 L211,110" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M225,124 L225,176" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M211,190 L169,190" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M155,176 L155,124" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <!-- Labels under OODA -->
-          <text x="155" y="220" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Observe</text>
-          <text x="225" y="220" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Orient</text>
-          <text x="155" y="96" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Decide</text>
-          <text x="225" y="96" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Act</text>
+          <!-- ═══════════════════════════════════════════════════════════ -->
+          <!-- TIER 4: STRATEGIC / NETWORK  (cx=200, cy=260)             -->
+          <!-- ═══════════════════════════════════════════════════════════ -->
+          <rect x="130" y="230" width="140" height="60" rx="10" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.4)" stroke-width="2" />
+          <text x="200" y="256" text-anchor="middle" fill="rgba(168,85,247,1)" font-family="system-ui" font-size="14" font-weight="700">Strategic</text>
+          <text x="200" y="275" text-anchor="middle" fill="rgba(168,85,247,0.5)" font-family="system-ui" font-size="10">Network</text>
+          <text x="200" y="480" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-family="system-ui" font-size="11">Weekly</text>
+          <!-- Decide (top-left) -->
+          <circle cx="152" cy="205" r="26" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.35)" stroke-width="1.5" />
+          <text x="152" y="209" text-anchor="middle" fill="rgba(16,185,129,0.8)" font-family="system-ui" font-size="9" font-weight="600">Decide</text>
+          <!-- Act (top-right) -->
+          <circle cx="248" cy="205" r="26" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" />
+          <text x="248" y="209" text-anchor="middle" fill="rgba(250,204,21,0.8)" font-family="system-ui" font-size="9" font-weight="600">Act</text>
+          <!-- Orient (bottom-left) -->
+          <circle cx="152" cy="315" r="26" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5" />
+          <text x="152" y="319" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-family="system-ui" font-size="9" font-weight="600">Orient</text>
+          <!-- Observe (bottom-right) -->
+          <circle cx="248" cy="315" r="26" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.35)" stroke-width="1.5" />
+          <text x="248" y="319" text-anchor="middle" fill="rgba(59,130,246,0.8)" font-family="system-ui" font-size="9" font-weight="600">Observe</text>
+          <!-- OODA loop arrows (Observe→Orient→Decide→Act, counterclockwise visually) -->
+          <path d="M222,315 L178,315" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M152,289 L152,231" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M178,205 L222,205" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M248,231 L248,289" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
 
-          <!-- ═══════════════════════════════════════════════════ -->
-          <!-- TIER 3: TACTICAL / NETWORK  (cx=415) -->
-          <!-- ═══════════════════════════════════════════════════ -->
-          <rect x="355" y="125" width="120" height="50" rx="8" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.4)" stroke-width="1.5" />
-          <text x="415" y="148" text-anchor="middle" fill="rgba(59,130,246,1)" font-family="system-ui" font-size="11" font-weight="700">Tactical</text>
-          <text x="415" y="163" text-anchor="middle" fill="rgba(59,130,246,0.5)" font-family="system-ui" font-size="8">Network</text>
-          <text x="415" y="285" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-family="system-ui" font-size="9">Daily</text>
-          <!-- OODA circles -->
-          <circle cx="380" cy="110" r="14" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.4)" stroke-width="1" />
-          <text x="380" y="113" text-anchor="middle" fill="rgba(59,130,246,0.8)" font-family="system-ui" font-size="7" font-weight="600">O</text>
-          <circle cx="450" cy="110" r="14" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.4)" stroke-width="1" />
-          <text x="450" y="113" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-family="system-ui" font-size="7" font-weight="600">O</text>
-          <circle cx="380" cy="190" r="14" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.4)" stroke-width="1" />
-          <text x="380" y="193" text-anchor="middle" fill="rgba(16,185,129,0.8)" font-family="system-ui" font-size="7" font-weight="600">D</text>
-          <circle cx="450" cy="190" r="14" fill="rgba(250,204,21,0.1)" stroke="rgba(250,204,21,0.4)" stroke-width="1" />
-          <text x="450" y="193" text-anchor="middle" fill="rgba(250,204,21,0.8)" font-family="system-ui" font-size="7" font-weight="600">A</text>
+          <!-- ═══════════════════════════════════════════════════════════ -->
+          <!-- TIER 3: TACTICAL / NETWORK  (cx=420, cy=260)              -->
+          <!-- ═══════════════════════════════════════════════════════════ -->
+          <rect x="350" y="230" width="140" height="60" rx="10" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.4)" stroke-width="2" />
+          <text x="420" y="256" text-anchor="middle" fill="rgba(59,130,246,1)" font-family="system-ui" font-size="14" font-weight="700">Tactical</text>
+          <text x="420" y="275" text-anchor="middle" fill="rgba(59,130,246,0.5)" font-family="system-ui" font-size="10">Network</text>
+          <text x="420" y="480" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-family="system-ui" font-size="11">Daily</text>
+          <!-- Decide (top-left) -->
+          <circle cx="372" cy="205" r="26" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.35)" stroke-width="1.5" />
+          <text x="372" y="209" text-anchor="middle" fill="rgba(16,185,129,0.8)" font-family="system-ui" font-size="9" font-weight="600">Decide</text>
+          <!-- Act (top-right) -->
+          <circle cx="468" cy="205" r="26" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" />
+          <text x="468" y="209" text-anchor="middle" fill="rgba(250,204,21,0.8)" font-family="system-ui" font-size="9" font-weight="600">Act</text>
+          <!-- Orient (bottom-left) -->
+          <circle cx="372" cy="315" r="26" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5" />
+          <text x="372" y="319" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-family="system-ui" font-size="9" font-weight="600">Orient</text>
+          <!-- Observe (bottom-right) -->
+          <circle cx="468" cy="315" r="26" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.35)" stroke-width="1.5" />
+          <text x="468" y="319" text-anchor="middle" fill="rgba(59,130,246,0.8)" font-family="system-ui" font-size="9" font-weight="600">Observe</text>
           <!-- OODA loop arrows -->
-          <path d="M394,110 L436,110" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M450,124 L450,176" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M436,190 L394,190" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M380,176 L380,124" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <text x="380" y="220" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Observe</text>
-          <text x="450" y="220" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Orient</text>
-          <text x="380" y="96" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Decide</text>
-          <text x="450" y="96" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Act</text>
+          <path d="M442,315 L398,315" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M372,289 L372,231" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M398,205 L442,205" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M468,231 L468,289" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
 
-          <!-- ═══════════════════════════════════════════════════ -->
-          <!-- TIER 2: OPERATIONAL / SITE COORD  (cx=640) -->
-          <!-- ═══════════════════════════════════════════════════ -->
-          <rect x="580" y="125" width="120" height="50" rx="8" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.4)" stroke-width="1.5" />
-          <text x="640" y="148" text-anchor="middle" fill="rgba(16,185,129,1)" font-family="system-ui" font-size="11" font-weight="700">Operational</text>
-          <text x="640" y="163" text-anchor="middle" fill="rgba(16,185,129,0.5)" font-family="system-ui" font-size="8">Site Coord</text>
-          <text x="640" y="285" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-family="system-ui" font-size="9">Hourly</text>
-          <!-- OODA circles -->
-          <circle cx="605" cy="110" r="14" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.4)" stroke-width="1" />
-          <text x="605" y="113" text-anchor="middle" fill="rgba(59,130,246,0.8)" font-family="system-ui" font-size="7" font-weight="600">O</text>
-          <circle cx="675" cy="110" r="14" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.4)" stroke-width="1" />
-          <text x="675" y="113" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-family="system-ui" font-size="7" font-weight="600">O</text>
-          <circle cx="605" cy="190" r="14" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.4)" stroke-width="1" />
-          <text x="605" y="193" text-anchor="middle" fill="rgba(16,185,129,0.8)" font-family="system-ui" font-size="7" font-weight="600">D</text>
-          <circle cx="675" cy="190" r="14" fill="rgba(250,204,21,0.1)" stroke="rgba(250,204,21,0.4)" stroke-width="1" />
-          <text x="675" y="193" text-anchor="middle" fill="rgba(250,204,21,0.8)" font-family="system-ui" font-size="7" font-weight="600">A</text>
+          <!-- ═══════════════════════════════════════════════════════════ -->
+          <!-- TIER 2: OPERATIONAL / SITE COORD  (cx=640, cy=260)        -->
+          <!-- ═══════════════════════════════════════════════════════════ -->
+          <rect x="570" y="230" width="140" height="60" rx="10" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.4)" stroke-width="2" />
+          <text x="640" y="256" text-anchor="middle" fill="rgba(16,185,129,1)" font-family="system-ui" font-size="14" font-weight="700">Operational</text>
+          <text x="640" y="275" text-anchor="middle" fill="rgba(16,185,129,0.5)" font-family="system-ui" font-size="10">Site Coord</text>
+          <text x="640" y="480" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-family="system-ui" font-size="11">Hourly</text>
+          <!-- Decide (top-left) -->
+          <circle cx="592" cy="205" r="26" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.35)" stroke-width="1.5" />
+          <text x="592" y="209" text-anchor="middle" fill="rgba(16,185,129,0.8)" font-family="system-ui" font-size="9" font-weight="600">Decide</text>
+          <!-- Act (top-right) -->
+          <circle cx="688" cy="205" r="26" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" />
+          <text x="688" y="209" text-anchor="middle" fill="rgba(250,204,21,0.8)" font-family="system-ui" font-size="9" font-weight="600">Act</text>
+          <!-- Orient (bottom-left) -->
+          <circle cx="592" cy="315" r="26" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5" />
+          <text x="592" y="319" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-family="system-ui" font-size="9" font-weight="600">Orient</text>
+          <!-- Observe (bottom-right) -->
+          <circle cx="688" cy="315" r="26" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.35)" stroke-width="1.5" />
+          <text x="688" y="319" text-anchor="middle" fill="rgba(59,130,246,0.8)" font-family="system-ui" font-size="9" font-weight="600">Observe</text>
           <!-- OODA loop arrows -->
-          <path d="M619,110 L661,110" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M675,124 L675,176" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M661,190 L619,190" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M605,176 L605,124" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <text x="605" y="220" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Observe</text>
-          <text x="675" y="220" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Orient</text>
-          <text x="605" y="96" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Decide</text>
-          <text x="675" y="96" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Act</text>
+          <path d="M662,315 L618,315" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M592,289 L592,231" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M618,205 L662,205" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M688,231 L688,289" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
 
-          <!-- ═══════════════════════════════════════════════════ -->
-          <!-- TIER 1: EXECUTION / SITE & ROLE  (cx=865) -->
-          <!-- ═══════════════════════════════════════════════════ -->
-          <rect x="805" y="125" width="120" height="50" rx="8" fill="rgba(250,204,21,0.07)" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" />
-          <text x="865" y="148" text-anchor="middle" fill="rgba(250,204,21,1)" font-family="system-ui" font-size="11" font-weight="700">Execution</text>
-          <text x="865" y="163" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-family="system-ui" font-size="8">Site &amp; Role</text>
-          <text x="865" y="285" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-family="system-ui" font-size="9">&lt;10ms</text>
-          <!-- OODA circles -->
-          <circle cx="830" cy="110" r="14" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.4)" stroke-width="1" />
-          <text x="830" y="113" text-anchor="middle" fill="rgba(59,130,246,0.8)" font-family="system-ui" font-size="7" font-weight="600">O</text>
-          <circle cx="900" cy="110" r="14" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.4)" stroke-width="1" />
-          <text x="900" y="113" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-family="system-ui" font-size="7" font-weight="600">O</text>
-          <circle cx="830" cy="190" r="14" fill="rgba(16,185,129,0.1)" stroke="rgba(16,185,129,0.4)" stroke-width="1" />
-          <text x="830" y="193" text-anchor="middle" fill="rgba(16,185,129,0.8)" font-family="system-ui" font-size="7" font-weight="600">D</text>
-          <circle cx="900" cy="190" r="14" fill="rgba(250,204,21,0.1)" stroke="rgba(250,204,21,0.4)" stroke-width="1" />
-          <text x="900" y="193" text-anchor="middle" fill="rgba(250,204,21,0.8)" font-family="system-ui" font-size="7" font-weight="600">A</text>
+          <!-- ═══════════════════════════════════════════════════════════ -->
+          <!-- TIER 1: EXECUTION / SITE & ROLE  (cx=860, cy=260)         -->
+          <!-- ═══════════════════════════════════════════════════════════ -->
+          <rect x="790" y="230" width="140" height="60" rx="10" fill="rgba(250,204,21,0.07)" stroke="rgba(250,204,21,0.4)" stroke-width="2" />
+          <text x="860" y="256" text-anchor="middle" fill="rgba(250,204,21,1)" font-family="system-ui" font-size="14" font-weight="700">Execution</text>
+          <text x="860" y="275" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-family="system-ui" font-size="10">Site &amp; Role</text>
+          <text x="860" y="480" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-family="system-ui" font-size="11">&lt;10ms</text>
+          <!-- Decide (top-left) -->
+          <circle cx="812" cy="205" r="26" fill="rgba(16,185,129,0.08)" stroke="rgba(16,185,129,0.35)" stroke-width="1.5" />
+          <text x="812" y="209" text-anchor="middle" fill="rgba(16,185,129,0.8)" font-family="system-ui" font-size="9" font-weight="600">Decide</text>
+          <!-- Act (top-right) -->
+          <circle cx="908" cy="205" r="26" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" />
+          <text x="908" y="209" text-anchor="middle" fill="rgba(250,204,21,0.8)" font-family="system-ui" font-size="9" font-weight="600">Act</text>
+          <!-- Orient (bottom-left) -->
+          <circle cx="812" cy="315" r="26" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5" />
+          <text x="812" y="319" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-family="system-ui" font-size="9" font-weight="600">Orient</text>
+          <!-- Observe (bottom-right) -->
+          <circle cx="908" cy="315" r="26" fill="rgba(59,130,246,0.08)" stroke="rgba(59,130,246,0.35)" stroke-width="1.5" />
+          <text x="908" y="319" text-anchor="middle" fill="rgba(59,130,246,0.8)" font-family="system-ui" font-size="9" font-weight="600">Observe</text>
           <!-- OODA loop arrows -->
-          <path d="M844,110 L886,110" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M900,124 L900,176" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M886,190 L844,190" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <path d="M830,176 L830,124" stroke="rgba(156,163,175,0.3)" stroke-width="1" marker-end="url(#aO)" />
-          <text x="830" y="220" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Observe</text>
-          <text x="900" y="220" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Orient</text>
-          <text x="830" y="96" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Decide</text>
-          <text x="900" y="96" text-anchor="middle" fill="rgba(156,163,175,0.35)" font-family="system-ui" font-size="6">Act</text>
+          <path d="M882,315 L838,315" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M812,289 L812,231" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M838,205 L882,205" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
+          <path d="M908,231 L908,289" stroke="rgba(156,163,175,0.35)" stroke-width="1.5" marker-end="url(#aO)" />
 
-          <!-- OODA Legend -->
-          <text x="530" y="250" text-anchor="middle" fill="rgba(156,163,175,0.4)" font-family="system-ui" font-size="7">O = Observe &middot; O = Orient &middot; D = Decide &middot; A = Act &mdash; every agent, every tier, every cycle</text>
-          <!-- RL note -->
-          <text x="530" y="265" text-anchor="middle" fill="rgba(168,85,247,0.4)" font-family="system-ui" font-size="7" font-style="italic">Outcomes feed back as reinforcement learning signal &mdash; human overrides accelerate improvement</text>
+          <!-- ═══ LEGEND & RL NOTE ═══ -->
+          <text x="550" y="430" text-anchor="middle" fill="rgba(156,163,175,0.4)" font-family="system-ui" font-size="11">Every agent at every tier cycles: Observe &#8594; Orient &#8594; Decide &#8594; Act</text>
+          <text x="550" y="450" text-anchor="middle" fill="rgba(168,85,247,0.45)" font-family="system-ui" font-size="11" font-style="italic">Outcomes feed back as reinforcement learning signal &mdash; human overrides accelerate improvement</text>
         </svg>
       </div>
 
