@@ -103,19 +103,18 @@ const capabilities = [
             </defs>
 
             <!-- Perfect circle (r=150, center at 200,200) -->
-            <!-- Four arc segments ~45° each, halfway between OODA boxes -->
-            <!-- Observe→Orient: from ~22.5° to ~67.5° (top-right quadrant) -->
-            <path d="M257,62 A150,150 0 0,1 330,130" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
-            <!-- Orient→Decide: from ~112.5° to ~157.5° (bottom-right quadrant) -->
-            <path d="M338,268 A150,150 0 0,1 262,338" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
-            <!-- Decide→Act: from ~202.5° to ~247.5° (bottom-left quadrant) -->
-            <path d="M143,338 A150,150 0 0,1 68,270" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
-            <!-- Act→Observe: from ~292.5° to ~337.5° (top-left quadrant) -->
-            <path d="M62,132 A150,150 0 0,1 138,60" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
+            <!-- Four arc segments ~40°, centered between OODA boxes with equal gaps -->
+            <!-- Observe→Orient: 30° to 60° -->
+            <path d="M270,75 A150,150 0 0,1 320,145" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
+            <!-- Orient→Decide: 120° to 150° -->
+            <path d="M325,260 A150,150 0 0,1 272,328" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
+            <!-- Decide→Act: 210° to 240° -->
+            <path d="M130,325 A150,150 0 0,1 75,258" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
+            <!-- Act→Observe: 300° to 330° -->
+            <path d="M75,140 A150,150 0 0,1 128,72" fill="none" stroke="rgba(250,204,21,0.4)" stroke-width="2" marker-end="url(#ooda-arrow)" />
 
-            <!-- Center: Velocity label -->
-            <text x="200" y="194" text-anchor="middle" fill="rgba(250,204,21,0.6)" font-family="system-ui" font-size="12" font-weight="700" letter-spacing="3">VELOCITY</text>
-            <text x="200" y="212" text-anchor="middle" fill="rgba(250,204,21,0.6)" font-family="system-ui" font-size="12" font-weight="700" letter-spacing="3">CREATES VALUE</text>
+            <!-- Center label -->
+            <text x="200" y="195" text-anchor="middle" fill="rgba(250,204,21,0.8)" font-family="system-ui" font-size="11" font-weight="700" letter-spacing="2.5">VELOCITY CREATES VALUE</text>
 
             <!-- Observe (top) -->
             <rect x="135" y="15" width="130" height="48" rx="10" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5" />
@@ -138,8 +137,7 @@ const capabilities = [
             <text x="52" y="213" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-family="system-ui" font-size="8">Execute &middot; Learn</text>
 
             <!-- Feedback inner text -->
-            <text x="200" y="168" text-anchor="middle" fill="rgba(168,85,247,0.3)" font-family="system-ui" font-size="8" font-style="italic">Feedback &amp; coaching</text>
-            <text x="200" y="236" text-anchor="middle" fill="rgba(168,85,247,0.3)" font-family="system-ui" font-size="8" font-style="italic">refine the loop</text>
+            <text x="200" y="215" text-anchor="middle" fill="rgba(168,85,247,0.6)" font-family="system-ui" font-size="8" font-style="italic">Feedback &amp; coaching refine the loop</text>
           </svg>
         </div>
 
