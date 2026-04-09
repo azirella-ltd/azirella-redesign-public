@@ -106,9 +106,9 @@ import CTA from '../components/sections/CTA.astro';
       <div class="mx-auto max-w-4xl">
         <h2 class="text-3xl font-medium text-gray-300 text-center">Platform Architecture</h2>
         <p class="mt-4 text-center text-gray-400 max-w-2xl mx-auto">
-          Four decision tiers cascade context, guardrails, and targets downward while feeding outcomes and insights upward.
+          Four decision tiers cascade context, targets, and guardrails downward while feeding escalation and feedback upward.
           From strategic network design through tactical planning, operational coordination, and sub-second
-          execution — every layer is connected by a unified data model and integration fabric.
+          execution — every layer is connected by a unified data model, experiential knowledge layer, and integration fabric.
         </p>
 
         <div class="mx-auto mt-12 max-w-4xl">
@@ -131,7 +131,7 @@ import CTA from '../components/sections/CTA.astro';
               <path d="M4 14 L10 0 L16 14" stroke="rgba(196,181,253,0.5)" stroke-width="1.5" fill="none" />
             </svg>
             <div class="absolute right-0 top-1/2 -translate-y-1/2 rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-primary-400/70">
-              Feedback &amp; Outcomes
+              Escalation &amp; Feedback
             </div>
           </div>
 
@@ -205,7 +205,7 @@ import CTA from '../components/sections/CTA.astro';
             <!-- LAYER 4: Design/IBP/S&OP — Strategic -->
             <div class="rounded-xl bg-white/[0.05] p-3 ring-1 ring-white/[0.08]">
               <div class="text-center">
-                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Strategic &middot; Network &middot; Weekly</div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Strategic / Network &middot; Weekly</div>
               </div>
               <div class="mt-2 flex items-baseline justify-center gap-3 text-xs font-bold text-white">
                 <span>Design</span><span class="text-gray-500">&middot;</span>
@@ -232,7 +232,7 @@ import CTA from '../components/sections/CTA.astro';
             <!-- LAYER 3: Tactical — Network -->
             <div class="rounded-xl bg-white/[0.05] p-3 ring-1 ring-white/[0.08]">
               <div class="text-center">
-                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Tactical &middot; Network &middot; Daily</div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Tactical / Network &middot; Daily</div>
               </div>
               <div class="mt-2 flex items-stretch gap-2">
                 <!-- Forecast box (20% width) -->
@@ -283,7 +283,7 @@ import CTA from '../components/sections/CTA.astro';
             <!-- LAYER 2: Operational — Site -->
             <div class="rounded-xl bg-white/[0.05] p-3 ring-1 ring-white/[0.08]">
               <div class="text-center">
-                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Operational &middot; Site &middot; Shift</div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Operational / Site Coordination &middot; Hourly</div>
               </div>
               <div class="mt-2 flex flex-wrap justify-center gap-x-4 gap-y-1 text-[9px] text-gray-400">
                 <span>Cross-Function Trade-Offs</span>
@@ -355,7 +355,7 @@ import CTA from '../components/sections/CTA.astro';
             <!-- LAYER 1: Execution — Agent Hive -->
             <div class="rounded-xl bg-white/[0.05] p-3 ring-1 ring-white/[0.08]">
               <div class="text-center">
-                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Execution &middot; Function &middot; Hour</div>
+                <div class="text-xs font-semibold uppercase tracking-wider text-accent-400">Execution / Site &amp; Role &middot; &lt;10ms</div>
               </div>
               <div class="mt-2 flex items-center justify-center gap-1.5">
                 <svg class="h-3 w-3 text-amber-400/70" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l5.196 3v6L12 14 6.804 11V5L12 2zm-6.5 9.5L.304 14.5v6L5.5 23.5l5.196-3v-6L5.5 11.5zm13 0l-5.196 3v6l5.196 3 5.196-3v-6l-5.196-3z"/></svg>
@@ -364,10 +364,10 @@ import CTA from '../components/sections/CTA.astro';
                 </div>
               </div>
               <div class="mt-1 text-center text-[9px] text-gray-400">
-                &lt;10ms &middot; A2A Protocol
+                &lt;10ms &middot; Agent-to-Agent Communication
               </div>
 
-              <!-- Hive SVG: touching honeycomb TRM agents -->
+              <!-- Hive SVG: touching honeycomb agents -->
               <div class="relative mx-auto mt-2 max-w-2xl">
                 <svg viewBox="0 0 700 80" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
                   <!-- Row 1: 6 pointy-top hexagons (y=23), sharing edges -->
@@ -410,7 +410,35 @@ import CTA from '../components/sections/CTA.astro';
               </div>
             </div>
 
-            <!-- Bidirectional: Execution <-> Data Model -->
+            <!-- Bidirectional: Execution <-> EK -->
+            <div class="flex justify-center py-0.5">
+              <svg class="h-5 w-48" viewBox="0 0 192 20" fill="none">
+                <path d="M48 0 L48 14" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M44 10 L48 17 L52 10" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M96 0 L96 14" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M92 10 L96 17 L100 10" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M144 0 L144 14" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M140 10 L144 17 L148 10" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
+                <path d="M64 20 L64 6" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M60 11 L64 4 L68 11" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M112 20 L112 6" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M108 11 L112 4 L116 11" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+                <path d="M160 20 L160 6" stroke="rgba(196,181,253,0.3)" stroke-width="1" stroke-dasharray="3 2" /><path d="M156 11 L160 4 L164 11" stroke="rgba(196,181,253,0.3)" stroke-width="1" fill="none" />
+              </svg>
+            </div>
+
+            <!-- EXPERIENTIAL KNOWLEDGE LAYER -->
+            <div class="rounded-xl bg-emerald-500/[0.05] p-3 ring-1 ring-emerald-500/20">
+              <div class="text-center">
+                <div class="text-xs font-semibold uppercase tracking-wider text-emerald-400">Experiential Knowledge</div>
+              </div>
+              <div class="mt-1 text-center text-[9px] text-gray-400">
+                Override Capture &middot; Pattern Detection &middot; GENUINE vs COMPENSATING Classification &middot; Agent Training Integration
+              </div>
+              <div class="mt-2 flex flex-wrap justify-center gap-x-3 gap-y-1 text-[8px]">
+                <span class="rounded-full bg-emerald-500/10 px-2 py-0.5 text-emerald-400 ring-1 ring-emerald-500/20">State Augmentation</span>
+                <span class="rounded-full bg-emerald-500/10 px-2 py-0.5 text-emerald-400 ring-1 ring-emerald-500/20">Reward Shaping</span>
+                <span class="rounded-full bg-emerald-500/10 px-2 py-0.5 text-emerald-400 ring-1 ring-emerald-500/20">Likelihood Calibration</span>
+                <span class="rounded-full bg-emerald-500/10 px-2 py-0.5 text-emerald-400 ring-1 ring-emerald-500/20">Simulation Modifiers</span>
+              </div>
+            </div>
+
+            <!-- Bidirectional: EK <-> Data Model -->
             <div class="flex justify-center py-0.5">
               <svg class="h-5 w-48" viewBox="0 0 192 20" fill="none">
                 <path d="M48 0 L48 14" stroke="rgba(250,204,21,0.4)" stroke-width="1" /><path d="M44 10 L48 17 L52 10" stroke="rgba(250,204,21,0.4)" stroke-width="1" fill="none" />
@@ -559,7 +587,11 @@ import CTA from '../components/sections/CTA.astro';
               </span>
               <span class="flex items-center gap-1.5">
                 <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent-400/70"></span>
-                Context engine (docs &middot; talk &middot; email)
+                Context engine (5 input channels)
+              </span>
+              <span class="flex items-center gap-1.5">
+                <span class="inline-block h-1.5 w-1.5 rounded-full bg-emerald-400"></span>
+                Experiential knowledge layer
               </span>
               <span class="flex items-center gap-1.5">
                 <svg class="h-3 w-5" viewBox="0 0 20 12" fill="none"><path d="M2 6 L18 6" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" /><path d="M14 3 L18 6 L14 9" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" fill="none" /><path d="M6 3 L2 6 L6 9" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" fill="none" /></svg>
@@ -567,7 +599,7 @@ import CTA from '../components/sections/CTA.astro';
               </span>
               <span class="flex items-center gap-1.5">
               <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent-400"></span>
-                5 tiers &middot; 11 agents &middot; 20-35% cost reduction
+                4 decision tiers &middot; 11 agents &middot; 20-35% cost reduction
               </span>
             </div>
           </div>
@@ -596,7 +628,7 @@ import CTA from '../components/sections/CTA.astro';
             <rect x="110" y="18" width="8" height="59" rx="4" fill="rgba(168,85,247,0.4)"/>
             <text x="140" y="38" fill="#c084fc" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">TIER 3 - STRATEGIC</text>
             <text x="140" y="56" fill="white" font-size="14" font-weight="700" font-family="system-ui">Simulation-Based Scenario Planning</text>
-            <text x="140" y="73" fill="#9ca3af" font-size="11" font-family="system-ui">Digital twins, stochastic models, Monte Carlo rollouts, what-if analysis</text>
+            <text x="140" y="73" fill="#9ca3af" font-size="11" font-family="system-ui">Digital twins, stochastic models, scenario simulation, what-if analysis</text>
             <!-- Icon -->
             <g transform="translate(680, 30)">
               <circle cx="15" cy="15" r="14" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.3)" stroke-width="1"/>
