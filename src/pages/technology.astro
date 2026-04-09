@@ -113,20 +113,20 @@ import CTA from '../components/sections/CTA.astro';
 
         <div class="mx-auto mt-12 max-w-4xl">
           <div class="relative">
-          <!-- LEFT: Context & Guardrails flowing DOWN (Context Engine middle → Data Model middle) -->
-          <div class="pointer-events-none absolute -left-2 hidden w-28 lg:block" style="top: 14%; bottom: 22%;">
-            <svg class="absolute left-12 top-0 h-full" width="20" viewBox="0 0 20 500" preserveAspectRatio="none" fill="none">
+          <!-- LEFT: Context, Guardrails, & Targets flowing DOWN -->
+          <div class="pointer-events-none absolute -left-2 hidden w-32 lg:block" style="top: 14%; bottom: 22%;">
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 -rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-accent-400/70">
+              Context, Guardrails, &amp; Targets
+            </div>
+            <svg class="absolute right-0 top-0 h-full" width="20" viewBox="0 0 20 500" preserveAspectRatio="none" fill="none">
               <path d="M10 0 L10 490" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" />
               <path d="M4 482 L10 496 L16 482" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none" />
             </svg>
-            <div class="absolute left-0 top-1/2 -translate-y-1/2 -rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-accent-400/70">
-              Context &amp; Guardrails
-            </div>
           </div>
 
-          <!-- RIGHT: Feedback & Outcomes flowing UP (Data Model middle → Context Engine middle) -->
-          <div class="pointer-events-none absolute -right-2 hidden w-28 lg:block" style="top: 14%; bottom: 22%;">
-            <svg class="absolute right-12 top-0 h-full" width="20" viewBox="0 0 20 500" preserveAspectRatio="none" fill="none">
+          <!-- RIGHT: Escalation & Feedback flowing UP -->
+          <div class="pointer-events-none absolute -right-2 hidden w-32 lg:block" style="top: 14%; bottom: 22%;">
+            <svg class="absolute left-0 top-0 h-full" width="20" viewBox="0 0 20 500" preserveAspectRatio="none" fill="none">
               <path d="M10 496 L10 6" stroke="rgba(196,181,253,0.35)" stroke-width="1.5" />
               <path d="M4 14 L10 0 L16 14" stroke="rgba(196,181,253,0.5)" stroke-width="1.5" fill="none" />
             </svg>
@@ -591,11 +591,11 @@ import CTA from '../components/sections/CTA.astro';
             <div class="mt-5 flex flex-wrap items-center justify-center gap-x-5 gap-y-2 text-[11px] text-gray-400">
               <span class="flex items-center gap-1.5">
                 <svg class="h-3 w-5" viewBox="0 0 20 12" fill="none"><path d="M10 0 L10 8" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" /><path d="M7 5 L10 10 L13 5" stroke="rgba(250,204,21,0.7)" stroke-width="1.5" fill="none" /></svg>
-                Context &amp; guardrails down
+                Context, guardrails, &amp; targets down
               </span>
               <span class="flex items-center gap-1.5">
                 <svg class="h-3 w-5" viewBox="0 0 20 12" fill="none"><path d="M10 12 L10 4" stroke="rgba(196,181,253,0.7)" stroke-width="1.5" stroke-dasharray="3 2" /><path d="M7 7 L10 2 L13 7" stroke="rgba(196,181,253,0.7)" stroke-width="1.5" fill="none" /></svg>
-                Feedback &amp; outcomes up
+                Escalation &amp; feedback up
               </span>
               <span class="flex items-center gap-1.5">
                 <span class="inline-block h-1.5 w-1.5 rounded-full bg-accent-400/70"></span>
