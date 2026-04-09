@@ -113,35 +113,36 @@ import CTA from '../components/sections/CTA.astro';
 
         <div class="mx-auto mt-12 max-w-4xl">
           <div class="relative">
-          <!-- LEFT: Text then Arrow, both outside the tier boxes -->
-          <!-- Text: rotated, far left -->
-          <div class="pointer-events-none absolute hidden lg:block" style="top: 14%; bottom: 22%; left: -80px; width: 16px;">
-            <svg class="absolute left-0 top-0 h-full w-full" viewBox="0 0 16 500" preserveAspectRatio="none" fill="none">
-              <path d="M8 0 L8 490" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" />
-              <path d="M3 482 L8 496 L13 482" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none" />
-            </svg>
-          </div>
-          <div class="pointer-events-none absolute hidden lg:block" style="top: 14%; bottom: 22%; left: -100px; width: 16px;">
-            <div class="absolute left-0 top-1/2 -translate-y-1/2 -rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-accent-400/70">
-              Context, Guardrails, &amp; Targets
-            </div>
-          </div>
-
-          <!-- RIGHT: Arrow then Text, both outside the tier boxes -->
-          <div class="pointer-events-none absolute hidden lg:block" style="top: 14%; bottom: 22%; right: -80px; width: 16px;">
-            <svg class="absolute left-0 top-0 h-full w-full" viewBox="0 0 16 500" preserveAspectRatio="none" fill="none">
-              <path d="M8 496 L8 6" stroke="rgba(196,181,253,0.35)" stroke-width="1.5" />
-              <path d="M3 14 L8 0 L13 14" stroke="rgba(196,181,253,0.5)" stroke-width="1.5" fill="none" />
-            </svg>
-          </div>
-          <div class="pointer-events-none absolute hidden lg:block" style="top: 14%; bottom: 22%; right: -100px; width: 16px;">
-            <div class="absolute right-0 top-1/2 -translate-y-1/2 rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-primary-400/70">
-              Escalation &amp; Feedback
-            </div>
-          </div>
+          <!-- Sidebar arrows and labels are positioned inside the mx-auto max-w-3xl container below -->
 
           <!-- TIER CONTENT -->
-          <div class="mx-auto max-w-3xl">
+          <div class="mx-auto max-w-3xl relative">
+
+            <!-- LEFT: Yellow arrow 5px outside boxes, text 5px outside arrow -->
+            <div class="pointer-events-none absolute hidden lg:flex items-stretch" style="top: 24%; bottom: 12%; right: calc(100% + 5px);">
+              <div class="flex items-center pr-[5px]">
+                <div class="-rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-accent-400/70">
+                  Context, Guardrails, &amp; Targets
+                </div>
+              </div>
+              <svg width="12" class="h-full shrink-0" viewBox="0 0 12 500" preserveAspectRatio="none" fill="none">
+                <path d="M6 0 L6 490" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" />
+                <path d="M2 482 L6 496 L10 482" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none" />
+              </svg>
+            </div>
+
+            <!-- RIGHT: Purple arrow 5px outside boxes, text 5px outside arrow -->
+            <div class="pointer-events-none absolute hidden lg:flex items-stretch" style="top: 24%; bottom: 12%; left: calc(100% + 5px);">
+              <svg width="12" class="h-full shrink-0" viewBox="0 0 12 500" preserveAspectRatio="none" fill="none">
+                <path d="M6 496 L6 6" stroke="rgba(196,181,253,0.35)" stroke-width="1.5" />
+                <path d="M2 14 L6 0 L10 14" stroke="rgba(196,181,253,0.5)" stroke-width="1.5" fill="none" />
+              </svg>
+              <div class="flex items-center pl-[5px]">
+                <div class="rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-primary-400/70">
+                  Escalation &amp; Feedback
+                </div>
+              </div>
+            </div>
 
             <!-- CONTEXT ENGINE — Five Input Channels -->
             <div class="mb-2">
