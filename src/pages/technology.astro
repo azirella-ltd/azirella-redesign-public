@@ -113,27 +113,28 @@ import CTA from '../components/sections/CTA.astro';
 
         <div class="mx-auto mt-12 max-w-4xl">
           <div class="relative">
-          <!-- LEFT: Text | gap | Arrow — all outside the tier boxes -->
-          <div class="pointer-events-none absolute hidden lg:block" style="top: 14%; bottom: 22%; left: -120px; width: 110px;">
-            <!-- Text on the far left -->
-            <div class="absolute left-0 top-1/2 -translate-y-1/2 -rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-accent-400/70">
-              Context, Guardrails, &amp; Targets
-            </div>
-            <!-- Arrow on the right edge, just outside the tier boxes -->
-            <svg class="absolute right-0 top-0 h-full" width="16" viewBox="0 0 16 500" preserveAspectRatio="none" fill="none">
+          <!-- LEFT: Text then Arrow, both outside the tier boxes -->
+          <!-- Text: rotated, far left -->
+          <div class="pointer-events-none absolute hidden lg:block" style="top: 14%; bottom: 22%; left: -80px; width: 16px;">
+            <svg class="absolute left-0 top-0 h-full w-full" viewBox="0 0 16 500" preserveAspectRatio="none" fill="none">
               <path d="M8 0 L8 490" stroke="rgba(250,204,21,0.35)" stroke-width="1.5" />
               <path d="M3 482 L8 496 L13 482" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none" />
             </svg>
           </div>
+          <div class="pointer-events-none absolute hidden lg:block" style="top: 14%; bottom: 22%; left: -100px; width: 16px;">
+            <div class="absolute left-0 top-1/2 -translate-y-1/2 -rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-accent-400/70">
+              Context, Guardrails, &amp; Targets
+            </div>
+          </div>
 
-          <!-- RIGHT: Arrow | gap | Text — all outside the tier boxes -->
-          <div class="pointer-events-none absolute hidden lg:block" style="top: 14%; bottom: 22%; right: -120px; width: 110px;">
-            <!-- Arrow on the left edge, just outside the tier boxes -->
-            <svg class="absolute left-0 top-0 h-full" width="16" viewBox="0 0 16 500" preserveAspectRatio="none" fill="none">
+          <!-- RIGHT: Arrow then Text, both outside the tier boxes -->
+          <div class="pointer-events-none absolute hidden lg:block" style="top: 14%; bottom: 22%; right: -80px; width: 16px;">
+            <svg class="absolute left-0 top-0 h-full w-full" viewBox="0 0 16 500" preserveAspectRatio="none" fill="none">
               <path d="M8 496 L8 6" stroke="rgba(196,181,253,0.35)" stroke-width="1.5" />
               <path d="M3 14 L8 0 L13 14" stroke="rgba(196,181,253,0.5)" stroke-width="1.5" fill="none" />
             </svg>
-            <!-- Text on the far right -->
+          </div>
+          <div class="pointer-events-none absolute hidden lg:block" style="top: 14%; bottom: 22%; right: -100px; width: 16px;">
             <div class="absolute right-0 top-1/2 -translate-y-1/2 rotate-90 whitespace-nowrap text-[10px] font-semibold uppercase tracking-widest text-primary-400/70">
               Escalation &amp; Feedback
             </div>
