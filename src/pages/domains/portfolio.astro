@@ -1,0 +1,123 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Portfolio & Lifecycle — Decision Domain"
+  description="NPI launch, phase-in/phase-out curves, EOL sequencing, and cannibalization — decided against the same world model that drives supply and production."
+>
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="container-wide relative pt-16 pb-12 sm:pt-20 sm:pb-16">
+      <div class="mx-auto max-w-3xl">
+        <a href="/domains" class="text-sm font-medium text-primary-600 hover:text-primary-700">← All decision domains</a>
+        <div class="mt-4 flex items-center gap-3">
+          <h1 class="text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Portfolio &amp; Lifecycle</h1>
+          <span class="inline-flex items-center rounded-full bg-surface-50 px-2.5 py-1 text-xs font-medium text-ink-500 ring-1 ring-gray-200">Roadmap</span>
+        </div>
+        <p class="mt-6 text-lg text-ink-700">
+          NPI launch planning. Phase-in and phase-out curves. Cannibalization. EOL sequencing.
+          Decisions that live on a quarters-to-years horizon but cascade all the way down to
+          next week's replenishment order.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl space-y-10">
+        <div>
+          <h2 class="text-2xl font-semibold text-ink-900">What makes this a distinct decision domain</h2>
+          <p class="mt-4 text-base text-ink-700">
+            The state variables are shared with supply and demand — inventory, capacity, lifecycle
+            states — but portfolio introduces decision variables those domains don't carry: launch date,
+            phase-out curve, assortment, strategic fit. The exogenous information is also different:
+            competitor launches, category-level elasticity, trade events, strategic roadmap signals.
+            The objective function shifts from cost–service balance to NPV, market share, and portfolio coherence.
+          </p>
+          <p class="mt-4 text-base text-ink-700">
+            The policy class is DLA with stochastic lookahead — scenario-based planning over
+            multi-year horizons with monthly re-planning cycles.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-semibold text-ink-900">Why it belongs on the same platform</h2>
+          <p class="mt-4 text-base text-ink-700">
+            An NPI launch without capacity checks, long-lead component availability, and distribution
+            feasibility is fantasy. Every planning vendor that tried to bolt on demand-side planning as
+            a separate product ended up with integration debt and customers using spreadsheets between
+            the two. On Autonomy, portfolio decisions propagate into the same
+            <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">world model</a>
+            that supply and production plan against — so an unfeasible launch is flagged before it's committed.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-sm font-semibold text-primary-600 uppercase tracking-wider">Roadmap</p>
+          <p class="mt-2 text-base text-ink-700">
+            Portfolio & Lifecycle is on the roadmap. Production rollout sequences after transport
+            and production scheduling. Design partners wanted.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intersections -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-2xl font-semibold tracking-tight text-ink-900">This plane intersects with</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-center text-sm text-ink-600">
+          Where the collaboration contract lives — not an integration project.
+        </p>
+
+        <div class="mt-8 space-y-3">
+          <a href="/platform/intersections#portfolio-supply" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Portfolio × Supply Planning</p>
+                <p class="mt-1 text-sm text-ink-600">Launch calendars need capacity and long-lead component feasibility.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-accent-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-accent-700 ring-1 ring-accent-200">Hierarchical</span>
+            </div>
+          </a>
+          <a href="/platform/intersections#portfolio-demand-shaping" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Portfolio × Demand Shaping</p>
+                <p class="mt-1 text-sm text-ink-600">Launch-window promo eligibility and launch lift curves.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Peer</span>
+            </div>
+          </a>
+          <a href="/platform/intersections#portfolio-warehouse" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Portfolio × Warehouse</p>
+                <p class="mt-1 text-sm text-ink-600">SKU lifecycle changes reshape slot economy and pick-face design.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-emerald-700 ring-1 ring-emerald-200">Hub</span>
+            </div>
+          </a>
+        </div>
+
+        <p class="mt-8 text-center text-sm">
+          <a href="/platform/intersections" class="font-medium text-primary-600 hover:text-primary-700">See all intersection contracts →</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CTA
+    title="Interested in Portfolio planning as a design partner?"
+    description="Shape the policy modules, governance surface, and KPIs for the domain as it goes from roadmap to live."
+    primaryLabel="Get in touch"
+    primaryHref="/contact"
+    secondaryLabel="Read about the world model"
+    secondaryHref="/platform/world-model"
+  />
+</PageLayout>

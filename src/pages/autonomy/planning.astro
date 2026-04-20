@@ -5,89 +5,91 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Demand & Supply Planning"
-  description="AWS SC-compliant demand planning, supply planning, MPS/MRP, and inventory optimization with stochastic capabilities."
+  description="AWS SC-compliant demand planning, supply planning, MPS/MRP, and inventory optimization — all running on the shared world model and surfaced in one Decision Stream."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[480px] w-[480px] rounded-full bg-primary-500/10 blur-3xl"></div>
+    <div class="container-wide pt-14 pb-10 sm:pt-20 sm:pb-14 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
-        <h1 class="mt-4 text-4xl font-medium tracking-tight text-gray-300">Demand & Supply Planning</h1>
-        <p class="mt-4 text-lg text-gray-400">
+        <a href="/autonomy" class="text-sm font-medium text-primary-700 hover:text-primary-600">&larr; Back to Autonomy</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Domains</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Demand &amp; Supply Planning</h1>
+        <p class="mt-4 text-lg text-ink-700">
           End-to-end planning from demand forecasting through supply plan generation,
-          built on the AWS Supply Chain 3-step process.
+          built on the AWS Supply Chain 3-step process and executed by agents under
+          <a href="/aiio" class="text-primary-700 underline-offset-2 hover:underline">AIIO</a>.
+          Two of the <a href="/domains" class="text-primary-700 underline-offset-2 hover:underline">six decision domains</a> Autonomy covers.
         </p>
+
+        <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"By 2026, 75% of large enterprises will have adopted AI-augmented planning... moving from deterministic to probabilistic planning."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+            — <span class="font-medium text-ink-900">Tim Payne</span>, VP Analyst, Gartner
+          </footer>
+        </blockquote>
+
+        <blockquote class="mt-6 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"The biggest opportunity in supply chain planning isn't better algorithms — it's closing the gap between what the plan says and what actually happens on the ground."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+            — <span class="font-medium text-ink-900">Knut Alicke</span>, Partner, McKinsey
+            <span class="ml-2 text-xs text-ink-500">(McKinsey, "Autonomous supply chain planning for consumer goods companies," 2024)</span>
+          </footer>
+        </blockquote>
       </div>
     </div>
   </section>
 
-  <!-- Analyst Quotes -->
   <section class="section-padding bg-surface-50">
     <div class="container-narrow">
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"By 2026, 75% of large enterprises will have adopted AI-augmented planning... moving from deterministic to probabilistic planning."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Tim Payne</span>, VP Analyst, Gartner
-        </footer>
-      </blockquote>
-
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"The biggest opportunity in supply chain planning isn't better algorithms—it's closing the gap between what the plan says and what actually happens on the ground."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Knut Alicke</span>, Partner, McKinsey
-          <span class="ml-2 text-xs text-gray-600">(McKinsey, "Autonomous supply chain planning for consumer goods companies," 2024)</span>
-        </footer>
-      </blockquote>
-    </div>
-  </section>
-
-  <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>The AWS SC 3-Step Planning Process</h2>
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">The AWS SC 3-Step Planning Process</h2>
 
       <div class="mt-8 mb-6 not-prose">
         <svg viewBox="0 0 700 100" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
           <!-- Step 1 -->
           <rect x="10" y="10" width="180" height="50" rx="10" fill="rgba(59,130,246,0.25)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
-          <text x="100" y="32" text-anchor="middle" fill="white" font-size="13" font-weight="bold">1. Demand Processing</text>
-          <text x="100" y="50" text-anchor="middle" fill="#9ca3af" font-size="9">Aggregate &amp; time-phase demand</text>
+          <text x="100" y="32" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="bold">1. Demand Processing</text>
+          <text x="100" y="50" text-anchor="middle" fill="#475569" font-size="9">Aggregate &amp; time-phase demand</text>
           <!-- Arrow 1 -->
           <line x1="195" y1="35" x2="245" y2="35" stroke="#facc15" stroke-width="2"/>
           <polygon points="245,30 255,35 245,40" fill="#facc15"/>
           <!-- Step 2 -->
           <rect x="260" y="10" width="180" height="50" rx="10" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
-          <text x="350" y="32" text-anchor="middle" fill="white" font-size="13" font-weight="bold">2. Inventory Targets</text>
-          <text x="350" y="50" text-anchor="middle" fill="#9ca3af" font-size="9">Safety stock &amp; policy calc</text>
+          <text x="350" y="32" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="bold">2. Inventory Targets</text>
+          <text x="350" y="50" text-anchor="middle" fill="#475569" font-size="9">Safety stock &amp; policy calc</text>
           <!-- Arrow 2 -->
           <line x1="445" y1="35" x2="495" y2="35" stroke="#facc15" stroke-width="2"/>
           <polygon points="495,30 505,35 495,40" fill="#facc15"/>
           <!-- Step 3 -->
           <rect x="510" y="10" width="180" height="50" rx="10" fill="rgba(168,85,247,0.25)" stroke="rgba(168,85,247,0.7)" stroke-width="1.5"/>
-          <text x="600" y="32" text-anchor="middle" fill="white" font-size="13" font-weight="bold">3. Net Requirements</text>
-          <text x="600" y="50" text-anchor="middle" fill="#9ca3af" font-size="9">Netting, BOM explosion &amp; sourcing</text>
+          <text x="600" y="32" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="bold">3. Net Requirements</text>
+          <text x="600" y="50" text-anchor="middle" fill="#475569" font-size="9">Netting, BOM explosion &amp; sourcing</text>
         </svg>
       </div>
 
       <!-- Stat Cards Row -->
       <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">75%</div>
-          <p class="mt-2 text-sm text-gray-400">of enterprises adopting AI planning by 2026</p>
-          <p class="mt-1 text-xs text-gray-600">Gartner</p>
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+          <div class="text-3xl font-bold text-accent-700">75%</div>
+          <p class="mt-2 text-sm text-ink-700">of enterprises adopting AI planning by 2026</p>
+          <p class="mt-1 text-xs text-ink-500">Gartner</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">30-50%</div>
-          <p class="mt-2 text-sm text-gray-400">reduction in lost sales from better demand sensing</p>
-          <p class="mt-1 text-xs text-gray-600">McKinsey</p>
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+          <div class="text-3xl font-bold text-accent-700">30-50%</div>
+          <p class="mt-2 text-sm text-ink-700">reduction in lost sales from better demand sensing</p>
+          <p class="mt-1 text-xs text-ink-500">McKinsey</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">20-30%</div>
-          <p class="mt-2 text-sm text-gray-400">reduction in inventory carrying costs</p>
-          <p class="mt-1 text-xs text-gray-600">BCG</p>
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+          <div class="text-3xl font-bold text-accent-700">20-30%</div>
+          <p class="mt-2 text-sm text-ink-700">reduction in inventory carrying costs</p>
+          <p class="mt-1 text-xs text-ink-500">BCG</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">$2.8T</div>
-          <p class="mt-2 text-sm text-gray-400">global supply chain planning market by 2030</p>
-          <p class="mt-1 text-xs text-gray-600">Grand View Research</p>
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+          <div class="text-3xl font-bold text-accent-700">$2.8T</div>
+          <p class="mt-2 text-sm text-ink-700">global supply chain planning market by 2030</p>
+          <p class="mt-1 text-xs text-ink-500">Grand View Research</p>
         </div>
       </div>
 
@@ -117,29 +119,29 @@ import CTA from '../../components/sections/CTA.astro';
         <svg viewBox="0 0 700 140" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
           <!-- Card 1: Absolute Level -->
           <rect x="10" y="10" width="155" height="70" rx="8" fill="rgba(107,114,128,0.2)" stroke="rgba(107,114,128,0.5)" stroke-width="1.5"/>
-          <text x="87" y="35" text-anchor="middle" fill="white" font-size="11" font-weight="bold">Absolute Level</text>
-          <text x="87" y="52" text-anchor="middle" fill="#9ca3af" font-size="9">Fixed quantity</text>
-          <text x="87" y="66" text-anchor="middle" fill="#9ca3af" font-size="9">targets</text>
+          <text x="87" y="35" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="bold">Absolute Level</text>
+          <text x="87" y="52" text-anchor="middle" fill="#475569" font-size="9">Fixed quantity</text>
+          <text x="87" y="66" text-anchor="middle" fill="#475569" font-size="9">targets</text>
           <!-- Card 2: Days of Coverage (Demand) -->
           <rect x="180" y="10" width="155" height="70" rx="8" fill="rgba(59,130,246,0.2)" stroke="rgba(59,130,246,0.6)" stroke-width="1.5"/>
-          <text x="257" y="30" text-anchor="middle" fill="white" font-size="11" font-weight="bold">Days of Coverage</text>
-          <text x="257" y="46" text-anchor="middle" fill="#facc15" font-size="9">(Demand)</text>
-          <text x="257" y="62" text-anchor="middle" fill="#9ca3af" font-size="9">Based on actual demand</text>
+          <text x="257" y="30" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="bold">Days of Coverage</text>
+          <text x="257" y="46" text-anchor="middle" fill="#b45309" font-size="9">(Demand)</text>
+          <text x="257" y="62" text-anchor="middle" fill="#475569" font-size="9">Based on actual demand</text>
           <!-- Card 3: Days of Coverage (Forecast) -->
           <rect x="350" y="10" width="155" height="70" rx="8" fill="rgba(250,204,21,0.12)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
-          <text x="427" y="30" text-anchor="middle" fill="white" font-size="11" font-weight="bold">Days of Coverage</text>
-          <text x="427" y="46" text-anchor="middle" fill="#facc15" font-size="9">(Forecast)</text>
-          <text x="427" y="62" text-anchor="middle" fill="#9ca3af" font-size="9">Based on forecast data</text>
+          <text x="427" y="30" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="bold">Days of Coverage</text>
+          <text x="427" y="46" text-anchor="middle" fill="#b45309" font-size="9">(Forecast)</text>
+          <text x="427" y="62" text-anchor="middle" fill="#475569" font-size="9">Based on forecast data</text>
           <!-- Card 4: Service Level -->
           <rect x="520" y="10" width="155" height="70" rx="8" fill="rgba(168,85,247,0.2)" stroke="rgba(168,85,247,0.6)" stroke-width="1.5"/>
-          <text x="597" y="35" text-anchor="middle" fill="white" font-size="11" font-weight="bold">Service Level</text>
-          <text x="597" y="52" text-anchor="middle" fill="#9ca3af" font-size="9">Statistical safety stock</text>
-          <text x="597" y="66" text-anchor="middle" fill="#9ca3af" font-size="9">with z-score calc</text>
+          <text x="597" y="35" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="bold">Service Level</text>
+          <text x="597" y="52" text-anchor="middle" fill="#475569" font-size="9">Statistical safety stock</text>
+          <text x="597" y="66" text-anchor="middle" fill="#475569" font-size="9">with z-score calc</text>
           <!-- Arrow: Simple to Sophisticated -->
           <line x1="60" y1="105" x2="640" y2="105" stroke="rgba(168,85,247,0.5)" stroke-width="1.5"/>
           <polygon points="640,100 652,105 640,110" fill="rgba(168,85,247,0.7)"/>
-          <text x="60" y="125" fill="#9ca3af" font-size="10">Simple</text>
-          <text x="620" y="125" text-anchor="end" fill="#facc15" font-size="10">Sophisticated</text>
+          <text x="60" y="125" fill="#475569" font-size="10">Simple</text>
+          <text x="620" y="125" text-anchor="end" fill="#b45309" font-size="10">Sophisticated</text>
         </svg>
       </div>
 
@@ -156,22 +158,22 @@ import CTA from '../../components/sections/CTA.astro';
         <svg viewBox="0 0 700 160" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
           <!-- Gross Requirements -->
           <rect x="10" y="15" width="145" height="42" rx="8" fill="rgba(59,130,246,0.25)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
-          <text x="82" y="41" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Gross Requirements</text>
+          <text x="82" y="41" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="bold">Gross Requirements</text>
           <!-- Minus -->
           <text x="175" y="43" text-anchor="middle" fill="#facc15" font-size="22" font-weight="bold">-</text>
           <!-- On-hand Inventory -->
           <rect x="195" y="15" width="135" height="42" rx="8" fill="rgba(16,185,129,0.2)" stroke="rgba(16,185,129,0.6)" stroke-width="1.5"/>
-          <text x="262" y="41" text-anchor="middle" fill="white" font-size="12" font-weight="bold">On-hand Inventory</text>
+          <text x="262" y="41" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="bold">On-hand Inventory</text>
           <!-- Minus -->
           <text x="350" y="43" text-anchor="middle" fill="#facc15" font-size="22" font-weight="bold">-</text>
           <!-- Scheduled Receipts -->
           <rect x="370" y="15" width="145" height="42" rx="8" fill="rgba(16,185,129,0.2)" stroke="rgba(16,185,129,0.6)" stroke-width="1.5"/>
-          <text x="442" y="41" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Scheduled Receipts</text>
+          <text x="442" y="41" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="bold">Scheduled Receipts</text>
           <!-- Equals -->
           <text x="535" y="43" text-anchor="middle" fill="#facc15" font-size="22" font-weight="bold">=</text>
           <!-- Net Requirements -->
           <rect x="555" y="15" width="135" height="42" rx="8" fill="rgba(168,85,247,0.25)" stroke="rgba(168,85,247,0.7)" stroke-width="1.5"/>
-          <text x="622" y="41" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Net Requirements</text>
+          <text x="622" y="41" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="bold">Net Requirements</text>
           <!-- Branching arrow down from Net Requirements -->
           <line x1="622" y1="57" x2="622" y2="80" stroke="rgba(168,85,247,0.5)" stroke-width="1.5"/>
           <!-- Horizontal spread line -->
@@ -180,17 +182,17 @@ import CTA from '../../components/sections/CTA.astro';
           <line x1="540" y1="80" x2="540" y2="100" stroke="rgba(59,130,246,0.6)" stroke-width="1.5"/>
           <polygon points="535,100 540,108 545,100" fill="rgba(59,130,246,0.7)"/>
           <rect x="495" y="110" width="90" height="34" rx="7" fill="rgba(59,130,246,0.2)" stroke="rgba(59,130,246,0.6)" stroke-width="1.5"/>
-          <text x="540" y="132" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Buy</text>
+          <text x="540" y="132" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="bold">Buy</text>
           <!-- Branch to Transfer -->
           <line x1="622" y1="80" x2="622" y2="100" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
           <polygon points="617,100 622,108 627,100" fill="rgba(250,204,21,0.7)"/>
           <rect x="577" y="110" width="90" height="34" rx="7" fill="rgba(250,204,21,0.12)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
-          <text x="622" y="132" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Transfer</text>
+          <text x="622" y="132" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="bold">Transfer</text>
           <!-- Branch to Manufacture -->
           <line x1="690" y1="80" x2="690" y2="100" stroke="rgba(16,185,129,0.6)" stroke-width="1.5"/>
           <polygon points="685,100 690,108 695,100" fill="rgba(16,185,129,0.7)"/>
           <rect x="645" y="110" width="90" height="34" rx="7" fill="rgba(16,185,129,0.2)" stroke="rgba(16,185,129,0.6)" stroke-width="1.5"/>
-          <text x="690" y="132" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Manufacture</text>
+          <text x="690" y="132" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="bold">Manufacture</text>
         </svg>
       </div>
 
@@ -201,18 +203,18 @@ import CTA from '../../components/sections/CTA.astro';
         against available capacity and material constraints.
       </p>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"The shift from deterministic MPS to probabilistic planning is the most significant change in production planning in 30 years. Organizations that master this transition will have a fundamental competitive advantage."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Kaitlynn Sommers</span>, Senior Director Analyst, Gartner Supply Chain
+      <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+        <p class="text-base italic text-ink-900">"The shift from deterministic MPS to probabilistic planning is the most significant change in production planning in 30 years. Organizations that master this transition will have a fundamental competitive advantage."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+          — <span class="font-medium text-ink-900">Kaitlynn Sommers</span>, Senior Director Analyst, Gartner Supply Chain
         </footer>
       </blockquote>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"By interacting with planners, we get all of their knowledge and experience. The planner's implicit knowledge can be made into a standardized, explicit process."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Knut Alicke</span>, Partner, McKinsey &amp; Company
-          <span class="ml-2 text-xs text-gray-600">(McKinsey, "Beyond automation: How gen AI is reshaping supply chains," April 2025)</span>
+      <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+        <p class="text-base italic text-ink-900">"By interacting with planners, we get all of their knowledge and experience. The planner's implicit knowledge can be made into a standardized, explicit process."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+          — <span class="font-medium text-ink-900">Knut Alicke</span>, Partner, McKinsey &amp; Company
+          <span class="ml-2 text-xs text-ink-500">(McKinsey, "Beyond automation: How gen AI is reshaping supply chains," April 2025)</span>
         </footer>
       </blockquote>
 
@@ -223,79 +225,80 @@ import CTA from '../../components/sections/CTA.astro';
         FOQ, POQ, EOQ, MIN/MAX).
       </p>
 
-      <h2>Capacity Planning</h2>
-      <p>
+      <h2 class="mt-8 text-2xl font-semibold text-ink-900 sm:text-3xl">Capacity Planning</h2>
+      <p class="mt-4 text-base text-ink-700 leading-relaxed">
         Resource utilization analysis identifies bottlenecks before they become
         problems. Rough-cut capacity planning at the MPS level and detailed CRP
         at the MRP level ensure plans are feasible before release.
       </p>
+      </div>
     </div>
   </section>
 
   <!-- Industry Perspective -->
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-white">
     <div class="container-narrow">
-      <h2 class="text-2xl font-medium text-gray-300">Industry Perspective</h2>
+      <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">Industry Perspective</h2>
       <div class="mt-8 grid gap-6 sm:grid-cols-1 lg:grid-cols-3">
-        <div class="rounded-xl bg-white/[0.07] p-6 ring-1 ring-white/[0.08]">
-          <p class="text-base italic text-gray-300">"AI in planning works best when it augments human judgment, not when it replaces it. The most successful implementations keep planners in the loop."</p>
-          <footer class="mt-4 text-sm text-gray-500">
-            — <span class="font-medium text-white">Sam Ransbotham</span>, Professor, Boston College &amp; MIT Sloan Management Review
+        <div class="rounded-xl bg-white shadow-soft-sm p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-900">"AI in planning works best when it augments human judgment, not when it replaces it. The most successful implementations keep planners in the loop."</p>
+          <footer class="mt-4 text-sm text-ink-500">
+            — <span class="font-medium text-ink-900">Sam Ransbotham</span>, Professor, Boston College &amp; MIT Sloan Management Review
           </footer>
         </div>
-        <div class="rounded-xl bg-white/[0.07] p-6 ring-1 ring-white/[0.08]">
-          <p class="text-base italic text-gray-300">"Companies using AI-driven planning see 10-20% improvement in forecast accuracy and up to 65% reduction in manual planning effort."</p>
-          <footer class="mt-4 text-sm text-gray-500">
-            — <span class="font-medium text-white">Shervin Khodabandeh</span>, Managing Director, BCG
+        <div class="rounded-xl bg-white shadow-soft-sm p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-900">"Companies using AI-driven planning see 10-20% improvement in forecast accuracy and up to 65% reduction in manual planning effort."</p>
+          <footer class="mt-4 text-sm text-ink-500">
+            — <span class="font-medium text-ink-900">Shervin Khodabandeh</span>, Managing Director, BCG
           </footer>
         </div>
-        <div class="rounded-xl bg-white/[0.07] p-6 ring-1 ring-white/[0.08]">
-          <p class="text-base italic text-gray-300">"Only 7% of supply chains can sense and shape demand in real-time. Autonomous planning closes this gap."</p>
-          <footer class="mt-4 text-sm text-gray-500">
-            — <span class="font-medium text-white">Lora Cecere</span>, Founder, Supply Chain Insights
+        <div class="rounded-xl bg-white shadow-soft-sm p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-900">"Only 7% of supply chains can sense and shape demand in real-time. Autonomous planning closes this gap."</p>
+          <footer class="mt-4 text-sm text-ink-500">
+            — <span class="font-medium text-ink-900">Lora Cecere</span>, Founder, Supply Chain Insights
           </footer>
         </div>
       </div>
 
       <!-- Additional Stat Cards -->
       <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">65%</div>
-          <p class="mt-2 text-sm text-gray-400">reduction in manual planning effort</p>
-          <p class="mt-1 text-xs text-gray-600">BCG, 2024</p>
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+          <div class="text-3xl font-bold text-accent-700">65%</div>
+          <p class="mt-2 text-sm text-ink-700">reduction in manual planning effort</p>
+          <p class="mt-1 text-xs text-ink-500">BCG, 2024</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">10-20%</div>
-          <p class="mt-2 text-sm text-gray-400">improvement in forecast accuracy with AI</p>
-          <p class="mt-1 text-xs text-gray-600">BCG/MIT Sloan</p>
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+          <div class="text-3xl font-bold text-accent-700">10-20%</div>
+          <p class="mt-2 text-sm text-ink-700">improvement in forecast accuracy with AI</p>
+          <p class="mt-1 text-xs text-ink-500">BCG/MIT Sloan</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">7%</div>
-          <p class="mt-2 text-sm text-gray-400">of supply chains can sense demand in real-time</p>
-          <p class="mt-1 text-xs text-gray-600">Supply Chain Insights</p>
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+          <div class="text-3xl font-bold text-accent-700">7%</div>
+          <p class="mt-2 text-sm text-ink-700">of supply chains can sense demand in real-time</p>
+          <p class="mt-1 text-xs text-ink-500">Supply Chain Insights</p>
         </div>
       </div>
 
       <!-- S&OP Cycle SVG -->
       <div class="mt-10 not-prose">
-        <h3 class="mb-4 text-lg font-semibold text-white">The S&amp;OP Cycle</h3>
+        <h3 class="mb-4 text-lg font-semibold text-ink-900">The S&amp;OP Cycle</h3>
         <svg viewBox="0 0 500 340" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:500px;height:auto;font-family:system-ui,sans-serif;">
           <!-- Center circle -->
-          <circle cx="250" cy="170" r="50" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.3)" stroke-width="1.5"/>
-          <text x="250" y="165" text-anchor="middle" fill="#facc15" font-size="11" font-weight="bold">S&amp;OP</text>
-          <text x="250" y="180" text-anchor="middle" fill="#9ca3af" font-size="9">Cycle</text>
+          <circle cx="250" cy="170" r="50" fill="rgba(217,119,6,0.1)" stroke="rgba(217,119,6,0.5)" stroke-width="1.5"/>
+          <text x="250" y="165" text-anchor="middle" fill="#b45309" font-size="11" font-weight="bold">S&amp;OP</text>
+          <text x="250" y="180" text-anchor="middle" fill="#475569" font-size="9">Cycle</text>
           <!-- Demand Review (top) -->
           <rect x="175" y="15" width="150" height="42" rx="10" fill="rgba(59,130,246,0.25)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
-          <text x="250" y="41" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Demand Review</text>
+          <text x="250" y="41" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="bold">Demand Review</text>
           <!-- Supply Review (right) -->
           <rect x="370" y="149" width="120" height="42" rx="10" fill="rgba(16,185,129,0.2)" stroke="rgba(16,185,129,0.6)" stroke-width="1.5"/>
-          <text x="430" y="175" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Supply Review</text>
+          <text x="430" y="175" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="bold">Supply Review</text>
           <!-- Pre-S&OP (bottom) -->
           <rect x="175" y="280" width="150" height="42" rx="10" fill="rgba(168,85,247,0.25)" stroke="rgba(168,85,247,0.7)" stroke-width="1.5"/>
-          <text x="250" y="306" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Pre-S&amp;OP</text>
+          <text x="250" y="306" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="bold">Pre-S&amp;OP</text>
           <!-- Executive S&OP (left) -->
           <rect x="10" y="149" width="130" height="42" rx="10" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
-          <text x="75" y="175" text-anchor="middle" fill="white" font-size="12" font-weight="bold">Executive S&amp;OP</text>
+          <text x="75" y="175" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="bold">Executive S&amp;OP</text>
           <!-- Arrow: Demand Review -> Supply Review (top-right arc) -->
           <path d="M 325 50 Q 390 60 380 149" fill="none" stroke="#facc15" stroke-width="1.5"/>
           <polygon points="376,147 384,147 380,155" fill="#facc15"/>
@@ -309,6 +312,61 @@ import CTA from '../../components/sections/CTA.astro';
           <path d="M 110 149 Q 110 70 175 50" fill="none" stroke="#facc15" stroke-width="1.5"/>
           <polygon points="173,54 173,46 181,50" fill="#facc15"/>
         </svg>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intersections -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-2xl font-semibold tracking-tight text-ink-900">This plane intersects with</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-center text-sm text-ink-600">
+          Supply Planning sits in the middle of the stack — it's where the most intersections live.
+        </p>
+
+        <div class="mt-8 space-y-3">
+          <a href="/platform/intersections#portfolio-supply" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Portfolio × Supply Planning</p>
+                <p class="mt-1 text-sm text-ink-600">Launch calendars need capacity and long-lead component feasibility.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-accent-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-accent-700 ring-1 ring-accent-200">Hierarchical</span>
+            </div>
+          </a>
+          <a href="/platform/intersections#demand-shaping-supply" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Demand Shaping × Supply Planning</p>
+                <p class="mt-1 text-sm text-ink-600">Promo surge commits drive pre-build and pre-position decisions.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-accent-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-accent-700 ring-1 ring-accent-200">Hierarchical</span>
+            </div>
+          </a>
+          <a href="/platform/intersections#supply-production" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Supply Planning × Production Scheduling</p>
+                <p class="mt-1 text-sm text-ink-600">WO commitments + changeover cost as a Lagrangian dual price returned upward.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-accent-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-accent-700 ring-1 ring-accent-200">Hierarchical</span>
+            </div>
+          </a>
+          <a href="/platform/intersections#supply-transport" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Supply Planning × Transport</p>
+                <p class="mt-1 text-sm text-ink-600">Deployment plans become TMS loads; landed-cost and capacity feedback shape the next run.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-accent-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-accent-700 ring-1 ring-accent-200">Hierarchical</span>
+            </div>
+          </a>
+        </div>
+
+        <p class="mt-8 text-center text-sm">
+          <a href="/platform/intersections" class="font-medium text-primary-600 hover:text-primary-700">See all intersection contracts →</a>
+        </p>
       </div>
     </div>
   </section>

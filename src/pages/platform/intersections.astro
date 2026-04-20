@@ -1,0 +1,384 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+
+type Shape = 'peer' | 'hierarchical' | 'hub';
+
+interface Intersection {
+  id: string;
+  title: string;
+  shape: Shape;
+  sharedState: string;
+  decisionBoundary: string;
+  tension: string;
+  protocol: string;
+  informMoment: string;
+}
+
+const intersections: Intersection[] = [
+  {
+    id: 'portfolio-supply',
+    title: 'Portfolio × Supply Planning',
+    shape: 'hierarchical',
+    sharedState: 'Multi-year capacity plan, strategic sourcing commitments, long-lead component commits, tooling investments.',
+    decisionBoundary: 'Portfolio owns launch calendar and strategic sourcing; Supply Planning owns capacity reservation and feasibility.',
+    tension: 'Portfolio NPV and strategic fit versus Supply\'s service–cost–capital frontier.',
+    protocol: 'Portfolio emits launch feasibility constraints and a shadow price on long-lead capacity. Supply returns feasibility feedback upward and holds veto on infeasible launch windows, which Portfolio either accepts or escalates to capex.',
+    informMoment: 'Supply infeasibility implies a launch delay or a capex trigger — a decision no agent should make silently.',
+  },
+  {
+    id: 'portfolio-demand-shaping',
+    title: 'Portfolio × Demand Shaping',
+    shape: 'peer',
+    sharedState: 'Launch-window promo eligibility, launch lift curves, cannibalization matrix across NPI and existing portfolio.',
+    decisionBoundary: 'Portfolio owns launch timing and lifecycle stage; Demand Shaping owns promo depth, timing, and trade spend around that stage.',
+    tension: 'Portfolio wants clean launch runway; Demand Shaping wants to maximize lift around the launch window.',
+    protocol: 'Shared launch calendar. Portfolio emits lifecycle-stage eligibility rules; Demand Shaping proposes promo plans within those rules; cannibalization matrix is jointly owned with change control.',
+    informMoment: 'A proposed promo threatens launch cannibalization, or actuals diverge from the launch prior — surfacing the collision for human judgment.',
+  },
+  {
+    id: 'portfolio-warehouse',
+    title: 'Portfolio × Warehouse',
+    shape: 'hub',
+    sharedState: 'Active SKU list, velocity profiles, slot allocation, pick-face design.',
+    decisionBoundary: 'Portfolio owns SKU lifecycle events; Warehouse owns slot allocation and re-slot waves.',
+    tension: 'Portfolio change cadence (launches, EOL, assortment resets) perturbs slot economy; Warehouse wants slot stability for throughput.',
+    protocol: 'Portfolio emits SKU lifecycle events to the shared lifecycle hub; Warehouse consumes and plans re-slot waves on its own cadence. Not real-time coupling, but non-trivial.',
+    informMoment: 'NPI launch velocity mispredicts, degrading slot economy materially — or an EOL stranded inventory is creating slotting drag.',
+  },
+  {
+    id: 'demand-shaping-demand',
+    title: 'Demand Shaping × Demand Forecast',
+    shape: 'peer',
+    sharedState: 'Lift and cannibalization estimates, promo-attributable demand, baseline vs promo split, elasticity response surfaces.',
+    decisionBoundary: 'Demand Shaping proposes promo depth and uplift claims; Demand forecasting certifies or flags attribution.',
+    tension: 'Demand Shaping wants high lift claims that justify trade spend; forecasting wants honest, calibrated attribution.',
+    protocol: 'Shared calibration against actuals. Elasticity surfaces are jointly owned, versioned, and auditable.',
+    informMoment: 'Calibrated lift attribution contradicts a submitted promo plan — the agent is flagging that the expected lift will not materialize at this depth.',
+  },
+  {
+    id: 'demand-shaping-supply',
+    title: 'Demand Shaping × Supply Planning',
+    shape: 'hierarchical',
+    sharedState: 'Committed promo volumes, pre-build plans, pre-positioning deployment, capacity reservations for surges.',
+    decisionBoundary: 'Demand Shaping commits volume with windows; Supply Planning commits pre-build and pre-position with service-risk bands.',
+    tension: 'Demand Shaping wants retailer availability (service); Supply Planning wants minimum inventory holding cost.',
+    protocol: 'Demand Shaping emits volume commitments; Supply returns pre-build plans with cost / stranded-inventory risk bands. Re-negotiation triggers on material actuals divergence — not at rigid re-plan cadence.',
+    informMoment: 'Pre-build is at risk of stranded inventory (low confidence in lift) or stockout (actuals exceeding plan).',
+  },
+  {
+    id: 'supply-production',
+    title: 'Supply Planning × Production Scheduling',
+    shape: 'hierarchical',
+    sharedState: 'Released work orders, capacity reservations, sequencing hints, component availability, changeover state.',
+    decisionBoundary: 'Supply commits work order quantities and due dates; Production owns sequencing with changeover optimization.',
+    tension: 'Supply wants adherence to the week\'s build plan; Production wants intra-day resource efficiency, which prefers different sequencing.',
+    protocol: 'Supply emits WO commitments; Production owns sequencing. Changeover cost is a Lagrangian dual price Production returns upward — influencing the next Supply run\'s SKU sequencing rather than requiring renegotiation.',
+    informMoment: 'Production will miss the week\'s plan — the scheduler has tried and the agent knows the gap is real.',
+  },
+  {
+    id: 'supply-transport',
+    title: 'Supply Planning × Transport',
+    shape: 'hierarchical',
+    sharedState: 'Deployment plans, lane volumes, dispatch windows, dock appointments, carrier contracts.',
+    decisionBoundary: 'Supply emits deployment requirements; Transport consolidates, schedules, and selects carriers.',
+    tension: 'Supply wants deployment to hit targets; Transport wants efficient load consolidation and carrier utilization.',
+    protocol: 'Supply passes deployment requirements; Transport returns landed-cost feedback plus capacity warnings. Spot-market usage feeds back as RFP signal to contract planning.',
+    informMoment: 'Carrier capacity forces a service-window risk — a cost/service trade-off that needs explicit acknowledgement.',
+  },
+  {
+    id: 'production-transport',
+    title: 'Production Scheduling × Transport',
+    shape: 'peer',
+    sharedState: 'Inbound material arrival windows, FG ship-by commitments, dock sequencing, line-side readiness.',
+    decisionBoundary: 'Production emits need-by times and ship-by commitments; Transport returns confirmed inbound arrivals and outbound pickup schedules.',
+    tension: 'Production wants materials on time and trucks exactly when the line finishes; Transport wants efficient inbound routing and carrier turn.',
+    protocol: 'Negotiated appointment windows. Production emits need-by; Transport confirms arrivals within a flex envelope; mutual escalation on miss.',
+    informMoment: 'Inbound delay will cascade into line stoppage, or line over-run will miss the booked outbound truck.',
+  },
+  {
+    id: 'transport-warehouse',
+    title: 'Transport × Warehouse',
+    shape: 'peer',
+    sharedState: 'Dock schedule, staging lane allocations, inbound ASN state, wave release windows.',
+    decisionBoundary: 'Transport owns arrival and departure timing; Warehouse owns dock assignment and wave orchestration.',
+    tension: 'Transport wants predictable dock turn; Warehouse wants smooth labor flow and even wave pacing.',
+    protocol: 'Dock slot negotiation with lookahead. Inbound ASN drives wave preparation; Warehouse emits dock saturation signals upward when queues form.',
+    informMoment: 'Dock congestion will cascade into overtime labor or missed wave completion.',
+  },
+  {
+    id: 'production-warehouse',
+    title: 'Production Scheduling × Warehouse',
+    shape: 'peer',
+    sharedState: 'Component staging requirements, finished-goods putaway, kanban state, line-side inventory.',
+    decisionBoundary: 'Production emits pull signals from the line; Warehouse commits staging wave windows.',
+    tension: 'Production wants materials at the line now; Warehouse wants sequenced, efficient staging waves.',
+    protocol: 'Pull signals from line drive staging waves; Warehouse acknowledges and commits a wave window. Shared kanban state closes the loop.',
+    informMoment: 'Staging misses threaten line continuity, or line over-pulls threaten wave pacing for other lines.',
+  },
+];
+
+const shapeMeta: Record<Shape, { label: string; description: string; classes: string }> = {
+  peer: {
+    label: 'Peer',
+    description: 'Similar cadence, mutual convergence.',
+    classes: 'bg-primary-50 text-primary-700 ring-primary-200',
+  },
+  hierarchical: {
+    label: 'Hierarchical',
+    description: 'Upstream commit, downstream flex envelope.',
+    classes: 'bg-accent-50 text-accent-700 ring-accent-200',
+  },
+  hub: {
+    label: 'Hub',
+    description: 'N planes around one state object.',
+    classes: 'bg-emerald-50 text-emerald-700 ring-emerald-200',
+  },
+};
+---
+
+<PageLayout
+  title="Intersections — Where decisions meet"
+  description="The substrate shares state. Intersections reconcile objectives. Named, versioned, testable collaboration contracts between decision planes — peer, hierarchical, and hub."
+>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide relative pt-16 pb-12 sm:pt-20 sm:pb-16">
+      <div class="mx-auto max-w-4xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The architecture</p>
+        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">
+          Intersections
+        </h1>
+        <p class="mt-4 text-lg text-ink-700 sm:text-xl">
+          Where decisions meet.
+        </p>
+        <p class="mx-auto mt-6 max-w-3xl text-base text-ink-600">
+          The substrate eliminates the cost of <em>sharing state</em>. It doesn't eliminate
+          the cost of <em>reconciling objectives</em>. Reconciliation happens at intersections —
+          specific points where two planes meet over shared state with competing goals.
+          Every other vendor treats these as integration projects. We treat them as
+          first-class architectural artifacts: named, versioned, testable <strong>intersection contracts</strong>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The three shapes -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900">
+          Three shapes
+        </h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
+          Every real-world cross-plane collaboration has one of three shapes. The shape
+          determines the protocol.
+        </p>
+
+        <div class="mt-10 grid gap-6 sm:grid-cols-3">
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-primary-200 shadow-soft-sm">
+            <span class="inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Peer</span>
+            <h3 class="mt-3 font-semibold text-ink-900">Mutual convergence</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Two planes at similar cadence contest the same state. Neither dominates.
+              Protocol: mutual visibility + an explicit conflict-resolution rule — consensus
+              forecasting, dual-price exchange, or Glenday-sieve reshape.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-accent-200 shadow-soft-sm">
+            <span class="inline-flex items-center rounded-full bg-accent-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-accent-700 ring-1 ring-accent-200">Hierarchical</span>
+            <h3 class="mt-3 font-semibold text-ink-900">Commit with flex</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Upstream commits; downstream respects the commitment as constraint or price.
+              Protocol: commitment contract with precedence rules and an explicit slack envelope —
+              plus an escalation path when downstream can't meet upstream.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-emerald-200 shadow-soft-sm">
+            <span class="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-emerald-700 ring-1 ring-emerald-200">Hub</span>
+            <h3 class="mt-3 font-semibold text-ink-900">Many to one</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              N planes observe or modify one state object — forecast, inventory, capacity,
+              lifecycle, commitment ledger. Protocol: single source of truth, write-ownership
+              rules, cascading invalidation, subscription fan-out.
+            </p>
+          </div>
+        </div>
+
+        <p class="mt-10 text-center text-sm italic text-ink-500">
+          Knowing the shape lets us pick the right protocol without reinventing it each time.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The catalogue -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-6xl">
+        <div class="text-center">
+          <h2 class="text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+            The catalogue
+          </h2>
+          <p class="mx-auto mt-4 max-w-2xl text-lg text-ink-600">
+            Every significant intersection across the six decision planes, with the contract that
+            makes it work. Each is tested in isolation and extended as new planes are added.
+          </p>
+        </div>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-2">
+          {intersections.map((ix) => (
+            <article id={ix.id} class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm scroll-mt-24 transition-shadow hover:shadow-soft-lg">
+              <div class="flex items-start justify-between gap-3">
+                <h3 class="text-lg font-semibold text-ink-900">{ix.title}</h3>
+                <span class={`shrink-0 inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider ring-1 ring-inset ${shapeMeta[ix.shape].classes}`}>
+                  {shapeMeta[ix.shape].label}
+                </span>
+              </div>
+
+              <dl class="mt-4 space-y-3 text-sm">
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-ink-500">Shared state</dt>
+                  <dd class="mt-1 text-ink-700">{ix.sharedState}</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-ink-500">Decision boundary</dt>
+                  <dd class="mt-1 text-ink-700">{ix.decisionBoundary}</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-ink-500">Objective tension</dt>
+                  <dd class="mt-1 text-ink-700">{ix.tension}</dd>
+                </div>
+                <div>
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-ink-500">Collaboration protocol</dt>
+                  <dd class="mt-1 text-ink-700">{ix.protocol}</dd>
+                </div>
+                <div class="rounded-lg border-l-4 border-primary-500 bg-primary-50/60 px-4 py-3">
+                  <dt class="text-xs font-semibold uppercase tracking-wider text-primary-700">AIIO moment</dt>
+                  <dd class="mt-1 text-ink-800">{ix.informMoment}</dd>
+                </div>
+              </dl>
+            </article>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- AIIO at intersections -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+          Why AIIO lives most consequentially here
+        </h2>
+        <p class="mt-4 text-center text-lg text-ink-600">
+          Most within-plane Informs are about one agent's model uncertainty. Intersection
+          Informs are about <em>objective tension</em> — and that's where human judgment
+          most clearly pays for itself.
+        </p>
+
+        <div class="mt-12 grid gap-6 md:grid-cols-3">
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">Composite Informs</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Each plane alone may not trip its Inform threshold — the intersection does.
+              A Demand Shaping agent confident in lift, and a Supply agent confident in
+              pre-build, can still have a combined outcome no human should let stand silently.
+              The coordination fabric detects the tension and synthesizes a composite Inform.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">Overrides cascade upward</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              An override at the intersection is often evidence of miscalibration upstream.
+              If a scheduler overrides a production sequencing decision because of a capacity
+              reality the supply plan didn't see, that's training signal routed back into
+              Supply Planning — not just captured locally.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">Conservative thresholds</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Because the cost of a missed intersection is paid by two planes, not one,
+              intersection Inform thresholds are set more conservatively than within-plane
+              thresholds. More Informs here — where the stakes compound.
+            </p>
+          </div>
+        </div>
+
+        <p class="mt-12 text-center text-lg italic text-ink-700">
+          "Overrides at intersections reveal the organization's actual trade-off preferences.
+          Capture them once — the agents improve forever."
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intersection contract spec -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+          What an intersection contract specifies
+        </h2>
+        <p class="mt-4 text-center text-lg text-ink-600">
+          Every intersection contract in the catalogue is specified along the same seven axes.
+          This is what makes adding a new plane a well-defined engineering task instead of an
+          integration project.
+        </p>
+
+        <div class="mt-10 grid gap-4 sm:grid-cols-2">
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">1 · Shared state</p>
+            <p class="mt-1 text-sm text-ink-700">The state object(s) both planes touch, and which plane owns writes.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">2 · Decision boundary</p>
+            <p class="mt-1 text-sm text-ink-700">Which decision variables belong to which plane, and where the seam lies.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">3 · Collaboration shape</p>
+            <p class="mt-1 text-sm text-ink-700">Peer, hierarchical, or hub — determines which coordination mechanic governs.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">4 · Commitment protocol</p>
+            <p class="mt-1 text-sm text-ink-700">What level of promise transfers, with what flex envelope and re-negotiation triggers.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">5 · Conflict resolution</p>
+            <p class="mt-1 text-sm text-ink-700">Precedence rules, dual-price exchange, or human escalation — defined per intersection.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">6 · Composite Inform rule</p>
+            <p class="mt-1 text-sm text-ink-700">When does cross-plane objective tension trigger a Decision Stream surface?</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 sm:col-span-2">
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">7 · Override routing</p>
+            <p class="mt-1 text-sm text-ink-700">Which plane's policy receives the training signal when the human overrides at this intersection — the plane that was actually wrong, not just the plane that acted.</p>
+          </div>
+        </div>
+
+        <p class="mx-auto mt-12 max-w-3xl text-center text-base text-ink-700">
+          With this catalogue in place, adding a new plane becomes: identify its intersections,
+          write the contracts, implement against the substrate. No surprise couplings. No integration
+          tax. That's why <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">the world model</a>
+          and <a href="/aiio" class="text-primary-600 hover:text-primary-700 font-medium">AIIO</a> aren't just concepts —
+          they're operating disciplines the whole platform enforces.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CTA
+    title="See the intersections in motion"
+    description="Watch composite Informs surface in the Decision Stream when two planes disagree — and see how overrides reshape the agents upstream of the conflict."
+    primaryLabel="See the Decision Stream"
+    primaryHref="/#decision-stream"
+    secondaryLabel="Read about the world model"
+    secondaryHref="/platform/world-model"
+  />
+</PageLayout>

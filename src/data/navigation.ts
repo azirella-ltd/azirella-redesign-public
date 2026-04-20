@@ -6,14 +6,18 @@ export interface NavItem {
 
 export const mainNav: NavItem[] = [
   {
-    label: 'Product',
+    label: 'Platform',
     href: '/autonomy',
     children: [
       { label: 'Overview', href: '/autonomy' },
+      // Architecture — the four named concepts that organize the platform
+      { label: 'AIIO — Operating Model', href: '/aiio' },
+      { label: 'The World Model', href: '/platform/world-model' },
+      { label: 'Intersections', href: '/platform/intersections' },
+      { label: 'Decision Stream', href: '/#decision-stream' },
+      // Techniques — how the architecture is implemented
       { label: 'Decision Intelligence', href: '/autonomy/decision-intelligence' },
-      { label: 'Planning', href: '/autonomy/planning' },
       { label: 'AI Agents', href: '/autonomy/ai-agents' },
-      { label: 'Execution', href: '/autonomy/execution' },
       { label: 'Stochastic Planning', href: '/autonomy/stochastic' },
       { label: 'Conformal Prediction', href: '/autonomy/conformal-prediction' },
       { label: 'Causal AI', href: '/autonomy/causal-ai' },
@@ -21,7 +25,20 @@ export const mainNav: NavItem[] = [
     ],
   },
   {
-    label: 'Solutions',
+    label: 'Decision Domains',
+    href: '/domains',
+    children: [
+      { label: 'All Domains', href: '/domains' },
+      { label: 'Portfolio & Lifecycle', href: '/domains/portfolio' },
+      { label: 'Demand Shaping', href: '/domains/demand-shaping' },
+      { label: 'Supply Planning', href: '/autonomy/planning' },
+      { label: 'Production Scheduling', href: '/domains/production' },
+      { label: 'Transport', href: '/domains/transport' },
+      { label: 'Warehouse', href: '/domains/warehouse' },
+    ],
+  },
+  {
+    label: 'By Industry',
     href: '/solutions',
     children: [
       { label: 'Manufacturer', href: '/solutions/manufacturer' },
@@ -58,14 +75,25 @@ export const mainNav: NavItem[] = [
 
 export const footerNav = {
   product: [
+    { label: 'AIIO — Operating Model', href: '/aiio' },
+    { label: 'The World Model', href: '/platform/world-model' },
+    { label: 'Intersections', href: '/platform/intersections' },
+    { label: 'Decision Stream', href: '/#decision-stream' },
     { label: 'Decision Intelligence', href: '/autonomy/decision-intelligence' },
-    { label: 'Planning', href: '/autonomy/planning' },
     { label: 'AI Agents', href: '/autonomy/ai-agents' },
-    { label: 'Execution', href: '/autonomy/execution' },
     { label: 'Stochastic Planning', href: '/autonomy/stochastic' },
     { label: 'Conformal Prediction', href: '/autonomy/conformal-prediction' },
     { label: 'Causal AI', href: '/autonomy/causal-ai' },
     { label: 'Simulation', href: '/autonomy/simulation' },
+  ],
+  domains: [
+    { label: 'All Decision Domains', href: '/domains' },
+    { label: 'Portfolio & Lifecycle', href: '/domains/portfolio' },
+    { label: 'Demand Shaping', href: '/domains/demand-shaping' },
+    { label: 'Supply Planning', href: '/autonomy/planning' },
+    { label: 'Production Scheduling', href: '/domains/production' },
+    { label: 'Transport', href: '/domains/transport' },
+    { label: 'Warehouse', href: '/domains/warehouse' },
   ],
   solutions: [
     { label: 'Manufacturer', href: '/solutions/manufacturer' },

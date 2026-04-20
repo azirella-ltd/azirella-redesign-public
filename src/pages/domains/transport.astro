@@ -1,0 +1,119 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Transport — Decision Domain"
+  description="Dispatch, carrier selection, mode optimization, and appointment-window coordination — continuous transport decisions surfaced on the same Decision Stream."
+>
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="container-wide relative pt-16 pb-12 sm:pt-20 sm:pb-16">
+      <div class="mx-auto max-w-3xl">
+        <a href="/domains" class="text-sm font-medium text-primary-600 hover:text-primary-700">← All decision domains</a>
+        <div class="mt-4 flex items-center gap-3">
+          <h1 class="text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Transport</h1>
+          <span class="inline-flex items-center rounded-full bg-amber-50 px-2.5 py-1 text-xs font-medium text-amber-700 ring-1 ring-amber-200">Beta</span>
+        </div>
+        <p class="mt-6 text-lg text-ink-700">
+          Dispatch. Carrier selection. Mode optimization. Appointment-window coordination.
+          Transport decisions made in minutes-to-hours, informed by the same world model that
+          drives supply and production.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl space-y-10">
+        <div>
+          <h2 class="text-2xl font-semibold text-ink-900">What makes this a distinct decision domain</h2>
+          <p class="mt-4 text-base text-ink-700">
+            Transport's exogenous information is traffic, carrier capacity and availability,
+            appointment windows, and weather. Decisions are minutes-to-hours. The policy class
+            is PFA / DLA, with short-horizon rolling optimization that responds to live signals
+            from carriers, drivers, and receiving docks.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-semibold text-ink-900">Why it belongs on the same platform</h2>
+          <p class="mt-4 text-base text-ink-700">
+            Transport's inputs come from upstream — production schedules, transfer orders,
+            customer promise dates — and its outputs feed downstream execution (warehouse
+            receiving, customer notifications). Every discrepancy between the TMS and the
+            supply plan becomes a reconciliation cost. On Autonomy, the
+            <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">world model</a>
+            is one state that both transport and supply plan against — so a delivery slip
+            propagates immediately into promise-date management.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-sm font-semibold text-amber-700 uppercase tracking-wider">Beta</p>
+          <p class="mt-2 text-base text-ink-700">
+            Transport is in early customer deployments. Core TO Execution and dispatch policies are
+            live; dynamic routing and appointment-window coordination are rolling out through Q2.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intersections -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-2xl font-semibold tracking-tight text-ink-900">This plane intersects with</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-center text-sm text-ink-600">
+          Where the collaboration contract lives — not an integration project.
+        </p>
+
+        <div class="mt-8 space-y-3">
+          <a href="/platform/intersections#supply-transport" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Supply Planning × Transport</p>
+                <p class="mt-1 text-sm text-ink-600">Deployment plans become TMS loads; landed-cost and capacity warnings feed back.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-accent-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-accent-700 ring-1 ring-accent-200">Hierarchical</span>
+            </div>
+          </a>
+          <a href="/platform/intersections#production-transport" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Production × Transport</p>
+                <p class="mt-1 text-sm text-ink-600">Inbound material arrival windows and outbound ship-by commitments.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Peer</span>
+            </div>
+          </a>
+          <a href="/platform/intersections#transport-warehouse" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Transport × Warehouse</p>
+                <p class="mt-1 text-sm text-ink-600">Dock appointment negotiation and staging-lane coordination.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Peer</span>
+            </div>
+          </a>
+        </div>
+
+        <p class="mt-8 text-center text-sm">
+          <a href="/platform/intersections" class="font-medium text-primary-600 hover:text-primary-700">See all intersection contracts →</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CTA
+    title="See unified supply + transport decisions"
+    description="One world model. One Decision Stream. Dispatch that knows what's upstream and what's waiting at the dock."
+    primaryLabel="See a demo"
+    primaryHref="/demo"
+    secondaryLabel="Read about the world model"
+    secondaryHref="/platform/world-model"
+  />
+</PageLayout>

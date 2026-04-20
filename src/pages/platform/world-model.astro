@@ -1,0 +1,427 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+
+const domains = [
+  { name: 'Portfolio', cadence: '1–3 years', policy: 'DLA with stochastic lookahead', objective: 'NPV, market share, strategic fit', status: 'roadmap' },
+  { name: 'Demand', cadence: 'weekly', policy: 'CFA / learned PFA', objective: 'Forecast accuracy, shaping impact', status: 'live' },
+  { name: 'Supply', cadence: 'daily', policy: 'CFA / VFA', objective: 'Cost–service balance', status: 'live' },
+  { name: 'Production', cadence: 'hours to weeks', policy: 'PFA / rolling DLA', objective: 'Throughput, adherence', status: 'roadmap' },
+  { name: 'Transport', cadence: 'minutes to hours', policy: 'PFA / DLA', objective: 'Carrier cost, appointment windows', status: 'beta' },
+  { name: 'Warehouse', cadence: 'seconds', policy: 'PFA', objective: 'Labor utilization, pick-face throughput', status: 'roadmap' },
+];
+
+const statusClass: Record<string, string> = {
+  live: 'bg-emerald-50 text-emerald-700 ring-emerald-200',
+  beta: 'bg-amber-50 text-amber-700 ring-amber-200',
+  roadmap: 'bg-surface-50 text-ink-500 ring-gray-200',
+};
+---
+
+<PageLayout
+  title="The World Model — One shared state, six decision domains"
+  description="A unified state and transition model across portfolio, demand, supply, production, transport, and warehouse. The architectural moat that makes demand-to-delivery an architecture, not a slogan."
+>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide relative pt-16 pb-12 sm:pt-20 sm:pb-16">
+      <div class="mx-auto max-w-4xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The architecture</p>
+        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">
+          One World Model
+        </h1>
+        <p class="mt-4 text-lg text-ink-700 sm:text-xl">
+          One state. One transition function. Six decision domains.
+        </p>
+        <p class="mx-auto mt-6 max-w-3xl text-base text-ink-600">
+          Every other planning vendor sells modules and integrates them. Each module builds
+          its own view of the world, and the seams between them become the integration tax
+          the customer pays forever. Azirella built the shared world model first, and layered
+          the decision modules on top.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The moat -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 text-center">
+          The shared state
+        </h2>
+        <p class="mt-4 text-center text-lg text-ink-600">
+          One representation of the supply chain's reality — read and written by every decision module.
+        </p>
+
+        <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Inventory</div>
+            <p class="mt-2 text-sm text-ink-700">Positions at every node — on-hand, allocated, safety, obsolete.</p>
+          </div>
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Capacity</div>
+            <p class="mt-2 text-sm text-ink-700">Production, storage, transport, and labor — states and calendars.</p>
+          </div>
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">In-transit</div>
+            <p class="mt-2 text-sm text-ink-700">Orders in motion across suppliers, internal network, and customers.</p>
+          </div>
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Open orders</div>
+            <p class="mt-2 text-sm text-ink-700">Customer, production, transfer, purchase — their commitments and promise dates.</p>
+          </div>
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Lifecycle</div>
+            <p class="mt-2 text-sm text-ink-700">Product states — in development, launching, mature, phasing out, EOL.</p>
+          </div>
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Commitments</div>
+            <p class="mt-2 text-sm text-ink-700">Promised service levels, contracted volumes, and policy guardrails.</p>
+          </div>
+        </div>
+
+        <p class="mt-10 text-center text-sm italic text-ink-500">
+          A promotion decision, a production decision, and a dispatch decision all modify
+          the same state variables through the same physics.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The hubs — elevated hub state -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900">
+          Five hubs
+        </h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
+          Some state objects are touched by many planes. These are the <em>hubs</em>. Every hub
+          has explicit ownership rules, so every plane can read the truth without stepping on anyone else.
+        </p>
+
+        <div class="mt-10 space-y-4">
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <h3 class="text-lg font-semibold text-ink-900">Forecast</h3>
+                <p class="mt-1 text-sm text-ink-600">The most contested hub in any enterprise.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Hub</span>
+            </div>
+            <p class="mt-3 text-sm text-ink-700">
+              Demand owns calibration. Promotion and Portfolio contribute priors.
+              Supply, Production, and Transport consume quantiles. Versioned, with an
+              auditable override log.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <h3 class="text-lg font-semibold text-ink-900">Inventory state</h3>
+                <p class="mt-1 text-sm text-ink-600">Touched by every plane, physically owned at the facility.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Hub</span>
+            </div>
+            <p class="mt-3 text-sm text-ink-700">
+              Warehouse owns writes at each facility; Transport writes on receipt and
+              putaway; everyone else reads. Event-sourced consistency — no reconciliation.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <h3 class="text-lg font-semibold text-ink-900">Capacity state</h3>
+                <p class="mt-1 text-sm text-ink-600">Three views on one truth.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Hub</span>
+            </div>
+            <p class="mt-3 text-sm text-ink-700">
+              Production owns actuals. Supply Planning owns the committed plan.
+              MPS owns week-horizon reservations. Three writers, one substrate,
+              with explicit conflict resolution per resource.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <h3 class="text-lg font-semibold text-ink-900">Lifecycle state</h3>
+                <p class="mt-1 text-sm text-ink-600">Portfolio owns; everyone else subscribes.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Hub</span>
+            </div>
+            <p class="mt-3 text-sm text-ink-700">
+              Pre-launch, launching, mature, phasing out, EOL. Portfolio emits
+              lifecycle events; Demand, Supply, Production, Transport, Warehouse all consume.
+              Fan-out is first-class.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <h3 class="text-lg font-semibold text-ink-900">Commitment ledger</h3>
+                <p class="mt-1 text-sm text-ink-600">A meta-hub: every promise every plane has made.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Hub</span>
+            </div>
+            <p class="mt-3 text-sm text-ink-700">
+              Service commitments (Supply to customer), volume commitments (Promotion to retailer),
+              build commitments (MPS to S&amp;OP), appointment commitments (Transport to Warehouse).
+              This is what the outcome measurement service uses to close loops on every plane.
+            </p>
+          </div>
+
+        </div>
+
+        <p class="mt-10 text-center text-sm italic text-ink-500">
+          Most vendors can't answer "who owns this write?" in under five minutes. The hubs are
+          how we answer it before the question is asked.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Coordination fabric -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900">
+          Four coordination mechanics
+        </h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
+          Planes collaborate without integration plumbing because the substrate runs four
+          mechanics in parallel.
+        </p>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-2">
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="text-lg font-semibold text-ink-900">Constraint cascading</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Upstream commitments become downstream hard constraints where necessary.
+              Portfolio's launch schedule constrains Supply; Supply's deployment plans constrain
+              Transport. Necessary but brittle on its own — so we complement it.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="text-lg font-semibold text-ink-900">Lagrangian dual prices</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Instead of hard constraints, upstream passes <em>prices</em> that shape the
+              downstream cost function. Supply Planning doesn't dictate "build exactly this" —
+              it passes a marginal cost of capacity and a shadow price on inventory, and
+              Production runs its own solve against those prices.
+            </p>
+            <p class="mt-3 rounded-lg border-l-4 border-primary-500 bg-primary-50/60 px-4 py-3 text-sm text-ink-800">
+              <strong class="text-ink-900">The key property:</strong> when reality diverges from
+              expectation, the downstream plane substitutes within its own flexibility envelope —
+              without violating upstream intent. This is why the architecture bends without breaking.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="text-lg font-semibold text-ink-900">Shared-state observation</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              A decision at one plane instantly changes observable state for every other plane.
+              A factory breakdown updates capacity; the next Supply run sees the new reality;
+              the next Portfolio cycle sees any long-term implications. The state ledger
+              <em>is</em> the message. No explicit integration needed.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="text-lg font-semibold text-ink-900">Upward feedback</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Downstream realities flow back up as training signal. Chronic plan misses aren't
+              just variance — they're evidence that the upstream model is miscalibrated.
+              Health signals, calibration drift, and override-derived training all route
+              back to the plane that was actually wrong.
+            </p>
+          </div>
+        </div>
+
+        <p class="mx-auto mt-10 max-w-3xl text-center text-base text-ink-700">
+          Together these four mechanics replace the N² integration surface every other vendor
+          ships — with a single substrate every plane reads and writes against.
+          <a href="/platform/intersections" class="font-medium text-primary-600 hover:text-primary-700">See the intersection catalogue →</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The layered policy modules -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 text-center">
+          Six decision domains. One state. One stream.
+        </h2>
+        <p class="mt-4 text-center text-lg text-ink-600">
+          Each domain operates at its native cadence and horizon, with a policy class suited to the decision structure.
+          The modules communicate through the shared state — not point-to-point integrations.
+        </p>
+
+        <div class="mt-10 overflow-hidden rounded-2xl ring-1 ring-gray-200 shadow-soft-sm">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-surface-50 text-xs uppercase tracking-wider text-ink-500">
+              <tr>
+                <th class="px-6 py-4 font-semibold">Domain</th>
+                <th class="px-6 py-4 font-semibold">Cadence / Horizon</th>
+                <th class="px-6 py-4 font-semibold">Policy class</th>
+                <th class="px-6 py-4 font-semibold">Objective</th>
+                <th class="px-6 py-4 font-semibold">Status</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 bg-white">
+              {domains.map((d) => (
+                <tr class="transition-colors hover:bg-surface-50">
+                  <td class="px-6 py-4 font-semibold text-ink-900">{d.name}</td>
+                  <td class="px-6 py-4 text-ink-700">{d.cadence}</td>
+                  <td class="px-6 py-4 text-ink-700">{d.policy}</td>
+                  <td class="px-6 py-4 text-ink-700">{d.objective}</td>
+                  <td class="px-6 py-4">
+                    <span class={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium ring-1 ring-inset ${statusClass[d.status]}`}>
+                      {d.status === 'live' ? 'Live' : d.status === 'beta' ? 'Beta' : 'Roadmap'}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <p class="mt-6 text-sm italic text-ink-500 text-center">
+          Upstream decisions become constraints or targets for downstream ones. Portfolio sets
+          the product set and lifecycle curves that demand plans against. Demand sets the signal
+          that supply and inventory plan against. Production sets loads that transport dispatches.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why this architecture -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 text-center">
+          Why it matters
+        </h2>
+
+        <div class="mt-10 grid gap-6 sm:grid-cols-2">
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">Adding a module isn't an integration project</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Because every new decision module reads and writes the same state, expanding
+              from supply to transport to warehouse to portfolio is additive — not re-architectural.
+              No data duplication. No reconciliation logic. No silos.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">CFA becomes a coordination mechanism</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Upstream layers don't need to solve the downstream problem. They shape the cost
+              function the next layer optimizes — a far more powerful and scalable pattern than
+              trying to solve everything as one monolithic DLA.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">The Decision Stream spans the whole enterprise</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Because every decision is generated against the same world model, every decision
+              is ranked against every other decision on the same urgency × likelihood scale.
+              One queue. One mental model for the operator.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">Scope grows without breaking the pitch</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              When a customer asks "can you also do promotion planning, or factory scheduling, or
+              yard management?" the answer isn't "we'll build an integration." It's "we'll add a
+              policy module over the state you already have."
+            </p>
+          </div>
+        </div>
+
+        <p class="mt-12 text-center text-lg italic text-ink-700">
+          "The unified state and transition layer is the strategic moat.
+          It's what lets you add modules without integration tax."
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Expansion sequencing commitment -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900">
+          How we add planes
+        </h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
+          We sequence by how much new state we have to model, not by perceived customer demand —
+          because the state model is what compounds.
+        </p>
+
+        <div class="mt-10 space-y-4">
+          <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <span class="shrink-0 inline-flex h-9 min-w-[5.5rem] items-center justify-center rounded-full bg-emerald-50 px-3 text-xs font-semibold uppercase tracking-wider text-emerald-700 ring-1 ring-emerald-200">Live</span>
+            <div>
+              <p class="text-sm font-semibold text-ink-900">Supply Planning</p>
+              <p class="mt-1 text-sm text-ink-700">The wedge. Already carries the substrate that the other planes lean on.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <span class="shrink-0 inline-flex h-9 min-w-[5.5rem] items-center justify-center rounded-full bg-amber-50 px-3 text-xs font-semibold uppercase tracking-wider text-amber-700 ring-1 ring-amber-200">Beta</span>
+            <div>
+              <p class="text-sm font-semibold text-ink-900">Transport</p>
+              <p class="mt-1 text-sm text-ink-700">Close to live. Your substrate already tracks orders, inventory positions, and commitments — dispatch and carrier state are modest additions.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <span class="shrink-0 inline-flex h-9 min-w-[5.5rem] items-center justify-center rounded-full bg-surface-50 px-3 text-xs font-semibold uppercase tracking-wider text-ink-500 ring-1 ring-gray-200">Next</span>
+            <div>
+              <p class="text-sm font-semibold text-ink-900">Production Scheduling</p>
+              <p class="mt-1 text-sm text-ink-700">Changeover state, machine state, shift/labor roster — modest state additions on top of capacity state already modelled.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <span class="shrink-0 inline-flex h-9 min-w-[5.5rem] items-center justify-center rounded-full bg-surface-50 px-3 text-xs font-semibold uppercase tracking-wider text-ink-500 ring-1 ring-gray-200">Then</span>
+            <div>
+              <p class="text-sm font-semibold text-ink-900">Portfolio &amp; Demand Shaping</p>
+              <p class="mt-1 text-sm text-ink-700">Significant state additions — lifecycle curves, cannibalization graphs, market response models, elasticity surfaces. Highest commercial leverage, because no other vendor does demand–supply unification well.</p>
+            </div>
+          </div>
+          <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <span class="shrink-0 inline-flex h-9 min-w-[5.5rem] items-center justify-center rounded-full bg-surface-50 px-3 text-xs font-semibold uppercase tracking-wider text-ink-500 ring-1 ring-gray-200">Last</span>
+            <div>
+              <p class="text-sm font-semibold text-ink-900">Warehouse</p>
+              <p class="mt-1 text-sm text-ink-700">The largest state addition — facility-level slotting, equipment, labor pools, congestion. Comes last because the substrate extension is deepest.</p>
+            </div>
+          </div>
+        </div>
+
+        <p class="mx-auto mt-10 max-w-3xl text-center text-sm italic text-ink-500">
+          This sequencing is an architectural argument, not a product roadmap. Every plane we add
+          deepens the substrate, which makes every subsequent plane easier and every existing plane sharper.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CTA
+    title="See how the world model drives the Decision Stream"
+    description="One state, six domains, one ranked queue. Live today for supply; expanding across demand, transport, production, and portfolio."
+    primaryLabel="See the Decision Stream"
+    primaryHref="/#decision-stream"
+    secondaryLabel="How AIIO works"
+    secondaryHref="/aiio"
+  />
+</PageLayout>

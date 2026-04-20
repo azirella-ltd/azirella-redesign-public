@@ -1,0 +1,121 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="Warehouse — Decision Domain"
+  description="Task assignment, pick-face allocation, labor scheduling, and slot optimization — in-warehouse decisions on the same platform as the supply plan they execute."
+>
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="container-wide relative pt-16 pb-12 sm:pt-20 sm:pb-16">
+      <div class="mx-auto max-w-3xl">
+        <a href="/domains" class="text-sm font-medium text-primary-600 hover:text-primary-700">← All decision domains</a>
+        <div class="mt-4 flex items-center gap-3">
+          <h1 class="text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Warehouse</h1>
+          <span class="inline-flex items-center rounded-full bg-surface-50 px-2.5 py-1 text-xs font-medium text-ink-500 ring-1 ring-gray-200">Roadmap</span>
+        </div>
+        <p class="mt-6 text-lg text-ink-700">
+          Task assignment. Pick-face allocation. Labor scheduling. Slot optimization.
+          In-warehouse decisions at sub-second cadence — informed by the same world model
+          the supply plan writes into.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl space-y-10">
+        <div>
+          <h2 class="text-2xl font-semibold text-ink-900">What makes this a distinct decision domain</h2>
+          <p class="mt-4 text-base text-ink-700">
+            Warehouse operates at the smallest granularity — task-level decisions in seconds,
+            with exogenous information dominated by labor availability, pick-face state, and
+            equipment utilization. The policy class is PFA: fast heuristic policies that
+            execute at throughput speed.
+          </p>
+          <p class="mt-4 text-base text-ink-700">
+            Of all the domains, warehouse requires the most new state — facility-level slots,
+            equipment, labor pools, congestion — which is why it's sequenced later on the roadmap.
+          </p>
+        </div>
+
+        <div>
+          <h2 class="text-2xl font-semibold text-ink-900">Why it belongs on the same platform</h2>
+          <p class="mt-4 text-base text-ink-700">
+            The warehouse is where supply plans become physical movement. If the
+            <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">world model</a>
+            stops at the dock, every internal slip becomes opaque to the rest of the planning
+            stack. Autonomy extends the shared state into the facility so task-level outcomes
+            feed directly back into the inventory and transport views.
+          </p>
+        </div>
+
+        <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-sm font-semibold text-primary-600 uppercase tracking-wider">Roadmap</p>
+          <p class="mt-2 text-base text-ink-700">
+            Warehouse is on the longer-horizon roadmap — sequenced after portfolio, production, and
+            transport. Design partners welcome, particularly operators running multi-site DC networks.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Intersections -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-center text-2xl font-semibold tracking-tight text-ink-900">This plane intersects with</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-center text-sm text-ink-600">
+          Where the collaboration contract lives — not an integration project.
+        </p>
+
+        <div class="mt-8 space-y-3">
+          <a href="/platform/intersections#transport-warehouse" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Transport × Warehouse</p>
+                <p class="mt-1 text-sm text-ink-600">Dock appointment negotiation and staging-lane coordination.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Peer</span>
+            </div>
+          </a>
+          <a href="/platform/intersections#production-warehouse" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Production × Warehouse</p>
+                <p class="mt-1 text-sm text-ink-600">Component staging to lines, finished-goods putaway, kanban state.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Peer</span>
+            </div>
+          </a>
+          <a href="/platform/intersections#portfolio-warehouse" class="group block rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 transition-all hover:ring-primary-400/60 hover:shadow-soft-sm">
+            <div class="flex items-start justify-between gap-4">
+              <div>
+                <p class="text-sm font-semibold text-ink-900 group-hover:text-primary-700">Portfolio × Warehouse</p>
+                <p class="mt-1 text-sm text-ink-600">SKU lifecycle changes reshape slot economy and pick-face design.</p>
+              </div>
+              <span class="shrink-0 inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-emerald-700 ring-1 ring-emerald-200">Hub</span>
+            </div>
+          </a>
+        </div>
+
+        <p class="mt-8 text-center text-sm">
+          <a href="/platform/intersections" class="font-medium text-primary-600 hover:text-primary-700">See all intersection contracts →</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CTA
+    title="Warehouse as an extension, not an island"
+    description="See how the shared world model turns task-level decisions into a signal everyone benefits from."
+    primaryLabel="Get in touch"
+    primaryHref="/contact"
+    secondaryLabel="Read about the world model"
+    secondaryHref="/platform/world-model"
+  />
+</PageLayout>
