@@ -1,23 +1,28 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
-import Card from '../../components/ui/Card.astro';
 import CTA from '../../components/sections/CTA.astro';
 ---
 
 <PageLayout
   title="Decision Intelligence Platform"
-  description="Autonomy implements Gartner's full Decision Intelligence lifecycle for supply chain: model, orchestrate, monitor, and govern every planning decision."
+  description="Autonomy implements Gartner's full Decision Intelligence lifecycle for supply chain, model, orchestrate, monitor, and govern every decision as a first-class asset."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[480px] w-[480px] rounded-full bg-primary-500/10 blur-3xl"></div>
+    <div class="container-wide pt-14 pb-10 sm:pt-20 sm:pb-14 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
-        <h1 class="mt-4 text-4xl font-medium tracking-tight text-gray-300">Decision Intelligence Platform</h1>
-        <p class="mt-4 text-lg text-gray-400">
+        <a href="/autonomy" class="text-sm font-medium text-primary-700 hover:text-primary-700">&larr; Back to Autonomy</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-700">Category</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Decision Intelligence Platform</h1>
+        <p class="mt-4 text-lg text-ink-700">
           Gartner designated Decision Intelligence "transformational" in the 2025 AI
           Hype Cycle and published the inaugural Magic Quadrant for Decision Intelligence
           Platforms in January 2026. Autonomy is the first purpose-built DI platform
-          for supply chain.
+          for supply chain, covering all
+          <a href="/domains" class="text-primary-700 underline-offset-2 hover:underline">six decision domains</a>
+          through one <a href="/#decision-stream" class="text-primary-700 underline-offset-2 hover:underline">Decision Stream</a>.
         </p>
       </div>
     </div>
@@ -25,87 +30,87 @@ import CTA from '../../components/sections/CTA.astro';
 
   <!-- What is DI -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>What Is Decision Intelligence?</h2>
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">What Is Decision Intelligence?</h2>
 
-      <blockquote class="border-l-4 border-accent-500 bg-accent-500/10 p-5 italic">
-        "Decision intelligence is the discipline of turning information into better actions
-        at any scale."
-        <footer class="mt-2 text-sm not-italic text-gray-500">
-          - Cassie Kozyrkov, Google's first Chief Decision Scientist (2018-2023), now CEO of Data Scientific.
-          <a href="https://medium.com/data-science/introduction-to-decision-intelligence-5d147ddab767" class="text-primary-400 hover:underline" target="_blank" rel="noopener">Introduction to Decision Intelligence, Medium</a>
-        </footer>
-      </blockquote>
+        <blockquote class="mt-6 rounded-xl border-l-4 border-accent-500 bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">"Decision intelligence is the discipline of turning information into better actions at any scale."</p>
+          <footer class="mt-2 text-sm text-ink-500">
+           , Cassie Kozyrkov, Google's first Chief Decision Scientist (2018-2023), now CEO of Data Scientific.
+            <a href="https://medium.com/data-science/introduction-to-decision-intelligence-5d147ddab767" class="text-primary-700 underline-offset-2 hover:underline" target="_blank" rel="noopener">Introduction to Decision Intelligence, Medium</a>
+          </footer>
+        </blockquote>
 
-      <p>
-        Kozyrkov unified three sub-disciplines that traditionally operate in silos:
-      </p>
-      <ul>
-        <li><strong>Applied Data Science</strong> - Analytics, statistics, ML for extracting insights</li>
-        <li><strong>Social Science</strong> - Group dynamics, stakeholder perspectives, cognitive bias</li>
-        <li><strong>Managerial Science</strong> - Goal alignment, process management, organizational structure</li>
-      </ul>
+        <p class="mt-6 text-base text-ink-700 leading-relaxed">
+          Kozyrkov unified three sub-disciplines that traditionally operate in silos:
+        </p>
+        <ul class="mt-3 space-y-2 text-base text-ink-700">
+          <li><strong class="text-ink-900">Applied Data Science</strong>, Analytics, statistics, ML for extracting insights</li>
+          <li><strong class="text-ink-900">Social Science</strong>, Group dynamics, stakeholder perspectives, cognitive bias</li>
+          <li><strong class="text-ink-900">Managerial Science</strong>, Goal alignment, process management, organizational structure</li>
+        </ul>
 
-      <blockquote class="border-l-4 border-primary-500 bg-primary-500/10 p-5 italic">
-        "Anything we think we know - our knowledge, our insights, our impressions - they
-        only really begin to matter when they drive our actions."
-        <footer class="mt-2 text-sm not-italic text-gray-500">
-          - Cassie Kozyrkov,
-          <a href="https://www.gcppodcast.com/post/episode-128-decision-intelligence-with-cassie-kozyrkov/" class="text-primary-400 hover:underline" target="_blank" rel="noopener">Google Cloud Platform Podcast, Episode 128</a>
-        </footer>
-      </blockquote>
+        <blockquote class="mt-6 rounded-xl border-l-4 border-primary-500 bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">"Anything we think we know, our knowledge, our insights, our impressions, they only really begin to matter when they drive our actions."</p>
+          <footer class="mt-2 text-sm text-ink-500">
+           , Cassie Kozyrkov,
+            <a href="https://www.gcppodcast.com/post/episode-128-decision-intelligence-with-cassie-kozyrkov/" class="text-primary-700 underline-offset-2 hover:underline" target="_blank" rel="noopener">Google Cloud Platform Podcast, Episode 128</a>
+          </footer>
+        </blockquote>
 
-      <p>
-        Gartner formalized this into a platform category, defining Decision Intelligence
-        Platforms as software that supports, automates, and augments decision-making by
-        bringing together data, analytics, knowledge, and AI while enabling collaboration
-        across decision modeling, execution, monitoring, and governance.
-      </p>
+        <p class="mt-6 text-base text-ink-700 leading-relaxed">
+          Gartner formalized this into a platform category, defining Decision Intelligence
+          Platforms as software that supports, automates, and augments decision-making by
+          bringing together data, analytics, knowledge, and AI while enabling collaboration
+          across decision modeling, execution, monitoring, and governance.
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- Gartner MQ Context -->
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-white">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-medium text-gray-300">The Gartner Magic Quadrant</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+      <h2 class="text-center text-3xl font-semibold text-ink-900">The Gartner Magic Quadrant</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-ink-700">
         In January 2026, Gartner published the inaugural Magic Quadrant for Decision
         Intelligence Platforms, validating DI as a distinct software category.
       </p>
 
       <div class="mx-auto mt-8 max-w-3xl">
-        <blockquote class="border-l-4 border-primary-500 bg-primary-500/10 p-5 italic text-gray-300">
+        <blockquote class="rounded-xl border-l-4 border-primary-500 bg-primary-50 p-5 ring-1 ring-primary-200 text-ink-700 italic">
           "Leaders combine strong execution with a clear, forward-looking vision for
           decision-centric architectures. They deliver comprehensive capabilities across
           the decision life cycle - modeling, orchestration, monitoring and governance -
           while integrating advanced AI techniques such as generative AI and agentic AI."
-          <footer class="mt-2 text-sm not-italic text-gray-500">
+          <footer class="mt-2 text-sm not-italic text-ink-500">
             - David Pidsley, Carlie Idoine, Gareth Herschel, Kevin R. Quinn, Kjell Carlsson, Ph.D.,
-            <a href="https://www.sas.com/en_us/news/press-releases/2026/february/gartner-decision-intelligence-platforms.html" class="text-primary-400 hover:underline" target="_blank" rel="noopener">Gartner Magic Quadrant for Decision Intelligence Platforms, January 2026</a>
+            <a href="https://www.sas.com/en_us/news/press-releases/2026/february/gartner-decision-intelligence-platforms.html" class="text-primary-700 hover:underline" target="_blank" rel="noopener">Gartner Magic Quadrant for Decision Intelligence Platforms, January 2026</a>
           </footer>
         </blockquote>
       </div>
 
       <div class="mx-auto mt-10 grid max-w-4xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-sm font-medium text-accent-400">Leaders</p>
-          <p class="mt-1 text-lg font-bold text-white">FICO, SAS, Aera, Quantexa</p>
-          <p class="mt-1 text-xs text-gray-500">Horizontal DI platforms</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-accent-600">Leaders</p>
+          <p class="mt-1 text-lg font-bold text-ink-900">FICO, SAS, Aera, Quantexa</p>
+          <p class="mt-1 text-xs text-ink-500">Horizontal DI platforms</p>
         </div>
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-sm font-medium text-accent-400">Hype Cycle Rating</p>
-          <p class="mt-1 text-lg font-bold text-white">Transformational</p>
-          <p class="mt-1 text-xs text-gray-500">Gartner's highest impact, June 2025</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-accent-600">Hype Cycle Rating</p>
+          <p class="mt-1 text-lg font-bold text-ink-900">Transformational</p>
+          <p class="mt-1 text-xs text-ink-500">Gartner's highest impact, June 2025</p>
         </div>
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-sm font-medium text-accent-400">Current Penetration</p>
-          <p class="mt-1 text-lg font-bold text-white">5-20%</p>
-          <p class="mt-1 text-xs text-gray-500">2-5 years to mainstream</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-accent-600">Current Penetration</p>
+          <p class="mt-1 text-lg font-bold text-ink-900">5-20%</p>
+          <p class="mt-1 text-xs text-ink-500">2-5 years to mainstream</p>
         </div>
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-sm font-medium text-accent-400">Gap</p>
-          <p class="mt-1 text-lg font-bold text-white">No SC-native DIP</p>
-          <p class="mt-1 text-xs text-gray-500">MQ leaders are all horizontal</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-accent-600">Gap</p>
+          <p class="mt-1 text-lg font-bold text-ink-900">No SC-native DIP</p>
+          <p class="mt-1 text-xs text-ink-500">MQ leaders are all horizontal</p>
         </div>
       </div>
     </div>
@@ -114,8 +119,8 @@ import CTA from '../../components/sections/CTA.astro';
   <!-- Four DI Capabilities -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-medium text-gray-300">The Decision Lifecycle</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+      <h2 class="text-center text-3xl font-semibold text-ink-900">The Decision Lifecycle</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-ink-700">
         Gartner's four critical Decision Intelligence capabilities, implemented natively
         for supply chain in Autonomy.
       </p>
@@ -138,16 +143,16 @@ import CTA from '../../components/sections/CTA.astro';
           </defs>
           <!-- Model (top) -->
           <rect x="295" y="6" width="110" height="36" rx="8" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.5)" stroke-width="1.5"/>
-          <text x="350" y="30" text-anchor="middle" fill="white" font-family="system-ui" font-size="13" font-weight="600">Model</text>
+          <text x="350" y="30" text-anchor="middle" fill="#0F172A" font-family="system-ui" font-size="13" font-weight="600">Model</text>
           <!-- Orchestrate (right) -->
           <rect x="510" y="62" width="130" height="36" rx="8" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
-          <text x="575" y="86" text-anchor="middle" fill="white" font-family="system-ui" font-size="13" font-weight="600">Orchestrate</text>
+          <text x="575" y="86" text-anchor="middle" fill="#0F172A" font-family="system-ui" font-size="13" font-weight="600">Orchestrate</text>
           <!-- Monitor (bottom) -->
           <rect x="295" y="118" width="110" height="36" rx="8" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
-          <text x="350" y="142" text-anchor="middle" fill="white" font-family="system-ui" font-size="13" font-weight="600">Monitor</text>
+          <text x="350" y="142" text-anchor="middle" fill="#0F172A" font-family="system-ui" font-size="13" font-weight="600">Monitor</text>
           <!-- Govern (left) -->
           <rect x="70" y="62" width="110" height="36" rx="8" fill="rgba(249,115,22,0.15)" stroke="rgba(249,115,22,0.5)" stroke-width="1.5"/>
-          <text x="125" y="86" text-anchor="middle" fill="white" font-family="system-ui" font-size="13" font-weight="600">Govern</text>
+          <text x="125" y="86" text-anchor="middle" fill="#0F172A" font-family="system-ui" font-size="13" font-weight="600">Govern</text>
           <!-- Curved arrows -->
           <path d="M 405 30 Q 480 20, 520 62" fill="none" stroke="rgba(168,85,247,0.7)" stroke-width="2" marker-end="url(#arrow-purple)"/>
           <path d="M 540 98 Q 480 140, 405 140" fill="none" stroke="rgba(59,130,246,0.7)" stroke-width="2" marker-end="url(#arrow-blue)"/>
@@ -159,70 +164,70 @@ import CTA from '../../components/sections/CTA.astro';
       </div>
 
       <div class="mx-auto mt-12 max-w-4xl grid gap-6 sm:grid-cols-2">
-        <div class="rounded-xl border-2 border-primary-500/20 bg-white/[0.04] p-8">
-          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary-500/10">
-            <span class="text-xl font-bold text-primary-400">1</span>
+        <div class="rounded-xl bg-white p-8 ring-1 ring-primary-200 shadow-soft-sm">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary-50 ring-1 ring-primary-200">
+            <span class="text-xl font-bold text-primary-700">1</span>
           </div>
-          <h3 class="mt-4 text-lg font-semibold text-white">Decision Modeling</h3>
-          <p class="mt-1 text-sm font-medium text-primary-400">Define what decisions exist and how they work</p>
-          <p class="mt-3 text-sm text-gray-400">
+          <h3 class="mt-4 text-lg font-semibold text-ink-900">Decision Modeling</h3>
+          <p class="mt-1 text-sm font-medium text-primary-700">Define what decisions exist and how they work</p>
+          <p class="mt-3 text-sm text-ink-700">
             A sequential decision framework models every decision with five elements: State
             (inventory, backlog, pipeline), Decision (order quantity, allocation),
             Exogenous Information (demand, lead times), Transition Function, and
             Objective (dollar-denominated outcomes).
           </p>
-          <p class="mt-2 text-xs text-gray-500">
+          <p class="mt-2 text-xs text-ink-500">
             Implemented: 11 agent definitions, state decomposition across physical, information, and belief dimensions
           </p>
         </div>
 
-        <div class="rounded-xl border-2 border-blue-500/20 bg-white/[0.04] p-8">
-          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-blue-500/10">
-            <span class="text-xl font-bold text-blue-400">2</span>
+        <div class="rounded-xl bg-white p-8 ring-1 ring-blue-200 shadow-soft-sm">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-blue-50 ring-1 ring-blue-200">
+            <span class="text-xl font-bold text-blue-700">2</span>
           </div>
-          <h3 class="mt-4 text-lg font-semibold text-white">Decision Orchestration</h3>
-          <p class="mt-1 text-sm font-medium text-blue-400">Coordinate execution flows across agents and systems</p>
-          <p class="mt-3 text-sm text-gray-400">
+          <h3 class="mt-4 text-lg font-semibold text-ink-900">Decision Orchestration</h3>
+          <p class="mt-1 text-sm font-medium text-blue-600">Coordinate execution flows across agents and systems</p>
+          <p class="mt-3 text-sm text-ink-700">
             A 6-phase decision cycle coordinates 11 agents per site. The
             Agentic Authorization Protocol (AAP) handles cross-functional trade-offs
             at machine speed - 25+ negotiation scenarios across manufacturing,
             distribution, procurement, and finance.
           </p>
-          <p class="mt-2 text-xs text-gray-500">
+          <p class="mt-2 text-xs text-ink-500">
             Implemented: Signal propagation, urgency coordination, authorization surfaces
           </p>
         </div>
 
-        <div class="rounded-xl border-2 border-accent-500/20 bg-white/[0.04] p-8">
-          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-accent-500/10">
-            <span class="text-xl font-bold text-accent-400">3</span>
+        <div class="rounded-xl bg-white p-8 ring-1 ring-accent-200 shadow-soft-sm">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-accent-50 ring-1 ring-accent-200">
+            <span class="text-xl font-bold text-accent-700">3</span>
           </div>
-          <h3 class="mt-4 text-lg font-semibold text-white">Decision Monitoring</h3>
-          <p class="mt-1 text-sm font-medium text-accent-400">Track outcomes, detect drift, measure quality</p>
-          <p class="mt-3 text-sm text-gray-400">
+          <h3 class="mt-4 text-lg font-semibold text-ink-900">Decision Monitoring</h3>
+          <p class="mt-1 text-sm font-medium text-accent-600">Track outcomes, detect drift, measure quality</p>
+          <p class="mt-3 text-sm text-ink-700">
             Hourly outcome collection scores every decision against actual results.
             Calibrated likelihood intervals track certainty. Forecast quality scoring
             measures probabilistic accuracy. Drift triggers detect when agents
             need retraining.
           </p>
-          <p class="mt-2 text-xs text-gray-500">
+          <p class="mt-2 text-xs text-ink-500">
             Implemented: Outcome collection, likelihood calibration, quality scoring, drift detection
           </p>
         </div>
 
-        <div class="rounded-xl border-2 border-orange-500/20 bg-white/[0.04] p-8">
-          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-orange-500/10">
-            <span class="text-xl font-bold text-orange-400">4</span>
+        <div class="rounded-xl bg-white p-8 ring-1 ring-orange-200 shadow-soft-sm">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-orange-50 ring-1 ring-orange-200">
+            <span class="text-xl font-bold text-orange-700">4</span>
           </div>
-          <h3 class="mt-4 text-lg font-semibold text-white">Decision Governance</h3>
-          <p class="mt-1 text-sm font-medium text-orange-400">Ensure compliance, auditability, and trustworthiness</p>
-          <p class="mt-3 text-sm text-gray-400">
+          <h3 class="mt-4 text-lg font-semibold text-ink-900">Decision Governance</h3>
+          <p class="mt-1 text-sm font-medium text-orange-600">Ensure compliance, auditability, and trustworthiness</p>
+          <p class="mt-3 text-sm text-ink-700">
             Override effectiveness is tracked statistically per user and
             decision type. Likelihood bounds on every decision provide mathematical
             guarantees. The Escalation Arbiter routes persistent drift to higher
             reasoning tiers. Full audit trail from decision to outcome.
           </p>
-          <p class="mt-2 text-xs text-gray-500">
+          <p class="mt-2 text-xs text-ink-500">
             Implemented: Override tracking, authority boundaries, escalation log
           </p>
         </div>
@@ -231,55 +236,55 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Agentic AI in Supply Chain -->
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-white">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-medium text-gray-300">Agentic AI Meets Decision Intelligence</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+      <h2 class="text-center text-3xl font-semibold text-ink-900">Agentic AI Meets Decision Intelligence</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-ink-700">
         The supply chain industry is converging on autonomous agents as the execution
         mechanism for decision intelligence.
       </p>
 
       <div class="mx-auto mt-8 grid max-w-4xl gap-6 sm:grid-cols-2">
-        <blockquote class="border-l-4 border-accent-500 bg-accent-500/10 p-5 italic text-gray-300">
+        <blockquote class="rounded-xl border-l-4 border-accent-500 bg-accent-50 p-5 ring-1 ring-accent-200 text-ink-700 italic">
           "Agentic AI represents a revolution from robotic process automation (RPA) as
           the AI agents will autonomously complete tasks without relying on explicit inputs
           or predefined outcomes. Agents will continuously learn from real-time data and
           adapt to evolving conditions and complex demands."
-          <footer class="mt-2 text-sm not-italic text-gray-500">
+          <footer class="mt-2 text-sm not-italic text-ink-500">
             - Kaitlynn Sommers, Senior Director Analyst, Gartner Supply Chain Practice,
-            <a href="https://www.gartner.com/en/newsroom/press-releases/2025-05-21-gartner-predicts-half-of-supply-chain-management-solutions-will-include-agentic-ai-capabilities-by-2030" class="text-primary-400 hover:underline" target="_blank" rel="noopener">Gartner, May 2025</a>
+            <a href="https://www.gartner.com/en/newsroom/press-releases/2025-05-21-gartner-predicts-half-of-supply-chain-management-solutions-will-include-agentic-ai-capabilities-by-2030" class="text-primary-700 hover:underline" target="_blank" rel="noopener">Gartner, May 2025</a>
           </footer>
         </blockquote>
 
-        <blockquote class="border-l-4 border-primary-500 bg-primary-500/10 p-5 italic text-gray-300">
+        <blockquote class="rounded-xl border-l-4 border-primary-500 bg-primary-50 p-5 ring-1 ring-primary-200 text-ink-700 italic">
           "Agentic AI has the power to transform entire workflows and challenge existing
           business processes."
-          <footer class="mt-2 text-sm not-italic text-gray-500">
+          <footer class="mt-2 text-sm not-italic text-ink-500">
             - Shervin Khodabandeh, Managing Director &amp; Senior Partner, BCG,
-            <a href="https://www.bcg.com/press/18november2025-agentic-ai-blurs-line-tool-teammate" class="text-primary-400 hover:underline" target="_blank" rel="noopener">BCG / MIT Sloan, November 2025</a>
+            <a href="https://www.bcg.com/press/18november2025-agentic-ai-blurs-line-tool-teammate" class="text-primary-700 hover:underline" target="_blank" rel="noopener">BCG / MIT Sloan, November 2025</a>
           </footer>
         </blockquote>
       </div>
 
       <!-- Agentic AI stats -->
       <div class="mx-auto mt-10 grid max-w-4xl gap-4 sm:grid-cols-3">
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-sm font-medium text-accent-400">Gartner, May 2025</p>
-          <p class="mt-1 text-3xl font-bold text-white">50%</p>
-          <p class="mt-1 text-sm text-gray-400">of SCM solutions will use intelligent agents by 2030</p>
-          <p class="mt-1 text-[10px] text-gray-600">Kaitlynn Sommers, Sr. Director Analyst</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-accent-600">Gartner, May 2025</p>
+          <p class="mt-1 text-3xl font-bold text-ink-900">50%</p>
+          <p class="mt-1 text-sm text-ink-700">of SCM solutions will use intelligent agents by 2030</p>
+          <p class="mt-1 text-[10px] text-ink-500">Kaitlynn Sommers, Sr. Director Analyst</p>
         </div>
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-sm font-medium text-accent-400">BCG, September 2025</p>
-          <p class="mt-1 text-3xl font-bold text-white">17%</p>
-          <p class="mt-1 text-sm text-gray-400">of total AI value already comes from agents, rising to 29% by 2028</p>
-          <p class="mt-1 text-[10px] text-gray-600">The Widening AI Value Gap</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-accent-600">BCG, September 2025</p>
+          <p class="mt-1 text-3xl font-bold text-ink-900">17%</p>
+          <p class="mt-1 text-sm text-ink-700">of total AI value already comes from agents, rising to 29% by 2028</p>
+          <p class="mt-1 text-[10px] text-ink-500">The Widening AI Value Gap</p>
         </div>
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-sm font-medium text-accent-400">Gartner, August 2025</p>
-          <p class="mt-1 text-3xl font-bold text-white">40%</p>
-          <p class="mt-1 text-sm text-gray-400">of enterprise apps will include task-specific AI agents by 2026</p>
-          <p class="mt-1 text-[10px] text-gray-600">Up from &lt;5% in 2025</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-accent-600">Gartner, August 2025</p>
+          <p class="mt-1 text-3xl font-bold text-ink-900">40%</p>
+          <p class="mt-1 text-sm text-ink-700">of enterprise apps will include task-specific AI agents by 2026</p>
+          <p class="mt-1 text-[10px] text-ink-500">Up from &lt;5% in 2025</p>
         </div>
       </div>
     </div>
@@ -289,8 +294,8 @@ import CTA from '../../components/sections/CTA.astro';
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
       <div class="mx-auto max-w-3xl">
-        <h2 class="text-2xl font-medium text-gray-300">Three-Level Maturity Progression</h2>
-        <p class="mt-4 text-gray-400">
+        <h2 class="text-2xl font-semibold text-ink-900">Three-Level Maturity Progression</h2>
+        <p class="mt-4 text-ink-700">
           Autonomy's progression from Support to Automation is governed by measured
           decision quality, not arbitrary trust thresholds or time-based milestones.
         </p>
@@ -309,35 +314,35 @@ import CTA from '../../components/sections/CTA.astro';
             </defs>
             <line x1="60" y1="26" x2="640" y2="26" stroke="url(#maturity-gradient)" stroke-width="6" stroke-linecap="round" marker-end="url(#maturity-arrow)"/>
             <circle cx="120" cy="26" r="8" fill="rgba(107,114,128,0.3)" stroke="rgba(107,114,128,0.6)" stroke-width="1.5"/>
-            <text x="120" y="55" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="13" font-weight="600">Support</text>
+            <text x="120" y="55" text-anchor="middle" fill="#475569" font-family="system-ui" font-size="13" font-weight="600">Support</text>
             <circle cx="350" cy="26" r="10" fill="rgba(168,85,247,0.25)" stroke="rgba(168,85,247,0.8)" stroke-width="2"/>
             <circle cx="350" cy="26" r="4" fill="rgba(168,85,247,0.8)"/>
             <text x="350" y="55" text-anchor="middle" fill="rgba(168,85,247,1)" font-family="system-ui" font-size="13" font-weight="700">Augmentation</text>
             <circle cx="580" cy="26" r="8" fill="rgba(250,204,21,0.2)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
             <text x="580" y="55" text-anchor="middle" fill="#facc15" font-family="system-ui" font-size="13" font-weight="600">Automation</text>
-            <text x="350" y="75" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10" font-style="italic">Governed by decision quality, not time</text>
+            <text x="350" y="75" text-anchor="middle" fill="#475569" font-family="system-ui" font-size="10" font-style="italic">Governed by decision quality, not time</text>
           </svg>
         </div>
 
         <div class="mt-8 space-y-6">
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6">
+          <div class="rounded-xl bg-surface-50 ring-1 ring-gray-200 p-6">
             <div class="flex items-center gap-3">
-              <span class="rounded-full bg-gray-700 px-3 py-1 text-xs font-bold text-gray-300">LEVEL 1</span>
-              <h3 class="font-semibold text-white">Decision Support</h3>
+              <span class="rounded-full bg-gray-100 ring-1 ring-gray-300 px-3 py-1 text-xs font-bold text-ink-700">LEVEL 1</span>
+              <h3 class="font-semibold text-ink-900">Decision Support</h3>
             </div>
-            <p class="mt-2 text-sm text-gray-400">
+            <p class="mt-2 text-sm text-ink-700">
               <strong>Human in the loop.</strong> The system provides data, insights,
               scenarios, and reports. All decisions require human input. This is
               traditional BI and planning software.
             </p>
           </div>
 
-          <div class="rounded-xl border-2 border-primary-500/20 bg-primary-500/10 p-6">
+          <div class="rounded-xl bg-primary-50 p-6 ring-1 ring-primary-200">
             <div class="flex items-center gap-3">
-              <span class="rounded-full bg-primary-500/20 px-3 py-1 text-xs font-bold text-primary-400">LEVEL 2</span>
-              <h3 class="font-semibold text-white">Decision Augmentation (Copilot)</h3>
+              <span class="rounded-full bg-primary-100 ring-1 ring-primary-200 px-3 py-1 text-xs font-bold text-primary-700">LEVEL 2</span>
+              <h3 class="font-semibold text-ink-900">Decision Augmentation (Copilot)</h3>
             </div>
-            <p class="mt-2 text-sm text-gray-400">
+            <p class="mt-2 text-sm text-ink-700">
               <strong>Human on the loop.</strong> AI agents generate recommendations
               with impact analysis. Humans inspect and override if needed. Every override
               is captured with reasoning and scored against outcomes. This is where
@@ -345,12 +350,12 @@ import CTA from '../../components/sections/CTA.astro';
             </p>
           </div>
 
-          <div class="rounded-xl border border-accent-500/20 bg-accent-500/10 p-6">
+          <div class="rounded-xl bg-accent-50 p-6 ring-1 ring-accent-200">
             <div class="flex items-center gap-3">
-              <span class="rounded-full bg-accent-500/20 px-3 py-1 text-xs font-bold text-accent-400">LEVEL 3</span>
-              <h3 class="font-semibold text-white">Decision Automation (Autonomous)</h3>
+              <span class="rounded-full bg-accent-100 ring-1 ring-accent-200 px-3 py-1 text-xs font-bold text-accent-700">LEVEL 3</span>
+              <h3 class="font-semibold text-ink-900">Decision Automation (Autonomous)</h3>
             </div>
-            <p class="mt-2 text-sm text-gray-400">
+            <p class="mt-2 text-sm text-ink-700">
               <strong>Human out of the loop.</strong> AI agents execute autonomously
               within established guardrails. Full auditability. Humans focus on
               governance, exception inspection, and strategic decisions. Progression
@@ -359,12 +364,12 @@ import CTA from '../../components/sections/CTA.astro';
           </div>
         </div>
 
-        <blockquote class="mt-8 border-l-4 border-primary-500 bg-primary-500/10 p-5 italic text-gray-300">
+        <blockquote class="mt-8 rounded-xl border-l-4 border-primary-500 bg-primary-50 p-5 ring-1 ring-primary-200 text-ink-700 italic">
           "It is possible to automate demand planning to the point that 90% of the process
           is handled without human involvement."
-          <footer class="mt-2 text-sm not-italic text-gray-500">
+          <footer class="mt-2 text-sm not-italic text-ink-500">
             - Tim Payne, Research VP, Gartner Supply Chain Planning Technologies,
-            <a href="https://www.toolsgroup.com/blog/gartners-five-stages-of-supply-chain-planning-technology-maturity/" class="text-primary-400 hover:underline" target="_blank" rel="noopener">Gartner's Five Stages of SC Planning Maturity</a>
+            <a href="https://www.toolsgroup.com/blog/gartners-five-stages-of-supply-chain-planning-technology-maturity/" class="text-primary-700 hover:underline" target="_blank" rel="noopener">Gartner's Five Stages of SC Planning Maturity</a>
           </footer>
         </blockquote>
       </div>
@@ -372,38 +377,38 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Autonomous Supply Chain Impact -->
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-white">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-medium text-gray-300">The Autonomous Supply Chain</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+      <h2 class="text-center text-3xl font-semibold text-ink-900">The Autonomous Supply Chain</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-ink-700">
         McKinsey's supply chain practice quantifies the impact of AI-driven autonomous
         planning across hundreds of implementations.
       </p>
 
       <div class="mx-auto mt-10 grid max-w-4xl gap-4 sm:grid-cols-3">
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-3xl font-bold text-primary-400">+4%</p>
-          <p class="mt-1 text-sm text-gray-400">Revenue growth</p>
-          <p class="mt-1 text-[10px] text-gray-600">McKinsey, Knut Alicke</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-700">+4%</p>
+          <p class="mt-1 text-sm text-ink-700">Revenue growth</p>
+          <p class="mt-1 text-[10px] text-ink-500">McKinsey, Knut Alicke</p>
         </div>
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-3xl font-bold text-primary-400">-20%</p>
-          <p class="mt-1 text-sm text-gray-400">Inventory reduction</p>
-          <p class="mt-1 text-[10px] text-gray-600">McKinsey, Knut Alicke</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-700">-20%</p>
+          <p class="mt-1 text-sm text-ink-700">Inventory reduction</p>
+          <p class="mt-1 text-[10px] text-ink-500">McKinsey, Knut Alicke</p>
         </div>
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-3xl font-bold text-primary-400">-10%</p>
-          <p class="mt-1 text-sm text-gray-400">Supply chain costs</p>
-          <p class="mt-1 text-[10px] text-gray-600">McKinsey, Knut Alicke</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-3xl font-bold text-primary-700">-10%</p>
+          <p class="mt-1 text-sm text-ink-700">Supply chain costs</p>
+          <p class="mt-1 text-[10px] text-ink-500">McKinsey, Knut Alicke</p>
         </div>
       </div>
 
-      <blockquote class="mx-auto mt-8 max-w-3xl border-l-4 border-accent-500 bg-accent-500/10 p-5 italic text-gray-300">
+      <blockquote class="mx-auto mt-8 max-w-3xl rounded-xl border-l-4 border-accent-500 bg-accent-50 p-5 ring-1 ring-accent-200 text-ink-700 italic">
         "Autonomous planning is a continuous, closed-loop planning approach built on a
         fully automated technology platform, designed to optimize S&OP processes in real time."
-        <footer class="mt-2 text-sm not-italic text-gray-500">
+        <footer class="mt-2 text-sm not-italic text-ink-500">
           - Knut Alicke, Partner &amp; Head of Supply Chain Europe, McKinsey,
-          <a href="https://www.mckinsey.com/capabilities/operations/our-insights/autonomous-supply-chain-planning-for-consumer-goods-companies" class="text-primary-400 hover:underline" target="_blank" rel="noopener">Autonomous Supply Chain Planning for Consumer Goods</a>
+          <a href="https://www.mckinsey.com/capabilities/operations/our-insights/autonomous-supply-chain-planning-for-consumer-goods-companies" class="text-primary-700 hover:underline" target="_blank" rel="noopener">Autonomous Supply Chain Planning for Consumer Goods</a>
         </footer>
       </blockquote>
     </div>
@@ -411,7 +416,8 @@ import CTA from '../../components/sections/CTA.astro';
 
   <!-- Decisions as Assets -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+    <div class="container-narrow">
+     <div class="mx-auto max-w-3xl text-base leading-relaxed text-ink-700 [&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:text-ink-900 [&_h2]:mt-8 [&_h2:first-child]:mt-0 [&_h2]:mb-4 [&_p]:mt-4 [&_ul]:mt-4 [&_ul]:space-y-2 [&_ul]:list-disc [&_ul]:pl-6 [&_strong]:text-ink-900">
       <h2>Decisions as Digital Assets</h2>
       <p>
         In traditional planning software, decisions are implicit. They're the
@@ -450,23 +456,23 @@ import CTA from '../../components/sections/CTA.astro';
             </marker>
           </defs>
           <rect x="10" y="10" width="140" height="38" rx="6" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
-          <text x="80" y="34" text-anchor="middle" fill="white" font-family="system-ui" font-size="12" font-weight="600">Decision Levers</text>
+          <text x="80" y="34" text-anchor="middle" fill="#0F172A" font-family="system-ui" font-size="12" font-weight="600">Decision Levers</text>
           <line x1="154" y1="29" x2="188" y2="29" stroke="rgba(250,204,21,0.8)" stroke-width="2" marker-end="url(#chain-arrow)"/>
           <rect x="192" y="10" width="130" height="38" rx="6" fill="rgba(249,115,22,0.15)" stroke="rgba(249,115,22,0.5)" stroke-width="1.5"/>
           <path d="M 210 36 Q 218 30, 226 36 Q 234 42, 242 36 Q 250 30, 258 36 Q 266 42, 274 36 Q 282 30, 290 36" fill="none" stroke="rgba(249,115,22,0.3)" stroke-width="1"/>
-          <text x="257" y="30" text-anchor="middle" fill="white" font-family="system-ui" font-size="12" font-weight="600">Externals</text>
+          <text x="257" y="30" text-anchor="middle" fill="#0F172A" font-family="system-ui" font-size="12" font-weight="600">Externals</text>
           <line x1="326" y1="29" x2="360" y2="29" stroke="rgba(250,204,21,0.8)" stroke-width="2" marker-end="url(#chain-arrow)"/>
           <rect x="364" y="10" width="140" height="38" rx="6" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
-          <text x="434" y="34" text-anchor="middle" fill="white" font-family="system-ui" font-size="12" font-weight="600">Intermediaries</text>
+          <text x="434" y="34" text-anchor="middle" fill="#0F172A" font-family="system-ui" font-size="12" font-weight="600">Intermediaries</text>
           <line x1="508" y1="29" x2="542" y2="29" stroke="rgba(250,204,21,0.8)" stroke-width="2" marker-end="url(#chain-arrow)"/>
           <rect x="546" y="10" width="140" height="38" rx="6" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
-          <text x="616" y="34" text-anchor="middle" fill="white" font-family="system-ui" font-size="12" font-weight="600">Outcomes</text>
+          <text x="616" y="34" text-anchor="middle" fill="#0F172A" font-family="system-ui" font-size="12" font-weight="600">Outcomes</text>
           <text x="80" y="78" text-anchor="middle" fill="rgba(59,130,246,0.7)" font-family="system-ui" font-size="10">Order qty</text>
-          <text x="146" y="78" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">&rarr;</text>
+          <text x="146" y="78" text-anchor="middle" fill="#475569" font-family="system-ui" font-size="10">&rarr;</text>
           <text x="210" y="78" text-anchor="middle" fill="rgba(249,115,22,0.7)" font-family="system-ui" font-size="10" font-style="italic">demand variability</text>
-          <text x="320" y="78" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">&rarr;</text>
+          <text x="320" y="78" text-anchor="middle" fill="#475569" font-family="system-ui" font-size="10">&rarr;</text>
           <text x="434" y="78" text-anchor="middle" fill="rgba(250,204,21,0.7)" font-family="system-ui" font-size="10">fill rate</text>
-          <text x="510" y="78" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">&rarr;</text>
+          <text x="510" y="78" text-anchor="middle" fill="#475569" font-family="system-ui" font-size="10">&rarr;</text>
           <text x="616" y="78" text-anchor="middle" fill="rgba(16,185,129,0.7)" font-family="system-ui" font-size="10">$ saved</text>
         </svg>
       </div>
@@ -476,58 +482,59 @@ import CTA from '../../components/sections/CTA.astro';
         quantity decision flow through inventory levels, service rates, and
         ultimately to dollars saved or lost?
       </p>
+     </div>
     </div>
   </section>
 
   <!-- Trust Equation -->
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-white">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-medium text-gray-300">The Trust Equation</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+      <h2 class="text-center text-3xl font-semibold text-ink-900">The Trust Equation</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-ink-700">
         Autonomous decisions require systematic trust-building, not blind faith in algorithms.
       </p>
 
       <div class="mx-auto mt-8 grid max-w-4xl gap-6 sm:grid-cols-2">
-        <blockquote class="border-l-4 border-accent-500 bg-accent-500/10 p-5 italic text-gray-300">
+        <blockquote class="rounded-xl border-l-4 border-accent-500 bg-accent-50 p-5 ring-1 ring-accent-200 text-ink-700 italic">
           "Across the enterprise, we're seeing massive ambition around AI, with organizations
           starting to pivot from experimentation to integrating AI into the core of the
           business with a focus on scale and impact."
-          <footer class="mt-2 text-sm not-italic text-gray-500">
+          <footer class="mt-2 text-sm not-italic text-ink-500">
             - Nitin Mittal, Global AI Leader, Deloitte,
-            <a href="https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html" class="text-primary-400 hover:underline" target="_blank" rel="noopener">State of AI in the Enterprise, January 2026</a>
+            <a href="https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html" class="text-primary-700 hover:underline" target="_blank" rel="noopener">State of AI in the Enterprise, January 2026</a>
           </footer>
         </blockquote>
 
-        <blockquote class="border-l-4 border-primary-500 bg-primary-500/10 p-5 italic text-gray-300">
+        <blockquote class="rounded-xl border-l-4 border-primary-500 bg-primary-50 p-5 ring-1 ring-primary-200 text-ink-700 italic">
           "The organizations succeeding with AI aren't just investing in automation and
           algorithms, they're investing in their people."
-          <footer class="mt-2 text-sm not-italic text-gray-500">
+          <footer class="mt-2 text-sm not-italic text-ink-500">
             - Jim Rowan, US Head of AI, Deloitte,
-            <a href="https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html" class="text-primary-400 hover:underline" target="_blank" rel="noopener">State of AI in the Enterprise, January 2026</a>
+            <a href="https://www.deloitte.com/us/en/about/press-room/state-of-ai-report-2026.html" class="text-primary-700 hover:underline" target="_blank" rel="noopener">State of AI in the Enterprise, January 2026</a>
           </footer>
         </blockquote>
       </div>
 
       <div class="mx-auto mt-10 grid max-w-4xl gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-sm font-medium text-primary-400">Deloitte, 2026</p>
-          <p class="mt-1 text-3xl font-bold text-white">74%</p>
-          <p class="mt-1 text-sm text-gray-400">expect moderate+ agentic AI use within 2 years</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-primary-700">Deloitte, 2026</p>
+          <p class="mt-1 text-3xl font-bold text-ink-900">74%</p>
+          <p class="mt-1 text-sm text-ink-700">expect moderate+ agentic AI use within 2 years</p>
         </div>
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-sm font-medium text-primary-400">Deloitte, 2026</p>
-          <p class="mt-1 text-3xl font-bold text-white">21%</p>
-          <p class="mt-1 text-sm text-gray-400">have mature governance for autonomous agents</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-primary-700">Deloitte, 2026</p>
+          <p class="mt-1 text-3xl font-bold text-ink-900">21%</p>
+          <p class="mt-1 text-sm text-ink-700">have mature governance for autonomous agents</p>
         </div>
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-sm font-medium text-primary-400">BCG, September 2025</p>
-          <p class="mt-1 text-3xl font-bold text-white">5%</p>
-          <p class="mt-1 text-sm text-gray-400">"future-built" for AI. 60% are laggards</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-primary-700">BCG, September 2025</p>
+          <p class="mt-1 text-3xl font-bold text-ink-900">5%</p>
+          <p class="mt-1 text-sm text-ink-700">"future-built" for AI. 60% are laggards</p>
         </div>
-        <div class="rounded-xl border border-white/[0.08] bg-surface-50 p-6 text-center shadow-sm">
-          <p class="text-sm font-medium text-primary-400">BCG, September 2025</p>
-          <p class="mt-1 text-3xl font-bold text-white">2x</p>
-          <p class="mt-1 text-sm text-gray-400">revenue growth for AI leaders vs. laggards</p>
+        <div class="rounded-xl border border-gray-200 bg-surface-50 p-6 text-center shadow-sm">
+          <p class="text-sm font-medium text-primary-700">BCG, September 2025</p>
+          <p class="mt-1 text-3xl font-bold text-ink-900">2x</p>
+          <p class="mt-1 text-sm text-ink-700">revenue growth for AI leaders vs. laggards</p>
         </div>
       </div>
     </div>
@@ -537,8 +544,8 @@ import CTA from '../../components/sections/CTA.astro';
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
       <div class="mx-auto max-w-3xl">
-        <h2 class="text-2xl font-medium text-gray-300">Four Interdependent Technologies</h2>
-        <p class="mt-4 text-gray-400">
+        <h2 class="text-2xl font-semibold text-ink-900">Four Interdependent Technologies</h2>
+        <p class="mt-4 text-ink-700">
           Gartner's 2025 Hype Cycle for Supply Chain Planning identifies four technologies
           as "interdependent levers of change, not individual trends." Autonomy implements
           all four natively.
@@ -548,30 +555,30 @@ import CTA from '../../components/sections/CTA.astro';
         <div class="mt-6 mb-6">
           <svg viewBox="0 0 700 180" xmlns="http://www.w3.org/2000/svg" class="w-full" style="font-family:system-ui,sans-serif;">
             <!-- Hype cycle curve -->
-            <path d="M40 150 Q120 150 160 30 Q180 -20 220 60 Q260 130 400 120 Q540 110 660 90" fill="none" stroke="rgba(255,255,255,0.12)" stroke-width="2"/>
+            <path d="M40 150 Q120 150 160 30 Q180 -20 220 60 Q260 130 400 120 Q540 110 660 90" fill="none" stroke="rgba(71,85,105,0.35)" stroke-width="2"/>
             <!-- Labels on curve -->
-            <text x="120" y="175" text-anchor="middle" fill="#6b7280" font-size="8">Innovation</text>
-            <text x="120" y="183" text-anchor="middle" fill="#6b7280" font-size="8">Trigger</text>
-            <text x="190" y="20" text-anchor="middle" fill="#6b7280" font-size="8">Peak</text>
-            <text x="260" y="145" text-anchor="middle" fill="#6b7280" font-size="8">Trough</text>
-            <text x="440" y="135" text-anchor="middle" fill="#6b7280" font-size="8">Slope</text>
-            <text x="620" y="105" text-anchor="middle" fill="#6b7280" font-size="8">Plateau</text>
+            <text x="120" y="175" text-anchor="middle" fill="#334155" font-size="8">Innovation</text>
+            <text x="120" y="183" text-anchor="middle" fill="#334155" font-size="8">Trigger</text>
+            <text x="190" y="20" text-anchor="middle" fill="#334155" font-size="8">Peak</text>
+            <text x="260" y="145" text-anchor="middle" fill="#334155" font-size="8">Trough</text>
+            <text x="440" y="135" text-anchor="middle" fill="#334155" font-size="8">Slope</text>
+            <text x="620" y="105" text-anchor="middle" fill="#334155" font-size="8">Plateau</text>
 
             <!-- Decision-Centric Planning (Innovation Trigger) -->
-            <circle cx="140" cy="85" r="6" fill="rgba(168,85,247,0.4)" stroke="#a855f7" stroke-width="1.5"/>
-            <text x="140" y="75" text-anchor="middle" fill="#d8b4fe" font-size="8" font-weight="600">Decision-Centric</text>
+            <circle cx="140" cy="85" r="6" fill="rgba(124,58,237,0.4)" stroke="#7c3aed" stroke-width="1.5"/>
+            <text x="140" y="75" text-anchor="middle" fill="#6d28d9" font-size="8" font-weight="600">Decision-Centric</text>
 
             <!-- Agentic AI (Innovation Trigger) -->
             <circle cx="160" cy="50" r="6" fill="rgba(59,130,246,0.4)" stroke="#3b82f6" stroke-width="1.5"/>
-            <text x="185" y="42" text-anchor="start" fill="#93c5fd" font-size="8" font-weight="600">Agentic AI</text>
+            <text x="185" y="42" text-anchor="start" fill="#1d4ed8" font-size="8" font-weight="600">Agentic AI</text>
 
             <!-- Autonomous Planning (Trough→Slope) -->
-            <circle cx="300" cy="125" r="6" fill="rgba(250,204,21,0.4)" stroke="#facc15" stroke-width="1.5"/>
-            <text x="300" y="115" text-anchor="middle" fill="#fcd34d" font-size="8" font-weight="600">Autonomous Planning</text>
+            <circle cx="300" cy="125" r="6" fill="rgba(217,119,6,0.4)" stroke="#d97706" stroke-width="1.5"/>
+            <text x="300" y="115" text-anchor="middle" fill="#b45309" font-size="8" font-weight="600">Autonomous Planning</text>
 
             <!-- Explainable AI (Slope) -->
             <circle cx="460" cy="118" r="6" fill="rgba(16,185,129,0.4)" stroke="#10b981" stroke-width="1.5"/>
-            <text x="460" y="108" text-anchor="middle" fill="#6ee7b7" font-size="8" font-weight="600">Explainable AI</text>
+            <text x="460" y="108" text-anchor="middle" fill="#047857" font-size="8" font-weight="600">Explainable AI</text>
 
             <!-- Source -->
             <text x="350" y="175" text-anchor="middle" fill="#4b5563" font-size="7" font-style="italic">Source: Gartner 2025 Hype Cycle for Supply Chain Planning, November 2025</text>
@@ -579,45 +586,45 @@ import CTA from '../../components/sections/CTA.astro';
         </div>
 
         <div class="mt-8 grid gap-4 sm:grid-cols-2">
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6">
-            <h3 class="font-semibold text-white">Decision-Centric Planning</h3>
-            <p class="mt-1 text-xs font-medium text-primary-400">Innovation Trigger</p>
-            <p class="mt-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-surface-50 ring-1 ring-gray-200 p-6">
+            <h3 class="font-semibold text-ink-900">Decision-Centric Planning</h3>
+            <p class="mt-1 text-xs font-medium text-primary-700">Innovation Trigger</p>
+            <p class="mt-2 text-sm text-ink-700">
               The organizing principle. Shift from periodic batch planning to continuous
               decision execution. Every recurring choice modeled as a repeatable decision asset.
             </p>
           </div>
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6">
-            <h3 class="font-semibold text-white">Agentic AI</h3>
-            <p class="mt-1 text-xs font-medium text-primary-400">Innovation Trigger</p>
-            <p class="mt-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-surface-50 ring-1 ring-gray-200 p-6">
+            <h3 class="font-semibold text-ink-900">Agentic AI</h3>
+            <p class="mt-1 text-xs font-medium text-primary-700">Innovation Trigger</p>
+            <p class="mt-2 text-sm text-ink-700">
               Autonomous agents specialized in different areas interact seamlessly,
               creating integrated supply chain views. Autonomy deploys 11 per site today.
             </p>
           </div>
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6">
-            <h3 class="font-semibold text-white">Autonomous Planning</h3>
-            <p class="mt-1 text-xs font-medium text-primary-400">Trough - Slope of Enlightenment</p>
-            <p class="mt-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-surface-50 ring-1 ring-gray-200 p-6">
+            <h3 class="font-semibold text-ink-900">Autonomous Planning</h3>
+            <p class="mt-1 text-xs font-medium text-primary-700">Trough - Slope of Enlightenment</p>
+            <p class="mt-2 text-sm text-ink-700">
               Demands a cultural shift from people-centric to decision-centric.
               Measured maturity progression governs the transition.
             </p>
           </div>
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6">
-            <h3 class="font-semibold text-white">Explainable AI</h3>
-            <p class="mt-1 text-xs font-medium text-primary-400">Slope of Enlightenment</p>
-            <p class="mt-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-surface-50 ring-1 ring-gray-200 p-6">
+            <h3 class="font-semibold text-ink-900">Explainable AI</h3>
+            <p class="mt-1 text-xs font-medium text-primary-700">Slope of Enlightenment</p>
+            <p class="mt-2 text-sm text-ink-700">
               Proven but underused. Every Autonomy agent decision includes reasoning
               with evidence citations and likelihood scores. Ask Why at any point.
             </p>
           </div>
         </div>
 
-        <blockquote class="mt-8 border-l-4 border-accent-500 bg-accent-500/10 p-5 italic text-gray-300">
+        <blockquote class="mt-8 rounded-xl border-l-4 border-accent-500 bg-accent-50 p-5 ring-1 ring-accent-200 text-ink-700 italic">
           "Autonomous planning has passed the peak of inflated expectations."
-          <footer class="mt-2 text-sm not-italic text-gray-500">
+          <footer class="mt-2 text-sm not-italic text-ink-500">
             - Gartner,
-            <a href="https://www.gartner.com/en/newsroom/press-releases/2025-11-12-gartner-says-autonomous-planning-has-passed-the-peak-of-inflated-expectations-on-supply-chain-planning-technology-hype-cycle" class="text-primary-400 hover:underline" target="_blank" rel="noopener">Supply Chain Planning Technology Hype Cycle, November 2025</a>
+            <a href="https://www.gartner.com/en/newsroom/press-releases/2025-11-12-gartner-says-autonomous-planning-has-passed-the-peak-of-inflated-expectations-on-supply-chain-planning-technology-hype-cycle" class="text-primary-700 hover:underline" target="_blank" rel="noopener">Supply Chain Planning Technology Hype Cycle, November 2025</a>
           </footer>
         </blockquote>
       </div>
@@ -625,39 +632,39 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Market Context -->
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-3xl font-medium text-gray-300">Market Context</h2>
+        <h2 class="text-center text-3xl font-semibold text-ink-900">Market Context</h2>
 
         <div class="mt-8 grid gap-4 sm:grid-cols-2">
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6 text-center">
-            <div class="text-3xl font-bold text-primary-400">50%</div>
-            <p class="mt-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-surface-50 ring-1 ring-gray-200 p-6 text-center">
+            <div class="text-3xl font-bold text-primary-700">50%</div>
+            <p class="mt-2 text-sm text-ink-700">
               of SCM solutions will use intelligent agents by 2030
             </p>
-            <p class="mt-1 text-[10px] text-gray-600">Kaitlynn Sommers, Gartner, May 2025</p>
+            <p class="mt-1 text-[10px] text-ink-500">Kaitlynn Sommers, Gartner, May 2025</p>
           </div>
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6 text-center">
-            <div class="text-3xl font-bold text-primary-400">75%</div>
-            <p class="mt-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-surface-50 ring-1 ring-gray-200 p-6 text-center">
+            <div class="text-3xl font-bold text-primary-700">75%</div>
+            <p class="mt-2 text-sm text-ink-700">
               of Global 500 will apply DI practices including decision logging by 2026
             </p>
-            <p class="mt-1 text-[10px] text-gray-600">Gartner CDAO Survey</p>
+            <p class="mt-1 text-[10px] text-ink-500">Gartner CDAO Survey</p>
           </div>
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6 text-center">
-            <div class="text-3xl font-bold text-primary-400">Jan 2026</div>
-            <p class="mt-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-surface-50 ring-1 ring-gray-200 p-6 text-center">
+            <div class="text-3xl font-bold text-primary-700">Jan 2026</div>
+            <p class="mt-2 text-sm text-ink-700">
               Inaugural Gartner Magic Quadrant for Decision Intelligence Platforms published
             </p>
-            <p class="mt-1 text-[10px] text-gray-600">Pidsley, Idoine, Herschel, Quinn, Carlsson</p>
+            <p class="mt-1 text-[10px] text-ink-500">Pidsley, Idoine, Herschel, Quinn, Carlsson</p>
           </div>
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6 text-center">
-            <div class="text-3xl font-bold text-primary-400">2028</div>
-            <p class="mt-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-surface-50 ring-1 ring-gray-200 p-6 text-center">
+            <div class="text-3xl font-bold text-primary-700">2028</div>
+            <p class="mt-2 text-sm text-ink-700">
               25% of CDAO vision statements will become "decision-centric" surpassing "data-driven"
             </p>
-            <p class="mt-1 text-[10px] text-gray-600">Gartner Prediction</p>
+            <p class="mt-1 text-[10px] text-ink-500">Gartner Prediction</p>
           </div>
         </div>
       </div>
@@ -668,8 +675,8 @@ import CTA from '../../components/sections/CTA.astro';
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
-        <h2 class="text-2xl font-medium text-gray-300">Autonomy vs. Horizontal DI Platforms</h2>
-        <p class="mt-4 text-gray-400">
+        <h2 class="text-2xl font-semibold text-ink-900">Autonomy vs. Horizontal DI Platforms</h2>
+        <p class="mt-4 text-ink-700">
           Gartner's MQ Leaders (FICO, SAS, Aera Technology, Quantexa) are horizontal platforms
           that require extensive customization for supply chain.
         </p>
@@ -677,52 +684,52 @@ import CTA from '../../components/sections/CTA.astro';
         <div class="mt-8 overflow-x-auto">
           <table class="w-full text-sm">
             <thead>
-              <tr class="border-b-2 border-white/[0.08]">
-                <th class="py-3 pr-4 text-left font-semibold text-white">Capability</th>
-                <th class="py-3 px-4 text-left font-semibold text-gray-500">Horizontal DIPs</th>
-                <th class="py-3 pl-4 text-left font-semibold text-primary-400">Autonomy</th>
+              <tr class="border-b-2 border-gray-200">
+                <th class="py-3 pr-4 text-left font-semibold text-ink-900">Capability</th>
+                <th class="py-3 px-4 text-left font-semibold text-ink-500">Horizontal DIPs</th>
+                <th class="py-3 pl-4 text-left font-semibold text-primary-700">Autonomy</th>
               </tr>
             </thead>
-            <tbody class="divide-y divide-white/[0.08]">
+            <tbody class="divide-y divide-gray-200">
               <tr>
-                <td class="py-3 pr-4 font-medium text-white">Decision Modeling</td>
-                <td class="py-3 px-4 text-gray-500">Generic business rules</td>
-                <td class="py-3 pl-4 text-gray-300">Domain-specific sequential decision framework for supply chain</td>
+                <td class="py-3 pr-4 font-medium text-ink-900">Decision Modeling</td>
+                <td class="py-3 px-4 text-ink-600">Generic business rules</td>
+                <td class="py-3 pl-4 text-ink-900">Domain-specific sequential decision framework for supply chain</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-white">Decision Execution</td>
-                <td class="py-3 px-4 text-gray-500">Rules engines, workflow</td>
-                <td class="py-3 pl-4 text-gray-300">Real-time specialized agents (&lt;10ms)</td>
+                <td class="py-3 pr-4 font-medium text-ink-900">Decision Execution</td>
+                <td class="py-3 px-4 text-ink-600">Rules engines, workflow</td>
+                <td class="py-3 pl-4 text-ink-900">Real-time specialized agents (&lt;10ms)</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-white">Decision Monitoring</td>
-                <td class="py-3 px-4 text-gray-500">BI dashboards</td>
-                <td class="py-3 pl-4 text-gray-300">Calibrated likelihood + quality scoring + drift triggers</td>
+                <td class="py-3 pr-4 font-medium text-ink-900">Decision Monitoring</td>
+                <td class="py-3 px-4 text-ink-500">BI dashboards</td>
+                <td class="py-3 pl-4 text-ink-900">Calibrated likelihood + quality scoring + drift triggers</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-white">Decision Governance</td>
-                <td class="py-3 px-4 text-gray-500">Audit logs</td>
-                <td class="py-3 pl-4 text-gray-300">Causal AI - counterfactual override evaluation</td>
+                <td class="py-3 pr-4 font-medium text-ink-900">Decision Governance</td>
+                <td class="py-3 px-4 text-ink-500">Audit logs</td>
+                <td class="py-3 pl-4 text-ink-900">Causal AI - counterfactual override evaluation</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-white">Supply Chain Domain</td>
-                <td class="py-3 px-4 text-gray-500">Bolt-on or absent</td>
-                <td class="py-3 pl-4 text-gray-300">Native (35 AWS SC entities, 8 policy types)</td>
+                <td class="py-3 pr-4 font-medium text-ink-900">Supply Chain Domain</td>
+                <td class="py-3 px-4 text-ink-500">Bolt-on or absent</td>
+                <td class="py-3 pl-4 text-ink-900">Native (35 AWS SC entities, 8 policy types)</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-white">Agentic AI</td>
-                <td class="py-3 px-4 text-gray-500">Early / experimental</td>
-                <td class="py-3 pl-4 text-gray-300">11 production agents per site, multi-site coordination</td>
+                <td class="py-3 pr-4 font-medium text-ink-900">Agentic AI</td>
+                <td class="py-3 px-4 text-ink-500">Early / experimental</td>
+                <td class="py-3 pl-4 text-ink-900">11 production agents per site, multi-site coordination</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-white">Probabilistic Planning</td>
-                <td class="py-3 px-4 text-gray-500">Limited</td>
-                <td class="py-3 pl-4 text-gray-300">21 distributions, Monte Carlo, forecast quality scoring</td>
+                <td class="py-3 pr-4 font-medium text-ink-900">Probabilistic Planning</td>
+                <td class="py-3 px-4 text-ink-500">Limited</td>
+                <td class="py-3 pl-4 text-ink-900">21 distributions, Monte Carlo, forecast quality scoring</td>
               </tr>
               <tr>
-                <td class="py-3 pr-4 font-medium text-white">Learning from Overrides</td>
-                <td class="py-3 px-4 text-gray-500">Basic</td>
-                <td class="py-3 pl-4 text-gray-300">Causal AI - learn from impact, not correlation</td>
+                <td class="py-3 pr-4 font-medium text-ink-900">Learning from Overrides</td>
+                <td class="py-3 px-4 text-ink-500">Basic</td>
+                <td class="py-3 pl-4 text-ink-900">Causal AI - learn from impact, not correlation</td>
               </tr>
             </tbody>
           </table>
@@ -732,44 +739,44 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Industry Convergence -->
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-white">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-medium text-gray-300">The Convergence</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+      <h2 class="text-center text-3xl font-semibold text-ink-900">The Convergence</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-ink-700">
         Every major research firm and consultancy has arrived at the same conclusion:
         the future belongs to platforms that make decisions, not just insights.
       </p>
 
       <div class="mx-auto mt-10 grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
         <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">Cassie Kozyrkov, Google</p>
-          <p class="mt-2 text-white">Decisions as the unit of value. Instrument decision quality, not just data.</p>
-          <p class="mt-2 text-xs text-gray-600">CEO, Data Scientific. Formerly Google's first Chief Decision Scientist.</p>
+          <p class="text-sm font-medium text-accent-600">Cassie Kozyrkov, Google</p>
+          <p class="mt-2 text-ink-900">Decisions as the unit of value. Instrument decision quality, not just data.</p>
+          <p class="mt-2 text-xs text-ink-500">CEO, Data Scientific. Formerly Google's first Chief Decision Scientist.</p>
         </div>
         <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">Pidsley et al., Gartner</p>
-          <p class="mt-2 text-white">Decision Intelligence Platform as a new software category with four lifecycle capabilities.</p>
-          <p class="mt-2 text-xs text-gray-600">Inaugural Magic Quadrant, January 2026.</p>
+          <p class="text-sm font-medium text-accent-600">Pidsley et al., Gartner</p>
+          <p class="mt-2 text-ink-900">Decision Intelligence Platform as a new software category with four lifecycle capabilities.</p>
+          <p class="mt-2 text-xs text-ink-500">Inaugural Magic Quadrant, January 2026.</p>
         </div>
         <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">Sam Ransbotham, BCG &amp; MIT Sloan</p>
-          <p class="mt-2 text-white">AI shifting from instrument to actor. 76% of executives see AI as coworker.</p>
-          <p class="mt-2 text-xs text-gray-600">Professor of Analytics, Boston College. 9th annual AI study.</p>
+          <p class="text-sm font-medium text-accent-600">Sam Ransbotham, BCG &amp; MIT Sloan</p>
+          <p class="mt-2 text-ink-900">AI shifting from instrument to actor. 76% of executives see AI as coworker.</p>
+          <p class="mt-2 text-xs text-ink-500">Professor of Analytics, Boston College. 9th annual AI study.</p>
         </div>
         <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">Knut Alicke, McKinsey</p>
-          <p class="mt-2 text-white">Quantified impact: +4% revenue, -20% inventory, -10% supply chain costs.</p>
-          <p class="mt-2 text-xs text-gray-600">Partner &amp; Head of Supply Chain Europe.</p>
+          <p class="text-sm font-medium text-accent-600">Knut Alicke, McKinsey</p>
+          <p class="mt-2 text-ink-900">Quantified impact: +4% revenue, -20% inventory, -10% supply chain costs.</p>
+          <p class="mt-2 text-xs text-ink-500">Partner &amp; Head of Supply Chain Europe.</p>
         </div>
         <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">Nitin Mittal, Deloitte</p>
-          <p class="mt-2 text-white">Trust as the gateway. 10x value correlation with systematic trust-building.</p>
-          <p class="mt-2 text-xs text-gray-600">Global AI Leader. State of AI in the Enterprise, 2026.</p>
+          <p class="text-sm font-medium text-accent-600">Nitin Mittal, Deloitte</p>
+          <p class="mt-2 text-ink-900">Trust as the gateway. 10x value correlation with systematic trust-building.</p>
+          <p class="mt-2 text-xs text-ink-500">Global AI Leader. State of AI in the Enterprise, 2026.</p>
         </div>
         <div class="glass-card">
-          <p class="text-sm font-medium text-accent-400">Kaitlynn Sommers, Gartner</p>
-          <p class="mt-2 text-white">50% of SCM solutions will include agentic AI by 2030. Agents will continuously learn.</p>
-          <p class="mt-2 text-xs text-gray-600">Senior Director Analyst, Supply Chain Practice.</p>
+          <p class="text-sm font-medium text-accent-600">Kaitlynn Sommers, Gartner</p>
+          <p class="mt-2 text-ink-900">50% of SCM solutions will include agentic AI by 2030. Agents will continuously learn.</p>
+          <p class="mt-2 text-xs text-ink-500">Senior Director Analyst, Supply Chain Practice.</p>
         </div>
       </div>
     </div>

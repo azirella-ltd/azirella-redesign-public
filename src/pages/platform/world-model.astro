@@ -19,7 +19,7 @@ const statusClass: Record<string, string> = {
 ---
 
 <PageLayout
-  title="The World Model — One shared state, six decision domains"
+  title="The World Model, One shared state, six decision domains"
   description="A unified state and transition model across portfolio, demand, supply, production, transport, and warehouse. The architectural moat that makes demand-to-delivery an architecture, not a slogan."
 >
   <!-- Hero -->
@@ -54,17 +54,17 @@ const statusClass: Record<string, string> = {
           The shared state
         </h2>
         <p class="mt-4 text-center text-lg text-ink-600">
-          One representation of the supply chain's reality — read and written by every decision module.
+          One representation of the supply chain's reality, read and written by every decision module.
         </p>
 
         <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
           <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Inventory</div>
-            <p class="mt-2 text-sm text-ink-700">Positions at every node — on-hand, allocated, safety, obsolete.</p>
+            <p class="mt-2 text-sm text-ink-700">Positions at every node, on-hand, allocated, safety, obsolete.</p>
           </div>
           <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Capacity</div>
-            <p class="mt-2 text-sm text-ink-700">Production, storage, transport, and labor — states and calendars.</p>
+            <p class="mt-2 text-sm text-ink-700">Production, storage, transport, and labor, states and calendars.</p>
           </div>
           <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">In-transit</div>
@@ -72,11 +72,11 @@ const statusClass: Record<string, string> = {
           </div>
           <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Open orders</div>
-            <p class="mt-2 text-sm text-ink-700">Customer, production, transfer, purchase — their commitments and promise dates.</p>
+            <p class="mt-2 text-sm text-ink-700">Customer, production, transfer, purchase, their commitments and promise dates.</p>
           </div>
           <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Lifecycle</div>
-            <p class="mt-2 text-sm text-ink-700">Product states — in development, launching, mature, phasing out, EOL.</p>
+            <p class="mt-2 text-sm text-ink-700">Product states, in development, launching, mature, phasing out, EOL.</p>
           </div>
           <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Commitments</div>
@@ -92,7 +92,7 @@ const statusClass: Record<string, string> = {
     </div>
   </section>
 
-  <!-- The hubs — elevated hub state -->
+  <!-- The hubs, elevated hub state -->
   <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="mx-auto max-w-5xl">
@@ -131,7 +131,7 @@ const statusClass: Record<string, string> = {
             </div>
             <p class="mt-3 text-sm text-ink-700">
               Warehouse owns writes at each facility; Transport writes on receipt and
-              putaway; everyone else reads. Event-sourced consistency — no reconciliation.
+              putaway; everyone else reads. Event-sourced consistency, no reconciliation.
             </p>
           </div>
 
@@ -208,7 +208,7 @@ const statusClass: Record<string, string> = {
             <p class="mt-2 text-sm text-ink-700">
               Upstream commitments become downstream hard constraints where necessary.
               Portfolio's launch schedule constrains Supply; Supply's deployment plans constrain
-              Transport. Necessary but brittle on its own — so we complement it.
+              Transport. Necessary but brittle on its own, so we complement it.
             </p>
           </div>
 
@@ -241,7 +241,7 @@ const statusClass: Record<string, string> = {
             <h3 class="text-lg font-semibold text-ink-900">Upward feedback</h3>
             <p class="mt-2 text-sm text-ink-700">
               Downstream realities flow back up as training signal. Chronic plan misses aren't
-              just variance — they're evidence that the upstream model is miscalibrated.
+              just variance, they're evidence that the upstream model is miscalibrated.
               Health signals, calibration drift, and override-derived training all route
               back to the plane that was actually wrong.
             </p>
@@ -250,7 +250,7 @@ const statusClass: Record<string, string> = {
 
         <p class="mx-auto mt-10 max-w-3xl text-center text-base text-ink-700">
           Together these four mechanics replace the N² integration surface every other vendor
-          ships — with a single substrate every plane reads and writes against.
+          ships, with a single substrate every plane reads and writes against.
           <a href="/platform/intersections" class="font-medium text-primary-600 hover:text-primary-700">See the intersection catalogue →</a>
         </p>
       </div>
@@ -266,7 +266,7 @@ const statusClass: Record<string, string> = {
         </h2>
         <p class="mt-4 text-center text-lg text-ink-600">
           Each domain operates at its native cadence and horizon, with a policy class suited to the decision structure.
-          The modules communicate through the shared state — not point-to-point integrations.
+          The modules communicate through the shared state, not point-to-point integrations.
         </p>
 
         <div class="mt-10 overflow-hidden rounded-2xl ring-1 ring-gray-200 shadow-soft-sm">
@@ -320,7 +320,7 @@ const statusClass: Record<string, string> = {
             <h3 class="font-semibold text-ink-900">Adding a module isn't an integration project</h3>
             <p class="mt-2 text-sm text-ink-700">
               Because every new decision module reads and writes the same state, expanding
-              from supply to transport to warehouse to portfolio is additive — not re-architectural.
+              from supply to transport to warehouse to portfolio is additive, not re-architectural.
               No data duplication. No reconciliation logic. No silos.
             </p>
           </div>
@@ -328,7 +328,7 @@ const statusClass: Record<string, string> = {
             <h3 class="font-semibold text-ink-900">CFA becomes a coordination mechanism</h3>
             <p class="mt-2 text-sm text-ink-700">
               Upstream layers don't need to solve the downstream problem. They shape the cost
-              function the next layer optimizes — a far more powerful and scalable pattern than
+              function the next layer optimizes, a far more powerful and scalable pattern than
               trying to solve everything as one monolithic DLA.
             </p>
           </div>
@@ -382,28 +382,28 @@ const statusClass: Record<string, string> = {
             <span class="shrink-0 inline-flex h-9 min-w-[5.5rem] items-center justify-center rounded-full bg-amber-50 px-3 text-xs font-semibold uppercase tracking-wider text-amber-700 ring-1 ring-amber-200">Beta</span>
             <div>
               <p class="text-sm font-semibold text-ink-900">Transport</p>
-              <p class="mt-1 text-sm text-ink-700">Close to live. Your substrate already tracks orders, inventory positions, and commitments — dispatch and carrier state are modest additions.</p>
+              <p class="mt-1 text-sm text-ink-700">Close to live. Your substrate already tracks orders, inventory positions, and commitments, dispatch and carrier state are modest additions.</p>
             </div>
           </div>
           <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
             <span class="shrink-0 inline-flex h-9 min-w-[5.5rem] items-center justify-center rounded-full bg-surface-50 px-3 text-xs font-semibold uppercase tracking-wider text-ink-500 ring-1 ring-gray-200">Next</span>
             <div>
               <p class="text-sm font-semibold text-ink-900">Production Scheduling</p>
-              <p class="mt-1 text-sm text-ink-700">Changeover state, machine state, shift/labor roster — modest state additions on top of capacity state already modelled.</p>
+              <p class="mt-1 text-sm text-ink-700">Changeover state, machine state, shift/labor roster, modest state additions on top of capacity state already modelled.</p>
             </div>
           </div>
           <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
             <span class="shrink-0 inline-flex h-9 min-w-[5.5rem] items-center justify-center rounded-full bg-surface-50 px-3 text-xs font-semibold uppercase tracking-wider text-ink-500 ring-1 ring-gray-200">Then</span>
             <div>
               <p class="text-sm font-semibold text-ink-900">Portfolio &amp; Demand Shaping</p>
-              <p class="mt-1 text-sm text-ink-700">Significant state additions — lifecycle curves, cannibalization graphs, market response models, elasticity surfaces. Highest commercial leverage, because no other vendor does demand–supply unification well.</p>
+              <p class="mt-1 text-sm text-ink-700">Significant state additions, lifecycle curves, cannibalization graphs, market response models, elasticity surfaces. Highest commercial leverage, because no other vendor does demand–supply unification well.</p>
             </div>
           </div>
           <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
             <span class="shrink-0 inline-flex h-9 min-w-[5.5rem] items-center justify-center rounded-full bg-surface-50 px-3 text-xs font-semibold uppercase tracking-wider text-ink-500 ring-1 ring-gray-200">Last</span>
             <div>
               <p class="text-sm font-semibold text-ink-900">Warehouse</p>
-              <p class="mt-1 text-sm text-ink-700">The largest state addition — facility-level slotting, equipment, labor pools, congestion. Comes last because the substrate extension is deepest.</p>
+              <p class="mt-1 text-sm text-ink-700">The largest state addition, facility-level slotting, equipment, labor pools, congestion. Comes last because the substrate extension is deepest.</p>
             </div>
           </div>
         </div>

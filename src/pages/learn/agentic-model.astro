@@ -5,23 +5,31 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="The Agentic Operating Model"
-  description="From Jordi Visser's Agentic Inversion to practical implementation in supply chain planning."
+  description="From Jordi Visser's Agentic Inversion to practical implementation across portfolio, demand, supply, production, transport and warehouse decisions."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/learn" class="text-sm font-medium text-gray-400 hover:text-white">&larr; Back to Learn</a>
+        <a href="/learn" class="text-sm font-medium text-ink-500 hover:text-primary-700">&larr; Back to Learn</a>
         <span class="mt-4 inline-flex rounded-full bg-primary-500/10 px-3 py-1 text-xs font-medium text-primary-700">Methodology</span>
-        <h1 class="mt-3 text-4xl font-medium tracking-tight text-gray-300">The Agentic Operating Model</h1>
+        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">The Agentic Operating Model</h1>
+        <p class="mt-4 text-lg text-ink-700">
+          From "AI assists the planner" to <strong class="text-ink-900">AI runs the decision, the planner governs it</strong>.
+          The inversion is the difference between a tool and an operating model.
+        </p>
       </div>
     </div>
   </section>
 
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+    <div class="container-narrow prose prose-lg max-w-none prose-headings:text-ink-900 prose-p:text-ink-700 prose-strong:text-ink-900 prose-li:text-ink-700 prose-a:text-primary-600 hover:prose-a:text-primary-700">
       <h2>The Agentic Inversion</h2>
       <p>
-        In February 2026, Jordi Visser published "The Agentic Inversion" - a thesis
+        In February 2026, Jordi Visser published "The Agentic Inversion", a thesis
         on how digital economic activity transitions from human-constrained labor
         to machine-driven execution. This is not automation (same tasks, faster).
         It's inversion: the structural shift in who performs economic work.
@@ -32,11 +40,11 @@ import CTA from '../../components/sections/CTA.astro';
         approaches zero, you deploy thousands.
       </p>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"By 2028, 33% of enterprise software applications will include agentic AI, up from less than 1% in 2024, enabling 15% of day-to-day work decisions to be made autonomously."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Mikhail Chatzigeorgiou</span>, VP Analyst, Gartner
-          <span class="ml-2 text-xs text-gray-600">(Gartner Top Strategic Technology Trends, 2025)</span>
+      <blockquote class="not-prose mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="italic text-ink-700">"By 2028, 33% of enterprise software applications will include agentic AI, up from less than 1% in 2024, enabling 15% of day-to-day work decisions to be made autonomously."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Mikhail Chatzigeorgiou</span>, VP Analyst, Gartner
+          <span class="ml-2 text-xs text-ink-500">(Gartner Top Strategic Technology Trends, 2025)</span>
         </footer>
       </blockquote>
 
@@ -65,53 +73,60 @@ import CTA from '../../components/sections/CTA.astro';
       <div class="mt-6 mb-8 not-prose">
         <svg viewBox="0 0 700 120" xmlns="http://www.w3.org/2000/svg" font-family="system-ui" width="100%">
           <!-- Stage 1: Copilot -->
-          <rect x="10" y="10" width="190" height="60" rx="12" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.6)" stroke-width="1.5"/>
-          <text x="105" y="33" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="14" font-weight="700">Copilot</text>
-          <text x="105" y="52" text-anchor="middle" fill="rgba(59,130,246,0.7)" font-size="10">AI recommends, Human decides</text>
+          <rect x="10" y="10" width="190" height="60" rx="12" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
+          <text x="105" y="33" text-anchor="middle" fill="rgba(29,78,216,1)" font-size="14" font-weight="700">Copilot</text>
+          <text x="105" y="52" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="10">AI recommends, Human decides</text>
 
           <!-- Arrow 1-2 -->
-          <line x1="205" y1="40" x2="245" y2="40" stroke="rgba(168,85,247,0.5)" stroke-width="2"/>
-          <polygon points="245,35 255,40 245,45" fill="rgba(168,85,247,0.6)"/>
+          <line x1="205" y1="40" x2="245" y2="40" stroke="rgba(124,58,237,0.6)" stroke-width="2"/>
+          <polygon points="245,35 255,40 245,45" fill="rgba(124,58,237,0.7)"/>
 
           <!-- Stage 2: Supervised -->
-          <rect x="260" y="10" width="190" height="60" rx="12" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.6)" stroke-width="1.5"/>
-          <text x="355" y="33" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="14" font-weight="700">Supervised</text>
-          <text x="355" y="52" text-anchor="middle" fill="rgba(168,85,247,0.7)" font-size="10">AI decides, Human inspects</text>
+          <rect x="260" y="10" width="190" height="60" rx="12" fill="rgba(124,58,237,0.12)" stroke="rgba(124,58,237,0.7)" stroke-width="1.5"/>
+          <text x="355" y="33" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="14" font-weight="700">Supervised</text>
+          <text x="355" y="52" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="10">AI decides, Human inspects</text>
 
           <!-- Arrow 2-3 -->
-          <line x1="455" y1="40" x2="495" y2="40" stroke="rgba(250,204,21,0.5)" stroke-width="2"/>
-          <polygon points="495,35 505,40 495,45" fill="rgba(250,204,21,0.6)"/>
+          <line x1="455" y1="40" x2="495" y2="40" stroke="rgba(212,160,23,0.7)" stroke-width="2"/>
+          <polygon points="495,35 505,40 495,45" fill="rgba(212,160,23,0.8)"/>
 
           <!-- Stage 3: Autonomous -->
-          <rect x="510" y="10" width="180" height="60" rx="12" fill="rgba(250,204,21,0.12)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
-          <text x="600" y="33" text-anchor="middle" fill="rgba(250,204,21,1)" font-size="14" font-weight="700">Autonomous</text>
-          <text x="600" y="52" text-anchor="middle" fill="rgba(250,204,21,0.7)" font-size="10">AI decides, Human governs</text>
+          <rect x="510" y="10" width="180" height="60" rx="12" fill="rgba(212,160,23,0.12)" stroke="rgba(212,160,23,0.7)" stroke-width="1.5"/>
+          <text x="600" y="33" text-anchor="middle" fill="rgba(161,98,7,1)" font-size="14" font-weight="700">Autonomous</text>
+          <text x="600" y="52" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="10">AI decides, Human governs</text>
 
           <!-- Autonomy gradient bar -->
           <defs>
             <linearGradient id="autonomyGrad" x1="0" y1="0" x2="1" y2="0">
               <stop offset="0%" stop-color="rgba(59,130,246,0.7)"/>
-              <stop offset="50%" stop-color="rgba(168,85,247,0.7)"/>
-              <stop offset="100%" stop-color="rgba(250,204,21,0.7)"/>
+              <stop offset="50%" stop-color="rgba(124,58,237,0.7)"/>
+              <stop offset="100%" stop-color="rgba(212,160,23,0.7)"/>
             </linearGradient>
           </defs>
           <rect x="10" y="85" width="680" height="8" rx="4" fill="url(#autonomyGrad)" opacity="0.8"/>
-          <text x="10" y="110" fill="#9ca3af" font-size="9">Less autonomy</text>
-          <text x="690" y="110" text-anchor="end" fill="#9ca3af" font-size="9">More autonomy</text>
+          <text x="10" y="110" fill="#475569" font-size="9">Less autonomy</text>
+          <text x="690" y="110" text-anchor="end" fill="#475569" font-size="9">More autonomy</text>
         </svg>
       </div>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"The most significant shift in enterprise AI is not from manual to automated, but from tool-assisted to agent-directed. Organizations that treat AI as a copilot will be outcompeted by those that architect for autonomous execution with human governance."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Michael Chui</span>, Partner, McKinsey Global Institute
-          <span class="ml-2 text-xs text-gray-600">(McKinsey Technology Trends Outlook, 2025)</span>
+      <p>
+        In Autonomy, every one of these stages runs under the same
+        <a href="/aiio">AIIO operating model</a>, Automate, Inform, Inspect, Override.
+        The dial you tune is the width of the guardrail, not whether the planner clicks "approve".
+      </p>
+
+      <blockquote class="not-prose mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="italic text-ink-700">"The most significant shift in enterprise AI is not from manual to automated, but from tool-assisted to agent-directed. Organizations that treat AI as a copilot will be outcompeted by those that architect for autonomous execution with human governance."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Michael Chui</span>, Partner, McKinsey Global Institute
+          <span class="ml-2 text-xs text-ink-500">(McKinsey Technology Trends Outlook, 2025)</span>
         </footer>
       </blockquote>
 
       <h2>Experiential Knowledge &amp; Reinforcement Learning</h2>
       <p>
-        The competitive moat is not the technology — it's <a href="/autonomy/experiential-knowledge">Experiential Knowledge</a>.
+        The competitive moat is not the technology, it's
+        <a href="/autonomy/experiential-knowledge">Experiential Knowledge</a>.
         When human overrides are captured with reasoning, scored against outcomes,
         and classified as GENUINE (the planner knows something the system doesn't) or
         COMPENSATING (workaround for a system deficiency), the result is a self-reinforcing
@@ -122,7 +137,7 @@ import CTA from '../../components/sections/CTA.astro';
         and adjust their policies to maximize decision quality over time. Unlike traditional
         planning systems that run the same logic regardless of results, Autonomy's agents
         learn from every cycle. A purchase order that arrived late teaches the lead time model.
-        A safety stock override that prevented a stockout recalibrates the buffer policy.
+        A buffer override that prevented a stockout recalibrates the buffer policy.
         The system gets measurably better every day.
       </p>
 
@@ -130,39 +145,33 @@ import CTA from '../../components/sections/CTA.astro';
         <svg viewBox="0 0 500 200" xmlns="http://www.w3.org/2000/svg" font-family="system-ui" width="500">
           <defs>
             <marker id="rlArrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-              <polygon points="0,0 8,3 0,6" fill="rgba(250,204,21,0.8)"/>
+              <polygon points="0,0 8,3 0,6" fill="rgba(212,160,23,0.9)"/>
             </marker>
           </defs>
 
           <!-- Circular path arrows (clockwise: top -> right -> bottom -> left -> top) -->
-          <!-- Top to Right -->
-          <path d="M 295,42 C 360,20 410,55 400,100" fill="none" stroke="rgba(250,204,21,0.5)" stroke-width="2" marker-end="url(#rlArrow)"/>
-          <!-- Right to Bottom -->
-          <path d="M 390,130 C 380,170 330,195 270,172" fill="none" stroke="rgba(250,204,21,0.5)" stroke-width="2" marker-end="url(#rlArrow)"/>
-          <!-- Bottom to Left -->
-          <path d="M 220,172 C 160,195 110,165 100,130" fill="none" stroke="rgba(250,204,21,0.5)" stroke-width="2" marker-end="url(#rlArrow)"/>
-          <!-- Left to Top -->
-          <path d="M 100,100 C 90,55 140,20 205,42" fill="none" stroke="rgba(250,204,21,0.5)" stroke-width="2" marker-end="url(#rlArrow)"/>
+          <path d="M 295,42 C 360,20 410,55 400,100" fill="none" stroke="rgba(212,160,23,0.6)" stroke-width="2" marker-end="url(#rlArrow)"/>
+          <path d="M 390,130 C 380,170 330,195 270,172" fill="none" stroke="rgba(212,160,23,0.6)" stroke-width="2" marker-end="url(#rlArrow)"/>
+          <path d="M 220,172 C 160,195 110,165 100,130" fill="none" stroke="rgba(212,160,23,0.6)" stroke-width="2" marker-end="url(#rlArrow)"/>
+          <path d="M 100,100 C 90,55 140,20 205,42" fill="none" stroke="rgba(212,160,23,0.6)" stroke-width="2" marker-end="url(#rlArrow)"/>
 
-          <!-- Nodes -->
           <!-- Observe State (top) -->
-          <rect x="180" y="18" width="140" height="34" rx="10" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.6)" stroke-width="1.5"/>
-          <text x="250" y="40" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="12" font-weight="600">Observe State</text>
+          <rect x="180" y="18" width="140" height="34" rx="10" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
+          <text x="250" y="40" text-anchor="middle" fill="rgba(29,78,216,1)" font-size="12" font-weight="600">Observe State</text>
 
           <!-- Take Action (right) -->
-          <rect x="370" y="90" width="120" height="34" rx="10" fill="rgba(168,85,247,0.15)" stroke="rgba(168,85,247,0.6)" stroke-width="1.5"/>
-          <text x="430" y="112" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="12" font-weight="600">Take Action</text>
+          <rect x="370" y="90" width="120" height="34" rx="10" fill="rgba(124,58,237,0.12)" stroke="rgba(124,58,237,0.7)" stroke-width="1.5"/>
+          <text x="430" y="112" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="12" font-weight="600">Take Action</text>
 
           <!-- Measure Outcome (bottom) -->
-          <rect x="180" y="155" width="140" height="34" rx="10" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.6)" stroke-width="1.5"/>
-          <text x="250" y="177" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="12" font-weight="600">Measure Outcome</text>
+          <rect x="180" y="155" width="140" height="34" rx="10" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.7)" stroke-width="1.5"/>
+          <text x="250" y="177" text-anchor="middle" fill="rgba(5,122,85,1)" font-size="12" font-weight="600">Measure Outcome</text>
 
           <!-- Update Policy (left) -->
-          <rect x="10" y="90" width="120" height="34" rx="10" fill="rgba(250,204,21,0.15)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
-          <text x="70" y="112" text-anchor="middle" fill="rgba(250,204,21,1)" font-size="12" font-weight="600">Update Policy</text>
+          <rect x="10" y="90" width="120" height="34" rx="10" fill="rgba(212,160,23,0.12)" stroke="rgba(212,160,23,0.7)" stroke-width="1.5"/>
+          <text x="70" y="112" text-anchor="middle" fill="rgba(161,98,7,1)" font-size="12" font-weight="600">Update Policy</text>
 
-          <!-- Center label -->
-          <text x="250" y="106" text-anchor="middle" fill="#9ca3af" font-size="11" font-style="italic">Every cycle improves</text>
+          <text x="250" y="106" text-anchor="middle" fill="#475569" font-size="11" font-style="italic">Every cycle improves</text>
         </svg>
       </div>
 
@@ -173,37 +182,37 @@ import CTA from '../../components/sections/CTA.astro';
         surfaced for coaching. The system learns not just what to decide, but
         whose judgment to trust on which decisions.
       </p>
-        <p class="mt-6 text-center text-sm italic text-gray-300/70">You become a manager of decisions, not a doer of tasks.</p>
+      <p class="mt-6 text-center text-sm italic text-ink-600">You become a manager of decisions, not a doer of tasks.</p>
 
       <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">82%</div>
-          <p class="mt-2 text-sm text-gray-400">Of supply chain leaders say AI-driven autonomous decision-making is a top-3 priority</p>
-          <p class="mt-1 text-xs text-gray-600">Gartner Supply Chain Symposium, 2025</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">82%</div>
+          <p class="mt-2 text-sm text-ink-600">Of supply chain leaders say AI-driven autonomous decision-making is a top-3 priority</p>
+          <p class="mt-1 text-xs text-ink-500">Gartner Supply Chain Symposium, 2025</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">$15.7T</div>
-          <p class="mt-2 text-sm text-gray-400">Projected global GDP contribution from AI by 2030, driven by labor productivity and personalization</p>
-          <p class="mt-1 text-xs text-gray-600">PwC Global AI Study, 2024</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">$15.7T</div>
+          <p class="mt-2 text-sm text-ink-600">Projected global GDP contribution from AI by 2030, driven by labor productivity and personalization</p>
+          <p class="mt-1 text-xs text-ink-500">PwC Global AI Study, 2024</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">10x</div>
-          <p class="mt-2 text-sm text-gray-400">Decision throughput increase when shifting from human-in-the-loop to human-on-the-loop governance</p>
-          <p class="mt-1 text-xs text-gray-600">MIT Sloan Management Review, 2025</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">10x</div>
+          <p class="mt-2 text-sm text-ink-600">Decision throughput increase when shifting from human-in-the-loop to human-on-the-loop governance</p>
+          <p class="mt-1 text-xs text-ink-500">MIT Sloan Management Review, 2025</p>
         </div>
       </div>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Reinforcement learning from human feedback is not just a training technique. In enterprise settings, it becomes the mechanism through which organizational knowledge is captured, preserved, and continuously refined."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Yossi Sheffi</span>, Director, MIT Center for Transportation &amp; Logistics
-          <span class="ml-2 text-xs text-gray-600">(MIT CTL Working Paper, 2025)</span>
+      <blockquote class="not-prose mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="italic text-ink-700">"Reinforcement learning from human feedback is not just a training technique. In enterprise settings, it becomes the mechanism through which organizational knowledge is captured, preserved, and continuously refined."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Yossi Sheffi</span>, Director, MIT Center for Transportation &amp; Logistics
+          <span class="ml-2 text-xs text-ink-500">(MIT CTL Working Paper, 2025)</span>
         </footer>
       </blockquote>
 
       <h2>The Overlap Moment</h2>
       <p>
-        We are in what Visser calls the "overlap moment" - the unstable period
+        We are in what Visser calls the "overlap moment", the unstable period
         where human and machine economies merge. Humans remain as overseers,
         but the gravitational center shifts to autonomous execution. The
         organizations that capture human judgment during this overlap will
@@ -212,8 +221,9 @@ import CTA from '../../components/sections/CTA.astro';
       <p>
         Here's the asymmetry that makes this transition irreversible: agents never
         sleep, never go on holiday, and don't need to go to lunch. They operate
-        on machine time - continuous, tireless, and consistent. While your planners
-        rest, agents are observing, learning, and acting. They take care of the
+        on machine time, continuous, tireless, and consistent. While your planners
+        rest, agents are observing, learning, and acting on the
+        <a href="/#decision-stream">Decision Stream</a>. They take care of the
         repetitive and mundane tasks so that when your team arrives each morning,
         they can focus entirely on the decisions that truly need human insight:
         the novel, the ambiguous, the strategic.
@@ -223,6 +233,8 @@ import CTA from '../../components/sections/CTA.astro';
 
   <CTA
     title="Start your agentic transition"
-    description="See how Autonomy progresses from copilot to autonomous mode."
+    description="See how Autonomy progresses from copilot to autonomous mode across six decision domains."
+    secondaryLabel="Read the AIIO model"
+    secondaryHref="/aiio"
   />
 </PageLayout>

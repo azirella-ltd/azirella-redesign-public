@@ -7,310 +7,318 @@ import CTA from '../../components/sections/CTA.astro';
   title="Stochastic Planning"
   description="Plan with uncertainty using 20+ distribution types, Monte Carlo simulation, and conformal prediction for calibrated likelihood guarantees."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
-        <h1 class="mt-4 text-4xl font-medium tracking-tight text-gray-300">Stochastic Planning</h1>
-        <p class="mt-4 text-lg text-gray-400">
-          Every supply chain variable is uncertain. Lead times vary. Yields fluctuate.
-          Demand surprises. Autonomy plans with uncertainty, not despite it.
+        <a href="/autonomy" class="text-sm font-medium text-primary-700 hover:text-primary-600">&larr; Back to Autonomy</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Plan with uncertainty</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Stochastic Planning</h1>
+        <p class="mt-4 text-lg text-ink-700">
+          Every operational variable is uncertain. Lead times vary. Yields fluctuate. Demand
+          surprises. Autonomy plans with uncertainty, not despite it, and pairs it with
+          <a href="/autonomy/conformal-prediction" class="text-primary-700 hover:text-primary-600">conformal prediction</a>
+          to give every agent decision a calibrated likelihood score.
         </p>
       </div>
-    </div>
 
-      <div class="mx-auto max-w-3xl">
-        <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-          <p class="text-base italic text-gray-300">"The most significant shift in supply chain analytics is moving from point forecasts to probabilistic planning. Companies that plan with uncertainty outperform those that plan despite it."</p>
-          <footer class="mt-3 text-sm text-gray-500">
-            — <span class="font-medium text-white">Sam Ransbotham</span>, Professor, Boston College &amp; MIT Sloan
-            <span class="ml-2 text-xs text-gray-600">(MIT Sloan Management Review, 2024)</span>
+      <div class="mx-auto mt-8 max-w-3xl grid gap-6 md:grid-cols-2">
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"The most significant shift in supply chain analytics is moving from point forecasts to probabilistic planning. Companies that plan with uncertainty outperform those that plan despite it."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Sam Ransbotham</span>, Professor, Boston College &amp; MIT Sloan
+            <span class="ml-2 text-xs text-ink-500">(MIT Sloan Management Review, 2024)</span>
           </footer>
         </blockquote>
 
-        <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-          <p class="text-base italic text-gray-300">"Stochastic optimization isn't about finding the optimal plan—it's about finding plans that perform well across the widest range of possible futures. That's a fundamentally different objective."</p>
-          <footer class="mt-3 text-sm text-gray-500">
-            — <span class="font-medium text-white">Warren Powell</span>, Professor Emeritus, Princeton University
-            <span class="ml-2 text-xs text-gray-600">(Reinforcement Learning and Stochastic Optimization, Wiley, 2022)</span>
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"Stochastic optimization isn't about finding the optimal plan, it's about finding plans that perform well across the widest range of possible futures. That's a fundamentally different objective."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Warren Powell</span>, Professor Emeritus, Princeton University
+            <span class="ml-2 text-xs text-ink-500">(Reinforcement Learning and Stochastic Optimization, Wiley, 2022)</span>
           </footer>
         </blockquote>
       </div>
+    </div>
   </section>
 
   <!-- Monte Carlo Fan-Out Visualization -->
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <h2 class="text-center text-3xl font-medium text-gray-300">From One Signal to 1,000 Scenarios</h2>
-      <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+      <h2 class="text-center text-3xl font-semibold text-ink-900">From One Signal to 1,000 Scenarios</h2>
+      <p class="mx-auto mt-4 max-w-2xl text-center text-ink-600">
         Monte Carlo simulation fans a single demand signal into thousands of possible futures, revealing the full distribution of outcomes.
       </p>
-      <div class="mx-auto mt-10 max-w-4xl">
+      <div class="mx-auto mt-10 max-w-4xl rounded-xl bg-white ring-1 ring-gray-200 shadow-soft-sm p-6">
         <svg viewBox="0 0 800 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
           <!-- Faint grid -->
-          <line x1="0" y1="75" x2="800" y2="75" stroke="#374151" stroke-width="0.5" stroke-dasharray="4 4"/>
-          <line x1="0" y1="150" x2="800" y2="150" stroke="#374151" stroke-width="0.5" stroke-dasharray="4 4"/>
-          <line x1="0" y1="225" x2="800" y2="225" stroke="#374151" stroke-width="0.5" stroke-dasharray="4 4"/>
+          <line x1="0" y1="75" x2="800" y2="75" stroke="rgba(15,23,42,0.08)" stroke-width="0.5" stroke-dasharray="4 4"/>
+          <line x1="0" y1="150" x2="800" y2="150" stroke="rgba(15,23,42,0.08)" stroke-width="0.5" stroke-dasharray="4 4"/>
+          <line x1="0" y1="225" x2="800" y2="225" stroke="rgba(15,23,42,0.08)" stroke-width="0.5" stroke-dasharray="4 4"/>
 
           <!-- Origin point -->
-          <circle cx="60" cy="150" r="8" fill="#F59E0B" opacity="0.2" stroke="#F59E0B" stroke-width="2"/>
-          <circle cx="60" cy="150" r="3" fill="#F59E0B"/>
-          <text x="60" y="180" text-anchor="middle" fill="#9CA3AF" font-size="11" font-family="system-ui">Demand Signal</text>
+          <circle cx="60" cy="150" r="8" fill="#d4a017" opacity="0.2" stroke="#d4a017" stroke-width="2"/>
+          <circle cx="60" cy="150" r="3" fill="#d4a017"/>
+          <text x="60" y="180" text-anchor="middle" fill="#475569" font-size="11" font-family="system-ui">Demand Signal</text>
 
-          <!-- Fan-out paths — varying opacity for probability density -->
-          <path d="M68 150 Q200 150 400 30" stroke="#F59E0B" stroke-width="1" opacity="0.12"/>
-          <path d="M68 150 Q200 148 400 45" stroke="#F59E0B" stroke-width="1" opacity="0.15"/>
-          <path d="M68 150 Q200 146 400 60" stroke="#F59E0B" stroke-width="1" opacity="0.20"/>
-          <path d="M68 150 Q200 144 400 75" stroke="#F59E0B" stroke-width="1" opacity="0.28"/>
-          <path d="M68 150 Q200 142 400 90" stroke="#F59E0B" stroke-width="1" opacity="0.38"/>
-          <path d="M68 150 Q200 140 400 100" stroke="#F59E0B" stroke-width="1" opacity="0.50"/>
-          <path d="M68 150 Q200 148 400 112" stroke="#F59E0B" stroke-width="1" opacity="0.62"/>
-          <path d="M68 150 Q200 150 400 125" stroke="#F59E0B" stroke-width="1" opacity="0.75"/>
-          <path d="M68 150 Q200 150 400 137" stroke="#F59E0B" stroke-width="1" opacity="0.85"/>
-          <path d="M68 150 Q200 150 400 150" stroke="#F59E0B" stroke-width="1.5" opacity="0.95"/>
-          <path d="M68 150 Q200 150 400 163" stroke="#F59E0B" stroke-width="1" opacity="0.85"/>
-          <path d="M68 150 Q200 152 400 175" stroke="#F59E0B" stroke-width="1" opacity="0.75"/>
-          <path d="M68 150 Q200 152 400 188" stroke="#F59E0B" stroke-width="1" opacity="0.62"/>
-          <path d="M68 150 Q200 156 400 200" stroke="#F59E0B" stroke-width="1" opacity="0.50"/>
-          <path d="M68 150 Q200 158 400 210" stroke="#F59E0B" stroke-width="1" opacity="0.38"/>
-          <path d="M68 150 Q200 160 400 225" stroke="#F59E0B" stroke-width="1" opacity="0.28"/>
-          <path d="M68 150 Q200 154 400 240" stroke="#F59E0B" stroke-width="1" opacity="0.20"/>
-          <path d="M68 150 Q200 152 400 255" stroke="#F59E0B" stroke-width="1" opacity="0.15"/>
-          <path d="M68 150 Q200 150 400 270" stroke="#F59E0B" stroke-width="1" opacity="0.12"/>
+          <!-- Fan-out paths, varying opacity for probability density -->
+          <path d="M68 150 Q200 150 400 30" stroke="#d4a017" stroke-width="1" opacity="0.12"/>
+          <path d="M68 150 Q200 148 400 45" stroke="#d4a017" stroke-width="1" opacity="0.15"/>
+          <path d="M68 150 Q200 146 400 60" stroke="#d4a017" stroke-width="1" opacity="0.20"/>
+          <path d="M68 150 Q200 144 400 75" stroke="#d4a017" stroke-width="1" opacity="0.28"/>
+          <path d="M68 150 Q200 142 400 90" stroke="#d4a017" stroke-width="1" opacity="0.38"/>
+          <path d="M68 150 Q200 140 400 100" stroke="#d4a017" stroke-width="1" opacity="0.50"/>
+          <path d="M68 150 Q200 148 400 112" stroke="#d4a017" stroke-width="1" opacity="0.62"/>
+          <path d="M68 150 Q200 150 400 125" stroke="#d4a017" stroke-width="1" opacity="0.75"/>
+          <path d="M68 150 Q200 150 400 137" stroke="#d4a017" stroke-width="1" opacity="0.85"/>
+          <path d="M68 150 Q200 150 400 150" stroke="#d4a017" stroke-width="1.5" opacity="0.95"/>
+          <path d="M68 150 Q200 150 400 163" stroke="#d4a017" stroke-width="1" opacity="0.85"/>
+          <path d="M68 150 Q200 152 400 175" stroke="#d4a017" stroke-width="1" opacity="0.75"/>
+          <path d="M68 150 Q200 152 400 188" stroke="#d4a017" stroke-width="1" opacity="0.62"/>
+          <path d="M68 150 Q200 156 400 200" stroke="#d4a017" stroke-width="1" opacity="0.50"/>
+          <path d="M68 150 Q200 158 400 210" stroke="#d4a017" stroke-width="1" opacity="0.38"/>
+          <path d="M68 150 Q200 160 400 225" stroke="#d4a017" stroke-width="1" opacity="0.28"/>
+          <path d="M68 150 Q200 154 400 240" stroke="#d4a017" stroke-width="1" opacity="0.20"/>
+          <path d="M68 150 Q200 152 400 255" stroke="#d4a017" stroke-width="1" opacity="0.15"/>
+          <path d="M68 150 Q200 150 400 270" stroke="#d4a017" stroke-width="1" opacity="0.12"/>
 
           <!-- Continue paths to histogram -->
-          <path d="M400 30 L510 30" stroke="#F59E0B" stroke-width="0.5" opacity="0.12"/>
-          <path d="M400 60 L510 60" stroke="#F59E0B" stroke-width="0.5" opacity="0.20"/>
-          <path d="M400 90 L510 90" stroke="#F59E0B" stroke-width="0.5" opacity="0.38"/>
-          <path d="M400 125 L510 125" stroke="#F59E0B" stroke-width="0.5" opacity="0.75"/>
-          <path d="M400 150 L510 150" stroke="#F59E0B" stroke-width="0.5" opacity="0.95"/>
-          <path d="M400 175 L510 175" stroke="#F59E0B" stroke-width="0.5" opacity="0.75"/>
-          <path d="M400 210 L510 210" stroke="#F59E0B" stroke-width="0.5" opacity="0.38"/>
-          <path d="M400 240 L510 240" stroke="#F59E0B" stroke-width="0.5" opacity="0.20"/>
-          <path d="M400 270 L510 270" stroke="#F59E0B" stroke-width="0.5" opacity="0.12"/>
+          <path d="M400 30 L510 30" stroke="#d4a017" stroke-width="0.5" opacity="0.12"/>
+          <path d="M400 60 L510 60" stroke="#d4a017" stroke-width="0.5" opacity="0.20"/>
+          <path d="M400 90 L510 90" stroke="#d4a017" stroke-width="0.5" opacity="0.38"/>
+          <path d="M400 125 L510 125" stroke="#d4a017" stroke-width="0.5" opacity="0.75"/>
+          <path d="M400 150 L510 150" stroke="#d4a017" stroke-width="0.5" opacity="0.95"/>
+          <path d="M400 175 L510 175" stroke="#d4a017" stroke-width="0.5" opacity="0.75"/>
+          <path d="M400 210 L510 210" stroke="#d4a017" stroke-width="0.5" opacity="0.38"/>
+          <path d="M400 240 L510 240" stroke="#d4a017" stroke-width="0.5" opacity="0.20"/>
+          <path d="M400 270 L510 270" stroke="#d4a017" stroke-width="0.5" opacity="0.12"/>
 
           <!-- Histogram axis -->
-          <line x1="520" y1="20" x2="520" y2="280" stroke="#6B7280" stroke-width="1"/>
+          <line x1="520" y1="20" x2="520" y2="280" stroke="#64748b" stroke-width="1"/>
 
-          <!-- Histogram bars — bell curve shape -->
-          <rect x="520" y="25" width="20" height="14" fill="#F59E0B" opacity="0.12" rx="1"/>
-          <rect x="520" y="43" width="35" height="14" fill="#F59E0B" opacity="0.18" rx="1"/>
-          <rect x="520" y="61" width="60" height="14" fill="#F59E0B" opacity="0.25" rx="1"/>
-          <rect x="520" y="79" width="95" height="14" fill="#F59E0B" opacity="0.35" rx="1"/>
-          <rect x="520" y="97" width="135" height="14" fill="#F59E0B" opacity="0.48" rx="1"/>
-          <rect x="520" y="115" width="175" height="14" fill="#F59E0B" opacity="0.62" rx="1"/>
-          <rect x="520" y="133" width="210" height="14" fill="#F59E0B" opacity="0.78" rx="1"/>
-          <rect x="520" y="151" width="230" height="14" fill="#F59E0B" opacity="0.92" rx="1"/>
-          <rect x="520" y="169" width="210" height="14" fill="#F59E0B" opacity="0.78" rx="1"/>
-          <rect x="520" y="187" width="175" height="14" fill="#F59E0B" opacity="0.62" rx="1"/>
-          <rect x="520" y="205" width="135" height="14" fill="#F59E0B" opacity="0.48" rx="1"/>
-          <rect x="520" y="223" width="95" height="14" fill="#F59E0B" opacity="0.35" rx="1"/>
-          <rect x="520" y="241" width="60" height="14" fill="#F59E0B" opacity="0.25" rx="1"/>
-          <rect x="520" y="259" width="35" height="14" fill="#F59E0B" opacity="0.18" rx="1"/>
+          <!-- Histogram bars, bell curve shape -->
+          <rect x="520" y="25" width="20" height="14" fill="#d4a017" opacity="0.15" rx="1"/>
+          <rect x="520" y="43" width="35" height="14" fill="#d4a017" opacity="0.22" rx="1"/>
+          <rect x="520" y="61" width="60" height="14" fill="#d4a017" opacity="0.30" rx="1"/>
+          <rect x="520" y="79" width="95" height="14" fill="#d4a017" opacity="0.40" rx="1"/>
+          <rect x="520" y="97" width="135" height="14" fill="#d4a017" opacity="0.55" rx="1"/>
+          <rect x="520" y="115" width="175" height="14" fill="#d4a017" opacity="0.70" rx="1"/>
+          <rect x="520" y="133" width="210" height="14" fill="#d4a017" opacity="0.85" rx="1"/>
+          <rect x="520" y="151" width="230" height="14" fill="#d4a017" opacity="0.95" rx="1"/>
+          <rect x="520" y="169" width="210" height="14" fill="#d4a017" opacity="0.85" rx="1"/>
+          <rect x="520" y="187" width="175" height="14" fill="#d4a017" opacity="0.70" rx="1"/>
+          <rect x="520" y="205" width="135" height="14" fill="#d4a017" opacity="0.55" rx="1"/>
+          <rect x="520" y="223" width="95" height="14" fill="#d4a017" opacity="0.40" rx="1"/>
+          <rect x="520" y="241" width="60" height="14" fill="#d4a017" opacity="0.30" rx="1"/>
+          <rect x="520" y="259" width="35" height="14" fill="#d4a017" opacity="0.22" rx="1"/>
 
           <!-- P10 / P50 / P90 markers -->
-          <line x1="515" y1="79" x2="760" y2="79" stroke="#EF4444" stroke-width="1" stroke-dasharray="4 3"/>
-          <text x="765" y="83" fill="#EF4444" font-size="10" font-family="system-ui">P10</text>
-          <line x1="515" y1="155" x2="760" y2="155" stroke="#10B981" stroke-width="1.5" stroke-dasharray="4 3"/>
-          <text x="765" y="159" fill="#10B981" font-size="10" font-family="system-ui">P50</text>
-          <line x1="515" y1="230" x2="760" y2="230" stroke="#EF4444" stroke-width="1" stroke-dasharray="4 3"/>
-          <text x="765" y="234" fill="#EF4444" font-size="10" font-family="system-ui">P90</text>
+          <line x1="515" y1="79" x2="760" y2="79" stroke="#dc2626" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="765" y="83" fill="#dc2626" font-size="10" font-family="system-ui">P10</text>
+          <line x1="515" y1="155" x2="760" y2="155" stroke="#059669" stroke-width="1.5" stroke-dasharray="4 3"/>
+          <text x="765" y="159" fill="#059669" font-size="10" font-family="system-ui">P50</text>
+          <line x1="515" y1="230" x2="760" y2="230" stroke="#dc2626" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="765" y="234" fill="#dc2626" font-size="10" font-family="system-ui">P90</text>
 
           <!-- Labels -->
-          <text x="240" y="20" text-anchor="middle" fill="#6B7280" font-size="10" font-family="system-ui">1,000+ Scenarios</text>
-          <text x="650" y="20" text-anchor="middle" fill="#9CA3AF" font-size="11" font-family="system-ui">Outcome Distribution</text>
+          <text x="240" y="20" text-anchor="middle" fill="#475569" font-size="10" font-family="system-ui">1,000+ Scenarios</text>
+          <text x="650" y="20" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="500" font-family="system-ui">Outcome Distribution</text>
         </svg>
       </div>
 
-      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">1,000+</div>
-          <p class="mt-2 text-sm text-gray-400">scenarios per simulation run</p>
-          <p class="mt-1 text-xs text-gray-600">Monte Carlo engine</p>
+      <div class="mx-auto mt-10 max-w-5xl grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">1,000+</div>
+          <p class="mt-2 text-sm text-ink-700">scenarios per simulation run</p>
+          <p class="mt-1 text-xs text-ink-500">Monte Carlo engine</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">20</div>
-          <p class="mt-2 text-sm text-gray-400">distribution types for real-world uncertainty</p>
-          <p class="mt-1 text-xs text-gray-600">Beyond normal</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">20</div>
+          <p class="mt-2 text-sm text-ink-700">distribution types for real-world uncertainty</p>
+          <p class="mt-1 text-xs text-ink-500">Beyond normal</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">P10/P50/P90</div>
-          <p class="mt-2 text-sm text-gray-400">percentile-based decision thresholds</p>
-          <p class="mt-1 text-xs text-gray-600">Calibrated coverage</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">P10/P50/P90</div>
+          <p class="mt-2 text-sm text-ink-700">percentile-based decision thresholds</p>
+          <p class="mt-1 text-xs text-ink-500">Calibrated coverage</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">3-5x</div>
-          <p class="mt-2 text-sm text-gray-400">more robust than deterministic planning</p>
-          <p class="mt-1 text-xs text-gray-600">McKinsey</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">3-5x</div>
+          <p class="mt-2 text-sm text-ink-700">more robust than deterministic planning</p>
+          <p class="mt-1 text-xs text-ink-500">McKinsey</p>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Why Stochastic?</h2>
-      <p>
-        Traditional planning systems use point estimates: average demand, standard
-        lead time, nominal yield. But averages lie. A supplier with a 10-day average
-        lead time that varies from 5 to 25 days behaves very differently from one
-        that consistently delivers in 9-11 days, even though the averages are identical.
-      </p>
-      <p>
-        Autonomy distinguishes between <strong>operational variables</strong> (inherently
-        uncertain: lead times, yields, capacities, demand) and <strong>control variables</strong>
-        (deterministic: inventory targets, costs, policy parameters). Uncertainty is
-        modeled explicitly, not swept under the rug.
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">Why Stochastic?</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Traditional planning systems use point estimates: average demand, standard
+          lead time, nominal yield. But averages lie. A supplier with a 10-day average
+          lead time that varies from 5 to 25 days behaves very differently from one
+          that consistently delivers in 9-11 days, even though the averages are identical.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy distinguishes between <strong class="text-ink-900">operational variables</strong> (inherently
+          uncertain: lead times, yields, capacities, demand) and <strong class="text-ink-900">control variables</strong>
+          (deterministic: inventory targets, costs, policy parameters). Uncertainty is
+          modeled explicitly, not swept under the rug.
+        </p>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Most planning systems treat uncertainty as noise to be eliminated. The breakthrough is treating it as signal to be exploited—every distribution tells you something about where to focus."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Knut Alicke</span>, Partner, McKinsey
-          <span class="ml-2 text-xs text-gray-600">(McKinsey, "Risk, resilience, and rebalancing in global value chains," 2024)</span>
-        </footer>
-      </blockquote>
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"Most planning systems treat uncertainty as noise to be eliminated. The breakthrough is treating it as signal to be exploited, every distribution tells you something about where to focus."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Knut Alicke</span>, Partner, McKinsey
+            <span class="ml-2 text-xs text-ink-500">(McKinsey, "Risk, resilience, and rebalancing in global value chains," 2024)</span>
+          </footer>
+        </blockquote>
 
-      <h2>20 Distribution Types</h2>
-      <p>
-        Not all uncertainty is normal. Autonomy supports the distributions that
-        actually match real-world supply chain behavior:
-      </p>
-      <ul>
-        <li><strong>Normal / Lognormal</strong> - Demand with symmetrical or right-skewed variation</li>
-        <li><strong>Gamma / Weibull</strong> - Lead times, time-to-failure</li>
-        <li><strong>Beta</strong> - Yields and fill rates (bounded 0-1)</li>
-        <li><strong>Exponential</strong> - Inter-arrival times</li>
-        <li><strong>Triangular</strong> - Expert estimates (min, most likely, max)</li>
-        <li><strong>Mixture models</strong> - Bimodal patterns, seasonal shifts</li>
-        <li><strong>Empirical</strong> - When no parametric distribution fits, use the actual histogram</li>
-      </ul>
-      <p>
-        The system automatically selects the best-fit distribution for each
-        variable from your historical data.
-      </p>
+        <h2 class="mt-10 text-3xl font-semibold text-ink-900">20 Distribution Types</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Not all uncertainty is normal. Autonomy supports the distributions that
+          actually match real-world supply chain behavior:
+        </p>
+        <ul class="list-disc list-inside space-y-2 text-base text-ink-700">
+          <li><strong class="text-ink-900">Normal / Lognormal</strong>, Demand with symmetrical or right-skewed variation</li>
+          <li><strong class="text-ink-900">Gamma / Weibull</strong>, Lead times, time-to-failure</li>
+          <li><strong class="text-ink-900">Beta</strong>, Yields and fill rates (bounded 0-1)</li>
+          <li><strong class="text-ink-900">Exponential</strong>, Inter-arrival times</li>
+          <li><strong class="text-ink-900">Triangular</strong>, Expert estimates (min, most likely, max)</li>
+          <li><strong class="text-ink-900">Mixture models</strong>, Bimodal patterns, seasonal shifts</li>
+          <li><strong class="text-ink-900">Empirical</strong>, When no parametric distribution fits, use the actual histogram</li>
+        </ul>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The system automatically selects the best-fit distribution for each
+          variable from your historical data.
+        </p>
 
-      <!-- Distribution Types Spectrum SVG -->
-      <div class="mt-8 not-prose">
-        <svg viewBox="0 0 800 140" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
-          <!-- Background bar -->
-          <defs>
-            <linearGradient id="spectrumGrad" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="#F59E0B" stop-opacity="0.15"/>
-              <stop offset="100%" stop-color="#F59E0B" stop-opacity="0.45"/>
-            </linearGradient>
-          </defs>
-          <rect x="40" y="60" width="720" height="8" rx="4" fill="url(#spectrumGrad)"/>
+        <!-- Distribution Types Spectrum SVG -->
+        <div class="mt-6 rounded-xl bg-surface-50 ring-1 ring-gray-200 p-6">
+          <svg viewBox="0 0 800 140" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
+            <!-- Background bar -->
+            <defs>
+              <linearGradient id="spectrumGrad" x1="0" y1="0" x2="1" y2="0">
+                <stop offset="0%" stop-color="#d4a017" stop-opacity="0.15"/>
+                <stop offset="100%" stop-color="#d4a017" stop-opacity="0.45"/>
+              </linearGradient>
+            </defs>
+            <rect x="40" y="60" width="720" height="8" rx="4" fill="url(#spectrumGrad)"/>
 
-          <!-- Simple label -->
-          <text x="40" y="100" fill="#6B7280" font-size="11" font-family="system-ui">Simple</text>
-          <!-- Complex label -->
-          <text x="760" y="100" text-anchor="end" fill="#6B7280" font-size="11" font-family="system-ui">Complex</text>
+            <!-- Simple label -->
+            <text x="40" y="100" fill="#475569" font-size="11" font-family="system-ui">Simple</text>
+            <!-- Complex label -->
+            <text x="760" y="100" text-anchor="end" fill="#475569" font-size="11" font-family="system-ui">Complex</text>
 
-          <!-- Normal -->
-          <circle cx="80" cy="64" r="5" fill="#F59E0B" opacity="0.9"/>
-          <path d="M64 44 Q72 20 80 44 Q88 20 96 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
-          <text x="80" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Normal</text>
+            <!-- Normal -->
+            <circle cx="80" cy="64" r="5" fill="#d4a017" opacity="0.9"/>
+            <path d="M64 44 Q72 20 80 44 Q88 20 96 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
+            <text x="80" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Normal</text>
 
-          <!-- Lognormal -->
-          <circle cx="195" cy="64" r="5" fill="#F59E0B" opacity="0.8"/>
-          <path d="M179 44 Q185 22 192 36 Q199 44 211 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
-          <text x="195" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Lognormal</text>
+            <!-- Lognormal -->
+            <circle cx="195" cy="64" r="5" fill="#d4a017" opacity="0.8"/>
+            <path d="M179 44 Q185 22 192 36 Q199 44 211 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
+            <text x="195" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Lognormal</text>
 
-          <!-- Gamma -->
-          <circle cx="310" cy="64" r="5" fill="#F59E0B" opacity="0.7"/>
-          <path d="M294 44 Q300 24 308 36 Q316 44 326 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
-          <text x="310" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Gamma</text>
+            <!-- Gamma -->
+            <circle cx="310" cy="64" r="5" fill="#d4a017" opacity="0.7"/>
+            <path d="M294 44 Q300 24 308 36 Q316 44 326 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
+            <text x="310" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Gamma</text>
 
-          <!-- Weibull -->
-          <circle cx="425" cy="64" r="5" fill="#F59E0B" opacity="0.6"/>
-          <path d="M409 44 Q415 28 422 36 Q429 42 441 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
-          <text x="425" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Weibull</text>
+            <!-- Weibull -->
+            <circle cx="425" cy="64" r="5" fill="#d4a017" opacity="0.6"/>
+            <path d="M409 44 Q415 28 422 36 Q429 42 441 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
+            <text x="425" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Weibull</text>
 
-          <!-- Beta -->
-          <circle cx="540" cy="64" r="5" fill="#F59E0B" opacity="0.5"/>
-          <path d="M524 44 Q530 28 540 24 Q550 28 556 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
-          <text x="540" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Beta</text>
+            <!-- Beta -->
+            <circle cx="540" cy="64" r="5" fill="#d4a017" opacity="0.5"/>
+            <path d="M524 44 Q530 28 540 24 Q550 28 556 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
+            <text x="540" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Beta</text>
 
-          <!-- Mixture -->
-          <circle cx="650" cy="64" r="5" fill="#F59E0B" opacity="0.4"/>
-          <path d="M634 44 Q640 30 646 38 Q650 44 654 38 Q660 30 666 44" stroke="#F59E0B" stroke-width="1.5" fill="none" opacity="0.7"/>
-          <text x="650" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Mixture</text>
+            <!-- Mixture -->
+            <circle cx="650" cy="64" r="5" fill="#d4a017" opacity="0.4"/>
+            <path d="M634 44 Q640 30 646 38 Q650 44 654 38 Q660 30 666 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
+            <text x="650" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Mixture</text>
 
-          <!-- Empirical -->
-          <circle cx="740" cy="64" r="5" fill="#F59E0B" opacity="0.35"/>
-          <rect x="728" y="38" width="4" height="6" fill="#F59E0B" opacity="0.5"/>
-          <rect x="733" y="32" width="4" height="12" fill="#F59E0B" opacity="0.6"/>
-          <rect x="738" y="36" width="4" height="8" fill="#F59E0B" opacity="0.5"/>
-          <rect x="743" y="34" width="4" height="10" fill="#F59E0B" opacity="0.55"/>
-          <rect x="748" y="38" width="4" height="6" fill="#F59E0B" opacity="0.45"/>
-          <text x="740" y="30" text-anchor="middle" fill="#D4D4D8" font-size="10" font-family="system-ui">Empirical</text>
-        </svg>
-      </div>
-
-      <h2>Monte Carlo Simulation - The Data Engine</h2>
-      <p>
-        Run 1,000+ scenarios through the full planning engine for stable,
-        statistically reliable results.
-      </p>
-      <p>
-        Monte Carlo serves two critical purposes: it generates the rich scenario data
-        on which agents train, and it produces the calibration sets that power
-        <a href="/autonomy/conformal-prediction">conformal prediction</a>. The simulation
-        output is not an end in itself - it is the foundation for calibrated,
-        distribution-free likelihood guarantees on every agent decision.
-      </p>
-
-      <h2>From Simulation to Calibrated Likelihood</h2>
-      <p>
-        The output of Monte Carlo simulation feeds directly into conformal prediction.
-        Instead of raw percentiles, every KPI carries a <strong>mathematically guaranteed
-        coverage bound</strong>: "P(cost &lt; $2.6M) &ge; 85%" is not an estimate - it is
-        a distribution-free guarantee that holds regardless of the underlying distribution.
-        This is what makes autonomous agent decisions trustworthy.
-      </p>
-
-      <h2>Probabilistic Balanced Scorecard</h2>
-      <p>
-        Every KPI is a probability distribution with conformal coverage guarantees,
-        organized into four perspectives:
-      </p>
-      <ul>
-        <li><strong>Financial</strong> - E[Total Cost], P(Cost &lt; Budget), P10/P50/P90 cost distribution</li>
-        <li><strong>Customer</strong> - E[OTIF], P(OTIF &gt; 95%), fill rate likelihood</li>
-        <li><strong>Operational</strong> - E[Inventory Turns], E[Days of Supply], bullwhip ratio distribution</li>
-        <li><strong>Strategic</strong> - Flexibility scores, supplier reliability, concentration risk</li>
-      </ul>
-      <p>
-        This transforms planning conversations from "what's the plan?" to "what's the
-        probability the plan delivers the outcomes we need?"
-      </p>
-
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Only 12% of companies model demand as a probability distribution. The rest are making billion-dollar decisions based on a single number. That's not planning—it's guessing."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Lora Cecere</span>, Founder, Supply Chain Insights
-          <span class="ml-2 text-xs text-gray-600">(Supply Chain Insights, "The State of Supply Chain Planning," 2024)</span>
-        </footer>
-      </blockquote>
-    </div>
-
-    <div class="container-wide">
-      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">12%</div>
-          <p class="mt-2 text-sm text-gray-400">of companies use probabilistic demand planning</p>
-          <p class="mt-1 text-xs text-gray-600">Supply Chain Insights</p>
+            <!-- Empirical -->
+            <circle cx="740" cy="64" r="5" fill="#d4a017" opacity="0.35"/>
+            <rect x="728" y="38" width="4" height="6" fill="#d4a017" opacity="0.6"/>
+            <rect x="733" y="32" width="4" height="12" fill="#d4a017" opacity="0.7"/>
+            <rect x="738" y="36" width="4" height="8" fill="#d4a017" opacity="0.6"/>
+            <rect x="743" y="34" width="4" height="10" fill="#d4a017" opacity="0.65"/>
+            <rect x="748" y="38" width="4" height="6" fill="#d4a017" opacity="0.55"/>
+            <text x="740" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Empirical</text>
+          </svg>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">85%</div>
-          <p class="mt-2 text-sm text-gray-400">coverage guarantee on KPI predictions</p>
-          <p class="mt-1 text-xs text-gray-600">Conformal prediction</p>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">40-60%</div>
-          <p class="mt-2 text-sm text-gray-400">reduction in safety stock with stochastic methods</p>
-          <p class="mt-1 text-xs text-gray-600">McKinsey</p>
+
+        <h2 class="mt-10 text-3xl font-semibold text-ink-900">Monte Carlo Simulation, The Data Engine</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Run 1,000+ scenarios through the full planning engine for stable,
+          statistically reliable results.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Monte Carlo serves two critical purposes: it generates the rich scenario data
+          on which agents train, and it produces the calibration sets that power
+          <a href="/autonomy/conformal-prediction" class="text-primary-700 hover:text-primary-600">conformal prediction</a>.
+          The simulation output is not an end in itself, it is the foundation for calibrated,
+          distribution-free likelihood guarantees on every agent decision in the
+          <a href="/#decision-stream" class="text-primary-700 hover:text-primary-600">Decision Stream</a>.
+        </p>
+
+        <h2 class="mt-10 text-3xl font-semibold text-ink-900">From Simulation to Calibrated Likelihood</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The output of Monte Carlo simulation feeds directly into conformal prediction.
+          Instead of raw percentiles, every KPI carries a <strong class="text-ink-900">mathematically guaranteed
+          coverage bound</strong>: "P(cost &lt; $2.6M) &ge; 85%" is not an estimate, it is
+          a distribution-free guarantee that holds regardless of the underlying distribution.
+          This is what makes autonomous agent decisions trustworthy.
+        </p>
+
+        <h2 class="mt-10 text-3xl font-semibold text-ink-900">Probabilistic Balanced Scorecard</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Every KPI is a probability distribution with conformal coverage guarantees,
+          organized into four perspectives:
+        </p>
+        <ul class="list-disc list-inside space-y-2 text-base text-ink-700">
+          <li><strong class="text-ink-900">Financial</strong>, E[Total Cost], P(Cost &lt; Budget), P10/P50/P90 cost distribution</li>
+          <li><strong class="text-ink-900">Customer</strong>, E[OTIF], P(OTIF &gt; 95%), fill rate likelihood</li>
+          <li><strong class="text-ink-900">Operational</strong>, E[Inventory Turns], E[Days of Supply], bullwhip ratio distribution</li>
+          <li><strong class="text-ink-900">Strategic</strong>, Flexibility scores, supplier reliability, concentration risk</li>
+        </ul>
+        <p class="text-base text-ink-700 leading-relaxed">
+          This transforms planning conversations from "what's the plan?" to "what's the
+          probability the plan delivers the outcomes we need?"
+        </p>
+
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"Only 12% of companies model demand as a probability distribution. The rest are making billion-dollar decisions based on a single number. That's not planning, it's guessing."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Lora Cecere</span>, Founder, Supply Chain Insights
+            <span class="ml-2 text-xs text-ink-500">(Supply Chain Insights, "The State of Supply Chain Planning," 2024)</span>
+          </footer>
+        </blockquote>
+
+        <div class="mt-8 grid gap-4 sm:grid-cols-3">
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+            <div class="text-3xl font-bold text-accent-600">12%</div>
+            <p class="mt-2 text-sm text-ink-700">of companies use probabilistic demand planning</p>
+            <p class="mt-1 text-xs text-ink-500">Supply Chain Insights</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+            <div class="text-3xl font-bold text-accent-600">85%</div>
+            <p class="mt-2 text-sm text-ink-700">coverage guarantee on KPI predictions</p>
+            <p class="mt-1 text-xs text-ink-500">Conformal prediction</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+            <div class="text-3xl font-bold text-accent-600">40-60%</div>
+            <p class="mt-2 text-sm text-ink-700">reduction in safety stock with stochastic methods</p>
+            <p class="mt-1 text-xs text-ink-500">McKinsey</p>
+          </div>
         </div>
       </div>
     </div>
@@ -319,5 +327,9 @@ import CTA from '../../components/sections/CTA.astro';
   <CTA
     title="See stochastic planning in action"
     description="Run Monte Carlo simulation on your supply chain data, see calibrated conformal prediction intervals, and explore the probabilistic scorecard."
+    primaryLabel="See the Decision Stream"
+    primaryHref="/#decision-stream"
+    secondaryLabel="Read about conformal prediction"
+    secondaryHref="/autonomy/conformal-prediction"
   />
 </PageLayout>

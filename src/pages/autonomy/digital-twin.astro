@@ -7,24 +7,30 @@ import CTA from '../../components/sections/CTA.astro';
   title="Digital Twin"
   description="How Autonomy replicates your supply chain as a stochastic simulation to train AI agents on your actual planning heuristics."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
-        <h1 class="mt-4 text-xl font-medium text-gray-300 sm:text-2xl">The Digital Twin</h1>
-        <p class="mt-4 text-lg text-gray-400">
-          The digital twin is the foundation of everything Autonomy does. It is not a separate
-          system — it <em>is</em> your current supply chain planning system, replicated as a
-          stochastic simulation. Your actual planning rules run against realistic variability.
-          The gap between how those rules perform and how they could perform is exactly what
-          the AI agents learn to close.
+        <a href="/autonomy" class="text-sm font-medium text-primary-700 hover:text-primary-600">&larr; Back to Autonomy</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Training foundation</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">The Digital Twin</h1>
+        <p class="mt-4 text-lg text-ink-700">
+          The digital twin is the training ground for the
+          <a href="/platform/world-model" class="text-primary-700 hover:text-primary-600">shared world model</a>.
+          It is not a separate system, it <em>is</em> your current planning system, replicated
+          as a stochastic simulation. Your actual planning rules run against realistic variability,
+          and the gap between how those rules perform and how they could perform is exactly
+          what the AI agents learn to close.
         </p>
       </div>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"The digital twin concept started in manufacturing, but its greatest impact will be in supply chain. The ability to simulate your entire network in real-time changes how you make every decision."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Michael Grieves</span>, Research Professor, Florida Institute of Technology
+      <blockquote class="mx-auto mt-8 max-w-3xl rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+        <p class="text-base italic text-ink-700">"The digital twin concept started in manufacturing, but its greatest impact will be in supply chain. The ability to simulate your entire network in real-time changes how you make every decision."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Michael Grieves</span>, Research Professor, Florida Institute of Technology
         </footer>
       </blockquote>
     </div>
@@ -34,61 +40,61 @@ import CTA from '../../components/sections/CTA.astro';
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-xl font-medium text-gray-300 sm:text-2xl">How the Digital Twin Works</h2>
-        <p class="mt-2 text-center text-sm text-gray-500">Your planning rules against stochastic reality — thousands of times</p>
+        <h2 class="text-center text-3xl font-semibold text-ink-900">How the Digital Twin Works</h2>
+        <p class="mt-3 text-center text-ink-600">Your planning rules against stochastic reality, thousands of times</p>
 
-        <div class="mt-8 not-prose">
+        <div class="mt-10">
           <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
             <defs>
               <marker id="dt-arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-                <path d="M0,0 L8,3 L0,6Z" fill="rgba(250,204,21,0.6)"/>
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(212,160,23,0.8)"/>
               </marker>
               <marker id="dt-arrow-purple" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-                <path d="M0,0 L8,3 L0,6Z" fill="rgba(168,85,247,0.6)"/>
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(124,58,237,0.8)"/>
               </marker>
             </defs>
 
             <!-- Layer 1: Your Planning Rules (static) -->
-            <rect x="40" y="20" width="720" height="80" rx="10" fill="rgba(59,130,246,0.06)" stroke="rgba(59,130,246,0.35)" stroke-width="1.5"/>
-            <text x="400" y="42" text-anchor="middle" fill="rgba(59,130,246,0.9)" font-size="11" font-weight="700">YOUR PLANNING RULES (DETERMINISTIC)</text>
-            <text x="400" y="60" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Reorder points &middot; Safety stocks &middot; Lot sizes &middot; MRP types &middot; Procurement types</text>
-            <text x="400" y="74" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7.5">Imported from your ERP — per product, per site, exactly as configured today</text>
-            <text x="400" y="88" text-anchor="middle" fill="rgba(59,130,246,0.5)" font-size="7">STATIC during simulation</text>
+            <rect x="40" y="20" width="720" height="80" rx="10" fill="rgba(59,130,246,0.06)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
+            <text x="400" y="42" text-anchor="middle" fill="rgba(29,78,216,1)" font-size="11" font-weight="700">YOUR PLANNING RULES (DETERMINISTIC)</text>
+            <text x="400" y="60" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Reorder points &middot; Safety stocks &middot; Lot sizes &middot; MRP types &middot; Procurement types</text>
+            <text x="400" y="74" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7.5">Imported from your ERP, per product, per site, exactly as configured today</text>
+            <text x="400" y="88" text-anchor="middle" fill="rgba(29,78,216,0.7)" font-size="7">STATIC during simulation</text>
 
             <!-- Arrow down: runs against -->
-            <text x="400" y="115" text-anchor="middle" fill="rgba(250,204,21,0.6)" font-size="8" font-weight="500">runs against</text>
-            <line x1="400" y1="120" x2="400" y2="140" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#dt-arrow)"/>
+            <text x="400" y="115" text-anchor="middle" fill="rgba(180,83,9,0.9)" font-size="8" font-weight="500">runs against</text>
+            <line x1="400" y1="120" x2="400" y2="140" stroke="rgba(212,160,23,0.6)" stroke-width="1.5" marker-end="url(#dt-arrow)"/>
 
             <!-- Layer 2: Stochastic Reality -->
-            <rect x="40" y="144" width="720" height="90" rx="10" fill="rgba(250,204,21,0.06)" stroke="rgba(250,204,21,0.35)" stroke-width="1.5"/>
-            <text x="400" y="166" text-anchor="middle" fill="rgba(250,204,21,0.9)" font-size="11" font-weight="700">STOCHASTIC REALITY</text>
-            <text x="400" y="182" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Customer demand &middot; Supplier lead times &middot; Inter-plant transfer times</text>
-            <text x="400" y="196" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Production yield &middot; Throughput rates &middot; Quality pass rates &middot; Machine availability &middot; Changeover times</text>
-            <text x="400" y="214" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-size="7.5">Each variable randomized per entity in your network &middot; Distributions fitted from your historical data</text>
-            <text x="400" y="226" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-size="7">STOCHASTIC — 50-100 Monte Carlo trials per training run</text>
+            <rect x="40" y="144" width="720" height="90" rx="10" fill="rgba(212,160,23,0.06)" stroke="rgba(212,160,23,0.5)" stroke-width="1.5"/>
+            <text x="400" y="166" text-anchor="middle" fill="rgba(180,83,9,1)" font-size="11" font-weight="700">STOCHASTIC REALITY</text>
+            <text x="400" y="182" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Customer demand &middot; Supplier lead times &middot; Inter-plant transfer times</text>
+            <text x="400" y="196" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Production yield &middot; Throughput rates &middot; Quality pass rates &middot; Machine availability &middot; Changeover times</text>
+            <text x="400" y="214" text-anchor="middle" fill="rgba(180,83,9,0.7)" font-size="7.5">Each variable randomized per entity in your network &middot; Distributions fitted from your historical data</text>
+            <text x="400" y="226" text-anchor="middle" fill="rgba(180,83,9,0.7)" font-size="7">STOCHASTIC, 50-100 Monte Carlo trials per training run</text>
 
             <!-- Arrow down: produces -->
-            <text x="400" y="250" text-anchor="middle" fill="rgba(250,204,21,0.6)" font-size="8" font-weight="500">produces</text>
-            <line x1="400" y1="255" x2="400" y2="275" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#dt-arrow)"/>
+            <text x="400" y="250" text-anchor="middle" fill="rgba(180,83,9,0.9)" font-size="8" font-weight="500">produces</text>
+            <line x1="400" y1="255" x2="400" y2="275" stroke="rgba(212,160,23,0.6)" stroke-width="1.5" marker-end="url(#dt-arrow)"/>
 
             <!-- Layer 3: Decisions + Outcomes -->
-            <rect x="40" y="279" width="340" height="60" rx="10" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.35)" stroke-width="1.5"/>
-            <text x="210" y="301" text-anchor="middle" fill="rgba(16,185,129,0.9)" font-size="10" font-weight="700">DECISIONS</text>
-            <text x="210" y="316" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">PO creation &middot; ATP allocation</text>
-            <text x="210" y="329" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">MO release &middot; Inventory positioning</text>
+            <rect x="40" y="279" width="340" height="60" rx="10" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
+            <text x="210" y="301" text-anchor="middle" fill="rgba(4,120,87,1)" font-size="10" font-weight="700">DECISIONS</text>
+            <text x="210" y="316" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">PO creation &middot; ATP allocation</text>
+            <text x="210" y="329" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">MO release &middot; Inventory positioning</text>
 
-            <rect x="420" y="279" width="340" height="60" rx="10" fill="rgba(168,85,247,0.06)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5"/>
-            <text x="590" y="301" text-anchor="middle" fill="rgba(168,85,247,0.9)" font-size="10" font-weight="700">OUTCOMES</text>
-            <text x="590" y="316" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">OTIF &middot; Fill rate &middot; Cycle time</text>
-            <text x="590" y="329" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Stockouts &middot; Excess &middot; Cost</text>
+            <rect x="420" y="279" width="340" height="60" rx="10" fill="rgba(124,58,237,0.06)" stroke="rgba(124,58,237,0.5)" stroke-width="1.5"/>
+            <text x="590" y="301" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="10" font-weight="700">OUTCOMES</text>
+            <text x="590" y="316" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">OTIF &middot; Fill rate &middot; Cycle time</text>
+            <text x="590" y="329" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Stockouts &middot; Excess &middot; Cost</text>
 
             <!-- Arrow down: observed by -->
-            <text x="400" y="355" text-anchor="middle" fill="rgba(168,85,247,0.6)" font-size="8" font-weight="500">observed by</text>
-            <line x1="400" y1="360" x2="400" y2="378" stroke="rgba(168,85,247,0.4)" stroke-width="1.5" marker-end="url(#dt-arrow-purple)"/>
+            <text x="400" y="355" text-anchor="middle" fill="rgba(109,40,217,0.9)" font-size="8" font-weight="500">observed by</text>
+            <line x1="400" y1="360" x2="400" y2="378" stroke="rgba(124,58,237,0.6)" stroke-width="1.5" marker-end="url(#dt-arrow-purple)"/>
 
             <!-- Layer 4: AI Agents learn -->
-            <rect x="150" y="382" width="500" height="30" rx="8" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.3)" stroke-width="1"/>
-            <text x="400" y="401" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-size="9" font-weight="600">AI AGENTS LEARN WHERE YOUR CURRENT HEURISTICS FAIL</text>
+            <rect x="150" y="382" width="500" height="30" rx="8" fill="rgba(124,58,237,0.08)" stroke="rgba(124,58,237,0.4)" stroke-width="1"/>
+            <text x="400" y="401" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="9" font-weight="600">AI AGENTS LEARN WHERE YOUR CURRENT HEURISTICS FAIL</text>
           </svg>
         </div>
       </div>
@@ -96,174 +102,177 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Core Concept -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Your Planning System, Stress-Tested</h2>
-      <p>
-        Traditional planning systems use deterministic heuristics: fixed reorder points, fixed
-        safety stocks, fixed lot sizes, fixed lead times. These rules are configured per
-        product-site in your ERP and they work well in stable conditions.
-      </p>
-      <p>
-        But reality is not stable. Customer demand fluctuates. Supplier lead times vary. Machines
-        break down. Quality issues surface. The digital twin takes your <em>exact</em> planning
-        rules — imported directly from your ERP — and runs them against stochastic reality:
-        the same demand variability, lead time uncertainty, yield losses, quality events, and
-        machine breakdowns that your real supply chain experiences.
-      </p>
-      <p>
-        The result is a precise measurement of the <strong>gap</strong> between how your current
-        heuristics perform and how they could perform. The stockouts they didn't prevent. The
-        excess inventory they accumulated. The late deliveries they caused. The expediting costs
-        they incurred. This gap is exactly what the AI agents learn to close.
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">Your Planning System, Stress-Tested</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Traditional planning systems use deterministic heuristics: fixed reorder points, fixed
+          safety stocks, fixed lot sizes, fixed lead times. These rules are configured per
+          product-site in your ERP and they work well in stable conditions.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          But reality is not stable. Customer demand fluctuates. Supplier lead times vary. Machines
+          break down. Quality issues surface. The digital twin takes your <em>exact</em> planning
+          rules, imported directly from your ERP, and runs them against stochastic reality:
+          the same demand variability, lead time uncertainty, yield losses, quality events, and
+          machine breakdowns that your real operations experience.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The result is a precise measurement of the <strong class="text-ink-900">gap</strong> between how your current
+          heuristics perform and how they could perform. The stockouts they didn't prevent. The
+          excess inventory they accumulated. The late deliveries they caused. The expediting costs
+          they incurred. This gap is exactly what the AI agents learn to close across
+          <a href="/domains" class="text-primary-700 hover:text-primary-600">all six decision domains</a>.
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- Nine Stochastic Variables -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <h2 class="text-center text-xl font-medium text-gray-300 sm:text-2xl">Nine Dimensions of Variability</h2>
-      <p class="mt-2 text-center text-sm text-gray-500">Every variable randomized per entity in your network, fitted from your historical data</p>
+      <h2 class="text-center text-3xl font-semibold text-ink-900">Nine Dimensions of Variability</h2>
+      <p class="mt-3 text-center text-ink-600">Every variable randomized per entity in your network, fitted from your historical data</p>
 
-      <div class="mx-auto mt-8 grid max-w-4xl gap-3 sm:grid-cols-3">
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Customer Demand</div>
-          <p class="mt-1 text-sm text-gray-400">Per customer, product, site. Right-skewed — demand spikes larger than troughs. Industry-calibrated variability.</p>
+      <div class="mx-auto mt-10 grid max-w-4xl gap-3 sm:grid-cols-3">
+        <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+          <div class="text-sm font-semibold text-accent-700">Customer Demand</div>
+          <p class="mt-1 text-sm text-ink-700">Per customer, product, site. Right-skewed, demand spikes larger than troughs. Industry-calibrated variability.</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Supplier Lead Times</div>
-          <p class="mt-1 text-sm text-gray-400">Per vendor, product, site. Long upper tail — disruptions cause 2.5x delays. Fitted from PO-to-receipt history.</p>
+        <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+          <div class="text-sm font-semibold text-accent-700">Supplier Lead Times</div>
+          <p class="mt-1 text-sm text-ink-700">Per vendor, product, site. Long upper tail, disruptions cause 2.5x delays. Fitted from PO-to-receipt history.</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Inter-Plant Transfers</div>
-          <p class="mt-1 text-sm text-gray-400">Per lane. Tighter variability than external suppliers — internal logistics are more predictable.</p>
+        <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+          <div class="text-sm font-semibold text-accent-700">Inter-Plant Transfers</div>
+          <p class="mt-1 text-sm text-ink-700">Per lane. Tighter variability than external suppliers, internal logistics are more predictable.</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Customer Delivery</div>
-          <p class="mt-1 text-sm text-gray-400">Per site, customer. Moderate right skew. Fitted from actual vs. promised delivery dates.</p>
+        <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+          <div class="text-sm font-semibold text-accent-700">Customer Delivery</div>
+          <p class="mt-1 text-sm text-ink-700">Per site, customer. Moderate right skew. Fitted from actual vs. promised delivery dates.</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Production Yield</div>
-          <p class="mt-1 text-sm text-gray-400">Per product, site. How much usable output vs. planned input. Typical range: 90-99.5%.</p>
+        <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+          <div class="text-sm font-semibold text-accent-700">Production Yield</div>
+          <p class="mt-1 text-sm text-ink-700">Per product, site. How much usable output vs. planned input. Typical range: 90-99.5%.</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Throughput Rate</div>
-          <p class="mt-1 text-sm text-gray-400">Per product, site, resource. Actual vs. planned production speed. Range: 80-105% of standard.</p>
+        <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+          <div class="text-sm font-semibold text-accent-700">Throughput Rate</div>
+          <p class="mt-1 text-sm text-ink-700">Per product, site, resource. Actual vs. planned production speed. Range: 80-105% of standard.</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Quality Pass Rate</div>
-          <p class="mt-1 text-sm text-gray-400">Per product, site. Probability of passing inspection. Quality events cascade into supply disruptions.</p>
+        <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+          <div class="text-sm font-semibold text-accent-700">Quality Pass Rate</div>
+          <p class="mt-1 text-sm text-ink-700">Per product, site. Probability of passing inspection. Quality events cascade into supply disruptions.</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Machine Availability</div>
-          <p class="mt-1 text-sm text-gray-400">Per resource, site. Unplanned downtime, maintenance events. Typical availability: 80-98%.</p>
+        <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+          <div class="text-sm font-semibold text-accent-700">Machine Availability</div>
+          <p class="mt-1 text-sm text-ink-700">Per resource, site. Unplanned downtime, maintenance events. Typical availability: 80-98%.</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Changeover Time</div>
-          <p class="mt-1 text-sm text-gray-400">Per product pair, site. Time to switch production between products. Range: 15 min to 90 min.</p>
+        <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+          <div class="text-sm font-semibold text-accent-700">Changeover Time</div>
+          <p class="mt-1 text-sm text-ink-700">Per product pair, site. Time to switch production between products. Range: 15 min to 90 min.</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Distribution Fitting -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Fitted from Your Data, Not Generic Assumptions</h2>
-      <p>
-        Every stochastic variable is fitted from your actual historical data when available (at
-        least 5 observations). The system extracts the 5th percentile as the lower bound, the
-        median as the most likely value, and the 95th percentile as the upper bound — creating
-        a distribution that captures the realistic range of variability your supply chain
-        actually experiences.
-      </p>
-      <p>
-        When history is insufficient, the system uses industry-calibrated fallbacks. Demand
-        variability, for example, is set by product category:
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">Fitted from Your Data, Not Generic Assumptions</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Every stochastic variable is fitted from your actual historical data when available (at
+          least 5 observations). The system extracts the 5th percentile as the lower bound, the
+          median as the most likely value, and the 95th percentile as the upper bound, creating
+          a distribution that captures the realistic range of variability your supply chain
+          actually experiences.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          When history is insufficient, the system uses industry-calibrated fallbacks. Demand
+          variability, for example, is set by product category:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose">
-        <div class="grid gap-2 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06] text-center">
-            <div class="text-sm font-medium text-green-400">15%</div>
-            <div class="text-xs text-gray-500">Staples</div>
+        <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-4">
+          <div class="rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200 text-center">
+            <div class="text-sm font-semibold text-emerald-700">15%</div>
+            <div class="text-xs text-ink-500">Staples</div>
           </div>
-          <div class="rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06] text-center">
-            <div class="text-sm font-medium text-green-400">20-25%</div>
-            <div class="text-xs text-gray-500">Automotive / Industrial</div>
+          <div class="rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200 text-center">
+            <div class="text-sm font-semibold text-emerald-700">20-25%</div>
+            <div class="text-xs text-ink-500">Automotive / Industrial</div>
           </div>
-          <div class="rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06] text-center">
-            <div class="text-sm font-medium text-amber-400">35-40%</div>
-            <div class="text-xs text-gray-500">Seasonal / Electronics</div>
+          <div class="rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200 text-center">
+            <div class="text-sm font-semibold text-accent-700">35-40%</div>
+            <div class="text-xs text-ink-500">Seasonal / Electronics</div>
           </div>
-          <div class="rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06] text-center">
-            <div class="text-sm font-medium text-red-400">50-80%</div>
-            <div class="text-xs text-gray-500">Promotional / Spare Parts</div>
+          <div class="rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200 text-center">
+            <div class="text-sm font-semibold text-red-700">50-80%</div>
+            <div class="text-xs text-ink-500">Promotional / Spare Parts</div>
           </div>
         </div>
-      </div>
 
-      <p>
-        Each variable is instantiated <strong>per entity in your network graph</strong>, not
-        as a single global value. A supply chain with 9 finished goods, 81 components,
-        27 customers, 8 vendors, and 2 plants has thousands of unique distribution instances —
-        each reflecting the specific behavior of that entity.
-      </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Each variable is instantiated <strong class="text-ink-900">per entity in your network graph</strong>, not
+          as a single global value. A supply chain with 9 finished goods, 81 components,
+          27 customers, 8 vendors, and 2 plants has thousands of unique distribution instances —
+          each reflecting the specific behavior of that entity.
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- Simulation Parameters -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <h2 class="text-center text-xl font-medium text-gray-300 sm:text-2xl">Industry-Calibrated Simulation</h2>
-      <p class="mt-2 text-center text-sm text-gray-500">Trials and horizon matched to your industry's characteristics</p>
+      <h2 class="text-center text-3xl font-semibold text-ink-900">Industry-Calibrated Simulation</h2>
+      <p class="mt-3 text-center text-ink-600">Trials and horizon matched to your industry's characteristics</p>
 
-      <div class="mx-auto mt-8 max-w-4xl">
+      <div class="mx-auto mt-10 max-w-4xl">
         <div class="grid gap-4 sm:grid-cols-2">
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-            <div class="text-sm font-semibold text-gray-300">Monte Carlo Trials</div>
-            <p class="mt-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-ink-900">Monte Carlo Trials</div>
+            <p class="mt-2 text-sm text-ink-700">
               Each trial is an independent replication of your supply chain operating over the
               full simulation horizon. More trials = more statistically reliable training data.
             </p>
             <div class="mt-3 space-y-1 text-sm">
-              <div class="flex justify-between text-gray-400"><span>3PL / Wholesale</span><span class="text-gray-300">50 trials</span></div>
-              <div class="flex justify-between text-gray-400"><span>Food &amp; Beverage / CPG</span><span class="text-gray-300">50 trials</span></div>
-              <div class="flex justify-between text-gray-400"><span>Electronics / Chemical</span><span class="text-gray-300">60 trials</span></div>
-              <div class="flex justify-between text-gray-400"><span>Automotive / Industrial</span><span class="text-gray-300">75 trials</span></div>
-              <div class="flex justify-between text-gray-400"><span>Pharma / Aerospace</span><span class="text-gray-300">100 trials</span></div>
+              <div class="flex justify-between text-ink-600"><span>3PL / Wholesale</span><span class="text-ink-900 font-medium">50 trials</span></div>
+              <div class="flex justify-between text-ink-600"><span>Food &amp; Beverage / CPG</span><span class="text-ink-900 font-medium">50 trials</span></div>
+              <div class="flex justify-between text-ink-600"><span>Electronics / Chemical</span><span class="text-ink-900 font-medium">60 trials</span></div>
+              <div class="flex justify-between text-ink-600"><span>Automotive / Industrial</span><span class="text-ink-900 font-medium">75 trials</span></div>
+              <div class="flex justify-between text-ink-600"><span>Pharma / Aerospace</span><span class="text-ink-900 font-medium">100 trials</span></div>
             </div>
           </div>
 
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-            <div class="text-sm font-semibold text-gray-300">Simulation Horizon</div>
-            <p class="mt-2 text-sm text-gray-400">
-              Set to 2x your industry's end-to-end supply chain lead time — enough to see one
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-ink-900">Simulation Horizon</div>
+            <p class="mt-2 text-sm text-ink-700">
+              Set to 2x your industry's end-to-end supply chain lead time, enough to see one
               full replenishment cycle complete plus variability effects.
             </p>
             <div class="mt-3 space-y-1 text-sm">
-              <div class="flex justify-between text-gray-400"><span>3PL</span><span class="text-gray-300">14 days</span></div>
-              <div class="flex justify-between text-gray-400"><span>Food &amp; Beverage</span><span class="text-gray-300">42 days</span></div>
-              <div class="flex justify-between text-gray-400"><span>Electronics</span><span class="text-gray-300">90 days</span></div>
-              <div class="flex justify-between text-gray-400"><span>Automotive</span><span class="text-gray-300">120 days</span></div>
-              <div class="flex justify-between text-gray-400"><span>Aerospace</span><span class="text-gray-300">360 days</span></div>
+              <div class="flex justify-between text-ink-600"><span>3PL</span><span class="text-ink-900 font-medium">14 days</span></div>
+              <div class="flex justify-between text-ink-600"><span>Food &amp; Beverage</span><span class="text-ink-900 font-medium">42 days</span></div>
+              <div class="flex justify-between text-ink-600"><span>Electronics</span><span class="text-ink-900 font-medium">90 days</span></div>
+              <div class="flex justify-between text-ink-600"><span>Automotive</span><span class="text-ink-900 font-medium">120 days</span></div>
+              <div class="flex justify-between text-ink-600"><span>Aerospace</span><span class="text-ink-900 font-medium">360 days</span></div>
             </div>
           </div>
         </div>
 
         <div class="mt-4 grid gap-4 sm:grid-cols-3">
-          <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08] text-center">
-            <div class="text-lg font-bold text-accent-400">Daily</div>
-            <div class="text-xs text-gray-500">Time bucket — weekly/monthly loses granularity</div>
+          <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm text-center">
+            <div class="text-lg font-bold text-accent-700">Daily</div>
+            <div class="text-xs text-ink-500 mt-1">Time bucket, weekly/monthly loses granularity</div>
           </div>
-          <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08] text-center">
-            <div class="text-lg font-bold text-accent-400">Per-site calendars</div>
-            <div class="text-xs text-gray-500">Work days from ERP, historical patterns, or country defaults</div>
+          <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm text-center">
+            <div class="text-lg font-bold text-accent-700">Per-site calendars</div>
+            <div class="text-xs text-ink-500 mt-1">Work days from ERP, historical patterns, or country defaults</div>
           </div>
-          <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08] text-center">
-            <div class="text-lg font-bold text-accent-400">10% warmup</div>
-            <div class="text-xs text-gray-500">Initial transients excluded from training data</div>
+          <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm text-center">
+            <div class="text-lg font-bold text-accent-700">10% warmup</div>
+            <div class="text-xs text-ink-500 mt-1">Initial transients excluded from training data</div>
           </div>
         </div>
       </div>
@@ -271,161 +280,171 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Learning Sequence -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>The Learning Sequence</h2>
-      <p>
-        Every training run follows the same eight-step sequence. This is how the digital twin
-        transforms your ERP data into trained AI agents:
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">The Learning Sequence</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Every training run follows the same eight-step sequence. This is how the digital twin
+          transforms your ERP data into trained AI agents:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose">
         <div class="space-y-2">
-          <div class="flex items-start gap-3 rounded-lg bg-white/[0.03] px-4 py-2.5 ring-1 ring-white/[0.06]">
-            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-[10px] font-bold text-blue-400">1</span>
-            <span class="text-sm text-gray-400"><strong class="text-blue-300">Load planning rules</strong> from your ERP — reorder points, safety stocks, lot sizes, per product-site</span>
+          <div class="flex items-start gap-3 rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200">
+            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">1</span>
+            <span class="text-sm text-ink-700"><strong class="text-blue-700">Load planning rules</strong> from your ERP, reorder points, safety stocks, lot sizes, per product-site</span>
           </div>
-          <div class="flex items-start gap-3 rounded-lg bg-white/[0.03] px-4 py-2.5 ring-1 ring-white/[0.06]">
-            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-[10px] font-bold text-blue-400">2</span>
-            <span class="text-sm text-gray-400"><strong class="text-blue-300">Instantiate distributions</strong> per entity in the network graph — thousands of unique instances from your history</span>
+          <div class="flex items-start gap-3 rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200">
+            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">2</span>
+            <span class="text-sm text-ink-700"><strong class="text-blue-700">Instantiate distributions</strong> per entity in the network graph, thousands of unique instances from your history</span>
           </div>
-          <div class="flex items-start gap-3 rounded-lg bg-white/[0.03] px-4 py-2.5 ring-1 ring-white/[0.06]">
-            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-[10px] font-bold text-blue-400">3</span>
-            <span class="text-sm text-gray-400"><strong class="text-blue-300">Load guardrails</strong> — authority limits, approval thresholds, budget caps from your tenant configuration</span>
+          <div class="flex items-start gap-3 rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200">
+            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">3</span>
+            <span class="text-sm text-ink-700"><strong class="text-blue-700">Load guardrails</strong>, authority limits, approval thresholds, budget caps from your tenant configuration</span>
           </div>
-          <div class="flex items-start gap-3 rounded-lg bg-white/[0.03] px-4 py-2.5 ring-1 ring-white/[0.06]">
-            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-500/20 text-[10px] font-bold text-accent-400">4</span>
-            <span class="text-sm text-gray-400"><strong class="text-accent-300">Run N trials</strong> — independent Monte Carlo replications of your supply chain operating over the full horizon</span>
+          <div class="flex items-start gap-3 rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200">
+            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-100 text-[10px] font-bold text-accent-700">4</span>
+            <span class="text-sm text-ink-700"><strong class="text-accent-700">Run N trials</strong>, independent Monte Carlo replications of your supply chain operating over the full horizon</span>
           </div>
-          <div class="flex items-start gap-3 rounded-lg bg-white/[0.03] px-4 py-2.5 ring-1 ring-white/[0.06]">
-            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-500/20 text-[10px] font-bold text-accent-400">5</span>
-            <span class="text-sm text-gray-400"><strong class="text-accent-300">Collect decisions + outcomes</strong> at each simulation day — what the heuristic decided and what happened</span>
+          <div class="flex items-start gap-3 rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200">
+            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-100 text-[10px] font-bold text-accent-700">5</span>
+            <span class="text-sm text-ink-700"><strong class="text-accent-700">Collect decisions + outcomes</strong> at each simulation day, what the heuristic decided and what happened</span>
           </div>
-          <div class="flex items-start gap-3 rounded-lg bg-white/[0.03] px-4 py-2.5 ring-1 ring-white/[0.06]">
-            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-green-500/20 text-[10px] font-bold text-green-400">6</span>
-            <span class="text-sm text-gray-400"><strong class="text-green-300">Compute customer service metrics</strong> — OTIF, fill rate, on-time, perfect order, cycle time for each trial</span>
+          <div class="flex items-start gap-3 rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200">
+            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-[10px] font-bold text-emerald-700">6</span>
+            <span class="text-sm text-ink-700"><strong class="text-emerald-700">Compute customer service metrics</strong>, OTIF, fill rate, on-time, perfect order, cycle time for each trial</span>
           </div>
-          <div class="flex items-start gap-3 rounded-lg bg-white/[0.03] px-4 py-2.5 ring-1 ring-white/[0.06]">
-            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-green-500/20 text-[10px] font-bold text-green-400">7</span>
-            <span class="text-sm text-gray-400"><strong class="text-green-300">Score the gap</strong> between heuristic outcomes and your metric targets — where did the rules fall short?</span>
+          <div class="flex items-start gap-3 rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200">
+            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-[10px] font-bold text-emerald-700">7</span>
+            <span class="text-sm text-ink-700"><strong class="text-emerald-700">Score the gap</strong> between heuristic outcomes and your metric targets, where did the rules fall short?</span>
           </div>
-          <div class="flex items-start gap-3 rounded-lg bg-white/[0.03] px-4 py-2.5 ring-1 ring-white/[0.06]">
-            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-[10px] font-bold text-purple-400">8</span>
-            <span class="text-sm text-gray-400"><strong class="text-purple-300">Feed to AI agents</strong> — execution agents learn from individual decisions, planning agents learn from network patterns, uncertainty calibration learns from prediction-outcome pairs</span>
+          <div class="flex items-start gap-3 rounded-lg bg-surface-50 px-4 py-3 ring-1 ring-gray-200">
+            <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-100 text-[10px] font-bold text-primary-700">8</span>
+            <span class="text-sm text-ink-700"><strong class="text-primary-700">Feed to AI agents</strong>, execution agents learn from individual decisions, planning agents learn from network patterns, uncertainty calibration learns from prediction-outcome pairs</span>
           </div>
         </div>
-      </div>
 
-      <p>
-        The agents learn <em>where the heuristic fails</em> — stockouts it didn't prevent,
-        excess inventory it accumulated, late deliveries it caused, expediting costs it incurred.
-        The trained agents then make better decisions in the same stochastic environment.
-      </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The agents learn <em>where the heuristic fails</em>, stockouts it didn't prevent,
+          excess inventory it accumulated, late deliveries it caused, expediting costs it incurred.
+          The trained agents then make better decisions in the same stochastic environment.
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- What-If Analysis -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Three Strategic Uses</h2>
-      <p>
-        The digital twin isn't just for training. It becomes a permanent strategic asset:
-      </p>
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-3xl font-semibold text-ink-900">Three Strategic Uses</h2>
+        <p class="mt-4 text-base text-ink-700 leading-relaxed">
+          The digital twin isn't just for training. It becomes a permanent strategic asset:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose grid gap-4 sm:grid-cols-3">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-primary-300">Policy Testing</div>
-          <p class="mt-2 text-sm text-gray-400">
-            Run 100+ simulations to test changes to inventory policies, ordering strategies,
-            safety stock levels, or cost parameters before deploying to production. See the
-            impact across the full range of possible futures.
-          </p>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-primary-300">Structural Testing</div>
-          <p class="mt-2 text-sm text-gray-400">
-            What happens if you add a new DC? Remove a supplier? Change your BOM? Shift
-            production to a different plant? The digital twin models the full network effect
-            before you make the change.
-          </p>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-primary-300">Transfer Learning</div>
-          <p class="mt-2 text-sm text-gray-400">
-            Agents trained on 100+ simulated scenarios deploy to production with learned
-            weights — not random initialization. They arrive pre-adapted to your supply chain's
-            specific patterns of variability.
-          </p>
+        <div class="mt-8 grid gap-4 sm:grid-cols-3">
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-primary-700">Policy Testing</div>
+            <p class="mt-2 text-sm text-ink-700">
+              Run 100+ simulations to test changes to inventory policies, ordering strategies,
+              safety stock levels, or cost parameters before deploying to production. See the
+              impact across the full range of possible futures.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-primary-700">Structural Testing</div>
+            <p class="mt-2 text-sm text-ink-700">
+              What happens if you add a new DC? Remove a supplier? Change your BOM? Shift
+              production to a different plant? The digital twin models the full network effect
+              before you make the change.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-primary-700">Transfer Learning</div>
+            <p class="mt-2 text-sm text-ink-700">
+              Agents trained on 100+ simulated scenarios deploy to production with learned
+              weights, not random initialization. They arrive pre-adapted to your supply chain's
+              specific patterns of variability.
+            </p>
+          </div>
         </div>
       </div>
     </div>
   </section>
 
   <!-- Measured Outcomes -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>What Gets Measured</h2>
-      <p>
-        The digital twin measures customer service outcomes — not inputs. These metrics show
-        how well your current planning rules performed against stochastic reality, and where
-        the gap lies:
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">What Gets Measured</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The digital twin measures customer service outcomes, not inputs. These metrics show
+          how well your current planning rules performed against stochastic reality, and where
+          the gap lies:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-lg font-bold text-accent-400">OTIF %</div>
-          <div class="text-sm text-gray-400">On Time In Full — delivered by requested date in full quantity</div>
+        <div class="grid gap-3 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-xl bg-surface-50 p-4 ring-1 ring-gray-200">
+            <div class="text-lg font-bold text-accent-700">OTIF %</div>
+            <div class="text-sm text-ink-700">On Time In Full, delivered by requested date in full quantity</div>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-4 ring-1 ring-gray-200">
+            <div class="text-lg font-bold text-accent-700">Fill Rate %</div>
+            <div class="text-sm text-ink-700">Total quantity fulfilled vs. total quantity ordered</div>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-4 ring-1 ring-gray-200">
+            <div class="text-lg font-bold text-accent-700">On-Time %</div>
+            <div class="text-sm text-ink-700">Orders delivered by or before requested delivery date</div>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-4 ring-1 ring-gray-200">
+            <div class="text-lg font-bold text-accent-700">Perfect Order %</div>
+            <div class="text-sm text-ink-700">On time + in full + no quality issues + correct documentation</div>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-4 ring-1 ring-gray-200">
+            <div class="text-lg font-bold text-accent-700">Backorder Rate</div>
+            <div class="text-sm text-ink-700">Orders with remaining unfulfilled quantity</div>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-4 ring-1 ring-gray-200">
+            <div class="text-lg font-bold text-accent-700">Avg Cycle Time</div>
+            <div class="text-sm text-ink-700">Days from order placement to delivery</div>
+          </div>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-lg font-bold text-accent-400">Fill Rate %</div>
-          <div class="text-sm text-gray-400">Total quantity fulfilled vs. total quantity ordered</div>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-lg font-bold text-accent-400">On-Time %</div>
-          <div class="text-sm text-gray-400">Orders delivered by or before requested delivery date</div>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-lg font-bold text-accent-400">Perfect Order %</div>
-          <div class="text-sm text-gray-400">On time + in full + no quality issues + correct documentation</div>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-lg font-bold text-accent-400">Backorder Rate</div>
-          <div class="text-sm text-gray-400">Orders with remaining unfulfilled quantity</div>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-lg font-bold text-accent-400">Avg Cycle Time</div>
-          <div class="text-sm text-gray-400">Days from order placement to delivery</div>
-        </div>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Metric <em>targets</em> (e.g., OTIF ≥ 95%) are your business goals. Metric
+          <em>actuals</em> are computed from simulation results. The gap between targets and
+          actuals is what the AI agents are trained to close.
+        </p>
       </div>
-
-      <p>
-        Metric <em>targets</em> (e.g., OTIF ≥ 95%) are your business goals. Metric
-        <em>actuals</em> are computed from simulation results. The gap between targets and
-        actuals is what the AI agents are trained to close.
-      </p>
     </div>
   </section>
 
   <!-- ERP Support -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Works With Your ERP</h2>
-      <p>
-        The digital twin imports your actual planning parameters — not generic defaults. It
-        reads the specific reorder points, safety stocks, lot sizes, MRP types, and procurement
-        types configured in your ERP for every product-site combination.
-      </p>
-      <p>
-        Supported ERP systems include SAP S/4HANA, SAP ECC, Microsoft Dynamics 365, and Odoo.
-        The <a href="/autonomy/integration" class="text-primary-300 hover:text-white">Integration</a>
-        layer handles the extraction and mapping automatically, including AI-enhanced interpretation
-        of custom fields.
-      </p>
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">Works With Your ERP</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The digital twin imports your actual planning parameters, not generic defaults. It
+          reads the specific reorder points, safety stocks, lot sizes, MRP types, and procurement
+          types configured in your ERP for every product-site combination.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Supported ERP systems include SAP S/4HANA, SAP ECC, Microsoft Dynamics 365, and Odoo.
+          The <a href="/autonomy/integration" class="text-primary-700 hover:text-primary-600">Integration</a>
+          layer handles the extraction and mapping automatically, including AI-enhanced interpretation
+          of custom fields.
+        </p>
+      </div>
     </div>
   </section>
 
   <CTA
     title="See Your Digital Twin"
     description="Run a simulation of your supply chain and see where the opportunities are."
+    primaryLabel="See the Decision Stream"
+    primaryHref="/#decision-stream"
+    secondaryLabel="Read how agents learn"
+    secondaryHref="/autonomy/how-agents-learn"
   />
 </PageLayout>

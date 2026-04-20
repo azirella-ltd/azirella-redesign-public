@@ -4,7 +4,7 @@ import PageLayout from '../../layouts/PageLayout.astro';
 const posts = [
   {
     title: 'The Decision Flow Problem',
-    description: 'Why your supply chain planners spend 95% of their time not planning — and how BCG\'s Rules of Response apply to information flow.',
+    description: 'Why your supply chain planners spend 95% of their time not planning, and how BCG\'s Rules of Response apply to information flow.',
     date: 'March 2026',
     tag: 'Strategy',
     href: '/blog/decision-flow-problem',
@@ -20,7 +20,7 @@ const posts = [
   },
   {
     title: 'The Agentic Inversion in Supply Chain',
-    description: 'Jordi Visser\'s thesis on how digital economic activity transitions from human-constrained labor to machine-driven execution - and what it means for planners.',
+    description: 'Jordi Visser\'s thesis on how digital economic activity transitions from human-constrained labor to machine-driven execution, and what it means for planners.',
     date: 'March 2026',
     tag: 'Industry',
     href: '/blog/agentic-inversion',
@@ -39,39 +39,46 @@ const posts = [
 
 <PageLayout
   title="Blog"
-  description="Thought leadership on autonomous supply chain planning, AI agents, and the future of the planning function."
+  description="Writing on autonomous decisions, AIIO, the shared world model, and the future of the planning function."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[420px] w-[420px] rounded-full bg-primary-500/10 blur-3xl"></div>
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl text-center">
-        <h1 class="text-4xl font-medium tracking-tight text-gray-300 sm:text-5xl">Blog</h1>
-        <p class="mt-6 text-lg text-gray-400">
-          Thought leadership on autonomous planning, AI agents, and the
-          future of the supply chain planning function.
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Writing</p>
+        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Blog</h1>
+        <p class="mt-4 text-lg text-ink-700 sm:text-xl">
+          On autonomous decisions, the
+          <a href="/aiio" class="text-primary-600 hover:text-primary-700 font-medium">AIIO operating model</a>,
+          the <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">shared world model</a>,
+          and the inversion of the planning function.
         </p>
       </div>
     </div>
   </section>
 
+  <!-- Posts list -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <div class="mx-auto max-w-3xl space-y-8">
+      <div class="mx-auto max-w-3xl space-y-6">
         {posts.map((post) => (
-          <article class="rounded-xl border border-white/[0.08] bg-surface p-6 transition-all hover:border-primary-200 hover:shadow-lg">
+          <article class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm transition-all duration-200 hover:ring-primary-400/60 hover:shadow-soft-lg hover:-translate-y-0.5">
             <div class="flex items-center gap-3">
-              <span class="rounded-full bg-primary-500/10 px-3 py-1 text-xs font-medium text-primary-700">{post.tag}</span>
-              <span class="text-sm text-gray-500">{post.date}</span>
+              <span class="rounded-full bg-primary-600/10 px-3 py-1 text-xs font-medium text-primary-700 ring-1 ring-primary-200">{post.tag}</span>
+              <span class="text-sm text-ink-500">{post.date}</span>
             </div>
-            <h2 class="mt-3 text-xl font-semibold text-white">
-              <a href={post.href} class="hover:text-primary-400 transition-colors">{post.title}</a>
+            <h2 class="mt-3 text-xl font-semibold text-ink-900">
+              <a href={post.href} class="hover:text-primary-700 transition-colors">{post.title}</a>
             </h2>
-            <p class="mt-2 text-gray-400">{post.description}</p>
-            <div class="mt-4 flex items-center gap-4">
-              <a href={post.href} class="text-sm font-medium text-primary-400 hover:text-primary-300 transition-colors">
+            <p class="mt-2 text-ink-700">{post.description}</p>
+            <div class="mt-4 flex items-center gap-5">
+              <a href={post.href} class="text-sm font-medium text-primary-600 hover:text-primary-700 transition-colors">
                 Read article &rarr;
               </a>
               {post.pdf && (
-                <a href={post.pdf} download class="inline-flex items-center gap-1.5 text-sm font-medium text-gray-400 hover:text-white transition-colors">
+                <a href={post.pdf} download class="inline-flex items-center gap-1.5 text-sm font-medium text-ink-600 hover:text-ink-900 transition-colors">
                   <svg class="h-4 w-4" viewBox="0 0 20 20" fill="currentColor"><path d="M10 3a1 1 0 011 1v7.586l2.293-2.293a1 1 0 111.414 1.414l-4 4a1 1 0 01-1.414 0l-4-4a1 1 0 111.414-1.414L9 11.586V4a1 1 0 011-1z"/><path d="M3 17a1 1 0 011-1h12a1 1 0 110 2H4a1 1 0 01-1-1z"/></svg>
                   Download PDF
                 </a>

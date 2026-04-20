@@ -5,51 +5,58 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="The Case for Autonomous Planning"
-  description="Why the supply chain planning function needs structural change, not incremental optimization."
+  description="Why the planning function needs structural change, not incremental optimization."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/learn" class="text-sm font-medium text-gray-400 hover:text-white">&larr; Back to Learn</a>
+        <a href="/learn" class="text-sm font-medium text-ink-500 hover:text-primary-700">&larr; Back to Learn</a>
         <span class="mt-4 inline-flex rounded-full bg-primary-500/10 px-3 py-1 text-xs font-medium text-primary-700">Methodology</span>
-        <h1 class="mt-3 text-4xl font-medium tracking-tight text-gray-300">The Case for Autonomous Planning</h1>
+        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">The Case for Autonomous Planning</h1>
+        <p class="mt-4 text-lg text-ink-700">
+          The Monday-morning planning cycle was designed for a world that no longer exists.
+          What replaces it is the <a href="/#decision-stream" class="text-primary-600 hover:text-primary-700 underline underline-offset-4">Decision Stream</a>
+         , and an operating model called <a href="/aiio" class="text-primary-600 hover:text-primary-700 underline underline-offset-4">AIIO</a>.
+        </p>
       </div>
     </div>
   </section>
 
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+    <div class="container-narrow prose prose-lg max-w-none prose-headings:text-ink-900 prose-p:text-ink-700 prose-strong:text-ink-900 prose-li:text-ink-700 prose-a:text-primary-600 hover:prose-a:text-primary-700">
       <h2>The Problem: Planning Hasn't Changed in 20 Years</h2>
       <p>
-        Most supply chain organizations operate the same way they did a decade ago.
+        Most organizations operate the same way they did a decade ago.
         Planners open spreadsheets or legacy screens every Monday, review thousands
         of SKU-level exceptions, make judgment calls under time pressure, and hope
         the plan holds until next week.
       </p>
       <p>
-        When disruptions hit mid-cycle, the response is reactive - phone calls,
+        When disruptions hit mid-cycle, the response is reactive, phone calls,
         expedited shipments, and costly overtime. The institutional knowledge that
         makes this work lives in the heads of a few senior planners, and when they
         leave, it leaves with them.
       </p>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Supply chain planning is ripe for a fundamental reset. The weekly batch-and-review cycle was designed for a world of stable demand and reliable supply. That world no longer exists."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Dwight Klappich</span>, VP Analyst, Gartner Supply Chain
-          <span class="ml-2 text-xs text-gray-600">(Gartner Predicts, 2025)</span>
+      <blockquote class="not-prose mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="italic text-ink-700">"Supply chain planning is ripe for a fundamental reset. The weekly batch-and-review cycle was designed for a world of stable demand and reliable supply. That world no longer exists."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Dwight Klappich</span>, VP Analyst, Gartner Supply Chain
+          <span class="ml-2 text-xs text-ink-500">(Gartner Predicts, 2025)</span>
         </footer>
       </blockquote>
 
       <h2>The Diagnosis</h2>
-      <p>
-        The planning function has three structural problems:
-      </p>
+      <p>The planning function has three structural problems:</p>
       <ol>
         <li>
           <strong>Periodic cadence in a continuous world.</strong> Supply chains
           don't wait for the Monday MPS run. A supplier delay on Tuesday, a
-          demand spike on Wednesday, a quality hold on Thursday - each requires
+          demand spike on Wednesday, a quality hold on Thursday, each requires
           response, but the system only replans on schedule.
         </li>
         <li>
@@ -57,7 +64,7 @@ import CTA from '../../components/sections/CTA.astro';
           847 exceptions per week can't distinguish signal from noise fast enough.
           By Thursday, she's reviewed 400. The other 447 roll into next week.
           Three of them were urgent. One caused a stockout. Meanwhile, agents
-          don't have bandwidth limits - they evaluate every exception, every hour,
+          don't have bandwidth limits, they evaluate every exception, every hour,
           every day.
         </li>
         <li>
@@ -65,57 +72,59 @@ import CTA from '../../components/sections/CTA.astro';
           and judgment calls that make planning work are undocumented and
           non-transferable. When a senior planner retires, 20 years of pattern
           recognition leaves with them. Knut Alicke calls this the
-          <em>experiential ontology</em> — the behavioral knowledge about how
+          <em>experiential ontology</em>, the behavioral knowledge about how
           supply chains actually work that has never been captured in any
           planning system. The planner was the missing semantic layer.
         </li>
       </ol>
 
-      <blockquote class="mt-6 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08] not-prose">
-        <p class="text-sm italic text-gray-300">
+      <blockquote class="not-prose mt-6 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="text-sm italic text-ink-700">
           "GenAI should be thought of as a team member, a new colleague that needs to be trained.
           The teams find talking to the gen AI engine very intuitive."
         </p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Knut Alicke</span>,
-          <span class="ml-1 text-xs text-gray-600">McKinsey Partner Emeritus &middot;
-          <a href="https://knutalicke.substack.com/p/the-planner-was-the-system" target="_blank" rel="noopener" class="text-primary-400/60 hover:text-primary-300">"The Planner Was the System"</a></span>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Knut Alicke</span>,
+          <span class="ml-1 text-xs text-ink-500">McKinsey Partner Emeritus &middot;
+          <a href="https://knutalicke.substack.com/p/the-planner-was-the-system" target="_blank" rel="noopener" class="text-primary-600 hover:text-primary-700">"The Planner Was the System"</a></span>
         </footer>
       </blockquote>
 
       <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">847</div>
-          <p class="mt-2 text-sm text-gray-400">Average weekly exceptions a single planner must review in traditional systems</p>
-          <p class="mt-1 text-xs text-gray-600">Kinaxis Industry Survey, 2024</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">847</div>
+          <p class="mt-2 text-sm text-ink-600">Average weekly exceptions a single planner must review in traditional systems</p>
+          <p class="mt-1 text-xs text-ink-500">Kinaxis Industry Survey, 2024</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">63%</div>
-          <p class="mt-2 text-sm text-gray-400">Of planning exceptions are routine and resolvable by rules-based logic</p>
-          <p class="mt-1 text-xs text-gray-600">McKinsey Operations Practice, 2024</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">63%</div>
+          <p class="mt-2 text-sm text-ink-600">Of planning exceptions are routine and resolvable by rules-based logic</p>
+          <p class="mt-1 text-xs text-ink-500">McKinsey Operations Practice, 2024</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">70%</div>
-          <p class="mt-2 text-sm text-gray-400">Of supply chain leaders cite talent retention as their number one operational risk</p>
-          <p class="mt-1 text-xs text-gray-600">Deloitte Supply Chain Survey, 2025</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">70%</div>
+          <p class="mt-2 text-sm text-ink-600">Of supply chain leaders cite talent retention as their number one operational risk</p>
+          <p class="mt-1 text-xs text-ink-500">Deloitte Supply Chain Survey, 2025</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">3.5x</div>
-          <p class="mt-2 text-sm text-gray-400">Faster disruption response for organizations using exception-based planning</p>
-          <p class="mt-1 text-xs text-gray-600">Forrester Research, 2025</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">3.5x</div>
+          <p class="mt-2 text-sm text-ink-600">Faster disruption response for organizations using exception-based planning</p>
+          <p class="mt-1 text-xs text-ink-500">Forrester Research, 2025</p>
         </div>
       </div>
 
-      <h2>The Guiding Policy: Automate-Inform-Inspect-Override</h2>
+      <h2>The Guiding Policy: Automate &middot; Inform &middot; Inspect &middot; Override</h2>
       <p>
         Autonomy doesn't replace planners. It restructures what they spend their
-        time on:
+        time on. The operating model is <a href="/aiio">AIIO</a>, and it applies
+        identically across portfolio, demand, supply, production, transport and
+        warehouse decisions:
       </p>
       <ul>
         <li>
           <strong>Automate:</strong> Routine decisions execute within guardrails
           without human involvement. Guardrails are business rules set by the
-          planning team: maximum order value, maximum safety stock change,
+          planning team: maximum order value, maximum buffer change,
           minimum service level floor.
         </li>
         <li>
@@ -123,45 +132,45 @@ import CTA from '../../components/sections/CTA.astro';
           should be aware of but doesn't need to act on.
         </li>
         <li>
-          <strong>Inspect:</strong> Actions that require human inspection - significant
-          cost impact, cross-functional trade-offs, novel situations.
+          <strong>Inspect:</strong> Decisions that warrant human inspection —
+          significant cost impact, cross-functional trade-offs, novel situations.
         </li>
         <li>
-          <strong>Override:</strong> Planners can always override any agent decision.
-          The override is captured, the reasoning is recorded, and the system
-          learns from the outcome.
+          <strong>Override:</strong> Planners can always override any agent
+          decision. The override is captured, the reasoning is recorded, and the
+          system learns from the outcome.
         </li>
       </ul>
 
       <div class="mt-6 mb-8 not-prose">
         <svg viewBox="0 0 700 100" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
-          <!-- Automate: ~40% width -->
-          <rect x="0" y="10" width="270" height="80" rx="10" ry="10" fill="rgba(16,185,129,0.18)" stroke="rgba(16,185,129,0.7)" stroke-width="1.5"/>
-          <text x="135" y="45" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="15" font-weight="700">Automate</text>
-          <text x="135" y="68" text-anchor="middle" fill="rgba(16,185,129,0.7)" font-size="12">780 decisions</text>
+          <!-- Automate -->
+          <rect x="0" y="10" width="270" height="80" rx="10" ry="10" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.7)" stroke-width="1.5"/>
+          <text x="135" y="45" text-anchor="middle" fill="rgba(5,122,85,1)" font-size="15" font-weight="700">Automate</text>
+          <text x="135" y="68" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="12">780 decisions</text>
 
-          <!-- Inform: ~25% width -->
-          <rect x="280" y="10" width="170" height="80" rx="10" ry="10" fill="rgba(59,130,246,0.18)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
-          <text x="365" y="45" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="15" font-weight="700">Inform</text>
-          <text x="365" y="68" text-anchor="middle" fill="rgba(59,130,246,0.7)" font-size="12">53 items</text>
+          <!-- Inform -->
+          <rect x="280" y="10" width="170" height="80" rx="10" ry="10" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
+          <text x="365" y="45" text-anchor="middle" fill="rgba(29,78,216,1)" font-size="15" font-weight="700">Inform</text>
+          <text x="365" y="68" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="12">53 items</text>
 
-          <!-- Inspect: ~20% width -->
-          <rect x="460" y="10" width="130" height="80" rx="10" ry="10" fill="rgba(250,204,21,0.18)" stroke="rgba(250,204,21,0.7)" stroke-width="1.5"/>
-          <text x="525" y="45" text-anchor="middle" fill="rgba(250,204,21,1)" font-size="15" font-weight="700">Inspect</text>
-          <text x="525" y="68" text-anchor="middle" fill="rgba(250,204,21,0.7)" font-size="12">14 items</text>
+          <!-- Inspect -->
+          <rect x="460" y="10" width="130" height="80" rx="10" ry="10" fill="rgba(212,160,23,0.15)" stroke="rgba(212,160,23,0.7)" stroke-width="1.5"/>
+          <text x="525" y="45" text-anchor="middle" fill="rgba(161,98,7,1)" font-size="15" font-weight="700">Inspect</text>
+          <text x="525" y="68" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="12">14 items</text>
 
-          <!-- Override: ~15% width -->
-          <rect x="600" y="10" width="95" height="80" rx="10" ry="10" fill="rgba(168,85,247,0.18)" stroke="rgba(168,85,247,0.7)" stroke-width="1.5"/>
-          <text x="647" y="45" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="15" font-weight="700">Override</text>
-          <text x="647" y="68" text-anchor="middle" fill="rgba(168,85,247,0.7)" font-size="12">As needed</text>
+          <!-- Override -->
+          <rect x="600" y="10" width="95" height="80" rx="10" ry="10" fill="rgba(124,58,237,0.15)" stroke="rgba(124,58,237,0.7)" stroke-width="1.5"/>
+          <text x="647" y="45" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="15" font-weight="700">Override</text>
+          <text x="647" y="68" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="12">As needed</text>
         </svg>
       </div>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"The future of planning is exception-based management, where humans focus exclusively on decisions that exceed the system's confidence threshold. Everything else should be automated within well-defined guardrails."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Lora Cecere</span>, Founder, Supply Chain Insights
-          <span class="ml-2 text-xs text-gray-600">(Supply Chain Insights Global Summit, 2025)</span>
+      <blockquote class="not-prose mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="italic text-ink-700">"The future of planning is exception-based management, where humans focus exclusively on decisions that exceed the system's confidence threshold. Everything else should be automated within well-defined guardrails."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Lora Cecere</span>, Founder, Supply Chain Insights
+          <span class="ml-2 text-xs text-ink-500">(Supply Chain Insights Global Summit, 2025)</span>
         </footer>
       </blockquote>
 
@@ -177,42 +186,37 @@ import CTA from '../../components/sections/CTA.astro';
       <p>
         This loop is difficult for competitors to replicate because it is built
         on <em>your data, your team's judgment, and your specific operating
-        context</em>. The judgment layer becomes the moat.
+        context</em>, captured inside
+        <a href="/platform/world-model">one shared world model</a>.
+        The judgment layer becomes the moat.
       </p>
 
       <div class="mt-6 mb-8 not-prose flex justify-center">
         <svg viewBox="0 0 400 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;max-width:400px;height:auto;font-family:system-ui,sans-serif;">
-          <!-- Circular arrow path (clockwise) -->
           <defs>
             <marker id="arrowGold" markerWidth="8" markerHeight="6" refX="7" refY="3" orient="auto">
-              <polygon points="0 0, 8 3, 0 6" fill="rgba(250,204,21,0.85)"/>
+              <polygon points="0 0, 8 3, 0 6" fill="rgba(212,160,23,0.9)"/>
             </marker>
           </defs>
 
-          <!-- Arrow arcs (clockwise: top->right->bottom->left->top) -->
-          <path d="M 245,48 Q 320,45 325,100" fill="none" stroke="rgba(250,204,21,0.6)" stroke-width="2" marker-end="url(#arrowGold)"/>
-          <path d="M 325,120 Q 320,175 245,168" fill="none" stroke="rgba(250,204,21,0.6)" stroke-width="2" marker-end="url(#arrowGold)"/>
-          <path d="M 155,168 Q 80,175 75,120" fill="none" stroke="rgba(250,204,21,0.6)" stroke-width="2" marker-end="url(#arrowGold)"/>
-          <path d="M 75,100 Q 80,45 155,48" fill="none" stroke="rgba(250,204,21,0.6)" stroke-width="2" marker-end="url(#arrowGold)"/>
+          <path d="M 245,48 Q 320,45 325,100" fill="none" stroke="rgba(212,160,23,0.7)" stroke-width="2" marker-end="url(#arrowGold)"/>
+          <path d="M 325,120 Q 320,175 245,168" fill="none" stroke="rgba(212,160,23,0.7)" stroke-width="2" marker-end="url(#arrowGold)"/>
+          <path d="M 155,168 Q 80,175 75,120" fill="none" stroke="rgba(212,160,23,0.7)" stroke-width="2" marker-end="url(#arrowGold)"/>
+          <path d="M 75,100 Q 80,45 155,48" fill="none" stroke="rgba(212,160,23,0.7)" stroke-width="2" marker-end="url(#arrowGold)"/>
 
-          <!-- Node: More Decisions (top) -->
-          <rect x="130" y="18" width="140" height="36" rx="8" ry="8" fill="rgba(168,85,247,0.18)" stroke="rgba(168,85,247,0.6)" stroke-width="1.5"/>
-          <text x="200" y="42" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="12" font-weight="600">More Decisions</text>
+          <rect x="130" y="18" width="140" height="36" rx="8" ry="8" fill="rgba(124,58,237,0.15)" stroke="rgba(124,58,237,0.7)" stroke-width="1.5"/>
+          <text x="200" y="42" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="12" font-weight="600">More Decisions</text>
 
-          <!-- Node: Better AI (right) -->
-          <rect x="290" y="86" width="110" height="36" rx="8" ry="8" fill="rgba(59,130,246,0.18)" stroke="rgba(59,130,246,0.6)" stroke-width="1.5"/>
-          <text x="345" y="110" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="12" font-weight="600">Better AI</text>
+          <rect x="290" y="86" width="110" height="36" rx="8" ry="8" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
+          <text x="345" y="110" text-anchor="middle" fill="rgba(29,78,216,1)" font-size="12" font-weight="600">Better AI</text>
 
-          <!-- Node: Less Human Effort (bottom) -->
-          <rect x="115" y="152" width="170" height="36" rx="8" ry="8" fill="rgba(16,185,129,0.18)" stroke="rgba(16,185,129,0.6)" stroke-width="1.5"/>
-          <text x="200" y="176" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="12" font-weight="600">Less Human Effort</text>
+          <rect x="115" y="152" width="170" height="36" rx="8" ry="8" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.7)" stroke-width="1.5"/>
+          <text x="200" y="176" text-anchor="middle" fill="rgba(5,122,85,1)" font-size="12" font-weight="600">Less Human Effort</text>
 
-          <!-- Node: More Capacity (left) -->
-          <rect x="0" y="86" width="130" height="36" rx="8" ry="8" fill="rgba(250,204,21,0.18)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
-          <text x="65" y="110" text-anchor="middle" fill="rgba(250,204,21,1)" font-size="12" font-weight="600">More Capacity</text>
+          <rect x="0" y="86" width="130" height="36" rx="8" ry="8" fill="rgba(212,160,23,0.15)" stroke="rgba(212,160,23,0.7)" stroke-width="1.5"/>
+          <text x="65" y="110" text-anchor="middle" fill="rgba(161,98,7,1)" font-size="12" font-weight="600">More Capacity</text>
 
-          <!-- Center label -->
-          <text x="200" y="106" text-anchor="middle" fill="rgba(255,255,255,0.5)" font-size="11" font-style="italic">Self-reinforcing</text>
+          <text x="200" y="106" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="11" font-style="italic">Self-reinforcing</text>
         </svg>
       </div>
 
@@ -224,20 +228,20 @@ import CTA from '../../components/sections/CTA.astro';
         rebalance, defer), and then measures the outcome against a balanced scorecard.
         Actions that improved outcomes get reinforced. Actions that didn't get
         dampened. Over thousands of decisions per day, agent policies converge on
-        judgment that reflects your specific operating reality - not generic best
+        judgment that reflects your specific operating reality, not generic best
         practices from a textbook.
       </p>
       <p>
         And here's what makes it unstoppable: agents never sleep, never go on holiday,
         and don't need to go to lunch. A human planner works 40 hours a week. An agent
-        works 168. Every hour of the night, every weekend, every bank holiday -
+        works 168. Every hour of the night, every weekend, every bank holiday —
         agents are observing, deciding, and learning. They handle the repetitive and
         the mundane so your planners can focus on the decisions that truly need human
         creativity: the novel situations, the cross-functional trade-offs, the
         strategic pivots that no algorithm should make alone.
       </p>
 
-        <p class="mt-6 text-center text-sm italic text-gray-300/70">Agents do the work. You make the decisions that matter.</p>
+      <p class="mt-6 text-center text-sm italic text-ink-600">Agents do the work. You make the decisions that matter.</p>
 
       <h2>From 847 Exceptions to 14</h2>
       <p>
@@ -256,11 +260,11 @@ import CTA from '../../components/sections/CTA.astro';
         They were auto-resolved Friday evening.
       </p>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Autonomous planning is not about removing people from the process. It is about removing the process from the people, so they can apply judgment where it actually matters."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Tim Payne</span>, VP Analyst, Gartner Supply Chain Planning
-          <span class="ml-2 text-xs text-gray-600">(Gartner Supply Chain Planning Summit, 2025)</span>
+      <blockquote class="not-prose mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="italic text-ink-700">"Autonomous planning is not about removing people from the process. It is about removing the process from the people, so they can apply judgment where it actually matters."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Tim Payne</span>, VP Analyst, Gartner Supply Chain Planning
+          <span class="ml-2 text-xs text-ink-500">(Gartner Supply Chain Planning Summit, 2025)</span>
         </footer>
       </blockquote>
     </div>
@@ -268,6 +272,8 @@ import CTA from '../../components/sections/CTA.astro';
 
   <CTA
     title="Ready to transform your planning function?"
-    description="See how Autonomy reduces exception noise and captures institutional knowledge."
+    description="See how Autonomy reduces exception noise and captures institutional knowledge across six decision domains."
+    secondaryLabel="See the Decision Stream"
+    secondaryHref="/#decision-stream"
   />
 </PageLayout>

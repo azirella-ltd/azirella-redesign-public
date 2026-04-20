@@ -7,37 +7,45 @@ import CTA from '../../components/sections/CTA.astro';
   title="How Agents Learn"
   description="Three-stage learning lifecycle: warm-start simulation, on-the-job reinforcement learning, and continuous CDC-driven improvement."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
-        <h1 class="mt-4 text-xl font-medium text-gray-300 sm:text-2xl">How Agents Learn</h1>
-        <p class="mt-4 text-lg text-gray-400">
+        <a href="/autonomy" class="text-sm font-medium text-primary-700 hover:text-primary-600">&larr; Back to Autonomy</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Learning lifecycle</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">How Agents Learn</h1>
+        <p class="mt-4 text-lg text-ink-700">
           Autonomy agents don't ship with generic, pre-trained models. Each agent goes through a
-          structured three-stage learning lifecycle tailored to your supply chain data — and each
-          stage moves your organization further along the
-          <a href="/blog/agentic-inversion" class="text-primary-300 hover:text-white">agentic inversion</a>:
-          from human-in-the-loop to human-on-the-loop to human-out-of-the-loop. The result
-          is agents that start competent, improve continuously, and progressively take ownership
-          of decisions while humans shift from execution to governance.
+          structured three-stage learning lifecycle tailored to your data, and each stage moves
+          your organization further along the
+          <a href="/blog/agentic-inversion" class="text-primary-700 hover:text-primary-600">agentic inversion</a>:
+          from human-in-the-loop to human-on-the-loop to
+          <a href="/aiio" class="text-primary-700 hover:text-primary-600">full AIIO</a> operation.
+          The result is agents that start competent, improve continuously, and progressively take
+          ownership of decisions while humans shift from execution to governance.
         </p>
       </div>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"This is not automation (same tasks, faster). It's inversion: the structural shift in who performs economic work."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Jordi Visser</span>,
-          <span class="ml-1 text-xs text-gray-600">"The Agentic Inversion" (2026)</span>
-        </footer>
-      </blockquote>
+      <div class="mx-auto mt-8 max-w-3xl grid gap-4 md:grid-cols-2">
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"This is not automation (same tasks, faster). It's inversion: the structural shift in who performs economic work."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Jordi Visser</span>,
+            <span class="ml-1 text-xs text-ink-500">"The Agentic Inversion" (2026)</span>
+          </footer>
+        </blockquote>
 
-      <blockquote class="mt-4 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"A smaller model with sufficient data outperforms a larger model with insufficient data on rule learning and generalization."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Niklas Stöckl</span>,
-          <span class="ml-1 text-xs text-gray-600">"Watching a Language Model Learning Chess" (RANLP 2021)</span>
-        </footer>
-      </blockquote>
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"A smaller model with sufficient data outperforms a larger model with insufficient data on rule learning and generalization."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Niklas Stöckl</span>,
+            <span class="ml-1 text-xs text-ink-500">"Watching a Language Model Learning Chess" (RANLP 2021)</span>
+          </footer>
+        </blockquote>
+      </div>
     </div>
   </section>
 
@@ -45,97 +53,97 @@ import CTA from '../../components/sections/CTA.astro';
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-xl font-medium text-gray-300 sm:text-2xl">The Learning Lifecycle</h2>
-        <p class="mt-2 text-center text-sm text-gray-500">Three stages: study, practice, and continuous improvement</p>
+        <h2 class="text-center text-3xl font-semibold text-ink-900">The Learning Lifecycle</h2>
+        <p class="mt-3 text-center text-ink-600">Three stages: study, practice, and continuous improvement</p>
 
-        <div class="mt-8 not-prose">
+        <div class="mt-10">
           <svg viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
             <defs>
               <marker id="learn-arrow-green" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-                <path d="M0,0 L8,3 L0,6Z" fill="rgba(74,222,128,0.7)"/>
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(4,120,87,0.8)"/>
               </marker>
               <marker id="learn-arrow-amber" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-                <path d="M0,0 L8,3 L0,6Z" fill="rgba(251,191,36,0.7)"/>
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(180,83,9,0.8)"/>
               </marker>
               <marker id="learn-arrow-purple" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-                <path d="M0,0 L8,3 L0,6Z" fill="rgba(168,85,247,0.7)"/>
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(109,40,217,0.8)"/>
               </marker>
               <marker id="learn-arrow-teal" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-                <path d="M0,0 L8,3 L0,6Z" fill="rgba(16,185,129,0.7)"/>
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(13,148,136,0.8)"/>
               </marker>
             </defs>
 
             <!-- Stage 1: Study -->
-            <rect x="20" y="30" width="230" height="170" rx="10" fill="rgba(74,222,128,0.06)" stroke="rgba(74,222,128,0.35)" stroke-width="1.5"/>
-            <text x="135" y="22" text-anchor="middle" fill="rgba(74,222,128,0.6)" font-size="9" font-weight="600">BEFORE GO-LIVE</text>
-            <text x="135" y="55" text-anchor="middle" fill="rgba(74,222,128,1)" font-size="14" font-weight="700">Study</text>
-            <text x="135" y="72" text-anchor="middle" fill="rgba(74,222,128,0.7)" font-size="10">Warm-Start</text>
+            <rect x="20" y="30" width="230" height="170" rx="10" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
+            <text x="135" y="22" text-anchor="middle" fill="rgba(4,120,87,0.8)" font-size="9" font-weight="600">BEFORE GO-LIVE</text>
+            <text x="135" y="55" text-anchor="middle" fill="rgba(4,120,87,1)" font-size="14" font-weight="700">Study</text>
+            <text x="135" y="72" text-anchor="middle" fill="rgba(4,120,87,0.85)" font-size="10">Warm-Start</text>
 
-            <text x="135" y="92" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-size="8">Monte Carlo Simulation</text>
-            <text x="135" y="104" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-size="8">128 runs &times; 52 weeks</text>
-            <text x="135" y="118" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7">Stochastic: Demand &middot; Lead Time</text>
-            <text x="135" y="128" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7">Throughput &middot; Quality &middot; Transport</text>
-            <text x="135" y="142" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">Deterministic Heuristics:</text>
-            <text x="135" y="152" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">BASE_STOCK &middot; CONSERVATIVE</text>
-            <text x="135" y="162" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">PID &middot; EOQ</text>
+            <text x="135" y="92" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="8">Monte Carlo Simulation</text>
+            <text x="135" y="104" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="8">128 runs &times; 52 weeks</text>
+            <text x="135" y="118" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="7">Stochastic: Demand &middot; Lead Time</text>
+            <text x="135" y="128" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="7">Throughput &middot; Quality &middot; Transport</text>
+            <text x="135" y="142" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="7.5">Deterministic Heuristics:</text>
+            <text x="135" y="152" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="7.5">BASE_STOCK &middot; CONSERVATIVE</text>
+            <text x="135" y="162" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="7.5">PID &middot; EOQ</text>
 
-            <rect x="60" y="172" width="150" height="14" rx="4" fill="rgba(74,222,128,0.1)" stroke="rgba(74,222,128,0.2)" stroke-width="0.75"/>
-            <text x="135" y="183" text-anchor="middle" fill="rgba(74,222,128,0.8)" font-size="8" font-weight="600">450,000+ scenarios</text>
-            <text x="135" y="198" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7" font-style="italic">Human in the loop</text>
+            <rect x="60" y="172" width="150" height="14" rx="4" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.3)" stroke-width="0.75"/>
+            <text x="135" y="183" text-anchor="middle" fill="rgba(4,120,87,0.9)" font-size="8" font-weight="600">450,000+ scenarios</text>
+            <text x="135" y="198" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7" font-style="italic">Human in the loop</text>
 
             <!-- Arrow 1→2 -->
-            <line x1="255" y1="110" x2="285" y2="110" stroke="rgba(74,222,128,0.5)" stroke-width="2" marker-end="url(#learn-arrow-amber)"/>
+            <line x1="255" y1="110" x2="285" y2="110" stroke="rgba(4,120,87,0.5)" stroke-width="2" marker-end="url(#learn-arrow-amber)"/>
 
             <!-- Stage 2: On the Job -->
-            <rect x="290" y="30" width="230" height="170" rx="10" fill="rgba(251,191,36,0.06)" stroke="rgba(251,191,36,0.35)" stroke-width="1.5"/>
-            <text x="405" y="22" text-anchor="middle" fill="rgba(251,191,36,0.6)" font-size="9" font-weight="600">FIRST 3-6 MONTHS</text>
-            <text x="405" y="55" text-anchor="middle" fill="rgba(251,191,36,1)" font-size="14" font-weight="700">On the Job</text>
-            <text x="405" y="72" text-anchor="middle" fill="rgba(251,191,36,0.7)" font-size="10">Offline RL</text>
+            <rect x="290" y="30" width="230" height="170" rx="10" fill="rgba(212,160,23,0.06)" stroke="rgba(212,160,23,0.5)" stroke-width="1.5"/>
+            <text x="405" y="22" text-anchor="middle" fill="rgba(180,83,9,0.8)" font-size="9" font-weight="600">FIRST 3-6 MONTHS</text>
+            <text x="405" y="55" text-anchor="middle" fill="rgba(180,83,9,1)" font-size="14" font-weight="700">On the Job</text>
+            <text x="405" y="72" text-anchor="middle" fill="rgba(180,83,9,0.85)" font-size="10">Offline RL</text>
 
-            <text x="405" y="96" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-size="8">Decisions Documented</text>
-            <text x="405" y="110" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-size="8">Outcomes Measured</text>
-            <text x="405" y="128" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">Feedback Horizons:</text>
-            <text x="405" y="141" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">ATP 4h &middot; Buffer 24h &middot; PO 7d</text>
+            <text x="405" y="96" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="8">Decisions Documented</text>
+            <text x="405" y="110" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="8">Outcomes Measured</text>
+            <text x="405" y="128" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="7.5">Feedback Horizons:</text>
+            <text x="405" y="141" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="7.5">ATP 4h &middot; Buffer 24h &middot; PO 7d</text>
 
-            <rect x="330" y="164" width="150" height="14" rx="4" fill="rgba(251,191,36,0.1)" stroke="rgba(251,191,36,0.2)" stroke-width="0.75"/>
-            <text x="405" y="175" text-anchor="middle" fill="rgba(251,191,36,0.8)" font-size="8" font-weight="600">Exceeds human baseline</text>
-            <text x="405" y="198" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7" font-style="italic">Human on the loop</text>
+            <rect x="330" y="164" width="150" height="14" rx="4" fill="rgba(212,160,23,0.12)" stroke="rgba(212,160,23,0.3)" stroke-width="0.75"/>
+            <text x="405" y="175" text-anchor="middle" fill="rgba(180,83,9,0.9)" font-size="8" font-weight="600">Exceeds human baseline</text>
+            <text x="405" y="198" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7" font-style="italic">Human on the loop</text>
 
             <!-- Arrow 2→3 -->
-            <line x1="525" y1="110" x2="555" y2="110" stroke="rgba(251,191,36,0.5)" stroke-width="2" marker-end="url(#learn-arrow-purple)"/>
+            <line x1="525" y1="110" x2="555" y2="110" stroke="rgba(180,83,9,0.5)" stroke-width="2" marker-end="url(#learn-arrow-purple)"/>
 
             <!-- Stage 3: Continuous Improvement -->
-            <rect x="560" y="30" width="220" height="170" rx="10" fill="rgba(168,85,247,0.06)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5"/>
-            <text x="670" y="22" text-anchor="middle" fill="rgba(168,85,247,0.6)" font-size="9" font-weight="600">ONGOING &middot; AUTONOMOUS</text>
-            <text x="670" y="55" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="14" font-weight="700">Continuous</text>
-            <text x="670" y="72" text-anchor="middle" fill="rgba(168,85,247,0.7)" font-size="10">CDC Relearning</text>
+            <rect x="560" y="30" width="220" height="170" rx="10" fill="rgba(124,58,237,0.06)" stroke="rgba(124,58,237,0.5)" stroke-width="1.5"/>
+            <text x="670" y="22" text-anchor="middle" fill="rgba(109,40,217,0.8)" font-size="9" font-weight="600">ONGOING &middot; AUTONOMOUS</text>
+            <text x="670" y="55" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="14" font-weight="700">Continuous</text>
+            <text x="670" y="72" text-anchor="middle" fill="rgba(109,40,217,0.85)" font-size="10">CDC Relearning</text>
 
-            <text x="670" y="96" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-size="8">Data Drift Detection</text>
-            <text x="670" y="110" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-size="8">Automatic Retraining</text>
-            <text x="670" y="124" text-anchor="middle" fill="rgba(156,163,175,0.8)" font-size="8">Regression Guard</text>
-            <text x="670" y="142" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">Retrains every 6h when drift</text>
-            <text x="670" y="155" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="7.5">exceeds threshold</text>
+            <text x="670" y="96" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="8">Data Drift Detection</text>
+            <text x="670" y="110" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="8">Automatic Retraining</text>
+            <text x="670" y="124" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="8">Regression Guard</text>
+            <text x="670" y="142" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="7.5">Retrains every 6h when drift</text>
+            <text x="670" y="155" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="7.5">exceeds threshold</text>
 
-            <rect x="595" y="164" width="150" height="14" rx="4" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.2)" stroke-width="0.75"/>
-            <text x="670" y="175" text-anchor="middle" fill="rgba(168,85,247,0.8)" font-size="8" font-weight="600">Zero maintenance</text>
-            <text x="670" y="198" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7" font-style="italic">Human out of the loop</text>
+            <rect x="595" y="164" width="150" height="14" rx="4" fill="rgba(124,58,237,0.12)" stroke="rgba(124,58,237,0.3)" stroke-width="0.75"/>
+            <text x="670" y="175" text-anchor="middle" fill="rgba(109,40,217,0.9)" font-size="8" font-weight="600">Zero maintenance</text>
+            <text x="670" y="198" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7" font-style="italic">Human out of the loop</text>
 
             <!-- CDC Feedback Loop (curved from Stage 3 back to Stage 1) -->
-            <path d="M670,205 Q670,270 400,270 Q135,270 135,205" fill="none" stroke="rgba(16,185,129,0.5)" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#learn-arrow-teal)"/>
-            <text x="400" y="262" text-anchor="middle" fill="rgba(16,185,129,0.7)" font-size="9" font-weight="500">CDC Feedback Loop</text>
+            <path d="M670,205 Q670,270 400,270 Q135,270 135,205" fill="none" stroke="rgba(13,148,136,0.6)" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#learn-arrow-teal)"/>
+            <text x="400" y="262" text-anchor="middle" fill="rgba(13,148,136,0.9)" font-size="9" font-weight="500">CDC Feedback Loop</text>
 
             <!-- Input feeds below -->
             <!-- Context Engine -->
-            <rect x="255" y="298" width="130" height="35" rx="6" fill="rgba(250,204,21,0.06)" stroke="rgba(250,204,21,0.25)" stroke-width="1"/>
-            <text x="320" y="314" text-anchor="middle" fill="rgba(250,204,21,0.7)" font-size="8" font-weight="600">Context Engine</text>
-            <text x="320" y="326" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7">Docs &middot; Talk &middot; Email</text>
-            <line x1="320" y1="298" x2="375" y2="205" stroke="rgba(250,204,21,0.3)" stroke-width="1" marker-end="url(#learn-arrow-amber)"/>
+            <rect x="255" y="298" width="130" height="35" rx="6" fill="rgba(212,160,23,0.08)" stroke="rgba(212,160,23,0.35)" stroke-width="1"/>
+            <text x="320" y="314" text-anchor="middle" fill="rgba(180,83,9,0.85)" font-size="8" font-weight="600">Context Engine</text>
+            <text x="320" y="326" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7">Docs &middot; Talk &middot; Email</text>
+            <line x1="320" y1="298" x2="375" y2="205" stroke="rgba(212,160,23,0.4)" stroke-width="1" marker-end="url(#learn-arrow-amber)"/>
 
             <!-- Planner Overrides -->
-            <rect x="415" y="298" width="130" height="35" rx="6" fill="rgba(196,181,253,0.06)" stroke="rgba(196,181,253,0.25)" stroke-width="1"/>
-            <text x="480" y="314" text-anchor="middle" fill="rgba(196,181,253,0.7)" font-size="8" font-weight="600">Planner Overrides</text>
-            <text x="480" y="326" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7">Accept &middot; Adjust &middot; Override</text>
-            <line x1="480" y1="298" x2="620" y2="205" stroke="rgba(196,181,253,0.3)" stroke-width="1" marker-end="url(#learn-arrow-purple)"/>
+            <rect x="415" y="298" width="130" height="35" rx="6" fill="rgba(124,58,237,0.08)" stroke="rgba(124,58,237,0.35)" stroke-width="1"/>
+            <text x="480" y="314" text-anchor="middle" fill="rgba(109,40,217,0.85)" font-size="8" font-weight="600">Planner Overrides</text>
+            <text x="480" y="326" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7">Accept &middot; Adjust &middot; Override</text>
+            <line x1="480" y1="298" x2="620" y2="205" stroke="rgba(124,58,237,0.4)" stroke-width="1" marker-end="url(#learn-arrow-purple)"/>
           </svg>
         </div>
       </div>
@@ -143,301 +151,307 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Stage 1: Study -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Stage 1: Study — Human in the Loop</h2>
-      <p>
-        Before an agent makes a single live decision, it studies your supply chain. At this stage
-        agents are fully supervised — <strong>human in the loop</strong>. Planners retain full
-        control while agents learn by watching, the same way a chess AI learns: by observing
-        hundreds of thousands of expert games before playing its first tournament match.
-      </p>
-      <p>
-        Autonomy generates <strong>450,000+ synthetic supply chain scenarios</strong> using
-        Monte Carlo simulation (128 stochastic runs across 52 weeks). Every supply chain
-        variable is randomized — demand, lead times, throughput, quality, transportation
-        capacity — drawn from distributions calibrated to your actual data. Against each
-        stochastic scenario, four deterministic heuristic policies calculate the baseline
-        response. The agents learn both the <em>controls</em> (what action to take) and the
-        <em>strategies</em> (why that action works) by watching these expert heuristics
-        respond to thousands of different conditions:
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">Stage 1: Study, Human in the Loop</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Before an agent makes a single live decision, it studies your supply chain. At this stage
+          agents are fully supervised, <strong class="text-ink-900">human in the loop</strong>. Planners retain full
+          control while agents learn by watching, the same way a chess AI learns: by observing
+          hundreds of thousands of expert games before playing its first tournament match.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy generates <strong class="text-ink-900">450,000+ synthetic scenarios</strong> using
+          Monte Carlo simulation (128 stochastic runs across 52 weeks). Every variable is
+          randomized, demand, lead times, throughput, quality, transportation capacity, drawn
+          from distributions calibrated to your actual data. Against each stochastic scenario,
+          four deterministic heuristic policies calculate the baseline response. The agents learn
+          both the <em>controls</em> (what action to take) and the <em>strategies</em> (why that
+          action works) by watching these expert heuristics respond to thousands of different
+          conditions:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose grid gap-3 sm:grid-cols-2">
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-green-400">BASE_STOCK</div>
-          <p class="mt-1 text-sm text-gray-400">Order up to target inventory level. Simple, stable baseline.</p>
+        <div class="grid gap-3 sm:grid-cols-2">
+          <div class="rounded-xl bg-surface-50 p-4 ring-1 ring-gray-200">
+            <div class="text-sm font-semibold text-emerald-700">BASE_STOCK</div>
+            <p class="mt-1 text-sm text-ink-700">Order up to target inventory level. Simple, stable baseline.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-4 ring-1 ring-gray-200">
+            <div class="text-sm font-semibold text-emerald-700">CONSERVATIVE</div>
+            <p class="mt-1 text-sm text-ink-700">4-period moving average. Smoothed ordering with low bullwhip effect.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-4 ring-1 ring-gray-200">
+            <div class="text-sm font-semibold text-emerald-700">PID</div>
+            <p class="mt-1 text-sm text-ink-700">Proportional-integral-derivative on inventory error. Responsive to change.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-4 ring-1 ring-gray-200">
+            <div class="text-sm font-semibold text-emerald-700">EOQ</div>
+            <p class="mt-1 text-sm text-ink-700">Economic order quantity with reorder point. Cost-optimized ordering.</p>
+          </div>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-green-400">CONSERVATIVE</div>
-          <p class="mt-1 text-sm text-gray-400">4-period moving average. Smoothed ordering with low bullwhip effect.</p>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-green-400">PID</div>
-          <p class="mt-1 text-sm text-gray-400">Proportional-integral-derivative on inventory error. Responsive to change.</p>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-green-400">EOQ</div>
-          <p class="mt-1 text-sm text-gray-400">Economic order quantity with reorder point. Cost-optimized ordering.</p>
-        </div>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Research has shown that the <em>volume</em> of scenarios an AI studies matters more than
+          the complexity of its architecture. A smaller, efficient model that has observed hundreds
+          of thousands of expert decisions will outperform a much larger model that has only seen
+          a few thousand (Stöckl, RANLP 2021). This is why each Autonomy agent trains past the
+          threshold where it memorizes patterns and into the regime where it internalizes the
+          underlying decision rules.
+        </p>
+
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"Like a chess program that recognizes common openings but makes illegal moves in novel
+          positions, an agent trained on too little data will fail on unfamiliar situations.
+          Our agents are trained past this threshold."</p>
+        </blockquote>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The warm-start produces agents that achieve 85-90% of optimal performance from day one —
+          competent enough to handle routine decisions, but still bounded by what the heuristic
+          teachers could demonstrate. Stage 2 takes them beyond this baseline.
+        </p>
       </div>
-
-      <p>
-        Research has shown that the <em>volume</em> of scenarios an AI studies matters more than
-        the complexity of its architecture. A smaller, efficient model that has observed hundreds
-        of thousands of expert decisions will outperform a much larger model that has only seen
-        a few thousand (Stöckl, RANLP 2021). This is why each Autonomy agent trains past the
-        threshold where it memorizes patterns and into the regime where it internalizes the
-        underlying decision rules.
-      </p>
-
-      <blockquote>
-        <p>"Like a chess program that recognizes common openings but makes illegal moves in novel
-        positions — an agent trained on too little data will fail on unfamiliar situations.
-        Our agents are trained past this threshold."</p>
-      </blockquote>
-
-      <p>
-        The warm-start produces agents that achieve 85-90% of optimal performance from day one —
-        competent enough to handle routine decisions, but still bounded by what the heuristic
-        teachers could demonstrate. Stage 2 takes them beyond this baseline.
-      </p>
     </div>
   </section>
 
   <!-- Stage 2: On the Job -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Stage 2: On the Job — Human on the Loop</h2>
-      <p>
-        This is where the <a href="/blog/agentic-inversion" class="text-primary-300 hover:text-white">inversion</a>
-        begins. Agents start making decisions within guardrails — <strong>human on the loop</strong>.
-        Planners shift from making every decision to reviewing, adjusting, and overriding agent
-        recommendations. Every decision becomes a data point for improvement.
-      </p>
-      <p>
-        Each decision type has its own feedback horizon:
-      </p>
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">Stage 2: On the Job, Human on the Loop</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          This is where the <a href="/blog/agentic-inversion" class="text-primary-700 hover:text-primary-600">inversion</a>
+          begins. Agents start making decisions within guardrails, <strong class="text-ink-900">human on the loop</strong>.
+          Planners shift from making every decision to
+          <a href="/aiio" class="text-primary-700 hover:text-primary-600">Inspecting and Overriding</a>
+          agent decisions. Every decision becomes a data point for improvement.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Each decision type has its own feedback horizon:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose">
         <div class="flex flex-wrap justify-center gap-4">
-          <div class="rounded-xl bg-white/[0.04] px-5 py-3 ring-1 ring-white/[0.08] text-center">
-            <div class="text-lg font-bold text-amber-400">4 hours</div>
-            <div class="text-xs text-gray-500">ATP decisions</div>
+          <div class="rounded-xl bg-white px-5 py-3 ring-1 ring-gray-200 shadow-soft-sm text-center">
+            <div class="text-lg font-bold text-accent-700">4 hours</div>
+            <div class="text-xs text-ink-500">ATP decisions</div>
           </div>
-          <div class="rounded-xl bg-white/[0.04] px-5 py-3 ring-1 ring-white/[0.08] text-center">
-            <div class="text-lg font-bold text-amber-400">24 hours</div>
-            <div class="text-xs text-gray-500">Inventory buffers</div>
+          <div class="rounded-xl bg-white px-5 py-3 ring-1 ring-gray-200 shadow-soft-sm text-center">
+            <div class="text-lg font-bold text-accent-700">24 hours</div>
+            <div class="text-xs text-ink-500">Inventory buffers</div>
           </div>
-          <div class="rounded-xl bg-white/[0.04] px-5 py-3 ring-1 ring-white/[0.08] text-center">
-            <div class="text-lg font-bold text-amber-400">7 days</div>
-            <div class="text-xs text-gray-500">Purchase orders</div>
+          <div class="rounded-xl bg-white px-5 py-3 ring-1 ring-gray-200 shadow-soft-sm text-center">
+            <div class="text-lg font-bold text-accent-700">7 days</div>
+            <div class="text-xs text-ink-500">Purchase orders</div>
           </div>
         </div>
-      </div>
 
-      <p>
-        The agent receives a <strong>reward signal</strong> based on actual business outcomes —
-        cost reduction, service level improvement, inventory efficiency — rather than just whether
-        it matched what a human would have done. Over time, the agent discovers patterns that
-        consistently earn better outcomes than the historical baseline. These patterns are
-        reinforced; poor patterns are weakened.
-      </p>
-      <p>
-        The <strong>Context Engine</strong> enriches this learning with real-world signals:
-        documents uploaded by planners, natural language directives from leadership, and email
-        alerts from suppliers. Executive directives shape the agent's priorities — "optimize
-        for service level this quarter" shifts the reward weights accordingly.
-      </p>
-      <p>
-        Planner overrides are not wasted. Each override is recorded with full context, and if
-        overrides from a particular planner consistently lead to better outcomes, that planner's
-        judgment receives higher weight in the next training cycle. The system tracks override
-        effectiveness using Bayesian posterior updates, ensuring the agents continuously align
-        with human expertise.
-      </p>
-      <p>
-        This is what Knut Alicke calls building the <strong>experiential ontology</strong> — the
-        behavioral knowledge about how your supply chain actually works in practice. For thirty
-        years, experienced planners have been the missing semantic layer: interpreting exceptions,
-        understanding supplier behavior, making causal connections across domains. That knowledge
-        lives in their heads, and when they retire, it leaves with them. Autonomy captures it
-        systematically — every override, every coaching signal, every directive builds the
-        experiential layer that planning systems have always lacked.
-      </p>
-      <blockquote class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08] not-prose">
-        <p class="text-sm italic text-gray-300">
-          "We know more than we can tell. GenAI provides the first technologically tractable
-          mechanism to capture the experiential ontology — the behavioral knowledge that
-          experienced planners carry — before it's lost."
+        <p class="text-base text-ink-700 leading-relaxed">
+          The agent receives a <strong class="text-ink-900">reward signal</strong> based on actual business outcomes —
+          cost reduction, service level improvement, inventory efficiency, rather than just whether
+          it matched what a human would have done. Over time, the agent discovers patterns that
+          consistently earn better outcomes than the historical baseline. These patterns are
+          reinforced; poor patterns are weakened.
         </p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Knut Alicke</span>,
-          <span class="ml-1 text-xs text-gray-600">McKinsey Partner Emeritus, Professor at KIT Karlsruhe &middot;
-          <a href="https://knutalicke.substack.com/p/the-planner-was-the-system" target="_blank" rel="noopener" class="text-primary-400/60 hover:text-primary-300">"The Planner Was the System"</a></span>
-        </footer>
-      </blockquote>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The <strong class="text-ink-900">Context Engine</strong> enriches this learning with real-world signals:
+          documents uploaded by planners, natural language directives from leadership, and email
+          alerts from suppliers. Executive directives shape the agent's priorities, "optimize
+          for service level this quarter" shifts the reward weights accordingly.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Planner overrides are not wasted. Each override is recorded with full context, and if
+          overrides from a particular planner consistently lead to better outcomes, that planner's
+          judgment receives higher weight in the next training cycle. The system tracks override
+          effectiveness using Bayesian posterior updates, ensuring the agents continuously align
+          with human expertise.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          This is what Knut Alicke calls building the <strong class="text-ink-900">experiential ontology</strong>, the
+          behavioral knowledge about how your operations actually work in practice. For thirty
+          years, experienced planners have been the missing semantic layer: interpreting exceptions,
+          understanding supplier behavior, making causal connections across domains. That knowledge
+          lives in their heads, and when they retire, it leaves with them. Autonomy captures it
+          systematically, every override, every coaching signal, every directive builds the
+          <a href="/autonomy/experiential-knowledge" class="text-primary-700 hover:text-primary-600">experiential layer</a>
+          that planning systems have always lacked.
+        </p>
+        <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">
+            "We know more than we can tell. GenAI provides the first technologically tractable
+            mechanism to capture the experiential ontology, the behavioral knowledge that
+            experienced planners carry, before it's lost."
+          </p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Knut Alicke</span>,
+            <span class="ml-1 text-xs text-ink-500">McKinsey Partner Emeritus, Professor at KIT Karlsruhe &middot;
+            <a href="https://knutalicke.substack.com/p/the-planner-was-the-system" target="_blank" rel="noopener" class="text-primary-700 hover:text-primary-600">"The Planner Was the System"</a></span>
+          </footer>
+        </blockquote>
+      </div>
     </div>
   </section>
 
   <!-- Stage 3: Continuous Improvement -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Stage 3: Continuous Improvement — Human out of the Loop</h2>
-      <p>
-        The inversion completes. Agents operate autonomously — <strong>human out of the loop</strong>
-        for routine decisions. Planners focus on governance, exception handling, and strategic
-        judgment. The system monitors itself and retrains automatically when it detects that
-        agent performance is drifting. No data science team required.
-      </p>
-      <p>
-        Supply chains change. Suppliers shift lead times, demand patterns evolve seasonally,
-        new products are introduced. An agent trained on last year's data will gradually become
-        less accurate. Autonomy detects this drift and adapts.
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">Stage 3: Continuous Improvement, Human out of the Loop</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The inversion completes. Agents operate autonomously, <strong class="text-ink-900">human out of the loop</strong>
+          for routine decisions. Planners focus on governance, exception handling, and strategic
+          judgment. The system monitors itself and retrains automatically when it detects that
+          agent performance is drifting. No data science team required.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Operations change. Suppliers shift lead times, demand patterns evolve seasonally,
+          new products are introduced. An agent trained on last year's data will gradually become
+          less accurate. Autonomy detects this drift and adapts.
+        </p>
 
-      <h3>Data Drift Detection</h3>
-      <p>
-        The CDC monitor watches seven metrics in real-time. When any threshold is breached,
-        retraining is triggered:
-      </p>
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Data Drift Detection</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The CDC monitor watches seven metrics in real-time. When any threshold is breached,
+          retraining is triggered:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose grid gap-2 sm:grid-cols-2">
-        <div class="rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-          <span class="text-xs text-purple-400">Demand deviation</span>
-          <span class="ml-2 text-xs text-gray-500">&pm;15% from forecast</span>
+        <div class="grid gap-2 sm:grid-cols-2">
+          <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
+            <span class="text-xs font-medium text-primary-700">Demand deviation</span>
+            <span class="ml-2 text-xs text-ink-500">&pm;15% from forecast</span>
+          </div>
+          <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
+            <span class="text-xs font-medium text-primary-700">Inventory low</span>
+            <span class="ml-2 text-xs text-ink-500">&lt;70% of safety stock</span>
+          </div>
+          <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
+            <span class="text-xs font-medium text-primary-700">Inventory high</span>
+            <span class="ml-2 text-xs text-ink-500">&gt;150% of target</span>
+          </div>
+          <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
+            <span class="text-xs font-medium text-primary-700">Service level drop</span>
+            <span class="ml-2 text-xs text-ink-500">&gt;5% below target</span>
+          </div>
+          <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
+            <span class="text-xs font-medium text-primary-700">Lead time increase</span>
+            <span class="ml-2 text-xs text-ink-500">+30% vs baseline</span>
+          </div>
+          <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
+            <span class="text-xs font-medium text-primary-700">Backlog growth</span>
+            <span class="ml-2 text-xs text-ink-500">2+ consecutive days</span>
+          </div>
+          <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
+            <span class="text-xs font-medium text-primary-700">Supplier reliability</span>
+            <span class="ml-2 text-xs text-ink-500">&lt;80% on-time rate</span>
+          </div>
         </div>
-        <div class="rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-          <span class="text-xs text-purple-400">Inventory low</span>
-          <span class="ml-2 text-xs text-gray-500">&lt;70% of safety stock</span>
-        </div>
-        <div class="rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-          <span class="text-xs text-purple-400">Inventory high</span>
-          <span class="ml-2 text-xs text-gray-500">&gt;150% of target</span>
-        </div>
-        <div class="rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-          <span class="text-xs text-purple-400">Service level drop</span>
-          <span class="ml-2 text-xs text-gray-500">&gt;5% below target</span>
-        </div>
-        <div class="rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-          <span class="text-xs text-purple-400">Lead time increase</span>
-          <span class="ml-2 text-xs text-gray-500">+30% vs baseline</span>
-        </div>
-        <div class="rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-          <span class="text-xs text-purple-400">Backlog growth</span>
-          <span class="ml-2 text-xs text-gray-500">2+ consecutive days</span>
-        </div>
-        <div class="rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-          <span class="text-xs text-purple-400">Supplier reliability</span>
-          <span class="ml-2 text-xs text-gray-500">&lt;80% on-time rate</span>
-        </div>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Regression Guard</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Retraining is not blind. Every new model checkpoint is compared against the current
+          production model. If the new model regresses, performs worse on validation data, it
+          is discarded automatically. Only improvements are deployed.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Escalation</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          If drift persists across three or more retraining cycles without improvement, the system
+          escalates to a higher tier. An execution-level agent cannot fix a structural change —
+          like a supplier permanently doubling lead times. That requires the tactical or
+          strategic planning agents to re-optimize policy parameters. The escalation happens
+          automatically.
+        </p>
       </div>
-
-      <h3>Regression Guard</h3>
-      <p>
-        Retraining is not blind. Every new model checkpoint is compared against the current
-        production model. If the new model regresses — performs worse on validation data — it
-        is discarded automatically. Only improvements are deployed.
-      </p>
-
-      <h3>Escalation</h3>
-      <p>
-        If drift persists across three or more retraining cycles without improvement, the system
-        escalates to a higher tier. An execution-level agent cannot fix a structural supply chain
-        change — like a supplier permanently doubling lead times. That requires the tactical or
-        strategic planning agents to re-optimize policy parameters. The escalation happens
-        automatically.
-      </p>
     </div>
   </section>
 
   <!-- Provisioning Pipeline -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <h2 class="text-center text-xl font-medium text-gray-300 sm:text-2xl">14-Step Provisioning Pipeline</h2>
-      <p class="mt-2 text-center text-sm text-gray-500">Every AI tier is bootstrapped before receiving directives or making decisions</p>
+      <h2 class="text-center text-3xl font-semibold text-ink-900">14-Step Provisioning Pipeline</h2>
+      <p class="mt-3 text-center text-ink-600">Every AI tier is bootstrapped before receiving directives or making decisions</p>
 
-      <div class="mx-auto mt-8 max-w-4xl">
+      <div class="mx-auto mt-10 max-w-5xl">
         <div class="grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
           <!-- Tier 1: Foundation -->
-          <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-            <div class="text-xs font-semibold uppercase tracking-wider text-green-400">Tier 1 — Foundation</div>
-            <ol class="mt-3 space-y-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Tier 1, Foundation</div>
+            <ol class="mt-3 space-y-2 text-sm text-ink-700">
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-green-500/20 text-[10px] font-bold text-green-400">1</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-[10px] font-bold text-emerald-700">1</span>
                 <span>Monte Carlo simulation with deterministic heuristics</span>
               </li>
             </ol>
           </div>
 
           <!-- Tier 2: Strategic -->
-          <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-            <div class="text-xs font-semibold uppercase tracking-wider text-amber-400">Tier 2 — Strategic</div>
-            <ol class="mt-3 space-y-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-accent-700">Tier 2, Strategic</div>
+            <ol class="mt-3 space-y-2 text-sm text-ink-700">
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber-500/20 text-[10px] font-bold text-amber-400">2</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-100 text-[10px] font-bold text-accent-700">2</span>
                 <span>Network planning agent</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber-500/20 text-[10px] font-bold text-amber-400">3</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-100 text-[10px] font-bold text-accent-700">3</span>
                 <span>Policy parameter optimization</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-amber-500/20 text-[10px] font-bold text-amber-400">4</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-100 text-[10px] font-bold text-accent-700">4</span>
                 <span>Demand forecasting</span>
               </li>
             </ol>
           </div>
 
           <!-- Tier 3: Operational -->
-          <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-            <div class="text-xs font-semibold uppercase tracking-wider text-blue-400">Tier 3 — Operational</div>
-            <ol class="mt-3 space-y-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-blue-700">Tier 3, Operational</div>
+            <ol class="mt-3 space-y-2 text-sm text-ink-700">
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-[10px] font-bold text-blue-400">5</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">5</span>
                 <span>Demand planning agent</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-[10px] font-bold text-blue-400">6</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">6</span>
                 <span>Supply planning agent</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-[10px] font-bold text-blue-400">7</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">7</span>
                 <span>Inventory optimization</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-[10px] font-bold text-blue-400">8</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">8</span>
                 <span>Execution role agent training</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-[10px] font-bold text-blue-400">9</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">9</span>
                 <span>Supply plan generation</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-[10px] font-bold text-blue-400">10</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">10</span>
                 <span>Rough-cut capacity check</span>
               </li>
             </ol>
           </div>
 
           <!-- Tier 4: Activation -->
-          <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-            <div class="text-xs font-semibold uppercase tracking-wider text-purple-400">Tier 4 — Activation</div>
-            <ol class="mt-3 space-y-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-700">Tier 4, Activation</div>
+            <ol class="mt-3 space-y-2 text-sm text-ink-700">
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-[10px] font-bold text-purple-400">11</span>
-                <span>Decision stream seeding</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-100 text-[10px] font-bold text-primary-700">11</span>
+                <span>Decision Stream seeding</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-[10px] font-bold text-purple-400">12</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-100 text-[10px] font-bold text-primary-700">12</span>
                 <span>Site agent training</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-[10px] font-bold text-purple-400">13</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-100 text-[10px] font-bold text-primary-700">13</span>
                 <span>Uncertainty calibration</span>
               </li>
               <li class="flex items-start gap-2">
-                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-[10px] font-bold text-purple-400">14</span>
+                <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-100 text-[10px] font-bold text-primary-700">14</span>
                 <span>Executive briefing</span>
               </li>
             </ol>
@@ -448,41 +462,47 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Compounding Advantage -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>The Compounding Advantage</h2>
-      <p>
-        Each stage builds on the previous one — and each stage deepens the
-        <a href="/blog/agentic-inversion" class="text-primary-300 hover:text-white">agentic inversion</a>.
-        After warm-start, agents match historical performance and planners retain full control.
-        After on-the-job learning, agents exceed human baseline and planners shift to governance.
-        After continuous improvement, agents operate autonomously while staying current — capturing
-        planner expertise as overrides and becoming increasingly specific to your supply chain.
-      </p>
-      <p>
-        The longer the system runs, the harder this advantage is to replicate. A competitor
-        deploying the same platform would start at Stage 1. Your agents would already be at
-        Stage 3, trained on years of your specific supply chain dynamics and your planners'
-        expertise. This is what makes the learning flywheel a durable competitive advantage,
-        not just a one-time efficiency gain.
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">The Compounding Advantage</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Each stage builds on the previous one, and each stage deepens the
+          <a href="/blog/agentic-inversion" class="text-primary-700 hover:text-primary-600">agentic inversion</a>.
+          After warm-start, agents match historical performance and planners retain full control.
+          After on-the-job learning, agents exceed human baseline and planners shift to governance.
+          After continuous improvement, agents operate autonomously while staying current, capturing
+          planner expertise as overrides and becoming increasingly specific to your supply chain.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The longer the system runs, the harder this advantage is to replicate. A competitor
+          deploying the same platform would start at Stage 1. Your agents would already be at
+          Stage 3, trained on years of your specific dynamics and your planners' expertise.
+          This is what makes the learning flywheel a durable competitive advantage, not just
+          a one-time efficiency gain.
+        </p>
 
-      <div class="mt-6 mb-6 not-prose">
-        <div class="flex flex-col gap-2">
+        <div class="mt-8 space-y-3">
           <div class="flex items-center gap-3">
-            <div class="w-32 text-right text-sm font-medium text-green-400">Study</div>
-            <div class="h-3 flex-1 rounded-full bg-green-500/20" style="max-width: 40%"></div>
-            <span class="text-xs text-gray-500">Human in the loop</span>
+            <div class="w-32 text-right text-sm font-semibold text-emerald-700">Study</div>
+            <div class="h-3 flex-1 rounded-full bg-emerald-500/20 overflow-hidden">
+              <div class="h-full rounded-full bg-emerald-500" style="width: 40%"></div>
+            </div>
+            <span class="text-xs text-ink-500">Human in the loop</span>
           </div>
           <div class="flex items-center gap-3">
-            <div class="w-32 text-right text-sm font-medium text-amber-400">On the Job</div>
-            <div class="h-3 flex-1 rounded-full bg-amber-500/20" style="max-width: 65%"></div>
-            <span class="text-xs text-gray-500">Human on the loop</span>
+            <div class="w-32 text-right text-sm font-semibold text-accent-700">On the Job</div>
+            <div class="h-3 flex-1 rounded-full bg-accent-500/20 overflow-hidden">
+              <div class="h-full rounded-full bg-accent-500" style="width: 65%"></div>
+            </div>
+            <span class="text-xs text-ink-500">Human on the loop</span>
           </div>
           <div class="flex items-center gap-3">
-            <div class="w-32 text-right text-sm font-medium text-purple-400">Continuous</div>
-            <div class="h-3 flex-1 rounded-full bg-purple-500/20" style="max-width: 90%"></div>
-            <span class="text-xs text-gray-500">Human out of the loop</span>
+            <div class="w-32 text-right text-sm font-semibold text-primary-700">Continuous</div>
+            <div class="h-3 flex-1 rounded-full bg-primary-500/20 overflow-hidden">
+              <div class="h-full rounded-full bg-primary-500" style="width: 90%"></div>
+            </div>
+            <span class="text-xs text-ink-500">Human out of the loop</span>
           </div>
         </div>
       </div>
@@ -492,5 +512,9 @@ import CTA from '../../components/sections/CTA.astro';
   <CTA
     title="See How Agents Learn Your Business"
     description="Watch agents train on your data in a live demo."
+    primaryLabel="See the Decision Stream"
+    primaryHref="/#decision-stream"
+    secondaryLabel="Read the AIIO model"
+    secondaryHref="/aiio"
   />
 </PageLayout>

@@ -5,51 +5,51 @@ import Card from '../ui/Card.astro';
 <section class="section-padding bg-surface-50">
   <div class="container-wide">
     <div class="mx-auto max-w-2xl text-center">
-      <h2 class="text-3xl font-medium tracking-tight text-gray-300 sm:text-4xl">
-        Four Pillars of <span class="text-primary-400 font-semibold">Autonomous</span> Planning
+      <h2 class="text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+        Four Pillars of <span class="text-primary-600">Autonomous</span> Planning
       </h2>
-      <p class="mt-4 text-lg text-gray-400">
+      <p class="mt-4 text-lg text-ink-600">
         Each capability reinforces the others, creating a self-reinforcing advantage that gets stronger with every decision.
       </p>
     </div>
 
     <div class="mt-16 grid gap-8 lg:grid-cols-2">
       <Card href="/autonomy/ai-agents" class="group">
-        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-primary-500/10 text-3xl transition-colors group-hover:bg-primary-500/20">
-          <svg class="h-7 w-7 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-primary-50 transition-colors group-hover:bg-primary-100">
+          <svg class="h-7 w-7 text-primary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9.75 17L9 20l-1 1h8l-1-1-.75-3M3 13h18M5 17h14a2 2 0 002-2V5a2 2 0 00-2-2H5a2 2 0 00-2 2v10a2 2 0 002 2z" />
           </svg>
         </div>
-        <h3 class="mt-4 text-xl font-semibold text-white">AI Agents</h3>
-        <p class="mt-2 text-gray-400">
-          11 specialized agents operate as a coordinated hive -
+        <h3 class="mt-4 text-xl font-semibold text-ink-900">AI Agents</h3>
+        <p class="mt-2 text-ink-600">
+          11 specialized agents operate as a coordinated hive —
           biologically-inspired roles that communicate through a real-time
           signal system. From ATP allocation to purchase orders to
           manufacturing execution. Each decision is explainable and
           overrideable.
         </p>
-        <ul class="mt-4 space-y-1.5 text-sm text-gray-500">
-          <li>A2A protocol - open agent interoperability</li>
+        <ul class="mt-4 space-y-1.5 text-sm text-ink-500">
+          <li>A2A protocol, open agent interoperability</li>
           <li>&lt;10ms inference latency</li>
           <li>Reinforcement learning from outcomes</li>
-          <li>24/7 operation - agents never sleep</li>
+          <li>24/7 operation, agents never sleep</li>
         </ul>
       </Card>
 
       <Card href="/autonomy/causal-ai" class="group">
-        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-amber-500/10 text-3xl transition-colors group-hover:bg-amber-500/20">
-          <svg class="h-7 w-7 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-accent-50 transition-colors group-hover:bg-accent-100">
+          <svg class="h-7 w-7 text-accent-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
           </svg>
         </div>
-        <h3 class="mt-4 text-xl font-semibold text-white">Causal AI</h3>
-        <p class="mt-2 text-gray-400">
+        <h3 class="mt-4 text-xl font-semibold text-ink-900">Causal AI</h3>
+        <p class="mt-2 text-ink-600">
           The only rigorous way to know if a decision worked. Counterfactual
           reasoning compares what happened to what <em>would</em> have happened,
           separating decisions that caused good outcomes from decisions that
           got lucky.
         </p>
-        <ul class="mt-4 space-y-1.5 text-sm text-gray-500">
+        <ul class="mt-4 space-y-1.5 text-sm text-ink-500">
           <li>Counterfactual decision evaluation</li>
           <li>Causal override effectiveness</li>
           <li>Learn from skill, not luck</li>
@@ -58,16 +58,16 @@ import Card from '../ui/Card.astro';
       </Card>
 
       <Card href="/autonomy/conformal-prediction" class="group">
-        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-emerald-500/10 text-3xl transition-colors group-hover:bg-emerald-500/20">
-          <svg class="h-7 w-7 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
+        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-emerald-50 transition-colors group-hover:bg-emerald-100">
+          <svg class="h-7 w-7 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m5.618-4.016A11.955 11.955 0 0112 2.944a11.955 11.955 0 01-8.618 3.04A12.02 12.02 0 003 9c0 5.591 3.824 10.29 9 11.622 5.176-1.332 9-6.03 9-11.622 0-1.042-.133-2.052-.382-3.016z" /></svg>
         </div>
-        <h3 class="mt-4 text-xl font-semibold text-white">Conformal Prediction</h3>
-        <p class="mt-2 text-gray-400">
+        <h3 class="mt-4 text-xl font-semibold text-ink-900">Conformal Prediction</h3>
+        <p class="mt-2 text-ink-600">
           Every agent decision carries a distribution-free likelihood guarantee.
           Stochastic planning generates the calibration data; conformal prediction
           wraps it in mathematical coverage bounds that hold regardless of distribution.
         </p>
-        <ul class="mt-4 space-y-1.5 text-sm text-gray-500">
+        <ul class="mt-4 space-y-1.5 text-sm text-ink-500">
           <li>Distribution-free coverage guarantees</li>
           <li>Powered by stochastic simulation data</li>
           <li>Adaptive for non-stationary data</li>
@@ -76,19 +76,19 @@ import Card from '../ui/Card.astro';
       </Card>
 
       <Card href="/autonomy/simulation" class="group">
-        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-accent-500/10 text-3xl transition-colors group-hover:bg-accent-500/20">
-          <svg class="h-7 w-7 text-accent-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+        <div class="flex h-14 w-14 items-center justify-center rounded-xl bg-sky-50 transition-colors group-hover:bg-sky-100">
+          <svg class="h-7 w-7 text-sky-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
             <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
           </svg>
         </div>
-        <h3 class="mt-4 text-xl font-semibold text-white">Digital Twin</h3>
-        <p class="mt-2 text-gray-400">
+        <h3 class="mt-4 text-xl font-semibold text-ink-900">Digital Twin</h3>
+        <p class="mt-2 text-ink-600">
           A complete simulation of your supply chain that generates the data
           everything else depends on. Monte Carlo simulation across 1,000+
           scenarios produces training data for agents and calibration sets
           for conformal prediction.
         </p>
-        <ul class="mt-4 space-y-1.5 text-sm text-gray-500">
+        <ul class="mt-4 space-y-1.5 text-sm text-ink-500">
           <li>20 distribution types</li>
           <li>Monte Carlo scenario generation</li>
           <li>Agent training data &amp; counterfactual simulation</li>

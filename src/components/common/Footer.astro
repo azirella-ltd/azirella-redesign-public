@@ -4,7 +4,7 @@ import { footerNav } from '../../data/navigation';
 const year = new Date().getFullYear();
 ---
 
-<footer class="border-t border-white/[0.06] bg-surface-50">
+<footer class="border-t border-gray-200 bg-surface-50">
   <div class="container-wide py-12 lg:py-16">
     <div class="grid gap-8 sm:grid-cols-2 lg:grid-cols-5">
       <!-- Brand -->
@@ -12,18 +12,18 @@ const year = new Date().getFullYear();
         <a href="/" class="flex items-center">
           <img src="/images/logos/Azirella_logo.png" alt="Azirella" class="h-8 w-auto" />
         </a>
-        <p class="mt-4 max-w-sm text-sm text-gray-400">
-          Autonomous supply chain planning. AI agents that make decisions, not just recommendations.
+        <p class="mt-4 max-w-sm text-sm text-ink-600">
+          One Decision Stream. Demand to delivery. Agents decide by default, you intervene only when your judgment creates value.
         </p>
       </div>
 
       <!-- Product -->
       <div>
-        <h3 class="text-sm font-semibold text-white">Product</h3>
+        <h3 class="text-sm font-semibold text-ink-900">Product</h3>
         <ul class="mt-4 space-y-2">
           {footerNav.product.map((item) => (
             <li>
-              <a href={item.href} class="text-sm text-gray-400 transition-colors hover:text-white">
+              <a href={item.href} class="text-sm text-ink-600 transition-colors hover:text-primary-600">
                 {item.label}
               </a>
             </li>
@@ -33,11 +33,11 @@ const year = new Date().getFullYear();
 
       <!-- Resources -->
       <div>
-        <h3 class="text-sm font-semibold text-white">Resources</h3>
+        <h3 class="text-sm font-semibold text-ink-900">Resources</h3>
         <ul class="mt-4 space-y-2">
           {footerNav.resources.map((item) => (
             <li>
-              <a href={item.href} class="text-sm text-gray-400 transition-colors hover:text-white">
+              <a href={item.href} class="text-sm text-ink-600 transition-colors hover:text-primary-600">
                 {item.label}
               </a>
             </li>
@@ -47,11 +47,11 @@ const year = new Date().getFullYear();
 
       <!-- Company -->
       <div>
-        <h3 class="text-sm font-semibold text-white">Company</h3>
+        <h3 class="text-sm font-semibold text-ink-900">Company</h3>
         <ul class="mt-4 space-y-2">
           {footerNav.company.map((item) => (
             <li>
-              <a href={item.href} class="text-sm text-gray-400 transition-colors hover:text-white">
+              <a href={item.href} class="text-sm text-ink-600 transition-colors hover:text-primary-600">
                 {item.label}
               </a>
             </li>
@@ -61,8 +61,8 @@ const year = new Date().getFullYear();
     </div>
 
     <!-- Bottom -->
-    <div class="mt-12 border-t border-white/[0.06] pt-8">
-      <p class="text-center text-sm text-gray-500">
+    <div class="mt-12 border-t border-gray-200 pt-8">
+      <p class="text-center text-sm text-ink-500">
         &copy; {year} Azirella Ltd. All rights reserved. Cyprus.
       </p>
     </div>

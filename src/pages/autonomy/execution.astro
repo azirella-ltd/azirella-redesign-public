@@ -5,39 +5,46 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Execution"
-  description="ATP allocation, order management, manufacturing and transfer order execution, quality disposition, and maintenance scheduling."
+  description="ATP allocation, order management, manufacturing and transfer order execution, quality disposition, and maintenance scheduling, the execution half of the Decision Stream."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[480px] w-[480px] rounded-full bg-primary-500/10 blur-3xl"></div>
+    <div class="container-wide pt-14 pb-10 sm:pt-20 sm:pb-14 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
-        <h1 class="mt-4 text-4xl font-medium tracking-tight text-gray-300">Execution</h1>
-        <p class="mt-4 text-lg text-gray-400">
+        <a href="/autonomy" class="text-sm font-medium text-primary-700 hover:text-primary-600">&larr; Back to Autonomy</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Domains</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Execution</h1>
+        <p class="mt-4 text-lg text-ink-700">
           Plans are only valuable when executed. Autonomy closes the loop from
-          plan to action with AI-driven execution across ATP, orders, manufacturing,
-          transfers, quality, and maintenance.
+          plan to action with agents that drive ATP, orders, manufacturing,
+          transfers, quality and maintenance, every action surfaces through the
+          <a href="/#decision-stream" class="text-primary-700 underline-offset-2 hover:underline">Decision Stream</a>
+          under <a href="/aiio" class="text-primary-700 underline-offset-2 hover:underline">AIIO</a>.
         </p>
+
+        <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"Execution is where the value of planning is realized or lost. Companies that close the plan-to-execution gap see 4-6% improvement in EBITDA."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Knut Alicke</span>, Partner, McKinsey &amp; Company
+            <span class="ml-2 text-xs text-ink-500">(McKinsey, "Supply chain 4.0," 2024)</span>
+          </footer>
+        </blockquote>
+
+        <blockquote class="mt-6 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"The biggest waste in supply chain isn't inefficiency, it's the gap between what we planned and what we executed. AI-driven execution closes that gap in real-time."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Lora Cecere</span>, Founder, Supply Chain Insights
+          </footer>
+        </blockquote>
       </div>
-
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Execution is where the value of planning is realized or lost. Companies that close the plan-to-execution gap see 4-6% improvement in EBITDA."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Knut Alicke</span>, Partner, McKinsey &amp; Company
-          <span class="ml-2 text-xs text-gray-600">(McKinsey, "Supply chain 4.0," 2024)</span>
-        </footer>
-      </blockquote>
-
-      <blockquote class="mt-6 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"The biggest waste in supply chain isn't inefficiency—it's the gap between what we planned and what we executed. AI-driven execution closes that gap in real-time."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Lora Cecere</span>, Founder, Supply Chain Insights
-        </footer>
-      </blockquote>
     </div>
   </section>
 
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl text-base leading-relaxed text-ink-700 [&_h2]:text-2xl [&_h2]:font-semibold [&_h2]:text-ink-900 [&_h2]:sm:text-3xl [&_h2]:mt-10 [&_h2:first-child]:mt-0 [&_h2]:mb-4 [&_p]:mt-4 [&_strong]:text-ink-900 [&_em]:text-ink-700">
       <h2>Available-to-Promise (ATP)</h2>
       <p>
         Allocated ATP with priority-based consumption. When a customer order arrives,
@@ -50,15 +57,15 @@ import CTA from '../../components/sections/CTA.astro';
         orders consume from the appropriate pool without starving strategic customers.
       </p>
 
-      <div class="mt-6 mb-8 not-prose">
+      <div class="mt-6 mb-8">
         <svg viewBox="0 0 700 180" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
           <!-- Background -->
-          <rect width="700" height="180" rx="12" fill="rgba(15,15,20,0.6)" stroke="rgba(168,85,247,0.25)" stroke-width="1"/>
+          <rect width="700" height="180" rx="12" fill="rgba(15,23,42,0.04)" stroke="rgba(124,58,237,0.3)" stroke-width="1"/>
 
           <!-- Customer Order node -->
           <rect x="20" y="60" width="120" height="60" rx="8" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
-          <text x="80" y="85" text-anchor="middle" fill="white" font-size="12" font-weight="600">Customer</text>
-          <text x="80" y="102" text-anchor="middle" fill="#9ca3af" font-size="11">Order</text>
+          <text x="80" y="85" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">Customer</text>
+          <text x="80" y="102" text-anchor="middle" fill="#475569" font-size="11">Order</text>
 
           <!-- Arrow from order to tiers -->
           <line x1="140" y1="90" x2="190" y2="90" stroke="rgba(168,85,247,0.6)" stroke-width="1.5" marker-end="url(#atp-arrow)"/>
@@ -70,8 +77,8 @@ import CTA from '../../components/sections/CTA.astro';
 
           <!-- Priority Tiers -->
           <rect x="200" y="25" width="260" height="30" rx="4" fill="rgba(250,204,21,0.18)" stroke="rgba(250,204,21,0.5)" stroke-width="1"/>
-          <text x="210" y="44" fill="#facc15" font-size="11" font-weight="600">Tier 1 - Strategic</text>
-          <text x="450" y="44" text-anchor="end" fill="#facc15" font-size="10">Highest</text>
+          <text x="210" y="44" fill="#b45309" font-size="11" font-weight="600">Tier 1 - Strategic</text>
+          <text x="450" y="44" text-anchor="end" fill="#b45309" font-size="10">Highest</text>
 
           <rect x="200" y="60" width="260" height="30" rx="4" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.4)" stroke-width="1"/>
           <text x="210" y="79" fill="rgba(59,130,246,0.9)" font-size="11" font-weight="600">Tier 2 - Key Accounts</text>
@@ -80,19 +87,19 @@ import CTA from '../../components/sections/CTA.astro';
           <text x="210" y="114" fill="rgba(168,85,247,0.9)" font-size="11" font-weight="600">Tier 3 - Standard</text>
 
           <rect x="200" y="130" width="260" height="30" rx="4" fill="rgba(107,114,128,0.15)" stroke="rgba(107,114,128,0.4)" stroke-width="1"/>
-          <text x="210" y="149" fill="#6b7280" font-size="11" font-weight="600">Tier 4 - Spot</text>
-          <text x="450" y="149" text-anchor="end" fill="#6b7280" font-size="10">Lowest</text>
+          <text x="210" y="149" fill="#334155" font-size="11" font-weight="600">Tier 4 - Spot</text>
+          <text x="450" y="149" text-anchor="end" fill="#334155" font-size="10">Lowest</text>
 
           <!-- Consumption sequence annotation -->
-          <text x="330" y="175" text-anchor="middle" fill="#9ca3af" font-size="9" font-style="italic">Own tier first, then bottom-up from lowest</text>
+          <text x="330" y="175" text-anchor="middle" fill="#475569" font-size="9" font-style="italic">Own tier first, then bottom-up from lowest</text>
 
           <!-- Arrow from tiers to result -->
           <line x1="460" y1="90" x2="510" y2="90" stroke="rgba(168,85,247,0.6)" stroke-width="1.5" marker-end="url(#atp-arrow)"/>
 
           <!-- Allocation Result node -->
           <rect x="520" y="50" width="155" height="70" rx="8" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.4)" stroke-width="1.5"/>
-          <text x="597" y="77" text-anchor="middle" fill="white" font-size="12" font-weight="600">Allocation</text>
-          <text x="597" y="94" text-anchor="middle" fill="#9ca3af" font-size="11">Result</text>
+          <text x="597" y="77" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">Allocation</text>
+          <text x="597" y="94" text-anchor="middle" fill="#475569" font-size="11">Result</text>
           <!-- <10ms badge -->
           <rect x="567" y="100" width="60" height="18" rx="9" fill="rgba(16,185,129,0.25)" stroke="rgba(16,185,129,0.5)" stroke-width="1"/>
           <text x="597" y="113" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="10" font-weight="700">&lt;10ms</text>
@@ -100,25 +107,25 @@ import CTA from '../../components/sections/CTA.astro';
       </div>
 
       <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">&lt; 10ms</div>
-          <p class="mt-2 text-sm text-gray-400">ATP allocation decision time</p>
-          <p class="mt-1 text-xs text-gray-600">Real-time order promising</p>
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+          <div class="text-3xl font-bold text-accent-700">&lt; 10ms</div>
+          <p class="mt-2 text-sm text-ink-700">ATP allocation decision time</p>
+          <p class="mt-1 text-xs text-ink-500">Real-time order promising</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">99.2%</div>
-          <p class="mt-2 text-sm text-gray-400">allocation accuracy with priority tiers</p>
-          <p class="mt-1 text-xs text-gray-600">vs. 94% FCFS</p>
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+          <div class="text-3xl font-bold text-accent-700">99.2%</div>
+          <p class="mt-2 text-sm text-ink-700">allocation accuracy with priority tiers</p>
+          <p class="mt-1 text-xs text-ink-500">vs. 94% FCFS</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">4-6%</div>
-          <p class="mt-2 text-sm text-gray-400">EBITDA improvement from plan-execution alignment</p>
-          <p class="mt-1 text-xs text-gray-600">McKinsey</p>
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+          <div class="text-3xl font-bold text-accent-700">4-6%</div>
+          <p class="mt-2 text-sm text-ink-700">EBITDA improvement from plan-execution alignment</p>
+          <p class="mt-1 text-xs text-ink-500">McKinsey</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">$1.8T</div>
-          <p class="mt-2 text-sm text-gray-400">annual cost of supply chain execution gaps</p>
-          <p class="mt-1 text-xs text-gray-600">Gartner</p>
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+          <div class="text-3xl font-bold text-accent-700">$1.8T</div>
+          <p class="mt-2 text-sm text-ink-700">annual cost of supply chain execution gaps</p>
+          <p class="mt-1 text-xs text-ink-500">Gartner</p>
         </div>
       </div>
 
@@ -138,11 +145,11 @@ import CTA from '../../components/sections/CTA.astro';
         and recommending corrective actions before they impact customers.
       </p>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08] not-prose">
-        <p class="text-base italic text-gray-300">"By 2026, autonomous execution agents will handle 80% of routine order management decisions without human intervention, freeing planners for strategic work."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Tim Payne</span>, VP Analyst, Gartner
-          <span class="ml-2 text-xs text-gray-600">(Gartner Supply Chain Planning Summit, 2025)</span>
+      <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200 not-prose">
+        <p class="text-base italic text-ink-900">"By 2026, autonomous execution agents will handle 80% of routine order management decisions without human intervention, freeing planners for strategic work."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Tim Payne</span>, VP Analyst, Gartner
+          <span class="ml-2 text-xs text-ink-500">(Gartner Supply Chain Planning Summit, 2025)</span>
         </footer>
       </blockquote>
 
@@ -179,7 +186,7 @@ import CTA from '../../components/sections/CTA.astro';
 
           <!-- Node 1: Created -->
           <polygon points="55,15 85,30 85,60 55,75 25,60 25,30" fill="rgba(250,204,21,0.12)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
-          <text x="55" y="48" text-anchor="middle" fill="#facc15" font-size="9" font-weight="700">Created</text>
+          <text x="55" y="48" text-anchor="middle" fill="#b45309" font-size="9" font-weight="700">Created</text>
 
           <line x1="88" y1="45" x2="130" y2="45" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" marker-end="url(#order-arrow)"/>
 
@@ -212,7 +219,7 @@ import CTA from '../../components/sections/CTA.astro';
           <text x="630" y="48" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="9" font-weight="700">Delivered</text>
 
           <!-- Labels -->
-          <text x="370" y="95" text-anchor="middle" fill="#9ca3af" font-size="9" font-style="italic">Order Lifecycle — hexagonal stages from creation to delivery</text>
+          <text x="370" y="95" text-anchor="middle" fill="#475569" font-size="9" font-style="italic">Order Lifecycle, hexagonal stages from creation to delivery</text>
         </svg>
       </div>
 
@@ -223,14 +230,15 @@ import CTA from '../../components/sections/CTA.astro';
         maintenance based on asset criticality, production schedules, and
         maintenance history.
       </p>
+      </div>
     </div>
   </section>
 
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl text-center">
-        <h2 class="text-2xl font-medium tracking-tight text-gray-300">Execution Agent Lifecycle</h2>
-        <p class="mt-2 text-sm text-gray-500">From order promising through shop floor to maintenance</p>
+        <h2 class="text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl">Execution Agent Lifecycle</h2>
+        <p class="mt-2 text-sm text-ink-500">From order promising through shop floor to maintenance</p>
       </div>
       <div class="mx-auto mt-8 max-w-5xl not-prose">
         <svg viewBox="0 0 800 120" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
@@ -243,7 +251,7 @@ import CTA from '../../components/sections/CTA.astro';
           <!-- Hexagon function for each node -->
           <!-- Node 1: ATP (gold) -->
           <polygon points="57,20 87,35 87,65 57,80 27,65 27,35" fill="rgba(250,204,21,0.12)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
-          <text x="57" y="53" text-anchor="middle" fill="#facc15" font-size="10" font-weight="700">ATP</text>
+          <text x="57" y="53" text-anchor="middle" fill="#b45309" font-size="10" font-weight="700">ATP</text>
 
           <!-- Arrow 1-2 -->
           <line x1="90" y1="50" x2="125" y2="50" stroke="rgba(168,85,247,0.5)" stroke-width="1.5" marker-end="url(#lifecycle-arrow)"/>
@@ -288,17 +296,17 @@ import CTA from '../../components/sections/CTA.astro';
 
           <!-- Node 7: Maintenance (gold) -->
           <polygon points="712,20 742,35 742,65 712,80 682,65 682,35" fill="rgba(250,204,21,0.12)" stroke="rgba(250,204,21,0.6)" stroke-width="1.5"/>
-          <text x="712" y="48" text-anchor="middle" fill="#facc15" font-size="8" font-weight="700">Maint-</text>
-          <text x="712" y="59" text-anchor="middle" fill="#facc15" font-size="8" font-weight="700">enance</text>
+          <text x="712" y="48" text-anchor="middle" fill="#b45309" font-size="8" font-weight="700">Maint-</text>
+          <text x="712" y="59" text-anchor="middle" fill="#b45309" font-size="8" font-weight="700">enance</text>
 
           <!-- Labels below hexagons -->
-          <text x="57" y="100" text-anchor="middle" fill="#6b7280" font-size="8">Promising</text>
-          <text x="162" y="100" text-anchor="middle" fill="#6b7280" font-size="8">Feasibility</text>
-          <text x="272" y="100" text-anchor="middle" fill="#6b7280" font-size="8">Lifecycle</text>
-          <text x="382" y="100" text-anchor="middle" fill="#6b7280" font-size="8">Shop Floor</text>
-          <text x="492" y="100" text-anchor="middle" fill="#6b7280" font-size="8">Logistics</text>
-          <text x="602" y="100" text-anchor="middle" fill="#6b7280" font-size="8">Disposition</text>
-          <text x="712" y="100" text-anchor="middle" fill="#6b7280" font-size="8">Scheduling</text>
+          <text x="57" y="100" text-anchor="middle" fill="#334155" font-size="8">Promising</text>
+          <text x="162" y="100" text-anchor="middle" fill="#334155" font-size="8">Feasibility</text>
+          <text x="272" y="100" text-anchor="middle" fill="#334155" font-size="8">Lifecycle</text>
+          <text x="382" y="100" text-anchor="middle" fill="#334155" font-size="8">Shop Floor</text>
+          <text x="492" y="100" text-anchor="middle" fill="#334155" font-size="8">Logistics</text>
+          <text x="602" y="100" text-anchor="middle" fill="#334155" font-size="8">Disposition</text>
+          <text x="712" y="100" text-anchor="middle" fill="#334155" font-size="8">Scheduling</text>
         </svg>
       </div>
     </div>
@@ -307,39 +315,39 @@ import CTA from '../../components/sections/CTA.astro';
   <section class="section-padding bg-surface-50">
     <div class="container-narrow">
       <div class="mx-auto max-w-3xl">
-        <blockquote class="mb-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-          <p class="text-base italic text-gray-300">"Gen AI is revolutionizing the logistics industry. It's poised to boost performance and trillions of dollars in operations, with roughly $190 billion in travel and logistics and $18 billion in supply chain operations."</p>
-          <footer class="mt-3 text-sm text-gray-500">
-            — <span class="font-medium text-white">Alberto Oca</span>, Partner, McKinsey &amp; Company
-            <span class="ml-2 text-xs text-gray-600">(McKinsey, "Beyond automation: How gen AI is reshaping supply chains," April 2025)</span>
+        <blockquote class="mb-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-900">"Gen AI is revolutionizing the logistics industry. It's poised to boost performance and trillions of dollars in operations, with roughly $190 billion in travel and logistics and $18 billion in supply chain operations."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Alberto Oca</span>, Partner, McKinsey &amp; Company
+            <span class="ml-2 text-xs text-ink-500">(McKinsey, "Beyond automation: How gen AI is reshaping supply chains," April 2025)</span>
           </footer>
         </blockquote>
 
-        <h2 class="text-2xl font-medium tracking-tight text-gray-300">Closing the Gap</h2>
-        <p class="mt-2 text-gray-400">The shift from plan-centric to execution-centric supply chains is accelerating.</p>
+        <h2 class="text-2xl font-medium tracking-tight text-ink-900">Closing the Gap</h2>
+        <p class="mt-2 text-ink-700">The shift from plan-centric to execution-centric supply chains is accelerating.</p>
 
-        <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-          <p class="text-base italic text-gray-300">"The companies achieving the most value from AI aren't just planning better—they're executing autonomously. That means real-time decisions on ATP, quality, and maintenance without waiting for human approval."</p>
-          <footer class="mt-3 text-sm text-gray-500">
-            — <span class="font-medium text-white">Shervin Khodabandeh</span>, Managing Director &amp; Senior Partner, BCG
+        <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-900">"The companies achieving the most value from AI aren't just planning better—they're executing autonomously. That means real-time decisions on ATP, quality, and maintenance without waiting for human approval."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Shervin Khodabandeh</span>, Managing Director &amp; Senior Partner, BCG
           </footer>
         </blockquote>
 
         <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-            <div class="text-3xl font-bold text-amber-400">80%</div>
-            <p class="mt-2 text-sm text-gray-400">of routine decisions autonomous within 12 months</p>
-            <p class="mt-1 text-xs text-gray-600">Gartner</p>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+            <div class="text-3xl font-bold text-accent-700">80%</div>
+            <p class="mt-2 text-sm text-ink-700">of routine decisions autonomous within 12 months</p>
+            <p class="mt-1 text-xs text-ink-500">Gartner</p>
           </div>
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-            <div class="text-3xl font-bold text-amber-400">35%</div>
-            <p class="mt-2 text-sm text-gray-400">reduction in order-to-delivery cycle time</p>
-            <p class="mt-1 text-xs text-gray-600">BCG</p>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+            <div class="text-3xl font-bold text-accent-700">35%</div>
+            <p class="mt-2 text-sm text-ink-700">reduction in order-to-delivery cycle time</p>
+            <p class="mt-1 text-xs text-ink-500">BCG</p>
           </div>
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-            <div class="text-3xl font-bold text-amber-400">60%</div>
-            <p class="mt-2 text-sm text-gray-400">fewer manual exception interventions</p>
-            <p class="mt-1 text-xs text-gray-600">Deloitte</p>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 text-center">
+            <div class="text-3xl font-bold text-accent-700">60%</div>
+            <p class="mt-2 text-sm text-ink-700">fewer manual exception interventions</p>
+            <p class="mt-1 text-xs text-ink-500">Deloitte</p>
           </div>
         </div>
       </div>

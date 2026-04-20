@@ -8,8 +8,16 @@
   }
 
   body {
-    @apply bg-surface text-gray-200 antialiased;
+    @apply bg-surface text-ink-700 antialiased;
   }
+
+  /* Legacy text utility defaults so sub-pages that still reference
+     dark-era gray tokens remain readable on the new light canvas
+     until they're individually retheme. */
+  .text-gray-200 { @apply text-ink-800 !important; }
+  .text-gray-300 { @apply text-ink-700 !important; }
+  .text-gray-400 { @apply text-ink-600 !important; }
+  .text-gray-500 { @apply text-ink-500 !important; }
 }
 
 @layer components {
@@ -26,31 +34,47 @@
   }
 
   .gradient-text {
-    @apply bg-gradient-to-r from-primary-400 to-accent-400 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-primary-600 to-accent-600 bg-clip-text text-transparent;
   }
 
   .gradient-text-light {
-    @apply bg-gradient-to-r from-white to-accent-400 bg-clip-text text-transparent;
+    @apply bg-gradient-to-r from-primary-700 to-accent-700 bg-clip-text text-transparent;
   }
 
+  /* Card primitives (light).
+     Use .card-base on white sections and .card-base-alt on gray sections
+     so cards always contrast with their container. */
+  .card-base {
+    @apply rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm transition-all duration-200;
+  }
+
+  .card-base-alt {
+    @apply rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200 shadow-soft-sm transition-all duration-200;
+  }
+
+  .card-hover {
+    @apply hover:ring-primary-400/50 hover:shadow-soft-lg hover:-translate-y-0.5;
+  }
+
+  /* Retained names so legacy markup renders as light cards. */
   .glass-card {
-    @apply rounded-xl bg-white/[0.06] p-6 backdrop-blur-sm ring-1 ring-white/[0.1];
+    @apply card-base;
   }
 
   .dark-card {
-    @apply rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08] transition-all duration-300;
+    @apply card-base;
   }
 
   .dark-card-hover {
-    @apply hover:bg-white/[0.06] hover:ring-primary-500/30 hover:shadow-glow;
+    @apply card-hover;
   }
 
   .dot-pattern {
-    background-image: radial-gradient(rgba(255, 255, 255, 0.05) 1px, transparent 1px);
+    background-image: radial-gradient(rgba(124, 58, 237, 0.08) 1px, transparent 1px);
     background-size: 24px 24px;
   }
 
   .shadow-purple {
-    box-shadow: 0 10px 40px -10px rgba(124, 58, 237, 0.25);
+    box-shadow: 0 10px 40px -10px rgba(124, 58, 237, 0.18);
   }
 }

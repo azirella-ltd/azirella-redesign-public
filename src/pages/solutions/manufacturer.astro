@@ -5,23 +5,32 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Manufacturing Solutions"
-  description="Autonomous planning for discrete and process manufacturers. MPS, MRP, BOM explosion, capacity planning, and shop floor execution."
+  description="Autonomy for manufacturers. MPS, MRP, BOM explosion, capacity planning, production scheduling, and shop floor execution, under one decision platform."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/solutions" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Solutions</a>
-        <h1 class="mt-4 text-4xl font-medium tracking-tight text-gray-300">Manufacturing</h1>
-        <p class="mt-4 text-lg text-gray-400">
-          From MPS through shop floor execution. Autonomous AI agents handle BOM explosion,
+        <a href="/solutions" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Solutions</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">By industry</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Manufacturing</h1>
+        <p class="mt-4 text-lg text-ink-700 sm:text-xl">
+          From MPS through shop floor execution. Autonomous agents handle BOM explosion,
           capacity constraints, quality disposition, and maintenance scheduling.
+        </p>
+        <p class="mt-4 text-base text-ink-600">
+          All six <a href="/domains" class="text-primary-600 hover:text-primary-700 font-medium">decision domains</a> apply here, portfolio, demand-shaping, supply, production, transport, warehouse —
+          unified on a single <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">world model</a>
+          and surfaced through one <a href="/#decision-stream" class="text-primary-600 hover:text-primary-700 font-medium">Decision Stream</a>.
         </p>
       </div>
     </div>
   </section>
 
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+    <div class="container-narrow prose prose-lg max-w-none prose-headings:text-ink-900 prose-p:text-ink-700 prose-strong:text-ink-900 prose-a:text-primary-600 prose-a:no-underline hover:prose-a:text-primary-700 prose-li:text-ink-700">
       <h2>The Manufacturing Challenge</h2>
       <p>
         Mid-market manufacturers face a planning paradox: too complex for spreadsheets,
@@ -30,11 +39,11 @@ import CTA from '../../components/sections/CTA.astro';
         and tribal knowledge.
       </p>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"The factory of the future will be orchestrated by AI agents that continuously optimize production schedules, material flows, and quality decisions in real time. Manufacturers who adopt autonomous planning will see 20 to 50 percent improvements in overall equipment effectiveness."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Enno de Boer</span>, Senior Partner, McKinsey &amp; Company
-          <span class="ml-2 text-xs text-gray-600">(McKinsey Global Institute, 2025)</span>
+      <blockquote class="mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="text-base italic text-ink-700">"The factory of the future will be orchestrated by AI agents that continuously optimize production schedules, material flows, and quality decisions in real time. Manufacturers who adopt autonomous planning will see 20 to 50 percent improvements in overall equipment effectiveness."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Enno de Boer</span>, Senior Partner, McKinsey &amp; Company
+          <span class="ml-2 text-xs text-ink-500">(McKinsey Global Institute, 2025)</span>
         </footer>
       </blockquote>
 
@@ -43,8 +52,8 @@ import CTA from '../../components/sections/CTA.astro';
       <h3>Master Production Scheduling</h3>
       <p>
         Strategic production planning with rough-cut capacity checks. The system
-        ingests demand signals — customer orders, channel forecasts, promotional
-        plans, and market trends — and balances those requirements against available
+        ingests demand signals, customer orders, channel forecasts, promotional
+        plans, and market trends, and balances those requirements against available
         capacity, material constraints, and changeover costs. Planning runs
         continuously, not just on Monday, so production stays aligned with what
         the market actually needs.
@@ -58,7 +67,7 @@ import CTA from '../../components/sections/CTA.astro';
       </p>
 
       <div class="mt-6 mb-8 not-prose">
-        <svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-4" style="font-family: system-ui;">
+        <svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-xl bg-white ring-1 ring-gray-200 p-4" style="font-family: system-ui;">
           <!-- Connecting lines -->
           <line x1="350" y1="45" x2="210" y2="100" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
           <line x1="350" y1="45" x2="490" y2="100" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
@@ -68,23 +77,23 @@ import CTA from '../../components/sections/CTA.astro';
           <line x1="490" y1="130" x2="595" y2="185" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
 
           <!-- Line labels -->
-          <text x="268" y="68" fill="#6b7280" font-size="9" text-anchor="middle">Qty: 2</text>
-          <text x="432" y="68" fill="#6b7280" font-size="9" text-anchor="middle">Qty: 1</text>
-          <text x="148" y="155" fill="#6b7280" font-size="9" text-anchor="middle">Qty: 4</text>
-          <text x="245" y="155" fill="#6b7280" font-size="9" text-anchor="middle">Scrap: 3%</text>
-          <text x="455" y="155" fill="#6b7280" font-size="9" text-anchor="middle">Qty: 2</text>
-          <text x="555" y="155" fill="#6b7280" font-size="9" text-anchor="middle">Scrap: 5%</text>
+          <text x="268" y="68" fill="#334155" font-size="9" text-anchor="middle">Qty: 2</text>
+          <text x="432" y="68" fill="#334155" font-size="9" text-anchor="middle">Qty: 1</text>
+          <text x="148" y="155" fill="#334155" font-size="9" text-anchor="middle">Qty: 4</text>
+          <text x="245" y="155" fill="#334155" font-size="9" text-anchor="middle">Scrap: 3%</text>
+          <text x="455" y="155" fill="#334155" font-size="9" text-anchor="middle">Qty: 2</text>
+          <text x="555" y="155" fill="#334155" font-size="9" text-anchor="middle">Scrap: 5%</text>
 
           <!-- Level 0 - Finished Product -->
           <rect x="280" y="15" width="140" height="30" rx="6" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.6)" stroke-width="1.5"/>
-          <text x="350" y="35" fill="white" font-size="12" font-weight="600" text-anchor="middle">Finished Product</text>
+          <text x="350" y="35" fill="#0F172A" font-size="12" font-weight="600" text-anchor="middle">Finished Product</text>
 
           <!-- Level 1 - Sub-Assemblies -->
           <rect x="135" y="100" width="150" height="30" rx="6" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
-          <text x="210" y="120" fill="#facc15" font-size="11" font-weight="500" text-anchor="middle">Sub-Assembly A</text>
+          <text x="210" y="120" fill="#b45309" font-size="11" font-weight="500" text-anchor="middle">Sub-Assembly A</text>
 
           <rect x="415" y="100" width="150" height="30" rx="6" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.5)" stroke-width="1.5"/>
-          <text x="490" y="120" fill="#facc15" font-size="11" font-weight="500" text-anchor="middle">Sub-Assembly B</text>
+          <text x="490" y="120" fill="#b45309" font-size="11" font-weight="500" text-anchor="middle">Sub-Assembly B</text>
 
           <!-- Level 2 - Components -->
           <rect x="40" y="185" width="130" height="28" rx="6" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
@@ -101,11 +110,11 @@ import CTA from '../../components/sections/CTA.astro';
         </svg>
       </div>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Multi-level BOM explosion with real-time yield and scrap adjustments is the single highest-value automation target in discrete manufacturing. Companies that automate MRP netting see planning cycle times drop from days to minutes."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Rick Franzosa</span>, Senior Director Analyst, Gartner Supply Chain Practice
-          <span class="ml-2 text-xs text-gray-600">(Gartner Research, 2024)</span>
+      <blockquote class="mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="text-base italic text-ink-700">"Multi-level BOM explosion with real-time yield and scrap adjustments is the single highest-value automation target in discrete manufacturing. Companies that automate MRP netting see planning cycle times drop from days to minutes."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Rick Franzosa</span>, Senior Director Analyst, Gartner Supply Chain Practice
+          <span class="ml-2 text-xs text-ink-500">(Gartner Research, 2024)</span>
         </footer>
       </blockquote>
 
@@ -118,12 +127,12 @@ import CTA from '../../components/sections/CTA.astro';
       </p>
 
       <div class="mt-6 mb-8 not-prose">
-        <svg viewBox="0 0 700 120" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-4" style="font-family: system-ui;">
+        <svg viewBox="0 0 700 120" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-xl bg-white ring-1 ring-gray-200 p-4" style="font-family: system-ui;">
           <!-- Flow arrows -->
-          <line x1="120" y1="50" x2="165" y2="50" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowME)"/>
-          <line x1="215" y1="50" x2="275" y2="50" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowME)"/>
-          <line x1="325" y1="50" x2="385" y2="50" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowME)"/>
-          <line x1="435" y1="50" x2="485" y2="50" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowME)"/>
+          <line x1="120" y1="50" x2="165" y2="50" stroke="rgba(15,23,42,0.3)" stroke-width="1.5" marker-end="url(#arrowME)"/>
+          <line x1="215" y1="50" x2="275" y2="50" stroke="rgba(15,23,42,0.3)" stroke-width="1.5" marker-end="url(#arrowME)"/>
+          <line x1="325" y1="50" x2="385" y2="50" stroke="rgba(15,23,42,0.3)" stroke-width="1.5" marker-end="url(#arrowME)"/>
+          <line x1="435" y1="50" x2="485" y2="50" stroke="rgba(15,23,42,0.3)" stroke-width="1.5" marker-end="url(#arrowME)"/>
 
           <!-- Outcome arrows -->
           <line x1="535" y1="50" x2="580" y2="30" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
@@ -132,43 +141,43 @@ import CTA from '../../components/sections/CTA.astro';
 
           <defs>
             <marker id="arrowME" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-              <path d="M0,0 L8,3 L0,6" fill="rgba(255,255,255,0.25)"/>
+              <path d="M0,0 L8,3 L0,6" fill="rgba(15,23,42,0.3)"/>
             </marker>
           </defs>
 
           <!-- MO Created -->
           <rect x="20" y="35" width="100" height="30" rx="6" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.5)" stroke-width="1.5"/>
-          <text x="70" y="54" fill="white" font-size="10" font-weight="600" text-anchor="middle">MO Created</text>
+          <text x="70" y="54" fill="#0F172A" font-size="10" font-weight="600" text-anchor="middle">MO Created</text>
 
           <!-- Diamond: Capacity? -->
           <g transform="translate(190,50)">
             <rect x="-25" y="-25" width="50" height="50" rx="4" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" transform="rotate(45)"/>
-            <text x="0" y="4" fill="#facc15" font-size="9" font-weight="500" text-anchor="middle">Capacity?</text>
+            <text x="0" y="4" fill="#b45309" font-size="9" font-weight="500" text-anchor="middle">Capacity?</text>
           </g>
 
           <!-- Diamond: Materials? -->
           <g transform="translate(300,50)">
             <rect x="-25" y="-25" width="50" height="50" rx="4" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" transform="rotate(45)"/>
-            <text x="0" y="4" fill="#facc15" font-size="9" font-weight="500" text-anchor="middle">Materials?</text>
+            <text x="0" y="4" fill="#b45309" font-size="9" font-weight="500" text-anchor="middle">Materials?</text>
           </g>
 
           <!-- Diamond: Urgency? -->
           <g transform="translate(410,50)">
             <rect x="-25" y="-25" width="50" height="50" rx="4" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" transform="rotate(45)"/>
-            <text x="0" y="4" fill="#facc15" font-size="9" font-weight="500" text-anchor="middle">Urgency?</text>
+            <text x="0" y="4" fill="#b45309" font-size="9" font-weight="500" text-anchor="middle">Urgency?</text>
           </g>
 
           <!-- Decision hub -->
           <circle cx="510" cy="50" r="25" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.4)" stroke-width="1.5"/>
-          <text x="510" y="46" fill="white" font-size="8" font-weight="600" text-anchor="middle">Decision</text>
-          <text x="510" y="56" fill="#9ca3af" font-size="7" text-anchor="middle">Agent</text>
+          <text x="510" y="46" fill="#0F172A" font-size="8" font-weight="600" text-anchor="middle">Decision</text>
+          <text x="510" y="56" fill="#475569" font-size="7" text-anchor="middle">Agent</text>
 
           <!-- Outcomes -->
           <rect x="585" y="18" width="70" height="22" rx="4" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.5)" stroke-width="1"/>
           <text x="620" y="33" fill="rgba(16,185,129,0.9)" font-size="10" font-weight="600" text-anchor="middle">Release</text>
 
           <rect x="585" y="39" width="70" height="22" rx="4" fill="rgba(250,204,21,0.1)" stroke="rgba(250,204,21,0.5)" stroke-width="1"/>
-          <text x="620" y="54" fill="#facc15" font-size="10" font-weight="600" text-anchor="middle">Split</text>
+          <text x="620" y="54" fill="#b45309" font-size="10" font-weight="600" text-anchor="middle">Split</text>
 
           <rect x="585" y="60" width="70" height="22" rx="4" fill="rgba(239,68,68,0.1)" stroke="rgba(239,68,68,0.5)" stroke-width="1"/>
           <text x="620" y="75" fill="rgba(239,68,68,0.9)" font-size="10" font-weight="600" text-anchor="middle">Defer</text>
@@ -194,16 +203,16 @@ import CTA from '../../components/sections/CTA.astro';
       </p>
 
       <div class="mt-6 mb-8 not-prose">
-        <svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-4" style="font-family: system-ui;">
+        <svg viewBox="0 0 600 200" xmlns="http://www.w3.org/2000/svg" class="w-full rounded-xl bg-white ring-1 ring-gray-200 p-4" style="font-family: system-ui;">
           <defs>
             <marker id="arrowQM" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-              <path d="M0,0 L8,3 L0,6" fill="rgba(255,255,255,0.25)"/>
+              <path d="M0,0 L8,3 L0,6" fill="rgba(15,23,42,0.3)"/>
             </marker>
           </defs>
 
           <!-- Flow arrows -->
-          <line x1="105" y1="55" x2="155" y2="55" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowQM)"/>
-          <line x1="310" y1="55" x2="350" y2="55" stroke="rgba(255,255,255,0.25)" stroke-width="1.5" marker-end="url(#arrowQM)"/>
+          <line x1="105" y1="55" x2="155" y2="55" stroke="rgba(15,23,42,0.3)" stroke-width="1.5" marker-end="url(#arrowQM)"/>
+          <line x1="310" y1="55" x2="350" y2="55" stroke="rgba(15,23,42,0.3)" stroke-width="1.5" marker-end="url(#arrowQM)"/>
 
           <!-- Quality Hold -->
           <rect x="15" y="38" width="90" height="34" rx="6" fill="rgba(239,68,68,0.1)" stroke="rgba(239,68,68,0.5)" stroke-width="1.5"/>
@@ -211,13 +220,13 @@ import CTA from '../../components/sections/CTA.astro';
 
           <!-- Agent Evaluates -->
           <rect x="160" y="30" width="150" height="50" rx="8" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.5)" stroke-width="1.5"/>
-          <text x="235" y="48" fill="white" font-size="11" font-weight="600" text-anchor="middle">Agent Evaluates</text>
+          <text x="235" y="48" fill="#0F172A" font-size="11" font-weight="600" text-anchor="middle">Agent Evaluates</text>
           <!-- Consideration factors -->
-          <text x="235" y="62" fill="#6b7280" font-size="8" text-anchor="middle">quality history / demand urgency / rework cost</text>
+          <text x="235" y="62" fill="#334155" font-size="8" text-anchor="middle">quality history / demand urgency / rework cost</text>
 
           <!-- Decision point -->
           <circle cx="370" cy="55" r="20" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.4)" stroke-width="1.5"/>
-          <text x="370" y="59" fill="#9ca3af" font-size="8" font-weight="500" text-anchor="middle">decide</text>
+          <text x="370" y="59" fill="#475569" font-size="8" font-weight="500" text-anchor="middle">decide</text>
 
           <!-- Branch lines -->
           <line x1="390" y1="55" x2="440" y2="25" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
@@ -236,7 +245,7 @@ import CTA from '../../components/sections/CTA.astro';
 
           <!-- Outcome: Rework -->
           <rect x="445" y="72" width="90" height="26" rx="5" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.5)" stroke-width="1"/>
-          <text x="490" y="89" fill="#facc15" font-size="11" font-weight="600" text-anchor="middle">Rework</text>
+          <text x="490" y="89" fill="#b45309" font-size="11" font-weight="600" text-anchor="middle">Rework</text>
 
           <!-- Outcome: Scrap -->
           <rect x="445" y="102" width="90" height="26" rx="5" fill="rgba(239,68,68,0.08)" stroke="rgba(239,68,68,0.4)" stroke-width="1"/>
@@ -248,11 +257,11 @@ import CTA from '../../components/sections/CTA.astro';
         </svg>
       </div>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Quality disposition is where AI delivers outsized returns in manufacturing. Automated accept/reject/rework decisions based on historical quality data and downstream demand reduce scrap costs by 15 to 25 percent while maintaining compliance."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Simon Jacobson</span>, VP Analyst, Gartner Manufacturing Strategy
-          <span class="ml-2 text-xs text-gray-600">(Gartner, 2024)</span>
+      <blockquote class="mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="text-base italic text-ink-700">"Quality disposition is where AI delivers outsized returns in manufacturing. Automated accept/reject/rework decisions based on historical quality data and downstream demand reduce scrap costs by 15 to 25 percent while maintaining compliance."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Simon Jacobson</span>, VP Analyst, Gartner Manufacturing Strategy
+          <span class="ml-2 text-xs text-ink-500">(Gartner, 2024)</span>
         </footer>
       </blockquote>
 
@@ -268,25 +277,25 @@ import CTA from '../../components/sections/CTA.astro';
       </p>
 
       <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">20-50%</div>
-          <p class="mt-2 text-sm text-gray-400">OEE improvement with AI-orchestrated production planning</p>
-          <p class="mt-1 text-xs text-gray-600">McKinsey Global Institute</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-700">20-50%</div>
+          <p class="mt-2 text-sm text-ink-700">OEE improvement with AI-orchestrated production planning</p>
+          <p class="mt-1 text-xs text-ink-500">McKinsey Global Institute</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">&lt;10ms</div>
-          <p class="mt-2 text-sm text-gray-400">MO release decision time including capacity and material checks</p>
-          <p class="mt-1 text-xs text-gray-600">Autonomy Platform Benchmark</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-700">&lt;10ms</div>
+          <p class="mt-2 text-sm text-ink-700">MO release decision time including capacity and material checks</p>
+          <p class="mt-1 text-xs text-ink-500">Autonomy Platform Benchmark</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">73%</div>
-          <p class="mt-2 text-sm text-gray-400">of mid-market manufacturers still rely on spreadsheets for production planning</p>
-          <p class="mt-1 text-xs text-gray-600">Gartner Supply Chain Survey, 2024</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-700">73%</div>
+          <p class="mt-2 text-sm text-ink-700">of mid-market manufacturers still rely on spreadsheets for production planning</p>
+          <p class="mt-1 text-xs text-ink-500">Gartner Supply Chain Survey, 2024</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">15-25%</div>
-          <p class="mt-2 text-sm text-gray-400">scrap cost reduction with AI-driven quality disposition</p>
-          <p class="mt-1 text-xs text-gray-600">Gartner Manufacturing Strategy</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-700">15-25%</div>
+          <p class="mt-2 text-sm text-ink-700">scrap cost reduction with AI-driven quality disposition</p>
+          <p class="mt-1 text-xs text-ink-500">Gartner Manufacturing Strategy</p>
         </div>
       </div>
 
@@ -296,9 +305,9 @@ import CTA from '../../components/sections/CTA.astro';
         <li>Exception worklist reduced from 800+ to under 20 items daily</li>
         <li>Planning cycle compressed from weekly to continuous</li>
         <li>Institutional knowledge captured and self-reinforcing</li>
-        <li>24/7 autonomous operation - agents handle the repetitive so planners focus on what matters</li>
+        <li>24/7 autonomous operation, agents handle the repetitive so planners focus on what matters</li>
       </ul>
-        <p class="mt-8 text-center text-sm italic text-gray-300/70">Agents handle the routine. Your team focuses on what matters.</p>
+      <p class="mt-8 text-center text-sm italic text-ink-600">Agents handle the routine. Your team focuses on what matters.</p>
     </div>
   </section>
 

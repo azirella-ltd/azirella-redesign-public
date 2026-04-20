@@ -2,17 +2,22 @@
 interface Props {
   class?: string;
   href?: string;
+  variant?: 'white' | 'alt';
 }
 
-const { class: className = '', href } = Astro.props;
+const { class: className = '', href, variant = 'white' } = Astro.props;
 const Tag = href ? 'a' : 'div';
+
+const base = variant === 'alt'
+  ? 'rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200 shadow-soft-sm transition-all duration-200'
+  : 'rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm transition-all duration-200';
 ---
 
 <Tag
   href={href}
   class:list={[
-    'rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08] transition-all duration-300',
-    href && 'hover:scale-[1.02] hover:bg-white/[0.06] hover:ring-primary-500/30 hover:shadow-glow',
+    base,
+    href && 'hover:ring-primary-400/60 hover:shadow-soft-lg hover:-translate-y-0.5',
     className,
   ]}
 >

@@ -5,23 +5,32 @@ import CTA from '../components/sections/CTA.astro';
 
 <PageLayout
   title="About Azirella"
-  description="Azirella is a Cyprus-based technology company building the Autonomy supply chain planning platform."
+  description="Azirella is a Cyprus-based technology company building Autonomy, the unified decision platform for supply chain, from demand to delivery."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl text-center">
-        <h1 class="text-4xl font-medium tracking-tight text-gray-300 sm:text-5xl">About Azirella</h1>
-        <p class="mt-6 text-lg text-gray-400">
-          We build Autonomy - the first purpose-built Decision Intelligence
-          platform for supply chain, where AI agents make decisions, not just
-          recommendations.
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">About us</p>
+        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">About Azirella</h1>
+        <p class="mt-4 text-lg text-ink-700 sm:text-xl">
+          We build Autonomy, the unified decision platform for supply chain.
+          One Decision Stream, demand to delivery.
+        </p>
+        <p class="mx-auto mt-6 max-w-2xl text-base text-ink-600">
+          Not a forecasting tool. Not a planning module. A single
+          <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">shared world model</a>
+          driving <a href="/domains" class="text-primary-600 hover:text-primary-700 font-medium">six decision domains</a>, with autonomous agents
+          operating under the <a href="/aiio" class="text-primary-600 hover:text-primary-700 font-medium">AIIO operating model</a>.
         </p>
       </div>
     </div>
   </section>
 
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+    <div class="container-narrow prose prose-lg max-w-none prose-headings:text-ink-900 prose-p:text-ink-700 prose-strong:text-ink-900 prose-a:text-primary-600 prose-a:no-underline hover:prose-a:text-primary-700 prose-li:text-ink-700">
       <h2>Our Thesis</h2>
       <p>
         Gartner designated Decision Intelligence "transformational" in the 2025
@@ -30,8 +39,8 @@ import CTA from '../components/sections/CTA.astro';
         "data-driven" to "decision-centric."
       </p>
       <p>
-        Supply chain planning is ripe for what Jordi Visser calls the
-        "agentic inversion" - the structural shift from human labor to machine
+        Supply chain is ripe for what Jordi Visser calls the
+        "agentic inversion", the structural shift from human labor to machine
         execution. Not automation (the same tasks, faster) but inversion:
         agents own decisions by default, humans provide governance.
       </p>
@@ -67,83 +76,86 @@ import CTA from '../components/sections/CTA.astro';
           </defs>
 
           <!-- Stage 1: Decision Support -->
-          <rect x="10" y="30" width="150" height="80" rx="12" fill="rgba(55,65,81,1)" stroke="rgba(107,114,128,1)" stroke-width="1.5"/>
-          <text x="85" y="62" text-anchor="middle" fill="white" font-size="13" font-weight="600">Decision Support</text>
-          <text x="85" y="82" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="10">Human in the loop</text>
+          <rect x="10" y="30" width="150" height="80" rx="12" fill="#F1F5F9" stroke="rgba(100,116,139,1)" stroke-width="1.5"/>
+          <text x="85" y="62" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="600">Decision Support</text>
+          <text x="85" y="82" text-anchor="middle" fill="#475569" font-size="10">Human in the loop</text>
 
           <!-- Arrow 1→2 -->
           <line x1="165" y1="70" x2="230" y2="70" stroke="url(#arrowGrad1)" stroke-width="2" marker-end="url(#ah1)"/>
-          <text x="198" y="54" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="8">Overrides =</text>
-          <text x="198" y="65" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="8">training signal</text>
+          <text x="198" y="54" text-anchor="middle" fill="#475569" font-size="8">Overrides =</text>
+          <text x="198" y="65" text-anchor="middle" fill="#475569" font-size="8">training signal</text>
 
           <!-- Stage 2: Decision Augmentation -->
-          <rect x="237" y="30" width="170" height="80" rx="12" fill="rgba(88,28,135,0.45)" stroke="rgba(168,85,247,1)" stroke-width="1.5"/>
-          <text x="322" y="62" text-anchor="middle" fill="rgba(168,85,247,1)" font-size="13" font-weight="600">Decision Augmentation</text>
-          <text x="322" y="82" text-anchor="middle" fill="rgba(196,148,255,1)" font-size="10">Human on the loop</text>
+          <rect x="237" y="30" width="170" height="80" rx="12" fill="rgba(168,85,247,0.12)" stroke="rgba(168,85,247,1)" stroke-width="1.5"/>
+          <text x="322" y="62" text-anchor="middle" fill="rgba(124,58,237,1)" font-size="13" font-weight="600">Decision Augmentation</text>
+          <text x="322" y="82" text-anchor="middle" fill="rgba(124,58,237,0.8)" font-size="10">Human on the loop</text>
 
           <!-- Arrow 2→3 -->
           <line x1="412" y1="70" x2="480" y2="70" stroke="url(#arrowGrad2)" stroke-width="2" marker-end="url(#ah2)"/>
-          <text x="446" y="54" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="8">Measured quality</text>
-          <text x="446" y="65" text-anchor="middle" fill="rgba(156,163,175,1)" font-size="8">governs expansion</text>
+          <text x="446" y="54" text-anchor="middle" fill="#475569" font-size="8">Measured quality</text>
+          <text x="446" y="65" text-anchor="middle" fill="#475569" font-size="8">governs expansion</text>
 
           <!-- Stage 3: Decision Automation -->
-          <rect x="487" y="30" width="165" height="80" rx="12" fill="rgba(113,63,18,0.35)" stroke="rgba(250,204,21,1)" stroke-width="1.5"/>
-          <text x="570" y="62" text-anchor="middle" fill="rgba(250,204,21,1)" font-size="13" font-weight="600">Decision Automation</text>
-          <text x="570" y="82" text-anchor="middle" fill="rgba(253,224,113,1)" font-size="10">Human out of the loop</text>
+          <rect x="487" y="30" width="165" height="80" rx="12" fill="rgba(212,160,23,0.12)" stroke="rgba(212,160,23,1)" stroke-width="1.5"/>
+          <text x="570" y="62" text-anchor="middle" fill="rgba(180,83,9,1)" font-size="13" font-weight="600">Decision Automation</text>
+          <text x="570" y="82" text-anchor="middle" fill="rgba(180,83,9,0.85)" font-size="10">Human out of the loop</text>
 
           <!-- Self-reinforcing loop arrow (curved from stage 3 back toward middle) -->
-          <path d="M530,112 Q530,135 400,135 Q270,135 270,112" fill="none" stroke="rgba(16,185,129,1)" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#ah3)"/>
-          <text x="400" y="132" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="8.5" font-weight="500">Self-reinforcing loop</text>
+          <path d="M530,112 Q530,135 400,135 Q270,135 270,112" fill="none" stroke="rgba(5,150,105,1)" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#ah3)"/>
+          <text x="400" y="132" text-anchor="middle" fill="rgba(5,150,105,1)" font-size="8.5" font-weight="500">Self-reinforcing loop</text>
         </svg>
       </div>
 
-      <h2 class="mt-16 text-2xl font-semibold text-white">Your Role Evolves — It Doesn't Disappear</h2>
-      <p class="mt-4 text-gray-300 leading-relaxed">
+      <h2 class="mt-16 text-2xl font-semibold text-ink-900">Your Role Evolves, It Doesn't Disappear</h2>
+      <p class="mt-4 text-ink-700 leading-relaxed">
         The most common question we hear: "Will AI replace supply chain planners?" The answer
-        is no — but it will transform what planning means. Today, planners spend the majority of
+        is no, but it will transform what planning means. Today, planners spend the majority of
         their time on exception processing, data gathering, and reconciliation across systems.
         That's not planning. That's administration.
       </p>
-      <p class="mt-4 text-gray-300 leading-relaxed">
+      <p class="mt-4 text-ink-700 leading-relaxed">
         With Autonomy, the administrative burden shifts to agents. What remains is the work
         that only humans can do: setting strategic direction, exercising judgment on edge cases,
-        coaching teams, and building <a href="/autonomy/experiential-knowledge" class="text-primary-400/80 hover:text-primary-300">Experiential Knowledge</a> — the behavioral
+        coaching teams, and building <a href="/autonomy/experiential-knowledge" class="text-primary-600 hover:text-primary-700">Experiential Knowledge</a>, the behavioral
         expertise that makes the entire system smarter. Every override you make captures a pattern.
-        Your expertise doesn't just solve today's problem — it prevents tomorrow's.
+        Your expertise doesn't just solve today's problem, it prevents tomorrow's.
       </p>
-      <p class="mt-4 text-gray-300 leading-relaxed">
+      <p class="mt-4 text-ink-700 leading-relaxed">
         The planner of the future is a decision governor, not an exception processor. They
         manage a portfolio of AI agents the way a fund manager manages a portfolio of
-        investments — setting guardrails, monitoring performance, and intervening where
+        investments, setting guardrails, monitoring performance, and intervening where
         human judgment adds measurable value.
       </p>
-      <p class="mt-4 text-gray-300 leading-relaxed italic">
+      <p class="mt-4 text-ink-700 leading-relaxed italic">
         The planner's role inverts: from a doer of tasks to a manager of decisions.
       </p>
-      <p class="mt-6 text-center text-sm italic text-gray-300/70">Agents do the laborious work. You do the creative work.</p>
-        <p class="mt-6 text-center text-sm italic text-primary-400/70">Remember: Velocity creates value.</p>
+      <p class="mt-6 text-center text-sm italic text-ink-600">Agents do the laborious work. You do the creative work.</p>
+        <p class="mt-6 text-center text-sm italic text-primary-600">Remember: Velocity creates value.</p>
 
       <p>
         And unlike human planners, agents never sleep, never take holidays, and
         never need a lunch break. They handle the repetitive, the mundane, and
-        the time-sensitive around the clock - freeing your team to focus on
+        the time-sensitive around the clock, freeing your team to focus on
         the truly impactful decisions that require human creativity and judgment.
         Through reinforcement learning, every decision-outcome pair makes the
         agents better. Your supply chain improves not just during business hours,
-        but continuously - 168 hours a week, not 40.
+        but continuously, 168 hours a week, not 40.
       </p>
 
       <h2>Our Approach</h2>
       <p>
-        We are not building another forecasting tool or dashboard. We are
-        building the first purpose-built Decision Intelligence platform
-        for supply chain - implementing Gartner's full DI lifecycle natively.
+        Autonomy is a unified decision platform, not a collection of planning modules.
+        One <a href="/platform/world-model">shared world model</a> represents demand, supply,
+        inventory, capacity, and the network itself. Every <a href="/domains">decision domain</a>
+       , portfolio, demand-shaping, supply, production, transport, warehouse, reads
+        and writes the same state, so expansion is a policy upgrade rather than an
+        integration project.
       </p>
       <ul>
         <li>
           <strong>Decisions as digital assets.</strong> Every recurring
           decision is a trackable asset with defined inputs, logic, ownership,
-          and measured outcomes - not an implicit output of a planning run.
+          and measured outcomes, not an implicit output of a planning run.
         </li>
         <li>
           <strong>Full decision lifecycle.</strong> Model, orchestrate,
@@ -166,18 +178,18 @@ import CTA from '../components/sections/CTA.astro';
       <p>
         Azirella Ltd is incorporated in Cyprus. We build the Autonomy platform
         for mid-market manufacturers, distributors, and retailers who need
-        enterprise-grade supply chain planning without the enterprise-grade
+        enterprise-grade decision intelligence without the enterprise-grade
         price tag and implementation timeline.
       </p>
     </div>
   </section>
 
   <!-- Leadership -->
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="mx-auto max-w-3xl text-center">
-        <h2 class="text-3xl font-medium tracking-tight text-gray-300">Leadership</h2>
-        <p class="mt-4 text-lg text-gray-400">
+        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">Leadership</h2>
+        <p class="mt-4 text-lg text-ink-700">
           Domain expertise meets autonomous engineering.
         </p>
       </div>
@@ -185,28 +197,28 @@ import CTA from '../components/sections/CTA.astro';
       <div class="mx-auto mt-12 max-w-4xl grid gap-8 lg:grid-cols-2">
 
         <!-- Trevor Miles - CEO -->
-        <div class="rounded-xl bg-white/[0.04] p-8 ring-1 ring-white/[0.08]">
+        <div class="rounded-2xl bg-surface-50 p-8 ring-1 ring-gray-200">
           <div class="flex items-center gap-4">
-            <div class="flex h-14 w-14 items-center justify-center rounded-full bg-primary-500/20 text-xl font-bold text-primary-400">TM</div>
+            <div class="flex h-14 w-14 items-center justify-center rounded-full bg-primary-600/10 text-xl font-bold text-primary-700">TM</div>
             <div>
-              <h3 class="text-xl font-bold text-white">Trevor Miles</h3>
-              <p class="text-sm text-primary-400">CEO &amp; Founder</p>
+              <h3 class="text-xl font-semibold text-ink-900">Trevor Miles</h3>
+              <p class="text-sm text-primary-600">CEO &amp; Founder</p>
             </div>
           </div>
-          <p class="mt-4 text-sm leading-relaxed text-gray-400">
-            Trevor has spent 30+ years at the frontier of supply chain planning technology. He was VP of Thought Leadership at <strong class="text-white">Kinaxis</strong>, where he coined the terms "Concurrent Planning" and "Network Planner" and shaped the company's market positioning for RapidResponse. Before Kinaxis, he held sales, strategy, and consulting roles at <strong class="text-white">i2 Technologies</strong>, working with global leaders including Continental, Volkswagen, Nokia, and Thomson.
+          <p class="mt-4 text-sm leading-relaxed text-ink-700">
+            Trevor has spent 30+ years at the frontier of supply chain planning technology. He was VP of Thought Leadership at <strong class="text-ink-900">Kinaxis</strong>, where he coined the terms "Concurrent Planning" and "Network Planner" and shaped the company's market positioning for RapidResponse. Before Kinaxis, he held sales, strategy, and consulting roles at <strong class="text-ink-900">i2 Technologies</strong>, working with global leaders including Continental, Volkswagen, Nokia, and Thomson.
           </p>
-          <p class="mt-3 text-sm leading-relaxed text-gray-400">
-            Most recently Chief Strategy Officer at <strong class="text-white">Daybreak</strong> (formerly Noodle.ai), Trevor has consistently challenged the status quo in supply chain, advocating for probabilistic planning, AI-native architectures, and the shift from data-driven to decision-centric operations.
+          <p class="mt-3 text-sm leading-relaxed text-ink-700">
+            Most recently Chief Strategy Officer at <strong class="text-ink-900">Daybreak</strong> (formerly Noodle.ai), Trevor has consistently challenged the status quo in supply chain, advocating for probabilistic planning, AI-native architectures, and the shift from data-driven to decision-centric operations.
           </p>
-          <p class="mt-3 text-sm leading-relaxed text-gray-400">
-            Trevor holds a <strong class="text-white">PhD (ABD) in Industrial Engineering &amp; Management Science</strong> from Penn State University, with a research focus on Optimization Theory. He also holds an MSc in Chemical Engineering from the University of the Witwatersrand. He has lived and worked across Canada, the United States, Europe, and Africa.
+          <p class="mt-3 text-sm leading-relaxed text-ink-700">
+            Trevor holds a <strong class="text-ink-900">PhD (ABD) in Industrial Engineering &amp; Management Science</strong> from Penn State University, with a research focus on Optimization Theory. He also holds an MSc in Chemical Engineering from the University of the Witwatersrand. He has lived and worked across Canada, the United States, Europe, and Africa.
           </p>
-          <p class="mt-3 text-sm leading-relaxed text-gray-400">
+          <p class="mt-3 text-sm leading-relaxed text-ink-700">
             At Azirella, Trevor sets the vision, strategy, and messaging: translating three decades of supply chain domain expertise into the architecture and go-to-market for Autonomy. His conviction is simple: the planning function is overdue for inversion, and the technology to deliver it finally exists.
           </p>
           <div class="mt-5 flex items-center gap-3">
-            <a href="https://www.linkedin.com/in/milesahead/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 rounded-lg bg-white/[0.06] px-3 py-1.5 text-xs font-medium text-gray-300 hover:bg-white/[0.1] hover:text-white transition-colors">
+            <a href="https://www.linkedin.com/in/milesahead/" target="_blank" rel="noopener" class="inline-flex items-center gap-1.5 rounded-lg bg-white px-3 py-1.5 text-xs font-medium text-ink-700 ring-1 ring-gray-300 shadow-soft-sm hover:text-ink-900 hover:bg-surface-50 transition-colors">
               <svg class="h-3.5 w-3.5" fill="currentColor" viewBox="0 0 24 24"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433a2.062 2.062 0 01-2.063-2.065 2.064 2.064 0 112.063 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
               LinkedIn
             </a>

@@ -6,39 +6,44 @@ import PageLayout from '../layouts/PageLayout.astro';
   title="Try the Demo"
   description="Explore the Autonomy platform with a live demo. See how AI agents make supply chain decisions in real-time."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl text-center">
-        <h1 class="text-3xl font-medium tracking-tight text-gray-300 sm:text-4xl">Try the Live Demo</h1>
-        <p class="mt-6 text-lg text-gray-400">
-          You'll be logged in as a senior executive (CEO) viewing a live food distribution
-          supply chain. AI agents are actively making decisions across the network.
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Try it live</p>
+        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">See the Decision Stream in action</h1>
+        <p class="mt-4 text-lg text-ink-700 sm:text-xl">
+          Sign in as a senior executive (CEO) viewing a live food distribution supply chain.
+          Autonomous agents are making decisions across the network right now, and surfacing
+          the ones that benefit most from your judgment.
         </p>
 
-        <div class="mt-6 mx-auto max-w-2xl text-left space-y-3">
+        <div class="mt-8 mx-auto max-w-2xl text-left space-y-3">
           <div class="flex items-start gap-3">
-            <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-[10px] font-bold text-blue-400">1</span>
-            <p class="text-sm text-gray-400"><strong class="text-gray-300">Executive Strategy Briefing</strong> — your landing page. An AI-generated briefing surfaces what changed, flags governance issues, and recommends where your attention will have the most impact.</p>
+            <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-600/10 text-[10px] font-bold text-primary-700">1</span>
+            <p class="text-sm text-ink-700"><strong class="text-ink-900">Executive Strategy Briefing</strong>, your landing page. An AI-generated briefing surfaces what changed, flags governance issues, and recommends where your attention will have the most impact.</p>
           </div>
           <div class="flex items-start gap-3">
-            <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-[10px] font-bold text-primary-400">2</span>
-            <p class="text-sm text-gray-400"><strong class="text-gray-300">Decision Stream</strong> — click the tab to see every decision agents have made, scored by urgency and likelihood. Expand any decision to explore the agent's reasoning, alternatives considered, and financial impact.</p>
+            <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-primary-600/10 text-[10px] font-bold text-primary-700">2</span>
+            <p class="text-sm text-ink-700"><strong class="text-ink-900">Decision Stream</strong>, every decision agents have made, scored by urgency × likelihood. Expand any row to inspect the agent's reasoning, alternatives considered, and financial impact.</p>
           </div>
           <div class="flex items-start gap-3">
-            <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-500/20 text-[10px] font-bold text-accent-400">3</span>
-            <p class="text-sm text-gray-400"><strong class="text-gray-300">Azirella Assistant</strong> — use the chat panel to ask questions about the supply chain in natural language. Ask what to focus on, drill into a metric, or explore a specific decision.</p>
+            <span class="mt-1 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-600/10 text-[10px] font-bold text-accent-700">3</span>
+            <p class="text-sm text-ink-700"><strong class="text-ink-900">Azirella Assistant</strong>, ask questions in natural language. Drill into a metric, explore a decision, or issue a directive from the chat panel.</p>
           </div>
-          <p class="text-xs text-gray-500 italic text-center pt-2">
-            As an executive viewer, you can inspect and explore everything but cannot override decisions — that's reserved for planners in their operational role.
+          <p class="text-xs text-ink-500 italic text-center pt-2">
+            As an executive viewer you can inspect and explore everything but cannot override, that's reserved for planners in their operational role.
           </p>
         </div>
 
         <!-- Demo preview screenshot -->
         <div class="relative mt-10 mx-auto max-w-[75%]">
-          <div class="overflow-hidden rounded-2xl ring-1 ring-white/[0.08] shadow-glow-lg">
+          <div class="overflow-hidden rounded-2xl ring-1 ring-gray-200 shadow-soft-xl">
             <img
               src="/images/screenshots/DemoPreview.png"
-              alt="Autonomy Executive Strategy Briefing — AI-generated insights for supply chain leadership"
+              alt="Autonomy Executive Strategy Briefing, AI-generated insights for supply chain leadership"
               class="w-full"
             />
           </div>
@@ -46,135 +51,135 @@ import PageLayout from '../layouts/PageLayout.astro';
         </div>
 
         <!-- Step 1: Email check -->
-        <div id="email-gate" class="mt-8 mx-auto max-w-md">
-          <p class="text-sm text-gray-500 mb-4">Enter your email to get started</p>
+        <div id="email-gate" class="mt-10 mx-auto max-w-md">
+          <p class="text-sm text-ink-600 mb-4">Enter your email to get started</p>
           <form id="email-check-form" class="flex gap-2">
             <input type="email" id="demo-email" placeholder="you@company.com" required
-              class="flex-1 rounded-lg border bg-white/[0.04] border-white/[0.1] px-4 py-3 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+              class="flex-1 rounded-lg bg-white ring-1 ring-gray-300 px-4 py-3 text-sm text-ink-900 placeholder:text-ink-500 focus:outline-none focus:ring-2 focus:ring-primary-500" />
             <button type="submit" id="email-check-btn"
-              class="rounded-lg bg-primary-600 px-6 py-3 text-sm font-semibold text-white shadow-lg transition-all hover:bg-primary-500">
+              class="rounded-lg bg-primary-600 px-6 py-3 text-sm font-semibold text-white shadow-soft transition-all hover:bg-primary-500">
               Continue
             </button>
           </form>
-          <p id="email-status" class="mt-2 text-xs text-gray-600"></p>
+          <p id="email-status" class="mt-2 text-xs text-ink-500"></p>
         </div>
 
-        <!-- Step 2: First-time user — collect details -->
+        <!-- Step 2: First-time user, collect details -->
         <div id="first-time-gate" class="mt-8 mx-auto max-w-md hidden">
-          <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08] text-left">
-            <h3 class="text-sm font-semibold text-primary-300">Welcome! Tell us a bit about yourself</h3>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm text-left">
+            <h3 class="text-sm font-semibold text-primary-700">Welcome! Tell us a bit about yourself</h3>
             <form id="registration-form" class="mt-4 space-y-3">
               <input type="hidden" id="reg-email" name="email" />
               <div class="grid grid-cols-2 gap-3">
                 <div>
-                  <label class="block text-xs text-gray-500 mb-1">Name</label>
+                  <label class="block text-xs text-ink-700 mb-1">Name</label>
                   <input type="text" name="name" required
-                    class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+                    class="w-full rounded-lg bg-white ring-1 ring-gray-300 px-3 py-2 text-sm text-ink-900 placeholder:text-ink-500 focus:outline-none focus:ring-2 focus:ring-primary-500" />
                 </div>
                 <div>
-                  <label class="block text-xs text-gray-500 mb-1">Company</label>
+                  <label class="block text-xs text-ink-700 mb-1">Company</label>
                   <input type="text" name="company" required
-                    class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+                    class="w-full rounded-lg bg-white ring-1 ring-gray-300 px-3 py-2 text-sm text-ink-900 placeholder:text-ink-500 focus:outline-none focus:ring-2 focus:ring-primary-500" />
                 </div>
               </div>
               <div>
-                <label class="block text-xs text-gray-500 mb-1">Role</label>
+                <label class="block text-xs text-ink-700 mb-1">Role</label>
                 <input type="text" name="role" placeholder="e.g. VP Supply Chain"
-                  class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+                  class="w-full rounded-lg bg-white ring-1 ring-gray-300 px-3 py-2 text-sm text-ink-900 placeholder:text-ink-500 focus:outline-none focus:ring-2 focus:ring-primary-500" />
               </div>
               <button type="submit" id="reg-submit"
-                class="w-full rounded-lg bg-primary-600 px-4 py-3 text-sm font-semibold text-white shadow-lg transition-all hover:bg-primary-500">
+                class="w-full rounded-lg bg-primary-600 px-4 py-3 text-sm font-semibold text-white shadow-soft transition-all hover:bg-primary-500">
                 Continue to Demo Guide
               </button>
             </form>
           </div>
         </div>
 
-        <!-- Returning user — launch directly -->
+        <!-- Returning user, launch directly -->
         <div id="returning-gate" class="mt-8 mx-auto max-w-md hidden">
-          <div class="rounded-xl bg-green-500/5 p-6 ring-1 ring-green-500/20 text-center">
-            <p class="text-sm text-gray-400">Welcome back, <span id="returning-name" class="font-semibold text-white"></span>!</p>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-emerald-200 shadow-soft-sm text-center">
+            <p class="text-sm text-ink-700">Welcome back, <span id="returning-name" class="font-semibold text-ink-900"></span>!</p>
             <div class="mt-4">
               <a id="returning-launch"
                 href="https://demo.azirella.com/api/v1/auth/demo-token-redirect"
                 target="_blank" rel="noopener noreferrer"
-                class="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-8 py-4 text-lg font-semibold text-white shadow-lg transition-all hover:bg-primary-500 hover:shadow-xl">
+                class="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-8 py-4 text-lg font-semibold text-white shadow-soft-lg transition-all hover:bg-primary-500">
                 Launch Demo
                 <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" /></svg>
               </a>
             </div>
-            <p class="mt-3 text-xs text-gray-600">30-minute session. Opens in a new tab.</p>
+            <p class="mt-3 text-xs text-ink-500">30-minute session. Opens in a new tab.</p>
           </div>
         </div>
 
-        <!-- Capacity full — queue message -->
+        <!-- Capacity full, queue message -->
         <div id="queue-gate" class="mt-8 mx-auto max-w-md hidden">
-          <div class="rounded-xl bg-amber-500/5 p-6 ring-1 ring-amber-500/20 text-center">
-            <div class="text-2xl font-bold text-amber-400" id="queue-position">Queue Position: 1</div>
-            <p class="mt-2 text-sm text-gray-400">
+          <div class="rounded-xl bg-white p-6 ring-1 ring-amber-200 shadow-soft-sm text-center">
+            <div class="text-2xl font-bold text-amber-700" id="queue-position">Queue Position: 1</div>
+            <p class="mt-2 text-sm text-ink-700">
               The demo is currently at capacity (<span id="queue-active">10</span>/10 users).
             </p>
-            <p class="mt-1 text-sm text-gray-400">
-              Estimated wait: <span id="queue-wait" class="font-semibold text-amber-300">~5 minutes</span>
+            <p class="mt-1 text-sm text-ink-700">
+              Estimated wait: <span id="queue-wait" class="font-semibold text-amber-700">~5 minutes</span>
             </p>
-            <p class="mt-4 text-xs text-gray-500">This page will automatically redirect when a slot opens.</p>
+            <p class="mt-4 text-xs text-ink-500">This page will automatically redirect when a slot opens.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Demo Guide — shown for first-time users after registration -->
+  <!-- Demo Guide, shown for first-time users after registration -->
   <section id="demo-guide" class="hidden">
 
     <!-- What You'll See -->
     <div class="section-padding bg-surface-50">
       <div class="container-wide">
         <div class="mx-auto max-w-3xl">
-          <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">Your Demo Access</h2>
-          <p class="mt-4 text-gray-400">
-            The demo uses the <strong class="text-gray-300">Food Distribution Network</strong> supply chain — a
-            multi-site food distributor with regional DCs, suppliers, and retail customers. AI agents have been
+          <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">Your Demo Access</h2>
+          <p class="mt-4 text-ink-700">
+            The demo uses the <strong class="text-ink-900">Food Distribution Network</strong> supply chain, a
+            multi-site food distributor with regional DCs, suppliers, and retail customers. Autonomous agents have been
             trained on this network and are actively making decisions.
           </p>
-          <p class="mt-3 text-gray-400">
-            You'll have <strong class="text-gray-300">executive-level view access</strong> — you can
-            inspect every decision, explore the reasoning, and see the full agent conversation. You
-            can use Azirella Assistant to issue directives and ask questions.
+          <p class="mt-3 text-ink-700">
+            You'll have <strong class="text-ink-900">executive-level view access</strong>, you can
+            inspect every decision, explore the reasoning, and see the full agent conversation. Use
+            Azirella Assistant to issue directives and ask questions.
           </p>
 
           <div class="mt-8 space-y-4">
-            <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-              <div class="text-sm font-semibold text-primary-300">Decision Stream</div>
-              <p class="mt-2 text-sm text-gray-400">
-                Your landing page. All agent decisions surfaced and scored by urgency and likelihood.
-                High-urgency decisions where the agent is less confident appear at the top — these are
+            <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+              <div class="text-sm font-semibold text-primary-700">Decision Stream</div>
+              <p class="mt-2 text-sm text-ink-700">
+                Your landing page. All agent decisions surfaced and scored by urgency × likelihood.
+                High-urgency decisions where the agent is less confident appear at the top, these are
                 the ones that benefit most from human judgment.
               </p>
             </div>
 
-            <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-              <div class="text-sm font-semibold text-accent-400">Azirella Assistant</div>
-              <p class="mt-2 text-sm text-gray-400">
+            <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+              <div class="text-sm font-semibold text-accent-700">Azirella Assistant</div>
+              <p class="mt-2 text-sm text-ink-700">
                 The prompt bar at the top of every page. Type natural language directives or questions.
                 The system parses your intent, checks authority boundaries, generates strategies, and
-                executes — all in seconds.
+                executes, all in seconds.
               </p>
             </div>
 
-            <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-              <div class="text-sm font-semibold text-green-400">Supply Chain Network</div>
-              <p class="mt-2 text-sm text-gray-400">
-                An interactive visualization of the entire network — suppliers, plants, distribution
-                centers, and customers — with material flows, inventory positions, and agent activity.
+            <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+              <div class="text-sm font-semibold text-emerald-700">Supply Chain Network</div>
+              <p class="mt-2 text-sm text-ink-700">
+                An interactive visualization of the entire network, suppliers, plants, distribution
+                centers, and customers, with material flows, inventory positions, and agent activity.
               </p>
             </div>
 
-            <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-              <div class="text-sm font-semibold text-blue-400">Agent Worklists</div>
-              <p class="mt-2 text-sm text-gray-400">
+            <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+              <div class="text-sm font-semibold text-blue-700">Agent Worklists</div>
+              <p class="mt-2 text-sm text-ink-700">
                 Each agent type has a worklist showing its pending decisions, confidence levels, and
-                recommended actions. Review, approve, or override any decision.
+                recommended actions. Review, inspect, or override any decision.
               </p>
             </div>
           </div>
@@ -183,39 +188,39 @@ import PageLayout from '../layouts/PageLayout.astro';
     </div>
 
     <!-- Things to Try -->
-    <div class="section-padding bg-surface">
+    <div class="section-padding bg-white">
       <div class="container-wide">
         <div class="mx-auto max-w-3xl">
-          <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">Things to Try</h2>
-          <p class="mt-4 text-gray-400">
-            Use the <strong class="text-gray-300">Azirella Assistant</strong> bar to type any of these
+          <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">Things to Try</h2>
+          <p class="mt-4 text-ink-700">
+            Use the <strong class="text-ink-900">Azirella Assistant</strong> bar to type any of these
             prompts. Watch how the system parses your intent, generates strategies, negotiates
-            across agent boundaries, and executes — all in real-time.
+            across agent boundaries, and executes, all in real time.
           </p>
 
           <div class="mt-8 space-y-6">
             <div>
-              <div class="text-xs font-semibold uppercase tracking-wider text-primary-400">Rush Order</div>
-              <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-                <p class="text-sm italic text-gray-300">
-                  "Bigmart just called — they need 500 units of Chicken Breast IQF delivered to the
+              <div class="text-xs font-semibold uppercase tracking-wider text-primary-700">Rush Order</div>
+              <div class="mt-2 rounded-lg bg-surface-50 p-4 ring-1 ring-gray-200">
+                <p class="text-sm italic text-ink-800">
+                  "Bigmart just called, they need 500 units of Chicken Breast IQF delivered to the
                   Southwest region in 2 days. This is a new contract we can't lose."
                 </p>
-                <p class="mt-2 text-xs text-gray-500">
+                <p class="mt-2 text-xs text-ink-500">
                   Watch the system check inventory across DCs, generate resolution strategies,
-                  and coordinate rebalancing — all in about 15 seconds.
+                  and coordinate rebalancing, all in about 15 seconds.
                 </p>
               </div>
             </div>
 
             <div>
-              <div class="text-xs font-semibold uppercase tracking-wider text-red-400">Supply Disruption</div>
-              <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-                <p class="text-sm italic text-gray-300">
+              <div class="text-xs font-semibold uppercase tracking-wider text-red-700">Supply Disruption</div>
+              <div class="mt-2 rounded-lg bg-surface-50 p-4 ring-1 ring-gray-200">
+                <p class="text-sm italic text-ink-800">
                   "Our frozen protein supplier just notified us that all open POs are delayed by
                   7 days due to a refrigeration failure at their facility."
                 </p>
-                <p class="mt-2 text-xs text-gray-500">
+                <p class="mt-2 text-xs text-ink-500">
                   See how the system propagates the disruption across the network and coordinates
                   a multi-agent response.
                 </p>
@@ -223,9 +228,9 @@ import PageLayout from '../layouts/PageLayout.astro';
             </div>
 
             <div>
-              <div class="text-xs font-semibold uppercase tracking-wider text-amber-400">Demand Spike</div>
-              <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-                <p class="text-sm italic text-gray-300">
+              <div class="text-xs font-semibold uppercase tracking-wider text-amber-700">Demand Spike</div>
+              <div class="mt-2 rounded-lg bg-surface-50 p-4 ring-1 ring-gray-200">
+                <p class="text-sm italic text-ink-800">
                   "Summer grilling season demand will be 30% above forecast for the next 6 weeks
                   across all regions. Adjust forecasts and increase buffer levels."
                 </p>
@@ -233,9 +238,9 @@ import PageLayout from '../layouts/PageLayout.astro';
             </div>
 
             <div>
-              <div class="text-xs font-semibold uppercase tracking-wider text-purple-400">Executive Directive</div>
-              <div class="mt-2 rounded-lg bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-                <p class="text-sm italic text-gray-300">
+              <div class="text-xs font-semibold uppercase tracking-wider text-primary-700">Executive Directive</div>
+              <div class="mt-2 rounded-lg bg-surface-50 p-4 ring-1 ring-gray-200">
+                <p class="text-sm italic text-ink-800">
                   "The CFO wants a 15% reduction in inventory holding cost across all DCs
                   over the next quarter."
                 </p>
@@ -243,16 +248,16 @@ import PageLayout from '../layouts/PageLayout.astro';
             </div>
 
             <div>
-              <div class="text-xs font-semibold uppercase tracking-wider text-green-400">Quick Questions</div>
+              <div class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Quick Questions</div>
               <div class="mt-2 space-y-2">
-                <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
-                  <p class="text-sm italic text-gray-300">"Show me all pending rebalancing decisions"</p>
+                <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
+                  <p class="text-sm italic text-ink-800">"Show me all pending rebalancing decisions"</p>
                 </div>
-                <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
-                  <p class="text-sm italic text-gray-300">"What's our inventory position on Chicken Breast IQF?"</p>
+                <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
+                  <p class="text-sm italic text-ink-800">"What's our inventory position on Chicken Breast IQF?"</p>
                 </div>
-                <div class="rounded-lg bg-white/[0.04] px-4 py-2 ring-1 ring-white/[0.08]">
-                  <p class="text-sm italic text-gray-300">"Any overdue POs?"</p>
+                <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
+                  <p class="text-sm italic text-ink-800">"Any overdue POs?"</p>
                 </div>
               </div>
             </div>
@@ -265,41 +270,41 @@ import PageLayout from '../layouts/PageLayout.astro';
     <div class="section-padding bg-surface-50">
       <div class="container-wide">
         <div class="mx-auto max-w-3xl">
-          <h2 class="text-xl font-medium text-gray-300 sm:text-2xl">What to Look For</h2>
+          <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">What to Look For</h2>
           <div class="mt-6 space-y-4">
             <div class="flex items-start gap-3">
-              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">1</span>
+              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-600/10 text-xs font-bold text-primary-700">1</span>
               <div>
-                <div class="text-sm font-medium text-gray-300">Speed</div>
-                <p class="text-sm text-gray-400">From natural language to executed cross-functional decision in ~15 seconds. Compare that to 3-5 days of meetings in traditional planning.</p>
+                <div class="text-sm font-semibold text-ink-900">Speed</div>
+                <p class="text-sm text-ink-700">From natural language to executed cross-functional decision in ~15 seconds. Compare that to 3-5 days of meetings in traditional planning.</p>
               </div>
             </div>
             <div class="flex items-start gap-3">
-              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">2</span>
+              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-600/10 text-xs font-bold text-primary-700">2</span>
               <div>
-                <div class="text-sm font-medium text-gray-300">Transparency</div>
-                <p class="text-sm text-gray-400">Every decision shows the alternatives considered, the agent-to-agent negotiation, and why this option was selected.</p>
+                <div class="text-sm font-semibold text-ink-900">Transparency</div>
+                <p class="text-sm text-ink-700">Every decision shows the alternatives considered, the agent-to-agent negotiation, and why this option was selected.</p>
               </div>
             </div>
             <div class="flex items-start gap-3">
-              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">3</span>
+              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-600/10 text-xs font-bold text-primary-700">3</span>
               <div>
-                <div class="text-sm font-medium text-gray-300">Authority Boundaries</div>
-                <p class="text-sm text-gray-400">Notice which actions execute immediately vs. which require agent-to-agent authorization. The system respects organizational roles.</p>
+                <div class="text-sm font-semibold text-ink-900">Authority Boundaries</div>
+                <p class="text-sm text-ink-700">Notice which actions execute immediately vs. which require agent-to-agent authorization. The system respects organizational roles.</p>
               </div>
             </div>
             <div class="flex items-start gap-3">
-              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">4</span>
+              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-600/10 text-xs font-bold text-primary-700">4</span>
               <div>
-                <div class="text-sm font-medium text-gray-300">Counter-Offers</div>
-                <p class="text-sm text-gray-400">Watch agents negotiate like real teams — not just approve/reject, but counter-offer with alternatives.</p>
+                <div class="text-sm font-semibold text-ink-900">Counter-Offers</div>
+                <p class="text-sm text-ink-700">Watch agents negotiate like real teams, not just approve/reject, but counter-offer with alternatives.</p>
               </div>
             </div>
             <div class="flex items-start gap-3">
-              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-xs font-bold text-primary-400">5</span>
+              <span class="mt-1 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-600/10 text-xs font-bold text-primary-700">5</span>
               <div>
-                <div class="text-sm font-medium text-gray-300">Financial Impact</div>
-                <p class="text-sm text-gray-400">Every decision shows the financial impact — transport cost, holding cost saved, stockout cost avoided, net benefit.</p>
+                <div class="text-sm font-semibold text-ink-900">Financial Impact</div>
+                <p class="text-sm text-ink-700">Every decision shows the financial impact, transport cost, holding cost saved, stockout cost avoided, net benefit.</p>
               </div>
             </div>
           </div>
@@ -309,11 +314,11 @@ import PageLayout from '../layouts/PageLayout.astro';
             <a id="guide-launch-btn"
               href="https://demo.azirella.com/api/v1/auth/demo-token-redirect"
               target="_blank" rel="noopener noreferrer"
-              class="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-8 py-4 text-lg font-semibold text-white shadow-lg transition-all hover:bg-primary-500 hover:shadow-xl">
+              class="inline-flex items-center gap-2 rounded-lg bg-primary-600 px-8 py-4 text-lg font-semibold text-white shadow-soft-lg transition-all hover:bg-primary-500">
               Launch Demo
               <svg class="h-5 w-5" viewBox="0 0 20 20" fill="currentColor"><path fill-rule="evenodd" d="M3 10a.75.75 0 01.75-.75h10.638L10.23 5.29a.75.75 0 111.04-1.08l5.5 5.25a.75.75 0 010 1.08l-5.5 5.25a.75.75 0 11-1.04-1.08l4.158-3.96H3.75A.75.75 0 013 10z" clip-rule="evenodd" /></svg>
             </a>
-            <p class="mt-3 text-xs text-gray-600">30-minute session. You'll be automatically signed in.</p>
+            <p class="mt-3 text-xs text-ink-500">30-minute session. You'll be automatically signed in.</p>
           </div>
         </div>
       </div>
@@ -321,24 +326,24 @@ import PageLayout from '../layouts/PageLayout.astro';
   </section>
 
   <!-- Request Guided Demo (always visible) -->
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="mx-auto max-w-lg">
-        <div class="rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-          <h3 class="text-center text-sm font-medium text-gray-300">Prefer a guided walkthrough?</h3>
+        <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <h3 class="text-center text-sm font-semibold text-ink-900">Prefer a guided walkthrough?</h3>
           <form id="guided-form" class="mt-4 space-y-3">
             <div class="grid grid-cols-2 gap-3">
               <input type="text" name="name" placeholder="Name" required
-                class="rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+                class="rounded-lg bg-white ring-1 ring-gray-300 px-3 py-2 text-sm text-ink-900 placeholder:text-ink-500 focus:outline-none focus:ring-2 focus:ring-primary-500" />
               <input type="email" name="email" placeholder="Email" required
-                class="rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+                class="rounded-lg bg-white ring-1 ring-gray-300 px-3 py-2 text-sm text-ink-900 placeholder:text-ink-500 focus:outline-none focus:ring-2 focus:ring-primary-500" />
             </div>
             <input type="text" name="company" placeholder="Company"
-              class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30" />
+              class="w-full rounded-lg bg-white ring-1 ring-gray-300 px-3 py-2 text-sm text-ink-900 placeholder:text-ink-500 focus:outline-none focus:ring-2 focus:ring-primary-500" />
             <textarea name="message" rows="2" placeholder="Questions or topics you'd like covered"
-              class="w-full rounded-lg border bg-white/[0.04] border-white/[0.1] px-3 py-2 text-sm text-white placeholder-gray-500 focus:border-primary-500/50 focus:outline-none focus:ring-1 focus:ring-primary-500/30"></textarea>
+              class="w-full rounded-lg bg-white ring-1 ring-gray-300 px-3 py-2 text-sm text-ink-900 placeholder:text-ink-500 focus:outline-none focus:ring-2 focus:ring-primary-500"></textarea>
             <button type="submit" id="guided-submit"
-              class="w-full rounded-lg bg-white/[0.08] px-4 py-2 text-sm font-medium text-white ring-1 ring-white/[0.15] transition-all hover:bg-white/[0.12]">
+              class="w-full rounded-lg bg-white px-4 py-2 text-sm font-medium text-ink-800 ring-1 ring-gray-300 shadow-soft-sm transition-all hover:bg-surface-50">
               Request Walkthrough
             </button>
           </form>
@@ -352,7 +357,7 @@ import PageLayout from '../layouts/PageLayout.astro';
     const DEMO_URL = 'https://demo.azirella.com/api/v1/auth/demo-token-redirect';
     const CAPACITY_URL = 'https://demo.azirella.com/api/v1/auth/demo-capacity';
 
-    // Check cooldown — if user used their session, they must wait
+    // Check cooldown, if user used their session, they must wait
     function checkCooldown(): { blocked: boolean; remainingMinutes: number } {
       const sessionEnd = localStorage.getItem('demo_session_end');
       const cooldownMins = parseInt(localStorage.getItem('demo_cooldown_minutes') || '120', 10);
@@ -429,7 +434,7 @@ import PageLayout from '../layouts/PageLayout.astro';
       const cd = checkCooldown();
       if (cd.blocked) {
         status.textContent = 'Your demo session has ended. Please wait ' + cd.remainingMinutes + ' minutes before trying again.';
-        status.classList.add('text-amber-400');
+        status.classList.add('text-amber-600');
         btn.textContent = 'Continue';
         (btn as HTMLButtonElement).disabled = false;
         return;
@@ -467,7 +472,7 @@ import PageLayout from '../layouts/PageLayout.astro';
             }
           }
         } catch {
-          // Capacity check failed — proceed anyway
+          // Capacity check failed, proceed anyway
         }
 
         if (capacityOk) {
@@ -475,7 +480,7 @@ import PageLayout from '../layouts/PageLayout.astro';
         }
       } catch (err) {
         status.textContent = 'Something went wrong. Please try again.';
-        status.classList.add('text-red-400');
+        status.classList.add('text-red-600');
         btn.textContent = 'Continue';
         (btn as HTMLButtonElement).disabled = false;
       }
@@ -492,7 +497,7 @@ import PageLayout from '../layouts/PageLayout.astro';
         .then(r => r.json())
         .then(data => {
           if (data.found && data.login_count > 0) {
-            // Returning user — log visit and show launch button
+            // Returning user, log visit and show launch button
             fetch(WEBHOOK, {
               method: 'POST',
               redirect: 'follow',
@@ -508,7 +513,7 @@ import PageLayout from '../layouts/PageLayout.astro';
             if (returningGate) returningGate.classList.remove('hidden');
             if (nameEl) nameEl.textContent = data.name || email;
           } else {
-            // First-time user — show registration form
+            // First-time user, show registration form
             document.getElementById('email-gate')?.classList.add('hidden');
             document.getElementById('first-time-gate')?.classList.remove('hidden');
             (document.getElementById('reg-email') as HTMLInputElement).value = email;

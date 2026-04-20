@@ -5,28 +5,35 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Context & Decision Architecture"
-  description="How context, guardrails, and targets cascade from strategic to execution tiers — and how feedback flows back up."
+  description="How context, guardrails, and targets cascade from strategic to execution tiers, and how feedback flows back up through the Decision Stream."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[480px] w-[480px] rounded-full bg-primary-500/10 blur-3xl"></div>
+    <div class="container-wide pt-14 pb-10 sm:pt-20 sm:pb-14 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
-        <h1 class="mt-4 text-xl font-medium text-gray-300 sm:text-2xl">Context &amp; Decision Architecture</h1>
-        <p class="mt-4 text-lg text-gray-400">
-          Autonomy is not a single AI model making decisions. It is a hierarchy of specialized
-          agents, each operating at a different time scale, where context, guardrails, and targets
-          cascade downward from strategic to execution — and feedback flows upward from the front
-          line to reshape strategy. The system thinks like an organization: fast at the edges,
-          deliberate at the center.
+        <a href="/autonomy" class="text-sm font-medium text-primary-700 hover:text-primary-600">&larr; Back to Autonomy</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Architecture</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Context &amp; Decision Architecture</h1>
+        <p class="mt-4 text-lg text-ink-700">
+          Autonomy is not a single model making decisions. It is a hierarchy of specialized
+          agents, each operating at a different time scale, where context, guardrails and
+          targets cascade downward from strategic to execution, and feedback flows upward
+          from the front line to reshape strategy. Everything reads from and writes to one
+          <a href="/platform/world-model" class="text-primary-700 underline-offset-2 hover:underline">shared world model</a>, and
+          judgment calls surface through the single
+          <a href="/#decision-stream" class="text-primary-700 underline-offset-2 hover:underline">Decision Stream</a>
+          under <a href="/aiio" class="text-primary-700 underline-offset-2 hover:underline">AIIO</a>.
         </p>
-      </div>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"The most significant shift in enterprise AI is not from manual to automated, but from tool-assisted to agent-directed. Organizations that treat AI as a copilot will be outcompeted by those that architect for autonomous execution with human governance."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Jordi Visser</span>, "The Agentic Inversion"
-        </footer>
-      </blockquote>
+        <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"The most significant shift in enterprise AI is not from manual to automated, but from tool-assisted to agent-directed. Organizations that treat AI as a copilot will be outcompeted by those that architect for autonomous execution with human governance."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Jordi Visser</span>, "The Agentic Inversion"
+          </footer>
+        </blockquote>
+      </div>
     </div>
   </section>
 
@@ -34,98 +41,90 @@ import CTA from '../../components/sections/CTA.astro';
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-xl font-medium text-gray-300 sm:text-2xl">The Decision Hierarchy</h2>
-        <p class="mt-2 text-center text-sm text-gray-500">Five tiers, each with its own cadence, scope, and authority</p>
+        <h2 class="text-center text-2xl font-semibold text-ink-900 sm:text-3xl">The Decision Hierarchy</h2>
+        <p class="mt-2 text-center text-sm text-ink-500">Five tiers, each with its own cadence, scope, and authority</p>
 
-        <div class="mt-8 not-prose">
+        <div class="mt-8">
           <svg viewBox="0 0 800 620" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
             <defs>
               <marker id="da-arrow-down" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-                <path d="M0,0 L8,3 L0,6Z" fill="rgba(250,204,21,0.6)"/>
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(217,119,6,0.7)"/>
               </marker>
               <marker id="da-arrow-up" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-                <path d="M0,0 L8,3 L0,6Z" fill="rgba(196,181,253,0.6)"/>
+                <path d="M0,0 L8,3 L0,6Z" fill="rgba(124,58,237,0.7)"/>
               </marker>
             </defs>
 
             <!-- Context Engine (top) -->
-            <rect x="200" y="10" width="400" height="55" rx="8" fill="rgba(250,204,21,0.08)" stroke="rgba(250,204,21,0.4)" stroke-width="1.5"/>
-            <text x="400" y="30" text-anchor="middle" fill="rgba(250,204,21,0.9)" font-size="10" font-weight="600">CONTEXT ENGINE</text>
-            <text x="400" y="45" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Documents &middot; Natural Language Directives &middot; Email Signals &middot; Market Data</text>
-            <text x="400" y="57" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7">Parses, classifies, routes to the appropriate tier</text>
+            <rect x="200" y="10" width="400" height="55" rx="8" fill="rgba(217,119,6,0.08)" stroke="rgba(217,119,6,0.5)" stroke-width="1.5"/>
+            <text x="400" y="30" text-anchor="middle" fill="rgba(180,83,9,1)" font-size="10" font-weight="600">CONTEXT ENGINE</text>
+            <text x="400" y="45" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Documents &middot; Natural Language Directives &middot; Email Signals &middot; Market Data</text>
+            <text x="400" y="57" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7">Parses, classifies, routes to the appropriate tier</text>
 
-            <!-- Arrow: Context Engine → Strategic -->
-            <line x1="400" y1="68" x2="400" y2="88" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
+            <line x1="400" y1="68" x2="400" y2="88" stroke="rgba(217,119,6,0.5)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
 
             <!-- Tier 5: Strategic -->
-            <rect x="140" y="92" width="520" height="80" rx="8" fill="rgba(168,85,247,0.06)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5"/>
-            <text x="400" y="108" text-anchor="middle" fill="rgba(168,85,247,0.9)" font-size="11" font-weight="700">Tier 5: Strategic — Network Planning</text>
-            <text x="400" y="122" text-anchor="middle" fill="rgba(168,85,247,0.6)" font-size="8">Weekly/Monthly &middot; Network-wide &middot; Policy Optimization</text>
-            <text x="400" y="140" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Outputs: Safety stock multipliers &middot; Service level targets &middot; Reorder points</text>
-            <text x="400" y="152" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Sourcing splits &middot; Allocation priorities &middot; Network risk profiles</text>
-            <text x="400" y="166" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7">Sets the guardrails and KPI targets that constrain every tier below</text>
+            <rect x="140" y="92" width="520" height="80" rx="8" fill="rgba(124,58,237,0.06)" stroke="rgba(124,58,237,0.45)" stroke-width="1.5"/>
+            <text x="400" y="108" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="11" font-weight="700">Tier 5: Strategic, Network Planning</text>
+            <text x="400" y="122" text-anchor="middle" fill="rgba(109,40,217,0.7)" font-size="8">Weekly/Monthly &middot; Network-wide &middot; Policy Optimization</text>
+            <text x="400" y="140" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Outputs: Safety stock multipliers &middot; Service level targets &middot; Reorder points</text>
+            <text x="400" y="152" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Sourcing splits &middot; Allocation priorities &middot; Network risk profiles</text>
+            <text x="400" y="166" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7">Sets the guardrails and KPI targets that constrain every tier below</text>
 
-            <!-- Arrow: Strategic → Tactical -->
-            <path d="M300,175 L300,200" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <path d="M500,175 L500,200" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <text x="400" y="192" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-size="7">Policy parameters + network risk profiles</text>
+            <path d="M300,175 L300,200" stroke="rgba(217,119,6,0.5)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
+            <path d="M500,175 L500,200" stroke="rgba(217,119,6,0.5)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
+            <text x="400" y="192" text-anchor="middle" fill="rgba(180,83,9,0.8)" font-size="7">Policy parameters + network risk profiles</text>
 
-            <!-- Tier 4: Network Coordination -->
-            <rect x="140" y="204" width="520" height="80" rx="8" fill="rgba(59,130,246,0.06)" stroke="rgba(59,130,246,0.35)" stroke-width="1.5"/>
-            <text x="400" y="220" text-anchor="middle" fill="rgba(59,130,246,0.9)" font-size="11" font-weight="700">Tier 4: Network Coordination — Demand / Supply / Inventory</text>
-            <text x="400" y="234" text-anchor="middle" fill="rgba(59,130,246,0.6)" font-size="8">Daily &middot; Cross-site &middot; Demand/Supply/Inventory Planning</text>
-            <text x="400" y="252" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Outputs: Site-specific directives &middot; Demand forecasts &middot; Exception probabilities</text>
-            <text x="400" y="264" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Allocation adjustments &middot; Propagation impact scores &middot; Order recommendations</text>
-            <text x="400" y="278" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7">Translates network-wide strategy into site-specific goals and constraints</text>
+            <!-- Tier 4 -->
+            <rect x="140" y="204" width="520" height="80" rx="8" fill="rgba(59,130,246,0.06)" stroke="rgba(59,130,246,0.45)" stroke-width="1.5"/>
+            <text x="400" y="220" text-anchor="middle" fill="rgba(37,99,235,1)" font-size="11" font-weight="700">Tier 4: Network Coordination, Demand / Supply / Inventory</text>
+            <text x="400" y="234" text-anchor="middle" fill="rgba(37,99,235,0.7)" font-size="8">Daily &middot; Cross-site &middot; Demand/Supply/Inventory Planning</text>
+            <text x="400" y="252" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Outputs: Site-specific directives &middot; Demand forecasts &middot; Exception probabilities</text>
+            <text x="400" y="264" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Allocation adjustments &middot; Propagation impact scores &middot; Order recommendations</text>
+            <text x="400" y="278" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7">Translates network-wide strategy into site-specific goals and constraints</text>
 
-            <!-- Arrow: Tactical → Operational -->
-            <path d="M250,287 L250,312" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <path d="M400,287 L400,312" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <path d="M550,287 L550,312" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <text x="400" y="305" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-size="7">Site directive per site</text>
+            <path d="M250,287 L250,312" stroke="rgba(217,119,6,0.5)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
+            <path d="M400,287 L400,312" stroke="rgba(217,119,6,0.5)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
+            <path d="M550,287 L550,312" stroke="rgba(217,119,6,0.5)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
+            <text x="400" y="305" text-anchor="middle" fill="rgba(180,83,9,0.8)" font-size="7">Site directive per site</text>
 
-            <!-- Tier 3: Site Coordination -->
-            <rect x="140" y="316" width="520" height="80" rx="8" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.35)" stroke-width="1.5"/>
-            <text x="400" y="332" text-anchor="middle" fill="rgba(16,185,129,0.9)" font-size="11" font-weight="700">Tier 3: Site Coordination (per site)</text>
-            <text x="400" y="346" text-anchor="middle" fill="rgba(16,185,129,0.6)" font-size="8">Hourly &middot; Per site &middot; Cross-agent coordination</text>
-            <text x="400" y="364" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Outputs: Urgency adjustments per execution agent &middot; Priority conflict resolution</text>
-            <text x="400" y="376" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Resource arbitration across competing agents within a single site</text>
-            <text x="400" y="390" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7">Ensures 11 execution agents within a site don't work at cross-purposes</text>
+            <!-- Tier 3 -->
+            <rect x="140" y="316" width="520" height="80" rx="8" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.45)" stroke-width="1.5"/>
+            <text x="400" y="332" text-anchor="middle" fill="rgba(5,150,105,1)" font-size="11" font-weight="700">Tier 3: Site Coordination (per site)</text>
+            <text x="400" y="346" text-anchor="middle" fill="rgba(5,150,105,0.7)" font-size="8">Hourly &middot; Per site &middot; Cross-agent coordination</text>
+            <text x="400" y="364" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Outputs: Urgency adjustments per execution agent &middot; Priority conflict resolution</text>
+            <text x="400" y="376" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Resource arbitration across competing agents within a single site</text>
+            <text x="400" y="390" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7">Ensures 11 execution agents within a site don't work at cross-purposes</text>
 
-            <!-- Arrow: Operational → Execution -->
-            <path d="M220,399 L220,424" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <path d="M340,399 L340,424" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <path d="M460,399 L460,424" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <path d="M580,399 L580,424" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <text x="400" y="417" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-size="7">Urgency vectors + guardrails + targets</text>
+            <path d="M220,399 L220,424" stroke="rgba(217,119,6,0.5)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
+            <path d="M340,399 L340,424" stroke="rgba(217,119,6,0.5)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
+            <path d="M460,399 L460,424" stroke="rgba(217,119,6,0.5)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
+            <path d="M580,399 L580,424" stroke="rgba(217,119,6,0.5)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
+            <text x="400" y="417" text-anchor="middle" fill="rgba(180,83,9,0.8)" font-size="7">Urgency vectors + guardrails + targets</text>
 
-            <!-- Tier 2: Execution -->
-            <rect x="140" y="428" width="520" height="75" rx="8" fill="rgba(251,191,36,0.06)" stroke="rgba(251,191,36,0.35)" stroke-width="1.5"/>
-            <text x="400" y="444" text-anchor="middle" fill="rgba(251,191,36,0.9)" font-size="11" font-weight="700">Tier 2: Execution — 11 Agents (per site)</text>
-            <text x="400" y="458" text-anchor="middle" fill="rgba(251,191,36,0.6)" font-size="8">&lt;10ms &middot; Per decision &middot; Pattern-matched</text>
-            <text x="400" y="476" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">AATP &middot; PO &middot; MO &middot; TO &middot; Quality &middot; Maintenance &middot; Rebalancing &middot; Forecast Adj</text>
-            <text x="400" y="488" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Subcontracting &middot; Inventory Buffer &middot; Order Tracking</text>
-            <text x="400" y="500" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7">Each agent decides within guardrails set by the tiers above</text>
+            <!-- Tier 2 -->
+            <rect x="140" y="428" width="520" height="75" rx="8" fill="rgba(251,191,36,0.08)" stroke="rgba(217,119,6,0.45)" stroke-width="1.5"/>
+            <text x="400" y="444" text-anchor="middle" fill="rgba(180,83,9,1)" font-size="11" font-weight="700">Tier 2: Execution, 11 Agents (per site)</text>
+            <text x="400" y="458" text-anchor="middle" fill="rgba(180,83,9,0.7)" font-size="8">&lt;10ms &middot; Per decision &middot; Pattern-matched</text>
+            <text x="400" y="476" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">AATP &middot; PO &middot; MO &middot; TO &middot; Quality &middot; Maintenance &middot; Rebalancing &middot; Forecast Adj</text>
+            <text x="400" y="488" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Subcontracting &middot; Inventory Buffer &middot; Order Tracking</text>
+            <text x="400" y="500" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7">Each agent decides within guardrails set by the tiers above</text>
 
-            <!-- Arrow: Execution → Deterministic -->
-            <path d="M400,506 L400,526" stroke="rgba(250,204,21,0.4)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
-            <text x="400" y="520" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-size="7">MPS/MRP inputs</text>
+            <path d="M400,506 L400,526" stroke="rgba(217,119,6,0.5)" stroke-width="1.5" marker-end="url(#da-arrow-down)"/>
+            <text x="400" y="520" text-anchor="middle" fill="rgba(180,83,9,0.8)" font-size="7">MPS/MRP inputs</text>
 
-            <!-- Tier 1: Deterministic Planning Engine -->
-            <rect x="140" y="530" width="520" height="70" rx="8" fill="rgba(107,114,128,0.06)" stroke="rgba(107,114,128,0.35)" stroke-width="1.5"/>
-            <text x="400" y="550" text-anchor="middle" fill="rgba(156,163,175,0.9)" font-size="11" font-weight="700">Tier 1: Deterministic Planning Engine</text>
-            <text x="400" y="564" text-anchor="middle" fill="rgba(156,163,175,0.6)" font-size="8">Always &middot; MPS/MRP &middot; BOM Explosion &middot; Net Requirements</text>
-            <text x="400" y="580" text-anchor="middle" fill="rgba(156,163,175,0.7)" font-size="8">Safety stock calculation &middot; Lot sizing &middot; Lead time offsetting</text>
-            <text x="400" y="594" text-anchor="middle" fill="rgba(156,163,175,0.5)" font-size="7">The deterministic foundation that all AI tiers build upon</text>
+            <!-- Tier 1 -->
+            <rect x="140" y="530" width="520" height="70" rx="8" fill="rgba(107,114,128,0.06)" stroke="rgba(71,85,105,0.4)" stroke-width="1.5"/>
+            <text x="400" y="550" text-anchor="middle" fill="rgba(51,65,85,1)" font-size="11" font-weight="700">Tier 1: Deterministic Planning Engine</text>
+            <text x="400" y="564" text-anchor="middle" fill="rgba(71,85,105,0.9)" font-size="8">Always &middot; MPS/MRP &middot; BOM Explosion &middot; Net Requirements</text>
+            <text x="400" y="580" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Safety stock calculation &middot; Lot sizing &middot; Lead time offsetting</text>
+            <text x="400" y="594" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7">The deterministic foundation that all AI tiers build upon</text>
 
-            <!-- LEFT: Context flowing DOWN -->
-            <text x="120" y="320" text-anchor="middle" fill="rgba(250,204,21,0.5)" font-size="8" font-weight="600" transform="rotate(-90, 120, 320)">CONTEXT &amp; GUARDRAILS DOWN</text>
+            <!-- Side labels -->
+            <text x="120" y="320" text-anchor="middle" fill="rgba(180,83,9,0.7)" font-size="8" font-weight="600" transform="rotate(-90, 120, 320)">CONTEXT &amp; GUARDRAILS DOWN</text>
+            <text x="680" y="320" text-anchor="middle" fill="rgba(109,40,217,0.7)" font-size="8" font-weight="600" transform="rotate(90, 680, 320)">FEEDBACK &amp; OUTCOMES UP</text>
 
-            <!-- RIGHT: Feedback flowing UP -->
-            <text x="680" y="320" text-anchor="middle" fill="rgba(196,181,253,0.5)" font-size="8" font-weight="600" transform="rotate(90, 680, 320)">FEEDBACK &amp; OUTCOMES UP</text>
-
-            <!-- Feedback arrows (right side, dashed, going up) -->
-            <path d="M670,590 L670,100" stroke="rgba(196,181,253,0.3)" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#da-arrow-up)"/>
+            <path d="M670,590 L670,100" stroke="rgba(124,58,237,0.45)" stroke-width="1.5" stroke-dasharray="5,4" marker-end="url(#da-arrow-up)"/>
           </svg>
         </div>
       </div>
@@ -133,183 +132,192 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Context Engine -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>The Context Engine</h2>
-      <p>
-        The Context Engine is the system's sensory cortex. It ingests signals from three channels
-        and routes them to the appropriate tier of the decision hierarchy:
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">The Context Engine</h2>
+        <p class="mt-4 text-base text-ink-700 leading-relaxed">
+          The Context Engine is the system's sensory cortex. It ingests signals from three channels
+          and routes them to the appropriate tier of the decision hierarchy:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose grid gap-4 sm:grid-cols-3">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Documents</div>
-          <p class="mt-2 text-sm text-gray-400">
-            Strategy reports, policies, planning guidelines uploaded by leadership.
-            Parsed and converted into structured parameters that feed strategic policy optimization.
-          </p>
+        <div class="mt-6 grid gap-4 sm:grid-cols-3">
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <div class="text-sm font-semibold text-accent-700">Documents</div>
+            <p class="mt-2 text-sm text-ink-700">
+              Strategy reports, policies, planning guidelines uploaded by leadership.
+              Parsed and converted into structured parameters that feed strategic policy optimization.
+            </p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <div class="text-sm font-semibold text-accent-700">Azirella Assistant</div>
+            <p class="mt-2 text-sm text-ink-700">
+              Natural language directives from planners and executives. "Increase safety stock
+              for electronics by 20% for Q4" is parsed, validated, and routed to the right
+              decision tier based on the speaker's role.
+            </p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <div class="text-sm font-semibold text-accent-700">Email Signals</div>
+            <p class="mt-2 text-sm text-ink-700">
+              Automated signal intelligence from supplier and customer emails. Demand changes,
+              supply disruptions, lead time shifts, quality issues, classified and injected
+              into the signal bus. GDPR-safe: all PII stripped before persistence.
+            </p>
+          </div>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Azirella Assistant</div>
-          <p class="mt-2 text-sm text-gray-400">
-            Natural language directives from planners and executives. "Increase safety stock
-            for electronics by 20% for Q4" is parsed, validated, and routed to the right
-            decision tier based on the speaker's role.
-          </p>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-accent-400">Email Signals</div>
-          <p class="mt-2 text-sm text-gray-400">
-            Automated signal intelligence from supplier and customer emails. Demand changes,
-            supply disruptions, lead time shifts, quality issues — classified and injected
-            into the signal bus. GDPR-safe: all PII stripped before persistence.
-          </p>
-        </div>
+
+        <p class="mt-6 text-base text-ink-700 leading-relaxed">
+          The Context Engine doesn't just collect data, it <em>routes</em> it. An executive
+          directive about service level targets routes to Tier 5. A supplier email
+          about a delayed shipment routes to the site's execution agents. A planner's instruction
+          to prioritize a key customer routes to the tactical network planners. The routing is
+          role-aware: VPs and executives influence network-wide policy; analysts influence
+          individual execution decisions.
+        </p>
       </div>
-
-      <p>
-        The Context Engine doesn't just collect data — it <em>routes</em> it. An executive
-        directive about service level targets routes to Tier 5. A supplier email
-        about a delayed shipment routes to the site's execution agents. A planner's instruction
-        to prioritize a key customer routes to the tactical network planners. The routing is
-        role-aware: VPs and executives influence network-wide policy; analysts influence
-        individual execution decisions.
-      </p>
     </div>
   </section>
 
   <!-- Tier 5: Strategic -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Tier 5: Strategic — Setting the Guardrails</h2>
-      <p>
-        The strategic planning agent operates on a weekly cadence across the entire network. It
-        analyzes the supply chain topology — which sites are critical, where bottleneck risk
-        concentrates, how resilient each node is — and produces <strong>policy parameters</strong>
-        that constrain every tier below:
-      </p>
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">Tier 5, Strategic: Setting the Guardrails</h2>
+        <p class="mt-4 text-base text-ink-700 leading-relaxed">
+          The strategic planning agent operates on a weekly cadence across the entire network. It
+          analyzes the supply chain topology, which sites are critical, where bottleneck risk
+          concentrates, how resilient each node is, and produces <strong class="text-ink-900">policy parameters</strong>
+          that constrain every tier below:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose grid gap-3 sm:grid-cols-2">
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-purple-400">Safety Stock Multipliers</div>
-          <p class="mt-1 text-sm text-gray-400">How much buffer each site should carry, calibrated to its criticality in the network.</p>
+        <div class="mt-6 grid gap-3 sm:grid-cols-2">
+          <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-primary-700">Safety Stock Multipliers</div>
+            <p class="mt-1 text-sm text-ink-700">How much buffer each site should carry, calibrated to its criticality in the network.</p>
+          </div>
+          <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-primary-700">Service Level Targets</div>
+            <p class="mt-1 text-sm text-ink-700">Fill rate and OTIF goals per site, balancing cost against customer commitments.</p>
+          </div>
+          <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-primary-700">Reorder Points &amp; Order-Up-To Levels</div>
+            <p class="mt-1 text-sm text-ink-700">When to trigger replenishment and how much to order, the guardrails for purchasing agents.</p>
+          </div>
+          <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-primary-700">Sourcing Splits &amp; Allocation Priorities</div>
+            <p class="mt-1 text-sm text-ink-700">Make-vs-buy ratios and customer tier priorities that shape how inventory is allocated.</p>
+          </div>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-purple-400">Service Level Targets</div>
-          <p class="mt-1 text-sm text-gray-400">Fill rate and OTIF goals per site, balancing cost against customer commitments.</p>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-purple-400">Reorder Points &amp; Order-Up-To Levels</div>
-          <p class="mt-1 text-sm text-gray-400">When to trigger replenishment and how much to order — the guardrails for purchasing agents.</p>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-purple-400">Sourcing Splits &amp; Allocation Priorities</div>
-          <p class="mt-1 text-sm text-gray-400">Make-vs-buy ratios and customer tier priorities that shape how inventory is allocated.</p>
+
+        <div class="mt-6 space-y-4 text-base text-ink-700 leading-relaxed">
+          <p>
+            These parameters are optimized across thousands of Monte Carlo scenarios —
+            exploring a wide range of possible demand/supply futures to find the policy that performs
+            best on average. The output includes a network risk profile per site that encodes the
+            topology, risks, and priorities. This profile flows down to every tier below as context.
+          </p>
+          <p>
+            When an executive says "optimize for service level this quarter," the Context Engine
+            routes that directive to Tier 5, which adjusts the reward weights in its
+            optimization, shifting the trade-off from cost toward fill rate. The updated policy
+            parameters cascade downward, and within a day every agent in the network is operating
+            under the new priorities. No manual reconfiguration required.
+          </p>
         </div>
       </div>
-
-      <p>
-        These parameters are optimized across thousands of Monte Carlo scenarios —
-        exploring a wide range of possible demand/supply futures to find the policy that performs
-        best on average. The output includes a network risk profile per site that encodes the
-        topology, risks, and priorities. This profile flows down to every tier below as context.
-      </p>
-
-      <p>
-        When an executive says "optimize for service level this quarter," the Context Engine
-        routes that directive to Tier 5, which adjusts the reward weights in its
-        optimization — shifting the trade-off from cost toward fill rate. The updated policy
-        parameters cascade downward, and within a day every agent in the network is operating
-        under the new priorities. No manual reconfiguration required.
-      </p>
     </div>
   </section>
 
   <!-- Tier 4: Network Coordination -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Tier 4: Network Coordination — Translating Strategy to Sites</h2>
-      <p>
-        The tactical planning agents (Demand, Supply, Inventory) run daily. They consume
-        the strategic policy parameters and translate network-wide strategy into
-        <strong>site-specific directives</strong>:
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">Tier 4, Network Coordination: Translating Strategy to Sites</h2>
+        <p class="mt-4 text-base text-ink-700 leading-relaxed">
+          The tactical planning agents (Demand, Supply, Inventory) run daily. They consume
+          the strategic policy parameters and translate network-wide strategy into
+          <strong class="text-ink-900">site-specific directives</strong>:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold uppercase tracking-wider text-blue-400">Site Directive — What Each Site Receives Daily</div>
+        <div class="mt-6 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+          <div class="text-xs font-semibold uppercase tracking-wider text-blue-700">Site Directive, what each site receives daily</div>
           <div class="mt-3 grid gap-2 sm:grid-cols-2">
-            <div class="text-sm text-gray-400"><span class="text-blue-300">Demand forecast</span> — 4-period ahead, specific to this site's products</div>
-            <div class="text-sm text-gray-400"><span class="text-blue-300">Exception probability</span> — stockout, overstock, and normal likelihood</div>
-            <div class="text-sm text-gray-400"><span class="text-blue-300">Propagation impact</span> — if a disruption hits this site, how far does it cascade?</div>
-            <div class="text-sm text-gray-400"><span class="text-blue-300">Order recommendation</span> — suggested replenishment quantity</div>
-            <div class="text-sm text-gray-400"><span class="text-blue-300">Allocation adjustments</span> — customer priority rebalancing for this site</div>
-            <div class="text-sm text-gray-400"><span class="text-blue-300">Inter-hive signals</span> — coordination signals from neighboring sites</div>
+            <div class="text-sm text-ink-700"><span class="font-medium text-blue-700">Demand forecast</span>, 4-period ahead, specific to this site's products</div>
+            <div class="text-sm text-ink-700"><span class="font-medium text-blue-700">Exception probability</span>, stockout, overstock, and normal likelihood</div>
+            <div class="text-sm text-ink-700"><span class="font-medium text-blue-700">Propagation impact</span>, if a disruption hits this site, how far does it cascade?</div>
+            <div class="text-sm text-ink-700"><span class="font-medium text-blue-700">Order recommendation</span>, suggested replenishment quantity</div>
+            <div class="text-sm text-ink-700"><span class="font-medium text-blue-700">Allocation adjustments</span>, customer priority rebalancing for this site</div>
+            <div class="text-sm text-ink-700"><span class="font-medium text-blue-700">Inter-hive signals</span>, coordination signals from neighboring sites</div>
           </div>
         </div>
-      </div>
 
-      <p>
-        Tier 4 is where network-wide intelligence meets local reality. Tier 5
-        might set a 95% service level target for a distribution center, but Tier 4
-        knows that this DC's primary supplier has been unreliable for the past two weeks.
-        It adjusts the site directive accordingly — increasing the exception probability score,
-        flagging propagation risk to downstream sites, and recommending a larger order quantity
-        to compensate for supply uncertainty.
-      </p>
-      <p>
-        This is <em>commander's intent</em>, not micromanagement. Tier 4 tells each
-        site <em>what to achieve</em> and <em>what to watch for</em>, not <em>how</em> to do it.
-        Tiers 3 and 2 retain full authority over how to meet the goals.
-      </p>
+        <div class="mt-6 space-y-4 text-base text-ink-700 leading-relaxed">
+          <p>
+            Tier 4 is where network-wide intelligence meets local reality. Tier 5
+            might set a 95% service level target for a distribution center, but Tier 4
+            knows that this DC's primary supplier has been unreliable for the past two weeks.
+            It adjusts the site directive accordingly, increasing the exception probability score,
+            flagging propagation risk to downstream sites, and recommending a larger order quantity
+            to compensate for supply uncertainty.
+          </p>
+          <p>
+            This is <em>commander's intent</em>, not micromanagement. Tier 4 tells each
+            site <em>what to achieve</em> and <em>what to watch for</em>, not <em>how</em> to do it.
+            Tiers 3 and 2 retain full authority over how to meet the goals.
+          </p>
+        </div>
+      </div>
     </div>
   </section>
 
   <!-- Tier 3: Site Coordination -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Tier 3: Site Coordination — Coordinating Within a Site (per site)</h2>
-      <p>
-        Each site has a site coordinator agent that runs hourly. Its job is coordination:
-        ensuring that the 11 execution agents within a site don't work at cross-purposes.
-      </p>
-      <p>
-        Consider a site where the ATP agent is committing inventory to new orders while the
-        Rebalancing agent is trying to transfer that same inventory to a neighboring DC. Or
-        where the PO agent is ordering more material while the Inventory Buffer agent is
-        trying to reduce stock. These conflicts are natural — each agent optimizes for its
-        own objective. The site coordinator resolves them.
-      </p>
-      <p>
-        It does this through <strong>urgency adjustments</strong> — a vector of 11 values
-        (one per execution agent) that modulates each agent's priority. When production
-        capacity is constrained, the MO Execution agent's urgency increases while the PO
-        agent's decreases. When a key customer has an urgent order, the ATP agent's urgency
-        spikes. The 5-tier priority system ensures critical functions (customer commitments,
-        production safety) always take precedence:
-      </p>
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">Tier 3, Site Coordination (per site)</h2>
+        <div class="mt-4 space-y-4 text-base text-ink-700 leading-relaxed">
+          <p>
+            Each site has a site coordinator agent that runs hourly. Its job is coordination:
+            ensuring that the 11 execution agents within a site don't work at cross-purposes.
+          </p>
+          <p>
+            Consider a site where the ATP agent is committing inventory to new orders while the
+            Rebalancing agent is trying to transfer that same inventory to a neighboring DC. Or
+            where the PO agent is ordering more material while the Inventory Buffer agent is
+            trying to reduce stock. These conflicts are natural, each agent optimizes for its
+            own objective. The site coordinator resolves them.
+          </p>
+          <p>
+            It does this through <strong class="text-ink-900">urgency adjustments</strong>, a vector of 11 values
+            (one per execution agent) that modulates each agent's priority. When production
+            capacity is constrained, the MO Execution agent's urgency increases while the PO
+            agent's decreases. When a key customer has an urgent order, the ATP agent's urgency
+            spikes. The 5-tier priority system ensures critical functions (customer commitments,
+            production safety) always take precedence:
+          </p>
+        </div>
 
-      <div class="mt-4 mb-6 not-prose">
-        <ol class="space-y-2">
-          <li class="flex items-center gap-3 rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-red-500/20 text-xs font-bold text-red-400">1</span>
-            <span class="text-sm text-gray-300"><strong class="text-red-400">Customer commitments</strong> — ATP, Order Tracking</span>
+        <ol class="mt-6 space-y-2">
+          <li class="flex items-center gap-3 rounded-lg bg-white px-4 py-2 ring-1 ring-gray-200 shadow-soft-sm">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-red-50 text-xs font-bold text-red-700 ring-1 ring-red-200">1</span>
+            <span class="text-sm text-ink-700"><strong class="text-red-700">Customer commitments</strong>, ATP, Order Tracking</span>
           </li>
-          <li class="flex items-center gap-3 rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-orange-500/20 text-xs font-bold text-orange-400">2</span>
-            <span class="text-sm text-gray-300"><strong class="text-orange-400">Production safety</strong> — MO Execution, Quality</span>
+          <li class="flex items-center gap-3 rounded-lg bg-white px-4 py-2 ring-1 ring-gray-200 shadow-soft-sm">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-orange-50 text-xs font-bold text-orange-700 ring-1 ring-orange-200">2</span>
+            <span class="text-sm text-ink-700"><strong class="text-orange-700">Production safety</strong>, MO Execution, Quality</span>
           </li>
-          <li class="flex items-center gap-3 rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-amber-500/20 text-xs font-bold text-amber-400">3</span>
-            <span class="text-sm text-gray-300"><strong class="text-amber-400">Supply continuity</strong> — PO Creation, TO Execution</span>
+          <li class="flex items-center gap-3 rounded-lg bg-white px-4 py-2 ring-1 ring-gray-200 shadow-soft-sm">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-amber-50 text-xs font-bold text-amber-700 ring-1 ring-amber-200">3</span>
+            <span class="text-sm text-ink-700"><strong class="text-amber-700">Supply continuity</strong>, PO Creation, TO Execution</span>
           </li>
-          <li class="flex items-center gap-3 rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-xs font-bold text-blue-400">4</span>
-            <span class="text-sm text-gray-300"><strong class="text-blue-400">Lateral flow</strong> — Rebalancing, Subcontracting</span>
+          <li class="flex items-center gap-3 rounded-lg bg-white px-4 py-2 ring-1 ring-gray-200 shadow-soft-sm">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-50 text-xs font-bold text-blue-700 ring-1 ring-blue-200">4</span>
+            <span class="text-sm text-ink-700"><strong class="text-blue-700">Lateral flow</strong>, Rebalancing, Subcontracting</span>
           </li>
-          <li class="flex items-center gap-3 rounded-lg bg-white/[0.03] px-4 py-2 ring-1 ring-white/[0.06]">
-            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-500/20 text-xs font-bold text-green-400">5</span>
-            <span class="text-sm text-gray-300"><strong class="text-green-400">Planning refinement</strong> — Forecast Adjustment, Inventory Buffer, Maintenance</span>
+          <li class="flex items-center gap-3 rounded-lg bg-white px-4 py-2 ring-1 ring-gray-200 shadow-soft-sm">
+            <span class="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-50 text-xs font-bold text-emerald-700 ring-1 ring-emerald-200">5</span>
+            <span class="text-sm text-ink-700"><strong class="text-emerald-700">Planning refinement</strong>, Forecast Adjustment, Inventory Buffer, Maintenance</span>
           </li>
         </ol>
       </div>
@@ -317,235 +325,240 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Tier 2: Execution -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Tier 2: Execution — Decisions in Under 10ms (per site)</h2>
-      <p>
-        The 11 execution role agents at each site make the actual decisions — allocating ATP,
-        creating purchase orders, scheduling manufacturing, routing transfer orders, managing
-        quality holds, and more. Each decision takes under 10 milliseconds.
-      </p>
-      <p>
-        But these agents don't decide in isolation. Every decision is shaped by the full
-        context cascade:
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">Tier 2, Execution: Decisions in Under 10ms</h2>
+        <div class="mt-4 space-y-4 text-base text-ink-700 leading-relaxed">
+          <p>
+            The 11 execution role agents at each site make the actual decisions, allocating ATP,
+            creating purchase orders, scheduling manufacturing, routing transfer orders, managing
+            quality holds, and more. Each decision takes under 10 milliseconds.
+          </p>
+          <p>
+            But these agents don't decide in isolation. Every decision is shaped by the full
+            context cascade:
+          </p>
+        </div>
 
-      <div class="mt-4 mb-6 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold uppercase tracking-wider text-amber-400">Example: PO Creation Agent Deciding Order Quantity</div>
-          <div class="mt-3 space-y-2 text-sm text-gray-400">
+        <div class="mt-6 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+          <div class="text-xs font-semibold uppercase tracking-wider text-accent-700">Example: PO Creation Agent deciding order quantity</div>
+          <div class="mt-3 space-y-2 text-sm text-ink-700">
             <div class="flex items-start gap-2">
-              <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-purple-400"></span>
-              <span><strong class="text-purple-300">From Strategic:</strong> Reorder point = 14 days, order-up-to = 28 days, safety stock multiplier = 1.3x</span>
+              <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-purple-500"></span>
+              <span><strong class="text-purple-700">From Strategic:</strong> Reorder point = 14 days, order-up-to = 28 days, safety stock multiplier = 1.3x</span>
             </div>
             <div class="flex items-start gap-2">
-              <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-blue-400"></span>
-              <span><strong class="text-blue-300">From Tactical:</strong> Demand forecast shows 15% increase next period, propagation impact = high (hub site)</span>
+              <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-blue-500"></span>
+              <span><strong class="text-blue-700">From Tactical:</strong> Demand forecast shows 15% increase next period, propagation impact = high (hub site)</span>
             </div>
             <div class="flex items-start gap-2">
-              <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-green-400"></span>
-              <span><strong class="text-green-300">From Operational:</strong> Urgency elevated (inventory trending below buffer), PO priority boosted above rebalancing</span>
+              <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-emerald-500"></span>
+              <span><strong class="text-emerald-700">From Operational:</strong> Urgency elevated (inventory trending below buffer), PO priority boosted above rebalancing</span>
             </div>
             <div class="flex items-start gap-2">
-              <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-amber-400"></span>
-              <span><strong class="text-amber-300">From Signal Bus:</strong> Neighboring site emitted LATERAL_SHORTAGE signal; Order Tracking flagged a late inbound shipment</span>
+              <span class="mt-1 h-2 w-2 shrink-0 rounded-full bg-amber-500"></span>
+              <span><strong class="text-amber-700">From Signal Bus:</strong> Neighboring site emitted LATERAL_SHORTAGE signal; Order Tracking flagged a late inbound shipment</span>
             </div>
           </div>
-          <div class="mt-3 rounded-lg bg-amber-500/10 px-4 py-2 text-sm text-amber-300">
+          <div class="mt-3 rounded-lg bg-amber-100 px-4 py-2 text-sm text-amber-800 ring-1 ring-amber-200">
             Decision: Order 1,850 units (vs. baseline 1,200) with expedited delivery. Confidence: 0.82. Urgency: 0.71.
           </div>
         </div>
-      </div>
 
-      <p>
-        The agents communicate laterally through the <strong>Hive Signal Bus</strong> — a
-        pheromone-inspired messaging system where signals decay over time (30-minute half-life).
-        When the ATP agent detects a shortage, it emits an <code>ATP_SHORTAGE</code> signal.
-        The PO agent reads this signal and factors it into its next order decision. The
-        Rebalancing agent reads it and considers pulling inventory from a neighboring site.
-        All of this happens within milliseconds, without any central coordinator.
-      </p>
+        <p class="mt-6 text-base text-ink-700 leading-relaxed">
+          The agents communicate laterally through the <strong class="text-ink-900">Hive Signal Bus</strong>, a
+          pheromone-inspired messaging system where signals decay over time (30-minute half-life).
+          When the ATP agent detects a shortage, it emits an <code class="rounded bg-gray-100 px-1 py-0.5 text-xs">ATP_SHORTAGE</code> signal.
+          The PO agent reads this signal and factors it into its next order decision. The
+          Rebalancing agent reads it and considers pulling inventory from a neighboring site.
+          All of this happens within milliseconds, without any central coordinator.
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- Feedback Loop -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>The Feedback Loop — Intelligence Flowing Upward</h2>
-      <p>
-        Context flows down. Feedback flows up. Every execution decision generates outcome data
-        that feeds back to reshape the tiers above. This is what makes the system adaptive
-        rather than merely hierarchical.
-      </p>
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">The Feedback Loop, Intelligence Flowing Upward</h2>
+        <p class="mt-4 text-base text-ink-700 leading-relaxed">
+          Context flows down. Feedback flows up. Every execution decision generates outcome data
+          that feeds back to reshape the tiers above. This is what makes the system adaptive
+          rather than merely hierarchical.
+        </p>
 
-      <h3>What Execution Agents Report Upward</h3>
-      <p>
-        Each site's agent hive produces a structured feedback report that the tactical and
-        strategic tiers consume:
-      </p>
+        <h3 class="mt-8 text-xl font-semibold text-ink-900">What Execution Agents Report Upward</h3>
+        <p class="mt-2 text-base text-ink-700 leading-relaxed">
+          Each site's agent hive produces a structured feedback report that the tactical and
+          strategic tiers consume:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose grid gap-3 sm:grid-cols-2">
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-purple-300">Performance Metrics</div>
-          <p class="mt-1 text-sm text-gray-400">Fill rate, OTIF, backlog change, inventory position — how well the site is performing against targets.</p>
+        <div class="mt-4 grid gap-3 sm:grid-cols-2">
+          <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-purple-700">Performance Metrics</div>
+            <p class="mt-1 text-sm text-ink-700">Fill rate, OTIF, backlog change, inventory position, how well the site is performing against targets.</p>
+          </div>
+          <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-purple-700">Decision Confidence</div>
+            <p class="mt-1 text-sm text-ink-700">Average confidence across all agents, override rate, how often agents disagreed with human planners.</p>
+          </div>
+          <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-purple-700">Signal Activity</div>
+            <p class="mt-1 text-sm text-ink-700">Shortage vs. relief signal counts, net urgency trend, dominant signal types, the "mood" of the site.</p>
+          </div>
+          <div class="rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-purple-700">CDC Triggers</div>
+            <p class="mt-1 text-sm text-ink-700">How many data drift thresholds were breached, maximum severity, early warning of structural change.</p>
+          </div>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-purple-300">Decision Confidence</div>
-          <p class="mt-1 text-sm text-gray-400">Average confidence across all agents, override rate, how often agents disagreed with human planners.</p>
+
+        <h3 class="mt-8 text-xl font-semibold text-ink-900">A Concrete Example</h3>
+        <blockquote class="mt-4 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">The MO Execution agent at Plant B has been running at 95% OEE for the past 3 weeks.
+          It flags this as unsustainable, equipment fatigue, deferred maintenance, and increasing
+          quality holds are accumulating. The signal propagates upward:</p>
+        </blockquote>
+
+        <div class="mt-6 space-y-3">
+          <div class="flex items-start gap-3 rounded-lg bg-amber-50 px-4 py-3 ring-1 ring-amber-200">
+            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-amber-100 text-xs font-bold text-amber-700 ring-1 ring-amber-200">1</span>
+            <div>
+              <div class="text-sm font-medium text-amber-800">Execution agent flags</div>
+              <div class="text-sm text-ink-700">MO agent emits <code class="rounded bg-amber-100 px-1 py-0.5 text-xs text-amber-800">MAINTENANCE_URGENT</code> signal with high urgency. Quality agent confirms with <code class="rounded bg-amber-100 px-1 py-0.5 text-xs text-amber-800">QUALITY_HOLD</code> signals trending upward.</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 rounded-lg bg-emerald-50 px-4 py-3 ring-1 ring-emerald-200">
+            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-emerald-100 text-xs font-bold text-emerald-700 ring-1 ring-emerald-200">2</span>
+            <div>
+              <div class="text-sm font-medium text-emerald-800">Tier 3 responds</div>
+              <div class="text-sm text-ink-700">Site coordinator increases Maintenance agent's urgency, decreases MO agent's production targets to allow maintenance window. Other agents at this site adjust to the reduced capacity.</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 rounded-lg bg-blue-50 px-4 py-3 ring-1 ring-blue-200">
+            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-100 text-xs font-bold text-blue-700 ring-1 ring-blue-200">3</span>
+            <div>
+              <div class="text-sm font-medium text-blue-800">Tier 4 adapts</div>
+              <div class="text-sm text-ink-700">Tactical planning agents detect reduced capacity at Plant B. Redirect some production load to Plant A and DC East via cross-site coordination. Adjust demand fulfillment routing across the network.</div>
+            </div>
+          </div>
+          <div class="flex items-start gap-3 rounded-lg bg-primary-50 px-4 py-3 ring-1 ring-primary-200">
+            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-primary-100 text-xs font-bold text-primary-700 ring-1 ring-primary-200">4</span>
+            <div>
+              <div class="text-sm font-medium text-primary-800">Tier 5 learns</div>
+              <div class="text-sm text-ink-700">If the pattern persists, escalation triggers strategic re-optimization. Policy parameters are updated, perhaps Plant B's capacity assumption is permanently reduced, safety stock at downstream sites increased.</div>
+            </div>
+          </div>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-purple-300">Signal Activity</div>
-          <p class="mt-1 text-sm text-gray-400">Shortage vs. relief signal counts, net urgency trend, dominant signal types — the "mood" of the site.</p>
-        </div>
-        <div class="rounded-xl bg-white/[0.04] p-4 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-purple-300">CDC Triggers</div>
-          <p class="mt-1 text-sm text-gray-400">How many data drift thresholds were breached, maximum severity — early warning of structural change.</p>
-        </div>
+
+        <p class="mt-6 text-base text-ink-700 leading-relaxed">
+          This entire cascade, from a frontline agent noticing an unsustainable trend to
+          network-wide policy adjustment, happens automatically. No meetings, no manual
+          escalation, no waiting for the next S&amp;OP cycle.
+        </p>
       </div>
-
-      <h3>A Concrete Example</h3>
-
-      <blockquote>
-        <p>The MO Execution agent at Plant B has been running at 95% OEE for the past 3 weeks.
-        It flags this as unsustainable — equipment fatigue, deferred maintenance, and increasing
-        quality holds are accumulating. The signal propagates upward:</p>
-      </blockquote>
-
-      <div class="mt-4 mb-6 not-prose">
-        <div class="space-y-3">
-          <div class="flex items-start gap-3 rounded-lg bg-amber-500/[0.06] px-4 py-3 ring-1 ring-amber-500/20">
-            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-amber-500/20 text-xs font-bold text-amber-400">1</span>
-            <div>
-              <div class="text-sm font-medium text-amber-300">Execution agent flags</div>
-              <div class="text-sm text-gray-400">MO agent emits <code class="text-amber-400">MAINTENANCE_URGENT</code> signal with high urgency. Quality agent confirms with <code class="text-amber-400">QUALITY_HOLD</code> signals trending upward.</div>
-            </div>
-          </div>
-          <div class="flex items-start gap-3 rounded-lg bg-green-500/[0.06] px-4 py-3 ring-1 ring-green-500/20">
-            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-green-500/20 text-xs font-bold text-green-400">2</span>
-            <div>
-              <div class="text-sm font-medium text-green-300">Tier 3 responds</div>
-              <div class="text-sm text-gray-400">Site coordinator increases Maintenance agent's urgency, decreases MO agent's production targets to allow maintenance window. Other agents at this site adjust to the reduced capacity.</div>
-            </div>
-          </div>
-          <div class="flex items-start gap-3 rounded-lg bg-blue-500/[0.06] px-4 py-3 ring-1 ring-blue-500/20">
-            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-blue-500/20 text-xs font-bold text-blue-400">3</span>
-            <div>
-              <div class="text-sm font-medium text-blue-300">Tier 4 adapts</div>
-              <div class="text-sm text-gray-400">Tactical planning agents detect reduced capacity at Plant B. Redirect some production load to Plant A and DC East via cross-site coordination. Adjust demand fulfillment routing across the network.</div>
-            </div>
-          </div>
-          <div class="flex items-start gap-3 rounded-lg bg-purple-500/[0.06] px-4 py-3 ring-1 ring-purple-500/20">
-            <span class="mt-0.5 flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-purple-500/20 text-xs font-bold text-purple-400">4</span>
-            <div>
-              <div class="text-sm font-medium text-purple-300">Tier 5 learns</div>
-              <div class="text-sm text-gray-400">If the pattern persists, escalation triggers strategic re-optimization. Policy parameters are updated — perhaps Plant B's capacity assumption is permanently reduced, safety stock at downstream sites increased.</div>
-            </div>
-          </div>
-        </div>
-      </div>
-
-      <p>
-        This entire cascade — from a frontline agent noticing an unsustainable trend to
-        network-wide policy adjustment — happens automatically. No meetings, no manual
-        escalation, no waiting for the next S&amp;OP cycle.
-      </p>
     </div>
   </section>
 
   <!-- Escalation -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Escalation — When Lower Tiers Can't Fix It</h2>
-      <p>
-        The system follows a dual-process model. Execution agents are the fast track —
-        pattern-matched, handling 95% of decisions automatically. The higher tiers are the
-        slow track — analytical, activated only when the fast track fails.
-      </p>
-      <p>
-        The <strong>Escalation Arbiter</strong> runs every 2 hours, watching for
-        <em>persistence</em>: when execution agents have been consistently adjusting in the
-        same direction for 48+ hours, it signals that the current policy parameters are wrong —
-        the world has shifted beyond what execution-level retraining can fix.
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">Escalation, When Lower Tiers Can't Fix It</h2>
+        <div class="mt-4 space-y-4 text-base text-ink-700 leading-relaxed">
+          <p>
+            The system follows a dual-process model. Execution agents are the fast track —
+            pattern-matched, handling 95% of decisions automatically. The higher tiers are the
+            slow track, analytical, activated only when the fast track fails.
+          </p>
+          <p>
+            The <strong class="text-ink-900">Escalation Arbiter</strong> runs every 2 hours, watching for
+            <em>persistence</em>: when execution agents have been consistently adjusting in the
+            same direction for 48+ hours, it signals that the current policy parameters are wrong —
+            the world has shifted beyond what execution-level retraining can fix.
+          </p>
+        </div>
 
-      <div class="mt-4 mb-6 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-semibold uppercase tracking-wider text-gray-400">Escalation Routing</div>
+        <div class="mt-6 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+          <div class="text-xs font-semibold uppercase tracking-wider text-ink-500">Escalation Routing</div>
           <div class="mt-3 space-y-2 text-sm">
-            <div class="flex items-start gap-2 text-gray-400">
-              <span class="mt-0.5 text-gray-600">Single agent, &lt;24h:</span>
-              <span>Normal noise — no action, CDC handles it</span>
+            <div class="flex items-start gap-2 text-ink-700">
+              <span class="mt-0.5 font-medium text-ink-500">Single agent, &lt;24h:</span>
+              <span>Normal noise, no action, CDC handles it</span>
             </div>
-            <div class="flex items-start gap-2 text-gray-400">
-              <span class="mt-0.5 text-green-500">Single agent, &gt;48h:</span>
-              <span>Local policy drift — operational site refresh</span>
+            <div class="flex items-start gap-2 text-ink-700">
+              <span class="mt-0.5 font-medium text-emerald-700">Single agent, &gt;48h:</span>
+              <span>Local policy drift, operational site refresh</span>
             </div>
-            <div class="flex items-start gap-2 text-gray-400">
-              <span class="mt-0.5 text-blue-500">Multiple agents, same site:</span>
-              <span>Site-level issue — operational refresh + rebalance</span>
+            <div class="flex items-start gap-2 text-ink-700">
+              <span class="mt-0.5 font-medium text-blue-700">Multiple agents, same site:</span>
+              <span>Site-level issue, operational refresh + rebalance</span>
             </div>
-            <div class="flex items-start gap-2 text-gray-400">
-              <span class="mt-0.5 text-blue-500">2-3 sites, same direction:</span>
-              <span>Regional shift — tactical planning refresh</span>
+            <div class="flex items-start gap-2 text-ink-700">
+              <span class="mt-0.5 font-medium text-blue-700">2-3 sites, same direction:</span>
+              <span>Regional shift, tactical planning refresh</span>
             </div>
-            <div class="flex items-start gap-2 text-gray-400">
-              <span class="mt-0.5 text-purple-500">&gt;30% of sites, same direction:</span>
-              <span>Network-wide shift — S&amp;OP strategic review</span>
+            <div class="flex items-start gap-2 text-ink-700">
+              <span class="mt-0.5 font-medium text-purple-700">&gt;30% of sites, same direction:</span>
+              <span>Network-wide shift, S&amp;OP strategic review</span>
             </div>
           </div>
         </div>
-      </div>
 
-      <p>
-        The key insight: authority is pushed to the lowest capable level. The Escalation Arbiter
-        never overrides a lower tier — it requests replanning at the appropriate higher tier.
-        Like a military chain of command: frontline soldiers (execution agents) have full autonomy
-        within their rules of engagement (guardrails). When the situation exceeds their authority,
-        it escalates — not to override them, but to give them better rules of engagement.
-      </p>
+        <p class="mt-6 text-base text-ink-700 leading-relaxed">
+          The key insight: authority is pushed to the lowest capable level. The Escalation Arbiter
+          never overrides a lower tier, it requests replanning at the appropriate higher tier.
+          Like a military chain of command: frontline soldiers (execution agents) have full autonomy
+          within their rules of engagement (guardrails). When the situation exceeds their authority,
+          it escalates, not to override them, but to give them better rules of engagement.
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- Thinking Like an Organization -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Thinking Like an Organization</h2>
-      <p>
-        The architecture draws from two complementary frameworks:
-      </p>
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-2xl font-semibold text-ink-900 sm:text-3xl">Thinking Like an Organization</h2>
+        <p class="mt-4 text-base text-ink-700 leading-relaxed">
+          The architecture draws from two complementary frameworks:
+        </p>
 
-      <div class="mt-4 mb-6 not-prose grid gap-4 sm:grid-cols-2">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-gray-300">Dual-Process Decision Making</div>
-          <p class="mt-2 text-sm text-gray-400">
-            <strong class="text-amber-300">System 1</strong> (execution agents): Fast, intuitive, pattern-matched.
-            Handles routine decisions in &lt;10ms. Only escalates when it can't cope.
-          </p>
-          <p class="mt-2 text-sm text-gray-400">
-            <strong class="text-purple-300">System 2</strong> (Tiers 4-5): Slow, analytical, deliberate.
-            Activates on anomalies, processes cross-site patterns, re-optimizes policies.
-          </p>
+        <div class="mt-6 grid gap-4 sm:grid-cols-2">
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-ink-900">Dual-Process Decision Making</div>
+            <p class="mt-2 text-sm text-ink-700">
+              <strong class="text-amber-700">System 1</strong> (execution agents): Fast, intuitive, pattern-matched.
+              Handles routine decisions in &lt;10ms. Only escalates when it can't cope.
+            </p>
+            <p class="mt-2 text-sm text-ink-700">
+              <strong class="text-purple-700">System 2</strong> (Tiers 4-5): Slow, analytical, deliberate.
+              Activates on anomalies, processes cross-site patterns, re-optimizes policies.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-sm font-semibold text-ink-900">Nested Observe-Orient-Decide-Act Loops</div>
+            <p class="mt-2 text-sm text-ink-700">
+              <strong class="text-amber-700">Execution loop</strong>: &lt;10ms. Observe local state &rarr; Orient via urgency vectors &rarr; Decide &rarr; Act immediately.
+            </p>
+            <p class="mt-2 text-sm text-ink-700">
+              <strong class="text-blue-700">Tactical loop</strong>: Daily. Observe cross-site patterns &rarr; Orient via demand/supply models &rarr; Decide allocations &rarr; Push directives.
+            </p>
+            <p class="mt-2 text-sm text-ink-700">
+              <strong class="text-purple-700">Strategic loop</strong>: Weekly. Observe network topology &rarr; Orient via risk analysis &rarr; Decide policy parameters &rarr; Propagate to all tiers.
+            </p>
+          </div>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-sm font-semibold text-gray-300">Nested Observe-Orient-Decide-Act Loops</div>
-          <p class="mt-2 text-sm text-gray-400">
-            <strong class="text-amber-300">Execution loop</strong>: &lt;10ms. Observe local state → Orient via urgency vectors → Decide → Act immediately.
-          </p>
-          <p class="mt-2 text-sm text-gray-400">
-            <strong class="text-blue-300">Tactical loop</strong>: Daily. Observe cross-site patterns → Orient via demand/supply models → Decide allocations → Push directives.
-          </p>
-          <p class="mt-2 text-sm text-gray-400">
-            <strong class="text-purple-300">Strategic loop</strong>: Weekly. Observe network topology → Orient via risk analysis → Decide policy parameters → Propagate to all tiers.
-          </p>
-        </div>
+
+        <p class="mt-6 text-base text-ink-700 leading-relaxed">
+          The result is a system that operates at human-impossible tempo at the edges (thousands
+          of decisions per second across all sites) while maintaining strategic coherence at the
+          center (weekly policy optimization informed by months of accumulated feedback). Context
+          cascades down. Feedback flows up. The organization thinks.
+        </p>
       </div>
-
-      <p>
-        The result is a system that operates at human-impossible tempo at the edges (thousands
-        of decisions per second across all sites) while maintaining strategic coherence at the
-        center (weekly policy optimization informed by months of accumulated feedback). Context
-        cascades down. Feedback flows up. The organization thinks.
-      </p>
     </div>
   </section>
 

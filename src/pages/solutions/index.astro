@@ -1,24 +1,23 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
-import Card from '../../components/ui/Card.astro';
 import CTA from '../../components/sections/CTA.astro';
 
 const industries = [
   {
     title: 'Manufacturer',
-    description: 'Multi-tier production planning with BOM explosion, capacity constraints, make-vs-buy decisions, and quality management. From MPS through shop floor execution.',
+    description: 'Multi-tier production with BOM explosion, capacity constraints, make-vs-buy, and quality management. Master Production Schedule, shop-floor execution, and subcontracting, all decisioned autonomously.',
     href: '/solutions/manufacturer',
     challenges: ['Multi-level BOM complexity', 'Capacity bottlenecks', 'Quality variance', 'Make-vs-buy trade-offs'],
   },
   {
     title: 'Distributor',
-    description: 'Multi-echelon inventory optimization, cross-DC rebalancing, demand-driven replenishment, and last-mile allocation for wholesale and food distribution.',
+    description: 'Multi-echelon inventory optimization, cross-DC rebalancing, demand-driven replenishment, and priority allocation. Wholesale and food distribution, from central DC to route-level delivery.',
     href: '/solutions/distributor',
     challenges: ['Perishability and shelf life', 'Cross-DC rebalancing', 'Route optimization', 'Demand variability'],
   },
   {
     title: 'Retailer',
-    description: 'Multi-channel allocation, promotional demand management, seasonal pre-build, and store-level replenishment with omnichannel fulfillment.',
+    description: 'Multi-channel allocation, promotional demand shaping, seasonal pre-build, and omnichannel fulfillment. From category planning to store-level replenishment across stores, e-commerce, and marketplace.',
     href: '/solutions/retailer',
     challenges: ['Channel allocation conflicts', 'Promotional demand spikes', 'Seasonal patterns', 'Omnichannel fulfillment'],
   },
@@ -26,95 +25,108 @@ const industries = [
 ---
 
 <PageLayout
-  title="Solutions"
-  description="Autonomy for manufacturers, distributors, and retailers. Industry-specific supply chain planning solutions."
+  title="Solutions by Industry"
+  description="Autonomy for manufacturers, distributors, and retailers. One unified decision platform, six decision domains, configured for your position in the supply chain."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl text-center">
-        <h1 class="text-4xl font-medium tracking-tight text-gray-300 sm:text-5xl">Solutions by Industry</h1>
-        <p class="mt-6 text-lg text-gray-400">
-          Autonomy adapts to your industry's specific challenges. Same platform,
-          same AI agents, configured for your supply chain topology.
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
+      <div class="mx-auto max-w-4xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">By industry</p>
+        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Solutions by Industry</h1>
+        <p class="mt-4 text-lg text-ink-700 sm:text-xl">
+          One decision platform. Six domains. Configured for where you sit in the supply chain.
+        </p>
+        <p class="mx-auto mt-6 max-w-3xl text-base text-ink-600">
+          Autonomy isn't a supply-chain planning tool with industry add-ons. The same
+          <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">shared world model</a>
+          and <a href="/domains" class="text-primary-600 hover:text-primary-700 font-medium">six decision domains</a> (portfolio, demand-shaping, supply, production, transport, warehouse)
+          apply across manufacturers, distributors, and retailers, with decisions surfaced through one
+          <a href="/#decision-stream" class="text-primary-600 hover:text-primary-700 font-medium">Decision Stream</a>
+          and an <a href="/aiio" class="text-primary-600 hover:text-primary-700 font-medium">AIIO</a> operating model.
         </p>
       </div>
     </div>
   </section>
 
-  <section class="section-padding bg-[#0A0A0F]">
+  <!-- Flow diagram -->
+  <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <div class="mx-auto max-w-5xl">
+      <div class="mx-auto max-w-5xl rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
         <svg viewBox="0 0 960 180" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
           <!-- Node: Raw Materials -->
-          <rect x="10" y="30" width="150" height="60" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-          <text x="85" y="56" text-anchor="middle" fill="#facc15" font-family="system-ui" font-size="10" font-weight="600">RAW MATERIALS</text>
-          <text x="85" y="74" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">Suppliers</text>
+          <rect x="10" y="30" width="150" height="60" rx="12" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.18)" stroke-width="1"/>
+          <text x="85" y="56" text-anchor="middle" fill="#b45309" font-family="system-ui" font-size="10" font-weight="600">RAW MATERIALS</text>
+          <text x="85" y="74" text-anchor="middle" fill="#475569" font-family="system-ui" font-size="10">Suppliers</text>
 
           <!-- Arrow 1 -->
-          <line x1="160" y1="60" x2="195" y2="60" stroke="rgba(250,204,21,0.7)" stroke-width="2"/>
-          <polygon points="195,55 205,60 195,65" fill="rgba(250,204,21,0.7)"/>
+          <line x1="160" y1="60" x2="195" y2="60" stroke="rgba(212,160,23,0.8)" stroke-width="2"/>
+          <polygon points="195,55 205,60 195,65" fill="rgba(212,160,23,0.8)"/>
 
           <!-- Node: Manufacturer -->
-          <rect x="205" y="30" width="150" height="60" rx="12" fill="rgba(168,85,247,0.12)" stroke="rgba(168,85,247,0.35)" stroke-width="1"/>
-          <text x="280" y="56" text-anchor="middle" fill="rgba(168,85,247,1)" font-family="system-ui" font-size="10" font-weight="600">MANUFACTURER</text>
-          <text x="280" y="74" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">Production</text>
+          <rect x="205" y="30" width="150" height="60" rx="12" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.5)" stroke-width="1"/>
+          <text x="280" y="56" text-anchor="middle" fill="rgba(124,58,237,1)" font-family="system-ui" font-size="10" font-weight="600">MANUFACTURER</text>
+          <text x="280" y="74" text-anchor="middle" fill="#475569" font-family="system-ui" font-size="10">Production</text>
 
           <!-- Arrow 2 -->
-          <line x1="355" y1="60" x2="390" y2="60" stroke="rgba(250,204,21,0.7)" stroke-width="2"/>
-          <polygon points="390,55 400,60 390,65" fill="rgba(250,204,21,0.7)"/>
+          <line x1="355" y1="60" x2="390" y2="60" stroke="rgba(212,160,23,0.8)" stroke-width="2"/>
+          <polygon points="390,55 400,60 390,65" fill="rgba(212,160,23,0.8)"/>
 
           <!-- Node: Distributor -->
-          <rect x="400" y="30" width="150" height="60" rx="12" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.35)" stroke-width="1"/>
-          <text x="475" y="56" text-anchor="middle" fill="rgba(59,130,246,1)" font-family="system-ui" font-size="10" font-weight="600">DISTRIBUTOR</text>
-          <text x="475" y="74" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">Warehousing</text>
+          <rect x="400" y="30" width="150" height="60" rx="12" fill="rgba(59,130,246,0.1)" stroke="rgba(59,130,246,0.5)" stroke-width="1"/>
+          <text x="475" y="56" text-anchor="middle" fill="rgba(29,78,216,1)" font-family="system-ui" font-size="10" font-weight="600">DISTRIBUTOR</text>
+          <text x="475" y="74" text-anchor="middle" fill="#475569" font-family="system-ui" font-size="10">Warehousing</text>
 
           <!-- Arrow 3 -->
-          <line x1="550" y1="60" x2="585" y2="60" stroke="rgba(250,204,21,0.7)" stroke-width="2"/>
-          <polygon points="585,55 595,60 585,65" fill="rgba(250,204,21,0.7)"/>
+          <line x1="550" y1="60" x2="585" y2="60" stroke="rgba(212,160,23,0.8)" stroke-width="2"/>
+          <polygon points="585,55 595,60 585,65" fill="rgba(212,160,23,0.8)"/>
 
           <!-- Node: Retailer -->
-          <rect x="595" y="30" width="150" height="60" rx="12" fill="rgba(168,85,247,0.12)" stroke="rgba(168,85,247,0.35)" stroke-width="1"/>
-          <text x="670" y="56" text-anchor="middle" fill="rgba(168,85,247,1)" font-family="system-ui" font-size="10" font-weight="600">RETAILER</text>
-          <text x="670" y="74" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">Storefront</text>
+          <rect x="595" y="30" width="150" height="60" rx="12" fill="rgba(168,85,247,0.1)" stroke="rgba(168,85,247,0.5)" stroke-width="1"/>
+          <text x="670" y="56" text-anchor="middle" fill="rgba(124,58,237,1)" font-family="system-ui" font-size="10" font-weight="600">RETAILER</text>
+          <text x="670" y="74" text-anchor="middle" fill="#475569" font-family="system-ui" font-size="10">Storefront</text>
 
           <!-- Arrow 4 -->
-          <line x1="745" y1="60" x2="780" y2="60" stroke="rgba(250,204,21,0.7)" stroke-width="2"/>
-          <polygon points="780,55 790,60 780,65" fill="rgba(250,204,21,0.7)"/>
+          <line x1="745" y1="60" x2="780" y2="60" stroke="rgba(212,160,23,0.8)" stroke-width="2"/>
+          <polygon points="780,55 790,60 780,65" fill="rgba(212,160,23,0.8)"/>
 
           <!-- Node: Consumer -->
-          <rect x="790" y="30" width="150" height="60" rx="12" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
-          <text x="865" y="56" text-anchor="middle" fill="#facc15" font-family="system-ui" font-size="10" font-weight="600">CONSUMER</text>
-          <text x="865" y="74" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">End User</text>
+          <rect x="790" y="30" width="150" height="60" rx="12" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.18)" stroke-width="1"/>
+          <text x="865" y="56" text-anchor="middle" fill="#b45309" font-family="system-ui" font-size="10" font-weight="600">CONSUMER</text>
+          <text x="865" y="74" text-anchor="middle" fill="#475569" font-family="system-ui" font-size="10">End User</text>
 
           <!-- Autonomy platform bar -->
-          <rect x="205" y="110" width="540" height="36" rx="10" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.2)" stroke-width="1" stroke-dasharray="4 2"/>
-          <text x="475" y="133" text-anchor="middle" fill="rgba(168,85,247,0.7)" font-family="system-ui" font-size="11" font-weight="600">AUTONOMY PLATFORM</text>
+          <rect x="205" y="110" width="540" height="36" rx="10" fill="rgba(168,85,247,0.08)" stroke="rgba(168,85,247,0.35)" stroke-width="1" stroke-dasharray="4 2"/>
+          <text x="475" y="133" text-anchor="middle" fill="rgba(124,58,237,1)" font-family="system-ui" font-size="11" font-weight="600">AUTONOMY PLATFORM</text>
 
           <!-- Vertical connectors from core nodes to platform bar -->
-          <line x1="280" y1="90" x2="280" y2="110" stroke="rgba(168,85,247,0.25)" stroke-width="1" stroke-dasharray="3 2"/>
-          <line x1="475" y1="90" x2="475" y2="110" stroke="rgba(59,130,246,0.25)" stroke-width="1" stroke-dasharray="3 2"/>
-          <line x1="670" y1="90" x2="670" y2="110" stroke="rgba(168,85,247,0.25)" stroke-width="1" stroke-dasharray="3 2"/>
+          <line x1="280" y1="90" x2="280" y2="110" stroke="rgba(168,85,247,0.4)" stroke-width="1" stroke-dasharray="3 2"/>
+          <line x1="475" y1="90" x2="475" y2="110" stroke="rgba(59,130,246,0.4)" stroke-width="1" stroke-dasharray="3 2"/>
+          <line x1="670" y1="90" x2="670" y2="110" stroke="rgba(168,85,247,0.4)" stroke-width="1" stroke-dasharray="3 2"/>
 
           <!-- Subtitle -->
-          <text x="475" y="170" text-anchor="middle" fill="#9ca3af" font-family="system-ui" font-size="10">Same platform, same AI agents - configured for your supply chain position.</text>
+          <text x="475" y="170" text-anchor="middle" fill="#475569" font-family="system-ui" font-size="10">Same platform, same world model, same Decision Stream, configured for your supply chain position.</text>
         </svg>
       </div>
     </div>
   </section>
 
-  <section class="section-padding bg-surface-50">
+  <!-- Industry cards -->
+  <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="grid gap-8 lg:grid-cols-3">
         {industries.map((industry) => (
-          <Card href={industry.href} class="group flex flex-col">
-            <h3 class="text-xl font-semibold text-white group-hover:text-primary-400">{industry.title}</h3>
-            <p class="mt-3 flex-1 text-gray-400">{industry.description}</p>
+          <a href={industry.href} class="group flex flex-col rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200 transition-all duration-200 hover:ring-primary-400/60 hover:shadow-soft-lg hover:-translate-y-0.5">
+            <h3 class="text-xl font-semibold text-ink-900 group-hover:text-primary-700">{industry.title}</h3>
+            <p class="mt-3 flex-1 text-ink-700">{industry.description}</p>
             <div class="mt-6">
-              <h4 class="text-sm font-semibold text-white">Key Challenges</h4>
+              <h4 class="text-sm font-semibold text-ink-900">Key challenges</h4>
               <ul class="mt-2 space-y-1">
                 {industry.challenges.map((challenge) => (
-                  <li class="flex items-center gap-2 text-sm text-gray-400">
-                    <svg class="h-4 w-4 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                  <li class="flex items-center gap-2 text-sm text-ink-700">
+                    <svg class="h-4 w-4 text-primary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                       <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7" />
                     </svg>
                     {challenge}
@@ -122,15 +134,24 @@ const industries = [
                 ))}
               </ul>
             </div>
-            <div class="mt-6 text-sm font-medium text-primary-400">Learn more &rarr;</div>
-          </Card>
+            <div class="mt-6 text-sm font-medium text-primary-600 group-hover:text-primary-700">Learn more &rarr;</div>
+          </a>
         ))}
       </div>
+
+      <p class="mx-auto mt-12 max-w-2xl text-center text-sm italic text-ink-500">
+        Different industries, same engine. The model, the operating policy, and the Decision Stream
+        don't change when you cross from making to moving to selling.
+      </p>
     </div>
   </section>
 
   <CTA
     title="Which solution fits your business?"
-    description="Talk to us about your specific supply chain challenges."
+    description="Explore the domains, see the world model, or talk to us about your specific decisions."
+    primaryLabel="See the six domains"
+    primaryHref="/domains"
+    secondaryLabel="Contact us"
+    secondaryHref="/contact"
   />
 </PageLayout>

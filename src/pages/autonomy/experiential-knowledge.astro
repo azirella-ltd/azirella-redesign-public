@@ -5,31 +5,38 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Experiential Knowledge"
-  description="How Autonomy captures, classifies, and operationalizes the tacit behavioral knowledge that experienced planners carry — before it walks out the door."
+  description="How Autonomy captures, classifies, and operationalizes the tacit behavioral knowledge that experienced planners carry, before it walks out the door."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
-        <h1 class="mt-4 text-xl font-medium text-gray-300 sm:text-2xl">Experiential Knowledge</h1>
-        <p class="mt-4 text-lg text-gray-400">
+        <a href="/autonomy" class="text-sm font-medium text-primary-700 hover:text-primary-600">&larr; Back to Autonomy</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Institutional memory</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Experiential Knowledge</h1>
+        <p class="mt-4 text-lg text-ink-700">
           For thirty years, experienced planners have been the missing semantic layer in supply chain
           planning. They interpret exceptions, understand supplier behavior, make causal connections
-          across domains — and none of it is captured in any system. When they retire, that knowledge
-          leaves with them. Autonomy's Experiential Knowledge layer captures it systematically.
+          across domains, and none of it is captured in any system. When they retire, that knowledge
+          leaves with them. Autonomy's Experiential Knowledge layer captures it systematically —
+          turning every <a href="/aiio" class="text-primary-700 hover:text-primary-600">AIIO</a>
+          override into training signal for the shared world model.
         </p>
       </div>
 
-      <blockquote class="mx-auto mt-8 max-w-3xl rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">
+      <blockquote class="mx-auto mt-8 max-w-3xl rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+        <p class="text-base italic text-ink-700">
           "Planning systems have never had a complete knowledge model of the supply chain they
-          were supposed to plan. The planner was the missing ontological layer — semantic
+          were supposed to plan. The planner was the missing ontological layer, semantic
           intelligence turning data into understanding."
         </p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Knut Alicke</span>,
-          <span class="ml-1 text-xs text-gray-600">McKinsey Partner Emeritus, Professor at KIT Karlsruhe &middot;
-          <a href="https://knutalicke.substack.com/p/the-planner-was-the-system" target="_blank" rel="noopener" class="text-primary-400/60 hover:text-primary-300">"The Planner Was the System"</a></span>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Knut Alicke</span>,
+          <span class="ml-1 text-xs text-ink-500">McKinsey Partner Emeritus, Professor at KIT Karlsruhe &middot;
+          <a href="https://knutalicke.substack.com/p/the-planner-was-the-system" target="_blank" rel="noopener" class="text-primary-700 hover:text-primary-600">"The Planner Was the System"</a></span>
         </footer>
       </blockquote>
     </div>
@@ -37,67 +44,71 @@ import CTA from '../../components/sections/CTA.astro';
 
   <!-- The Problem -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>The Knowledge Gap No System Has Closed</h2>
-      <p>
-        Every planning system — from first-generation MRP to modern probabilistic engines —
-        captures <strong>structural knowledge</strong>: BOMs, lead times, safety stocks, reorder points.
-        But they've never captured <strong>behavioral knowledge</strong>: why a planner overrides the
-        suggested PO timing every Q4 for a specific supplier, why forecast bias spikes for a product
-        category after promotions, or why a particular DC always needs extra buffer during peak season.
-      </p>
-      <p>
-        This behavioral layer is what Knut Alicke calls the <strong>experiential ontology</strong>.
-        Experienced planners carry it in their heads. They apply it instinctively — overriding
-        system recommendations, adjusting safety stocks, rerouting shipments — often correctly.
-        And when they leave, it leaves with them.
-      </p>
-      <p>
-        Autonomy captures this knowledge <strong>as a byproduct of normal work</strong>. Every time a
-        planner overrides an agent's decision, the system records the full context: what the agent
-        recommended, what the planner chose instead, why, and — critically — what happened next.
-      </p>
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">The Knowledge Gap No System Has Closed</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Every planning system, from first-generation MRP to modern probabilistic engines —
+          captures <strong class="text-ink-900">structural knowledge</strong>: BOMs, lead times, safety stocks, reorder points.
+          But they've never captured <strong class="text-ink-900">behavioral knowledge</strong>: why a planner overrides the
+          suggested PO timing every Q4 for a specific supplier, why forecast bias spikes for a product
+          category after promotions, or why a particular DC always needs extra buffer during peak season.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          This behavioral layer is what Knut Alicke calls the <strong class="text-ink-900">experiential ontology</strong>.
+          Experienced planners carry it in their heads. They apply it instinctively, overriding
+          system recommendations, adjusting safety stocks, rerouting shipments, often correctly.
+          And when they leave, it leaves with them.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy captures this knowledge <strong class="text-ink-900">as a byproduct of normal work</strong>. Every time a
+          planner Overrides an agent's decision in AIIO, the system records the full context: what the
+          agent recommended, what the planner chose instead, why, and, critically, what happened next.
+        </p>
+      </div>
     </div>
   </section>
 
   <!-- How It Works -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>From Override to Knowledge Entity</h2>
-      <p>
-        The Experiential Knowledge pipeline transforms individual overrides into structured,
-        reusable knowledge through four stages:
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-3xl font-semibold text-ink-900">From Override to Knowledge Entity</h2>
+        <p class="mt-4 text-base text-ink-700 leading-relaxed">
+          The Experiential Knowledge pipeline transforms individual overrides into structured,
+          reusable knowledge through four stages:
+        </p>
+      </div>
     </div>
 
-    <div class="container-wide mt-8">
-      <div class="mx-auto max-w-4xl grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-bold text-blue-400 uppercase tracking-wider">1. Capture</div>
-          <p class="mt-3 text-sm text-gray-400">
-            Every override is recorded with full context — agent recommendation, planner decision,
+    <div class="container-wide mt-10">
+      <div class="mx-auto max-w-5xl grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+          <div class="text-xs font-bold text-blue-700 uppercase tracking-wider">1. Capture</div>
+          <p class="mt-3 text-sm text-ink-700">
+            Every override is recorded with full context, agent recommendation, planner decision,
             reasoning, and the conditions that triggered it.
           </p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-bold text-purple-400 uppercase tracking-wider">2. Pattern Detection</div>
-          <p class="mt-3 text-sm text-gray-400">
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+          <div class="text-xs font-bold text-primary-700 uppercase tracking-wider">2. Pattern Detection</div>
+          <p class="mt-3 text-sm text-ink-700">
             A daily job scans override history, groups by planner, decision type, and context. When
-            three or more overrides share the same pattern, a <strong>candidate</strong> knowledge entity
+            three or more overrides share the same pattern, a <strong class="text-ink-900">candidate</strong> knowledge entity
             is created.
           </p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-bold text-emerald-400 uppercase tracking-wider">3. Classification</div>
-          <p class="mt-3 text-sm text-gray-400">
-            Each entity is classified as <strong>GENUINE</strong> (the planner knows something the
-            system doesn't) or <strong>COMPENSATING</strong> (workaround for a system deficiency).
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+          <div class="text-xs font-bold text-emerald-700 uppercase tracking-wider">3. Classification</div>
+          <p class="mt-3 text-sm text-ink-700">
+            Each entity is classified as <strong class="text-ink-900">GENUINE</strong> (the planner knows something the
+            system doesn't) or <strong class="text-ink-900">COMPENSATING</strong> (workaround for a system deficiency).
             Causal AI auto-classifies based on outcome evidence.
           </p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08]">
-          <div class="text-xs font-bold text-accent-400 uppercase tracking-wider">4. RL Integration</div>
-          <p class="mt-3 text-sm text-gray-400">
+        <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+          <div class="text-xs font-bold text-accent-700 uppercase tracking-wider">4. RL Integration</div>
+          <p class="mt-3 text-sm text-ink-700">
             Validated knowledge feeds directly into agent training through four channels:
             state augmentation, reward shaping, conformal prediction calibration, and simulation modifiers.
           </p>
@@ -108,36 +119,39 @@ import CTA from '../../components/sections/CTA.astro';
 
   <!-- GENUINE vs COMPENSATING -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>GENUINE vs. COMPENSATING Knowledge</h2>
-      <p>
-        Not all planner knowledge is equal. Alicke draws a critical distinction between knowledge
-        that reflects real behavioral patterns and knowledge that compensates for system deficiencies.
-        Autonomy's causal AI makes this distinction automatically.
-      </p>
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-3xl font-semibold text-ink-900">GENUINE vs. COMPENSATING Knowledge</h2>
+        <p class="mt-4 text-base text-ink-700 leading-relaxed">
+          Not all planner knowledge is equal. Alicke draws a critical distinction between knowledge
+          that reflects real behavioral patterns and knowledge that compensates for system deficiencies.
+          Autonomy's <a href="/autonomy/causal-ai" class="text-primary-700 hover:text-primary-600">causal AI</a>
+          makes this distinction automatically.
+        </p>
+      </div>
     </div>
 
-    <div class="container-wide mt-8">
-      <div class="mx-auto max-w-3xl grid gap-6 sm:grid-cols-2">
-        <div class="rounded-xl bg-emerald-500/5 p-6 ring-1 ring-emerald-500/20">
-          <div class="text-sm font-bold text-emerald-400">GENUINE</div>
-          <p class="mt-3 text-sm text-gray-400">
+    <div class="container-wide mt-10">
+      <div class="mx-auto max-w-4xl grid gap-6 sm:grid-cols-2">
+        <div class="rounded-xl bg-white p-6 ring-1 ring-emerald-200 shadow-soft-sm">
+          <div class="text-sm font-bold text-emerald-700">GENUINE</div>
+          <p class="mt-3 text-sm text-ink-700">
             Real behavioral patterns that remain true regardless of data quality. "Supplier X always
             delivers 3 days late in Q4 because their shift pattern changes." These patterns feed into
-            agent reward shaping — the agent learns to anticipate what the planner already knew.
+            agent reward shaping, the agent learns to anticipate what the planner already knew.
           </p>
-          <p class="mt-2 text-xs text-emerald-400/60">
+          <p class="mt-3 text-xs text-emerald-700">
             Auto-classified when causal evidence shows overrides were consistently BENEFICIAL
           </p>
         </div>
-        <div class="rounded-xl bg-amber-500/5 p-6 ring-1 ring-amber-500/20">
-          <div class="text-sm font-bold text-amber-400">COMPENSATING</div>
-          <p class="mt-3 text-sm text-gray-400">
+        <div class="rounded-xl bg-white p-6 ring-1 ring-accent-200 shadow-soft-sm">
+          <div class="text-sm font-bold text-accent-700">COMPENSATING</div>
+          <p class="mt-3 text-sm text-ink-700">
             Workarounds for known system or data deficiencies. "The forecast model is bad for product X,
             so I always add 20%." These are documented but excluded from reward shaping. When the root
             cause is fixed, compensating entities are automatically superseded.
           </p>
-          <p class="mt-2 text-xs text-amber-400/60">
+          <p class="mt-3 text-xs text-accent-700">
             Auto-classified when causal evidence shows overrides were DETRIMENTAL despite planner intent
           </p>
         </div>
@@ -146,44 +160,46 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Four RL Integration Channels -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Four Channels into Agent Training</h2>
-      <p>
-        Validated Experiential Knowledge doesn't sit in a static library — it feeds directly into
-        the reinforcement learning pipeline through four channels, each serving a different purpose.
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-3xl font-semibold text-ink-900">Four Channels into Agent Training</h2>
+        <p class="mt-4 text-base text-ink-700 leading-relaxed">
+          Validated Experiential Knowledge doesn't sit in a static library, it feeds directly into
+          the reinforcement learning pipeline through four channels, each serving a different purpose.
+        </p>
+      </div>
     </div>
 
-    <div class="container-wide mt-8">
-      <div class="mx-auto max-w-4xl overflow-x-auto">
+    <div class="container-wide mt-10">
+      <div class="mx-auto max-w-4xl overflow-x-auto rounded-xl ring-1 ring-gray-200 bg-surface-50">
         <table class="w-full text-sm text-left">
           <thead>
-            <tr class="border-b border-white/10">
-              <th class="py-3 px-4 text-xs font-semibold uppercase tracking-wider text-gray-400">Channel</th>
-              <th class="py-3 px-4 text-xs font-semibold uppercase tracking-wider text-gray-400">Effect</th>
-              <th class="py-3 px-4 text-xs font-semibold uppercase tracking-wider text-gray-400">Knowledge Type</th>
+            <tr class="border-b border-gray-200">
+              <th class="py-3 px-4 text-xs font-semibold uppercase tracking-wider text-ink-600">Channel</th>
+              <th class="py-3 px-4 text-xs font-semibold uppercase tracking-wider text-ink-600">Effect</th>
+              <th class="py-3 px-4 text-xs font-semibold uppercase tracking-wider text-ink-600">Knowledge Type</th>
             </tr>
           </thead>
-          <tbody class="text-gray-400">
-            <tr class="border-b border-white/5">
-              <td class="py-3 px-4 font-medium text-white">State Augmentation</td>
-              <td class="py-3 px-4">Appends conditional features to agent state vectors — the agent can now "see" conditions it couldn't before</td>
+          <tbody class="text-ink-700">
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 font-medium text-ink-900">State Augmentation</td>
+              <td class="py-3 px-4">Appends conditional features to agent state vectors, the agent can now "see" conditions it couldn't before</td>
               <td class="py-3 px-4">Both</td>
             </tr>
-            <tr class="border-b border-white/5">
-              <td class="py-3 px-4 font-medium text-white">Reward Shaping</td>
-              <td class="py-3 px-4">Bonus for decisions aligned with validated knowledge — accelerates learning in known patterns</td>
-              <td class="py-3 px-4 text-emerald-400">GENUINE only</td>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 font-medium text-ink-900">Reward Shaping</td>
+              <td class="py-3 px-4">Bonus for decisions aligned with validated knowledge, accelerates learning in known patterns</td>
+              <td class="py-3 px-4 text-emerald-700 font-medium">GENUINE only</td>
             </tr>
-            <tr class="border-b border-white/5">
-              <td class="py-3 px-4 font-medium text-white">Conformal Prediction</td>
-              <td class="py-3 px-4">Widens confidence intervals when conditions are active — more human oversight until the agent masters the pattern</td>
+            <tr class="border-b border-gray-200">
+              <td class="py-3 px-4 font-medium text-ink-900">Conformal Prediction</td>
+              <td class="py-3 px-4">Widens confidence intervals when conditions are active, more human oversight until the agent masters the pattern</td>
               <td class="py-3 px-4">Both</td>
             </tr>
-            <tr class="border-b border-white/5">
-              <td class="py-3 px-4 font-medium text-white">Simulation Modifiers</td>
-              <td class="py-3 px-4">Applies multipliers to stochastic distributions during Monte Carlo training — scenarios reflect reality</td>
+            <tr>
+              <td class="py-3 px-4 font-medium text-ink-900">Simulation Modifiers</td>
+              <td class="py-3 px-4">Applies multipliers to stochastic distributions during Monte Carlo training, scenarios reflect reality</td>
               <td class="py-3 px-4">Both</td>
             </tr>
           </tbody>
@@ -194,48 +210,59 @@ import CTA from '../../components/sections/CTA.astro';
 
   <!-- The Learning Flywheel -->
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>The Learning Flywheel</h2>
-      <p>
-        Experiential Knowledge creates a self-reinforcing cycle. Each stage accelerates the next
-        until the agent handles the pattern autonomously — and the knowledge becomes documentation
-        rather than a crutch.
-      </p>
-      <ol>
-        <li><strong>Experiential Knowledge widens conformal intervals</strong> — more human oversight in flagged conditions</li>
-        <li><strong>Overrides in flagged conditions confirm the pattern</strong> — evidence grows, confidence increases</li>
-        <li><strong>State augmentation lets the agent see the condition</strong> — agent accuracy improves in training</li>
-        <li><strong>Conformal intervals narrow</strong> as agent confidence increases — fewer escalations needed</li>
-        <li><strong>The agent handles the condition autonomously</strong> — EK becomes institutional memory, not an active override</li>
-      </ol>
-
-      <blockquote>
-        <p>
-          "We know more than we can tell." Autonomy makes the tacit explicit — not by asking
-          planners to document what they know, but by learning from what they do.
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">The Learning Flywheel</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Experiential Knowledge creates a self-reinforcing cycle. Each stage accelerates the next
+          until the agent handles the pattern autonomously, and the knowledge becomes documentation
+          rather than a crutch.
         </p>
-        <footer class="text-sm text-gray-500">— Michael Polanyi, <em>The Tacit Dimension</em> (1966), via Knut Alicke</footer>
-      </blockquote>
+        <ol class="mt-4 space-y-3 text-base text-ink-700 list-decimal list-inside">
+          <li><strong class="text-ink-900">Experiential Knowledge widens conformal intervals</strong>, more human Inspect activity in flagged conditions</li>
+          <li><strong class="text-ink-900">Overrides in flagged conditions confirm the pattern</strong>, evidence grows, confidence increases</li>
+          <li><strong class="text-ink-900">State augmentation lets the agent see the condition</strong>, agent accuracy improves in training</li>
+          <li><strong class="text-ink-900">Conformal intervals narrow</strong> as agent confidence increases, fewer Informs needed</li>
+          <li><strong class="text-ink-900">The agent handles the condition autonomously</strong>, EK becomes institutional memory, not an active override</li>
+        </ol>
+
+        <blockquote class="mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">
+            "We know more than we can tell." Autonomy makes the tacit explicit, not by asking
+            planners to document what they know, but by learning from what they do.
+          </p>
+          <footer class="mt-3 text-sm text-ink-500">— Michael Polanyi, <em>The Tacit Dimension</em> (1966), via Knut Alicke</footer>
+        </blockquote>
+      </div>
     </div>
   </section>
 
   <!-- Lifecycle Management -->
-  <section class="section-padding bg-surface">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Knowledge Lifecycle</h2>
-      <p>
-        Experiential Knowledge isn't static. Supply chains change — suppliers shift lead times,
-        demand patterns evolve, new products are introduced. The EK system manages knowledge through
-        a full lifecycle:
-      </p>
-      <ul>
-        <li><strong>Stagnation detection:</strong> Active entities not validated in N days are flagged as STALE and queued for planner review</li>
-        <li><strong>Contradiction resolution:</strong> When different planners encode conflicting patterns for the same context, both are flagged for resolution</li>
-        <li><strong>Sole-source retirement:</strong> When a planner leaves, entities where they're the sole source are flagged — preserving knowledge before it walks out the door</li>
-        <li><strong>Supersession:</strong> When statistical signals capture what was previously experiential, COMPENSATING entities are automatically superseded</li>
-      </ul>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">Knowledge Lifecycle</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Experiential Knowledge isn't static. Supply chains change, suppliers shift lead times,
+          demand patterns evolve, new products are introduced. The EK system manages knowledge through
+          a full lifecycle:
+        </p>
+        <ul class="mt-4 space-y-3 text-base text-ink-700 list-disc list-inside">
+          <li><strong class="text-ink-900">Stagnation detection:</strong> Active entities not validated in N days are flagged as STALE and queued for planner review</li>
+          <li><strong class="text-ink-900">Contradiction resolution:</strong> When different planners encode conflicting patterns for the same context, both are flagged for resolution</li>
+          <li><strong class="text-ink-900">Sole-source retirement:</strong> When a planner leaves, entities where they're the sole source are flagged, preserving knowledge before it walks out the door</li>
+          <li><strong class="text-ink-900">Supersession:</strong> When statistical signals capture what was previously experiential, COMPENSATING entities are automatically superseded</li>
+        </ul>
+      </div>
     </div>
   </section>
 
-  <CTA />
+  <CTA
+    title="See Experiential Knowledge in action"
+    description="Watch how overrides become training signal across the Decision Stream."
+    primaryLabel="See the Decision Stream"
+    primaryHref="/#decision-stream"
+    secondaryLabel="Read the AIIO model"
+    secondaryHref="/aiio"
+  />
 </PageLayout>

@@ -5,36 +5,46 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Distribution Solutions"
-  description="Autonomous planning for wholesale and food distributors. Multi-echelon optimization, cross-DC rebalancing, and demand-driven replenishment."
+  description="Autonomy for wholesale and food distributors. Multi-echelon optimization, cross-DC rebalancing, demand-driven replenishment, and priority allocation, on one decision platform."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/solutions" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Solutions</a>
-        <h1 class="mt-4 text-4xl font-medium tracking-tight text-gray-300">Distribution</h1>
-        <p class="mt-4 text-lg text-gray-400">
+        <a href="/solutions" class="text-sm font-medium text-primary-600 hover:text-primary-700">&larr; Back to Solutions</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">By industry</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Distribution</h1>
+        <p class="mt-4 text-lg text-ink-700 sm:text-xl">
           Multi-echelon inventory optimization, cross-DC rebalancing, and demand-driven
           replenishment for wholesale and food distribution.
+        </p>
+        <p class="mt-4 text-base text-ink-600">
+          Every <a href="/domains" class="text-primary-600 hover:text-primary-700 font-medium">decision domain</a> that matters for distribution, demand-shaping, supply, transport, warehouse, shares the
+          same <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">world model</a>
+          and is surfaced through one <a href="/#decision-stream" class="text-primary-600 hover:text-primary-700 font-medium">Decision Stream</a>
+          under the <a href="/aiio" class="text-primary-600 hover:text-primary-700 font-medium">AIIO</a> operating model.
         </p>
       </div>
     </div>
   </section>
 
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
+    <div class="container-narrow prose prose-lg max-w-none prose-headings:text-ink-900 prose-p:text-ink-700 prose-strong:text-ink-900 prose-a:text-primary-600 prose-a:no-underline hover:prose-a:text-primary-700 prose-li:text-ink-700">
       <h2>The Distribution Challenge</h2>
       <p>
         Distributors operate on thin margins where inventory carrying costs and
         stockouts both directly impact profitability. Food distributors face the
-        additional complexity of perishability (you can't just hold extra
-        safety stock when it expires).
+        additional complexity of perishability, you can't just hold extra
+        safety stock when it expires.
       </p>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Multi-echelon inventory optimization remains the most underutilized lever in distribution. Companies that shift from single-node to network-wide optimization typically reduce total inventory investment by 15 to 30 percent while improving fill rates."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Dwight Klappich</span>, VP Analyst, Gartner Supply Chain Technology
-          <span class="ml-2 text-xs text-gray-600">(Gartner Research, 2024)</span>
+      <blockquote class="mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="text-base italic text-ink-700">"Multi-echelon inventory optimization remains the most underutilized lever in distribution. Companies that shift from single-node to network-wide optimization typically reduce total inventory investment by 15 to 30 percent while improving fill rates."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Dwight Klappich</span>, VP Analyst, Gartner Supply Chain Technology
+          <span class="ml-2 text-xs text-ink-500">(Gartner Research, 2024)</span>
         </footer>
       </blockquote>
 
@@ -48,12 +58,12 @@ import CTA from '../../components/sections/CTA.astro';
       </p>
 
       <div class="mt-6 mb-8 not-prose">
-        <div class="rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-6">
+        <div class="rounded-xl bg-white ring-1 ring-gray-200 p-6">
           <svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Multi-echelon network topology diagram">
             <style>
-              .node-label { font-family: system-ui, sans-serif; fill: white; text-anchor: middle; }
-              .zone-label { font-family: system-ui, sans-serif; fill: #9ca3af; text-anchor: middle; font-size: 9px; }
-              .diagram-label { font-family: system-ui, sans-serif; fill: #facc15; text-anchor: middle; font-size: 11px; }
+              .node-label { font-family: system-ui, sans-serif; fill: #0F172A; text-anchor: middle; }
+              .zone-label { font-family: system-ui, sans-serif; fill: #475569; text-anchor: middle; font-size: 9px; }
+              .diagram-label { font-family: system-ui, sans-serif; fill: #b45309; text-anchor: middle; font-size: 11px; }
             </style>
 
             <!-- Central DC -->
@@ -81,29 +91,29 @@ import CTA from '../../components/sections/CTA.astro';
             <line x1="165" y1="135" x2="535" y2="135" stroke="rgba(168,85,247,0.25)" stroke-width="1" stroke-dasharray="3,5"/>
 
             <!-- Customer Zone nodes -->
-            <circle cx="90" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <circle cx="90" cy="200" r="10" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.25)" stroke-width="1"/>
             <text x="90" y="220" class="zone-label">Zone 1</text>
-            <line x1="143" y1="135" x2="97" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <line x1="143" y1="135" x2="97" y2="193" stroke="rgba(15,23,42,0.18)" stroke-width="1"/>
 
-            <circle cx="210" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <circle cx="210" cy="200" r="10" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.25)" stroke-width="1"/>
             <text x="210" y="220" class="zone-label">Zone 2</text>
-            <line x1="155" y1="137" x2="205" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <line x1="155" y1="137" x2="205" y2="193" stroke="rgba(15,23,42,0.18)" stroke-width="1"/>
 
-            <circle cx="300" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <circle cx="300" cy="200" r="10" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.25)" stroke-width="1"/>
             <text x="300" y="220" class="zone-label">Zone 3</text>
-            <line x1="343" y1="137" x2="305" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <line x1="343" y1="137" x2="305" y2="193" stroke="rgba(15,23,42,0.18)" stroke-width="1"/>
 
-            <circle cx="400" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <circle cx="400" cy="200" r="10" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.25)" stroke-width="1"/>
             <text x="400" y="220" class="zone-label">Zone 4</text>
-            <line x1="357" y1="137" x2="395" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <line x1="357" y1="137" x2="395" y2="193" stroke="rgba(15,23,42,0.18)" stroke-width="1"/>
 
-            <circle cx="490" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <circle cx="490" cy="200" r="10" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.25)" stroke-width="1"/>
             <text x="490" y="220" class="zone-label">Zone 5</text>
-            <line x1="543" y1="135" x2="497" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <line x1="543" y1="135" x2="497" y2="193" stroke="rgba(15,23,42,0.18)" stroke-width="1"/>
 
-            <circle cx="610" cy="200" r="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.2)" stroke-width="1"/>
+            <circle cx="610" cy="200" r="10" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.25)" stroke-width="1"/>
             <text x="610" y="220" class="zone-label">Zone 6</text>
-            <line x1="557" y1="135" x2="605" y2="193" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <line x1="557" y1="135" x2="605" y2="193" stroke="rgba(15,23,42,0.18)" stroke-width="1"/>
 
             <!-- Label -->
             <text x="350" y="246" class="diagram-label">Network-wide optimization vs. DC-independent</text>
@@ -120,17 +130,17 @@ import CTA from '../../components/sections/CTA.astro';
       </p>
 
       <div class="mt-6 mb-8 not-prose">
-        <div class="rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-6">
+        <div class="rounded-xl bg-white ring-1 ring-gray-200 p-6">
           <svg viewBox="0 0 700 160" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Cross-DC rebalancing scenario diagram">
             <style>
-              .rb-label { font-family: system-ui, sans-serif; fill: white; text-anchor: middle; font-size: 13px; font-weight: 600; }
+              .rb-label { font-family: system-ui, sans-serif; fill: #0F172A; text-anchor: middle; font-size: 13px; font-weight: 600; }
               .rb-stat { font-family: system-ui, sans-serif; text-anchor: middle; font-size: 11px; }
-              .rb-factor { font-family: system-ui, sans-serif; fill: #9ca3af; text-anchor: middle; font-size: 9px; }
-              .rb-arrow-label { font-family: system-ui, sans-serif; fill: #facc15; text-anchor: middle; font-size: 11px; font-weight: 500; }
+              .rb-factor { font-family: system-ui, sans-serif; fill: #475569; text-anchor: middle; font-size: 9px; }
+              .rb-arrow-label { font-family: system-ui, sans-serif; fill: #b45309; text-anchor: middle; font-size: 11px; font-weight: 500; }
             </style>
 
             <!-- DC A -->
-            <rect x="40" y="20" width="180" height="70" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <rect x="40" y="20" width="180" height="70" rx="10" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.18)" stroke-width="1"/>
             <text x="130" y="45" class="rb-label">DC A</text>
             <!-- Surplus bar -->
             <rect x="65" y="55" width="130" height="14" rx="4" fill="rgba(16,185,129,0.15)" stroke="rgba(16,185,129,0.5)" stroke-width="1"/>
@@ -138,7 +148,7 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="130" y="65" class="rb-stat" fill="rgba(16,185,129,1)">Surplus +340 units</text>
 
             <!-- DC B -->
-            <rect x="480" y="20" width="180" height="70" rx="10" fill="rgba(255,255,255,0.06)" stroke="rgba(255,255,255,0.12)" stroke-width="1"/>
+            <rect x="480" y="20" width="180" height="70" rx="10" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.18)" stroke-width="1"/>
             <text x="570" y="45" class="rb-label">DC B</text>
             <!-- Shortfall bar -->
             <rect x="505" y="55" width="130" height="14" rx="4" fill="rgba(239,68,68,0.15)" stroke="rgba(239,68,68,0.5)" stroke-width="1"/>
@@ -155,26 +165,26 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="350" y="18" class="rb-arrow-label">Rebalance Transfer</text>
 
             <!-- Factor boxes -->
-            <rect x="220" y="110" width="90" height="26" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <rect x="220" y="110" width="90" height="26" rx="6" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.15)" stroke-width="1"/>
             <text x="265" y="127" class="rb-factor">Transport cost</text>
 
-            <rect x="325" y="110" width="80" height="26" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <rect x="325" y="110" width="80" height="26" rx="6" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.15)" stroke-width="1"/>
             <text x="365" y="127" class="rb-factor">Transit time</text>
 
-            <rect x="420" y="110" width="95" height="26" rx="6" fill="rgba(255,255,255,0.05)" stroke="rgba(255,255,255,0.1)" stroke-width="1"/>
+            <rect x="420" y="110" width="95" height="26" rx="6" fill="rgba(15,23,42,0.04)" stroke="rgba(15,23,42,0.15)" stroke-width="1"/>
             <text x="467" y="127" class="rb-factor">Demand pattern</text>
 
             <!-- Connector lines from arrow to factors -->
-            <line x1="350" y1="28" x2="350" y2="110" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="3,3"/>
+            <line x1="350" y1="28" x2="350" y2="110" stroke="rgba(15,23,42,0.12)" stroke-width="1" stroke-dasharray="3,3"/>
           </svg>
         </div>
       </div>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Cross-DC rebalancing is where autonomous systems truly outperform human planners. The combinatorial complexity of evaluating transfer costs, transit times, and demand patterns across dozens of locations exceeds what any team can optimize manually."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Yossi Sheffi</span>, Professor of Engineering, MIT Center for Transportation &amp; Logistics
-          <span class="ml-2 text-xs text-gray-600">(MIT CTL, 2024)</span>
+      <blockquote class="mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="text-base italic text-ink-700">"Cross-DC rebalancing is where autonomous systems truly outperform human planners. The combinatorial complexity of evaluating transfer costs, transit times, and demand patterns across dozens of locations exceeds what any team can optimize manually."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Yossi Sheffi</span>, Professor of Engineering, MIT Center for Transportation &amp; Logistics
+          <span class="ml-2 text-xs text-ink-500">(MIT CTL, 2024)</span>
         </footer>
       </blockquote>
 
@@ -185,29 +195,29 @@ import CTA from '../../components/sections/CTA.astro';
         patterns, promotional events, seasonal shifts, and upstream market signals.
         Combined with lead time variability and service level requirements, the
         Inventory Buffer agent continuously reoptimizes parameters so replenishment
-        responds to what is actually happening in the market — not what a static
+        responds to what is actually happening in the market, not what a static
         model assumed months ago.
       </p>
 
       <div class="mt-6 mb-8 not-prose">
-        <div class="rounded-xl bg-white/[0.06] ring-1 ring-white/[0.08] p-6">
+        <div class="rounded-xl bg-white ring-1 ring-gray-200 p-6">
           <svg viewBox="0 0 700 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Traditional vs dynamic buffer replenishment diagram">
             <style>
               .rep-title { font-family: system-ui, sans-serif; text-anchor: middle; font-size: 13px; font-weight: 600; }
-              .rep-label { font-family: system-ui, sans-serif; fill: #9ca3af; font-size: 9px; }
-              .rep-label-center { font-family: system-ui, sans-serif; fill: #9ca3af; text-anchor: middle; font-size: 9px; }
+              .rep-label { font-family: system-ui, sans-serif; fill: #475569; font-size: 9px; }
+              .rep-label-center { font-family: system-ui, sans-serif; fill: #475569; text-anchor: middle; font-size: 9px; }
             </style>
 
             <!-- Divider -->
-            <line x1="350" y1="10" x2="350" y2="170" stroke="rgba(255,255,255,0.08)" stroke-width="1" stroke-dasharray="4,4"/>
+            <line x1="350" y1="10" x2="350" y2="170" stroke="rgba(15,23,42,0.12)" stroke-width="1" stroke-dasharray="4,4"/>
 
             <!-- LEFT: Traditional -->
-            <text x="170" y="22" class="rep-title" fill="white">Traditional</text>
+            <text x="170" y="22" class="rep-title" fill="#0F172A">Traditional</text>
 
             <!-- Axes -->
-            <line x1="40" y1="140" x2="330" y2="140" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
-            <line x1="40" y1="40" x2="40" y2="140" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
-            <text x="35" y="38" class="rep-label" text-anchor="end" fill="#9ca3af">Qty</text>
+            <line x1="40" y1="140" x2="330" y2="140" stroke="rgba(15,23,42,0.22)" stroke-width="1"/>
+            <line x1="40" y1="40" x2="40" y2="140" stroke="rgba(15,23,42,0.22)" stroke-width="1"/>
+            <text x="35" y="38" class="rep-label" text-anchor="end" fill="#475569">Qty</text>
             <text x="330" y="153" class="rep-label-center">Time</text>
 
             <!-- Fixed reorder point line -->
@@ -223,15 +233,15 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="260" y="158" class="rep-label-center" fill="rgba(239,68,68,0.9)">Stockout</text>
 
             <!-- Zero line label -->
-            <text x="35" y="143" class="rep-label" text-anchor="end" fill="#9ca3af">0</text>
+            <text x="35" y="143" class="rep-label" text-anchor="end" fill="#475569">0</text>
 
             <!-- RIGHT: Dynamic Buffer -->
-            <text x="530" y="22" class="rep-title" fill="white">Dynamic Buffer</text>
+            <text x="530" y="22" class="rep-title" fill="#0F172A">Dynamic Buffer</text>
 
             <!-- Axes -->
-            <line x1="400" y1="140" x2="680" y2="140" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
-            <line x1="400" y1="40" x2="400" y2="140" stroke="rgba(255,255,255,0.15)" stroke-width="1"/>
-            <text x="395" y="38" class="rep-label" text-anchor="end" fill="#9ca3af">Qty</text>
+            <line x1="400" y1="140" x2="680" y2="140" stroke="rgba(15,23,42,0.22)" stroke-width="1"/>
+            <line x1="400" y1="40" x2="400" y2="140" stroke="rgba(15,23,42,0.22)" stroke-width="1"/>
+            <text x="395" y="38" class="rep-label" text-anchor="end" fill="#475569">Qty</text>
             <text x="680" y="153" class="rep-label-center">Time</text>
 
             <!-- Adaptive buffer line (moves with demand) -->
@@ -248,7 +258,7 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="540" y="158" class="rep-label-center" fill="rgba(16,185,129,0.9)">No stockouts - buffer adapts to demand</text>
 
             <!-- Zero line label -->
-            <text x="395" y="143" class="rep-label" text-anchor="end" fill="#9ca3af">0</text>
+            <text x="395" y="143" class="rep-label" text-anchor="end" fill="#475569">0</text>
           </svg>
         </div>
       </div>
@@ -260,45 +270,45 @@ import CTA from '../../components/sections/CTA.astro';
         contractual obligations - in under 10ms per order.
       </p>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Demand-driven replenishment with dynamic safety stock buffers reduces total inventory by 20 to 30 percent compared to fixed reorder point systems, while simultaneously improving service levels by 3 to 5 percentage points."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Carol Ptak</span>, Co-Founder, Demand Driven Institute
-          <span class="ml-2 text-xs text-gray-600">(Demand Driven Institute, 2024)</span>
+      <blockquote class="mt-8 rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+        <p class="text-base italic text-ink-700">"Demand-driven replenishment with dynamic safety stock buffers reduces total inventory by 20 to 30 percent compared to fixed reorder point systems, while simultaneously improving service levels by 3 to 5 percentage points."</p>
+        <footer class="mt-3 text-sm text-ink-500">
+         , <span class="font-medium text-ink-900">Carol Ptak</span>, Co-Founder, Demand Driven Institute
+          <span class="ml-2 text-xs text-ink-500">(Demand Driven Institute, 2024)</span>
         </footer>
       </blockquote>
 
       <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">15-30%</div>
-          <p class="mt-2 text-sm text-gray-400">reduction in total inventory investment with multi-echelon optimization</p>
-          <p class="mt-1 text-xs text-gray-600">Gartner Supply Chain Technology</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-700">15-30%</div>
+          <p class="mt-2 text-sm text-ink-700">reduction in total inventory investment with multi-echelon optimization</p>
+          <p class="mt-1 text-xs text-ink-500">Gartner Supply Chain Technology</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">&lt;10ms</div>
-          <p class="mt-2 text-sm text-gray-400">ATP allocation decision time per order with priority-based logic</p>
-          <p class="mt-1 text-xs text-gray-600">Autonomy Platform Benchmark</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-700">&lt;10ms</div>
+          <p class="mt-2 text-sm text-ink-700">ATP allocation decision time per order with priority-based logic</p>
+          <p class="mt-1 text-xs text-ink-500">Autonomy Platform Benchmark</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">3-5pp</div>
-          <p class="mt-2 text-sm text-gray-400">service level improvement with dynamic buffer replenishment</p>
-          <p class="mt-1 text-xs text-gray-600">Demand Driven Institute</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-700">3-5pp</div>
+          <p class="mt-2 text-sm text-ink-700">service level improvement with dynamic buffer replenishment</p>
+          <p class="mt-1 text-xs text-ink-500">Demand Driven Institute</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">40%</div>
-          <p class="mt-2 text-sm text-gray-400">reduction in perishable spoilage with shelf-life-aware policies</p>
-          <p class="mt-1 text-xs text-gray-600">MIT Center for Transportation &amp; Logistics</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-700">40%</div>
+          <p class="mt-2 text-sm text-ink-700">reduction in perishable spoilage with shelf-life-aware policies</p>
+          <p class="mt-1 text-xs text-ink-500">MIT Center for Transportation &amp; Logistics</p>
         </div>
       </div>
 
       <h3>Always On, Always Learning</h3>
       <p>
-        Distribution doesn't stop at 5 PM - and neither do Autonomy's agents. They
+        Distribution doesn't stop at 5 PM, and neither do Autonomy's agents. They
         never sleep, never go on holiday, and don't need to go to lunch. A late-night
         supplier delay triggers immediate rebalancing across the network. A weekend
         demand spike recalibrates replenishment parameters in real time. Through
         reinforcement learning, agents improve their reorder logic, allocation
-        priorities, and rebalancing decisions from every outcome - continuously,
+        priorities, and rebalancing decisions from every outcome, continuously,
         not just during business hours. Your team arrives each morning to a network
         that's already been optimized overnight, free to focus on the strategic
         decisions that truly need human judgment.
@@ -312,7 +322,7 @@ import CTA from '../../components/sections/CTA.astro';
         <li>Promotional demand spike management</li>
         <li>Agents learn spoilage patterns and refine shelf-life predictions from actual outcomes</li>
       </ul>
-        <p class="mt-8 text-center text-sm italic text-gray-300/70">Agents handle the routine. Your team focuses on what matters.</p>
+      <p class="mt-8 text-center text-sm italic text-ink-600">Agents handle the routine. Your team focuses on what matters.</p>
     </div>
   </section>
 

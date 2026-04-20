@@ -17,18 +17,18 @@ const { title, subtitle, features } = Astro.props;
 <section class="section-padding bg-surface-50">
   <div class="container-wide">
     <div class="mx-auto max-w-2xl text-center">
-      <h2 class="text-3xl font-medium tracking-tight text-gray-300 sm:text-4xl" set:html={title} />
-      {subtitle && <p class="mt-4 text-lg text-gray-400">{subtitle}</p>}
+      <h2 class="text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl" set:html={title} />
+      {subtitle && <p class="mt-4 text-lg text-ink-600">{subtitle}</p>}
     </div>
 
     <div class="mt-16 grid gap-8 sm:grid-cols-2 lg:grid-cols-3">
       {features.map((feature) => (
-        <div class="group rounded-xl bg-white/[0.04] p-8 ring-1 ring-white/[0.08] transition-all duration-300 hover:scale-[1.02] hover:bg-white/[0.06] hover:ring-primary-500/30 hover:shadow-glow">
-          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary-500/10 text-2xl transition-colors group-hover:bg-primary-500/20">
+        <div class="group rounded-xl bg-white p-8 ring-1 ring-gray-200 shadow-soft-sm transition-all duration-200 hover:ring-primary-400/60 hover:shadow-soft-lg hover:-translate-y-0.5">
+          <div class="flex h-12 w-12 items-center justify-center rounded-lg bg-primary-50 text-2xl transition-colors group-hover:bg-primary-100">
             {feature.icon}
           </div>
-          <h3 class="mt-4 text-lg font-semibold text-white">{feature.title}</h3>
-          <p class="mt-2 text-sm text-gray-400">{feature.description}</p>
+          <h3 class="mt-4 text-lg font-semibold text-ink-900">{feature.title}</h3>
+          <p class="mt-2 text-sm text-ink-600">{feature.description}</p>
         </div>
       ))}
     </div>

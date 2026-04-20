@@ -24,7 +24,7 @@ const intersections: Intersection[] = [
     decisionBoundary: 'Portfolio owns launch calendar and strategic sourcing; Supply Planning owns capacity reservation and feasibility.',
     tension: 'Portfolio NPV and strategic fit versus Supply\'s service–cost–capital frontier.',
     protocol: 'Portfolio emits launch feasibility constraints and a shadow price on long-lead capacity. Supply returns feasibility feedback upward and holds veto on infeasible launch windows, which Portfolio either accepts or escalates to capex.',
-    informMoment: 'Supply infeasibility implies a launch delay or a capex trigger — a decision no agent should make silently.',
+    informMoment: 'Supply infeasibility implies a launch delay or a capex trigger, a decision no agent should make silently.',
   },
   {
     id: 'portfolio-demand-shaping',
@@ -34,7 +34,7 @@ const intersections: Intersection[] = [
     decisionBoundary: 'Portfolio owns launch timing and lifecycle stage; Demand Shaping owns promo depth, timing, and trade spend around that stage.',
     tension: 'Portfolio wants clean launch runway; Demand Shaping wants to maximize lift around the launch window.',
     protocol: 'Shared launch calendar. Portfolio emits lifecycle-stage eligibility rules; Demand Shaping proposes promo plans within those rules; cannibalization matrix is jointly owned with change control.',
-    informMoment: 'A proposed promo threatens launch cannibalization, or actuals diverge from the launch prior — surfacing the collision for human judgment.',
+    informMoment: 'A proposed promo threatens launch cannibalization, or actuals diverge from the launch prior, surfacing the collision for human judgment.',
   },
   {
     id: 'portfolio-warehouse',
@@ -44,7 +44,7 @@ const intersections: Intersection[] = [
     decisionBoundary: 'Portfolio owns SKU lifecycle events; Warehouse owns slot allocation and re-slot waves.',
     tension: 'Portfolio change cadence (launches, EOL, assortment resets) perturbs slot economy; Warehouse wants slot stability for throughput.',
     protocol: 'Portfolio emits SKU lifecycle events to the shared lifecycle hub; Warehouse consumes and plans re-slot waves on its own cadence. Not real-time coupling, but non-trivial.',
-    informMoment: 'NPI launch velocity mispredicts, degrading slot economy materially — or an EOL stranded inventory is creating slotting drag.',
+    informMoment: 'NPI launch velocity mispredicts, degrading slot economy materially, or an EOL stranded inventory is creating slotting drag.',
   },
   {
     id: 'demand-shaping-demand',
@@ -54,7 +54,7 @@ const intersections: Intersection[] = [
     decisionBoundary: 'Demand Shaping proposes promo depth and uplift claims; Demand forecasting certifies or flags attribution.',
     tension: 'Demand Shaping wants high lift claims that justify trade spend; forecasting wants honest, calibrated attribution.',
     protocol: 'Shared calibration against actuals. Elasticity surfaces are jointly owned, versioned, and auditable.',
-    informMoment: 'Calibrated lift attribution contradicts a submitted promo plan — the agent is flagging that the expected lift will not materialize at this depth.',
+    informMoment: 'Calibrated lift attribution contradicts a submitted promo plan, the agent is flagging that the expected lift will not materialize at this depth.',
   },
   {
     id: 'demand-shaping-supply',
@@ -63,7 +63,7 @@ const intersections: Intersection[] = [
     sharedState: 'Committed promo volumes, pre-build plans, pre-positioning deployment, capacity reservations for surges.',
     decisionBoundary: 'Demand Shaping commits volume with windows; Supply Planning commits pre-build and pre-position with service-risk bands.',
     tension: 'Demand Shaping wants retailer availability (service); Supply Planning wants minimum inventory holding cost.',
-    protocol: 'Demand Shaping emits volume commitments; Supply returns pre-build plans with cost / stranded-inventory risk bands. Re-negotiation triggers on material actuals divergence — not at rigid re-plan cadence.',
+    protocol: 'Demand Shaping emits volume commitments; Supply returns pre-build plans with cost / stranded-inventory risk bands. Re-negotiation triggers on material actuals divergence, not at rigid re-plan cadence.',
     informMoment: 'Pre-build is at risk of stranded inventory (low confidence in lift) or stockout (actuals exceeding plan).',
   },
   {
@@ -73,8 +73,8 @@ const intersections: Intersection[] = [
     sharedState: 'Released work orders, capacity reservations, sequencing hints, component availability, changeover state.',
     decisionBoundary: 'Supply commits work order quantities and due dates; Production owns sequencing with changeover optimization.',
     tension: 'Supply wants adherence to the week\'s build plan; Production wants intra-day resource efficiency, which prefers different sequencing.',
-    protocol: 'Supply emits WO commitments; Production owns sequencing. Changeover cost is a Lagrangian dual price Production returns upward — influencing the next Supply run\'s SKU sequencing rather than requiring renegotiation.',
-    informMoment: 'Production will miss the week\'s plan — the scheduler has tried and the agent knows the gap is real.',
+    protocol: 'Supply emits WO commitments; Production owns sequencing. Changeover cost is a Lagrangian dual price Production returns upward, influencing the next Supply run\'s SKU sequencing rather than requiring renegotiation.',
+    informMoment: 'Production will miss the week\'s plan, the scheduler has tried and the agent knows the gap is real.',
   },
   {
     id: 'supply-transport',
@@ -84,7 +84,7 @@ const intersections: Intersection[] = [
     decisionBoundary: 'Supply emits deployment requirements; Transport consolidates, schedules, and selects carriers.',
     tension: 'Supply wants deployment to hit targets; Transport wants efficient load consolidation and carrier utilization.',
     protocol: 'Supply passes deployment requirements; Transport returns landed-cost feedback plus capacity warnings. Spot-market usage feeds back as RFP signal to contract planning.',
-    informMoment: 'Carrier capacity forces a service-window risk — a cost/service trade-off that needs explicit acknowledgement.',
+    informMoment: 'Carrier capacity forces a service-window risk, a cost/service trade-off that needs explicit acknowledgement.',
   },
   {
     id: 'production-transport',
@@ -138,8 +138,8 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
 ---
 
 <PageLayout
-  title="Intersections — Where decisions meet"
-  description="The substrate shares state. Intersections reconcile objectives. Named, versioned, testable collaboration contracts between decision planes — peer, hierarchical, and hub."
+  title="Intersections, Where decisions meet"
+  description="The substrate shares state. Intersections reconcile objectives. Named, versioned, testable collaboration contracts between decision planes, peer, hierarchical, and hub."
 >
   <!-- Hero -->
   <section class="relative overflow-hidden bg-white">
@@ -184,7 +184,7 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
             <h3 class="mt-3 font-semibold text-ink-900">Mutual convergence</h3>
             <p class="mt-2 text-sm text-ink-700">
               Two planes at similar cadence contest the same state. Neither dominates.
-              Protocol: mutual visibility + an explicit conflict-resolution rule — consensus
+              Protocol: mutual visibility + an explicit conflict-resolution rule, consensus
               forecasting, dual-price exchange, or Glenday-sieve reshape.
             </p>
           </div>
@@ -201,7 +201,7 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
             <span class="inline-flex items-center rounded-full bg-emerald-50 px-2.5 py-0.5 text-xs font-semibold uppercase tracking-wider text-emerald-700 ring-1 ring-emerald-200">Hub</span>
             <h3 class="mt-3 font-semibold text-ink-900">Many to one</h3>
             <p class="mt-2 text-sm text-ink-700">
-              N planes observe or modify one state object — forecast, inventory, capacity,
+              N planes observe or modify one state object, forecast, inventory, capacity,
               lifecycle, commitment ledger. Protocol: single source of truth, write-ownership
               rules, cascading invalidation, subscription fan-out.
             </p>
@@ -277,7 +277,7 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
         </h2>
         <p class="mt-4 text-center text-lg text-ink-600">
           Most within-plane Informs are about one agent's model uncertainty. Intersection
-          Informs are about <em>objective tension</em> — and that's where human judgment
+          Informs are about <em>objective tension</em>, and that's where human judgment
           most clearly pays for itself.
         </p>
 
@@ -285,7 +285,7 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
           <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
             <h3 class="font-semibold text-ink-900">Composite Informs</h3>
             <p class="mt-2 text-sm text-ink-700">
-              Each plane alone may not trip its Inform threshold — the intersection does.
+              Each plane alone may not trip its Inform threshold, the intersection does.
               A Demand Shaping agent confident in lift, and a Supply agent confident in
               pre-build, can still have a combined outcome no human should let stand silently.
               The coordination fabric detects the tension and synthesizes a composite Inform.
@@ -297,7 +297,7 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
               An override at the intersection is often evidence of miscalibration upstream.
               If a scheduler overrides a production sequencing decision because of a capacity
               reality the supply plan didn't see, that's training signal routed back into
-              Supply Planning — not just captured locally.
+              Supply Planning, not just captured locally.
             </p>
           </div>
           <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
@@ -305,14 +305,14 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
             <p class="mt-2 text-sm text-ink-700">
               Because the cost of a missed intersection is paid by two planes, not one,
               intersection Inform thresholds are set more conservatively than within-plane
-              thresholds. More Informs here — where the stakes compound.
+              thresholds. More Informs here, where the stakes compound.
             </p>
           </div>
         </div>
 
         <p class="mt-12 text-center text-lg italic text-ink-700">
           "Overrides at intersections reveal the organization's actual trade-off preferences.
-          Capture them once — the agents improve forever."
+          Capture them once, the agents improve forever."
         </p>
       </div>
     </div>
@@ -342,7 +342,7 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
           </div>
           <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
             <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">3 · Collaboration shape</p>
-            <p class="mt-1 text-sm text-ink-700">Peer, hierarchical, or hub — determines which coordination mechanic governs.</p>
+            <p class="mt-1 text-sm text-ink-700">Peer, hierarchical, or hub, determines which coordination mechanic governs.</p>
           </div>
           <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
             <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">4 · Commitment protocol</p>
@@ -350,7 +350,7 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
           </div>
           <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
             <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">5 · Conflict resolution</p>
-            <p class="mt-1 text-sm text-ink-700">Precedence rules, dual-price exchange, or human escalation — defined per intersection.</p>
+            <p class="mt-1 text-sm text-ink-700">Precedence rules, dual-price exchange, or human escalation, defined per intersection.</p>
           </div>
           <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
             <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">6 · Composite Inform rule</p>
@@ -358,7 +358,7 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
           </div>
           <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 sm:col-span-2">
             <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">7 · Override routing</p>
-            <p class="mt-1 text-sm text-ink-700">Which plane's policy receives the training signal when the human overrides at this intersection — the plane that was actually wrong, not just the plane that acted.</p>
+            <p class="mt-1 text-sm text-ink-700">Which plane's policy receives the training signal when the human overrides at this intersection, the plane that was actually wrong, not just the plane that acted.</p>
           </div>
         </div>
 
@@ -375,7 +375,7 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
 
   <CTA
     title="See the intersections in motion"
-    description="Watch composite Informs surface in the Decision Stream when two planes disagree — and see how overrides reshape the agents upstream of the conflict."
+    description="Watch composite Informs surface in the Decision Stream when two planes disagree, and see how overrides reshape the agents upstream of the conflict."
     primaryLabel="See the Decision Stream"
     primaryHref="/#decision-stream"
     secondaryLabel="Read about the world model"

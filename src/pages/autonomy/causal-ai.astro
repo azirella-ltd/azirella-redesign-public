@@ -7,231 +7,248 @@ import CTA from '../../components/sections/CTA.astro';
   title="Causal AI"
   description="The only rigorous way to know whether a decision worked. Counterfactual reasoning separates decisions that caused good outcomes from decisions that got lucky."
 >
-  <section class="section-padding bg-surface">
-    <div class="container-wide">
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl">
-        <a href="/autonomy" class="text-sm font-medium text-primary-300 hover:text-white">&larr; Back to Autonomy</a>
-        <h1 class="mt-4 text-4xl font-medium tracking-tight text-gray-300">Causal AI</h1>
-        <p class="mt-4 text-lg text-gray-400">
-          Correlation tells you what happened. Causal AI tells you <em>why</em> it happened
-          - and whether your decision actually caused the outcome. This is the only
-          rigorous way to know if a decision worked.
+        <a href="/autonomy" class="text-sm font-medium text-primary-700 hover:text-primary-600">&larr; Back to Autonomy</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Foundation</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Causal AI</h1>
+        <p class="mt-4 text-lg text-ink-700">
+          Correlation tells you what happened. Causal AI tells you <em>why</em> it happened —
+          and whether your decision actually caused the outcome. This is the only rigorous way
+          to know if an agent's action worked, and the signal that separates a real
+          <a href="/#decision-stream" class="text-primary-700 hover:text-primary-600">Decision Stream</a>
+          from a dashboard of lucky outcomes.
         </p>
       </div>
     </div>
   </section>
 
-  <section class="section-padding bg-surface">
-    <div class="container-narrow">
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"You cannot answer causal questions with statistical methods alone. To claim that an action caused an outcome, you need a causal model—not just data."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Judea Pearl</span>, Professor, UCLA; Turing Award winner
-          <span class="ml-2 text-xs text-gray-600">(The Book of Why, Basic Books, 2018)</span>
-        </footer>
-      </blockquote>
+  <!-- Expert quotes -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl grid gap-6 md:grid-cols-2">
+        <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">"You cannot answer causal questions with statistical methods alone. To claim that an action caused an outcome, you need a causal model—not just data."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Judea Pearl</span>, Professor, UCLA; Turing Award winner
+            <span class="ml-2 text-xs text-ink-500">(The Book of Why, Basic Books, 2018)</span>
+          </footer>
+        </blockquote>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"The next frontier for AI is moving from pattern recognition to causal reasoning. Systems that understand cause and effect will be fundamentally more robust and trustworthy than those that merely learn correlations."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Yoshua Bengio</span>, Professor, Université de Montréal; Turing Award winner
-          <span class="ml-2 text-xs text-gray-600">(NeurIPS Keynote, 2023)</span>
-        </footer>
-      </blockquote>
+        <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">"The next frontier for AI is moving from pattern recognition to causal reasoning. Systems that understand cause and effect will be fundamentally more robust and trustworthy than those that merely learn correlations."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Yoshua Bengio</span>, Professor, Université de Montréal; Turing Award winner
+            <span class="ml-2 text-xs text-ink-500">(NeurIPS Keynote, 2023)</span>
+          </footer>
+        </blockquote>
+      </div>
     </div>
   </section>
 
   <!-- Counterfactual Comparison Diagram -->
-  <section class="section-padding bg-surface-50">
+  <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
-        <svg viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg" class="w-full" role="img" aria-label="Counterfactual comparison: actual outcome vs what would have happened">
+        <h2 class="text-center text-3xl font-semibold text-ink-900">The Counterfactual Comparison</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-center text-ink-600">
+          Every agent decision is evaluated against what would have happened without it.
+        </p>
+        <svg viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg" class="w-full mt-10" role="img" aria-label="Counterfactual comparison: actual outcome vs what would have happened">
           <defs>
-            <marker id="arrowR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#f59e0b"/></marker>
-            <marker id="arrowL" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M8,0 L0,4 L8,8" fill="#f59e0b"/></marker>
+            <marker id="arrowR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#d4a017"/></marker>
+            <marker id="arrowL" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M8,0 L0,4 L8,8" fill="#d4a017"/></marker>
           </defs>
 
           <!-- Left: What Happened -->
-          <text x="200" y="32" text-anchor="middle" fill="white" font-size="16" font-weight="600" font-family="system-ui">What Happened</text>
-          <text x="200" y="52" text-anchor="middle" fill="#9ca3af" font-size="12" font-family="system-ui">(Actual outcome after agent decision)</text>
+          <text x="200" y="32" text-anchor="middle" fill="#0F172A" font-size="16" font-weight="600" font-family="system-ui">What Happened</text>
+          <text x="200" y="52" text-anchor="middle" fill="#475569" font-size="12" font-family="system-ui">(Actual outcome after agent decision)</text>
 
           <!-- Right: What Would Have Happened -->
-          <text x="600" y="32" text-anchor="middle" fill="white" font-size="16" font-weight="600" font-family="system-ui">What Would Have Happened</text>
-          <text x="600" y="52" text-anchor="middle" fill="#9ca3af" font-size="12" font-family="system-ui">(Counterfactual — no decision)</text>
+          <text x="600" y="32" text-anchor="middle" fill="#0F172A" font-size="16" font-weight="600" font-family="system-ui">What Would Have Happened</text>
+          <text x="600" y="52" text-anchor="middle" fill="#475569" font-size="12" font-family="system-ui">(Counterfactual, no decision)</text>
 
           <!-- Left timeline -->
-          <line x1="200" y1="80" x2="200" y2="300" stroke="#6b7280" stroke-width="1"/>
+          <line x1="200" y1="80" x2="200" y2="300" stroke="#94a3b8" stroke-width="1"/>
           <line x1="200" y1="116" x2="200" y2="154" stroke="#10b981" stroke-width="2"/>
           <line x1="200" y1="166" x2="200" y2="204" stroke="#10b981" stroke-width="2"/>
           <line x1="200" y1="216" x2="200" y2="262" stroke="#10b981" stroke-width="2"/>
 
           <circle cx="200" cy="110" r="6" fill="#10b981"/>
-          <text x="220" y="114" fill="#9ca3af" font-size="12" font-family="system-ui">State observed</text>
+          <text x="220" y="114" fill="#475569" font-size="12" font-family="system-ui">State observed</text>
 
           <circle cx="200" cy="160" r="6" fill="#10b981"/>
           <rect x="218" y="148" width="120" height="24" rx="4" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
-          <text x="278" y="164" text-anchor="middle" fill="#34d399" font-size="12" font-weight="600" font-family="system-ui">Agent decides</text>
+          <text x="278" y="164" text-anchor="middle" fill="#047857" font-size="12" font-weight="600" font-family="system-ui">Agent decides</text>
 
           <circle cx="200" cy="210" r="6" fill="#10b981"/>
-          <text x="220" y="214" fill="#9ca3af" font-size="12" font-family="system-ui">Action executes</text>
+          <text x="220" y="214" fill="#475569" font-size="12" font-family="system-ui">Action executes</text>
 
           <circle cx="200" cy="270" r="8" fill="#10b981"/>
           <rect x="218" y="258" width="130" height="24" rx="4" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
-          <text x="283" y="274" text-anchor="middle" fill="#34d399" font-size="12" font-weight="600" font-family="system-ui">Outcome: $120K</text>
+          <text x="283" y="274" text-anchor="middle" fill="#047857" font-size="12" font-weight="600" font-family="system-ui">Outcome: $120K</text>
 
           <!-- Right timeline (dashed) -->
-          <line x1="600" y1="80" x2="600" y2="300" stroke="#6b7280" stroke-width="1" stroke-dasharray="6 4"/>
-          <line x1="600" y1="116" x2="600" y2="154" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
-          <line x1="600" y1="166" x2="600" y2="204" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
-          <line x1="600" y1="216" x2="600" y2="262" stroke="#6b7280" stroke-width="2" stroke-dasharray="6 4"/>
+          <line x1="600" y1="80" x2="600" y2="300" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 4"/>
+          <line x1="600" y1="116" x2="600" y2="154" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+          <line x1="600" y1="166" x2="600" y2="204" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
+          <line x1="600" y1="216" x2="600" y2="262" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
 
-          <circle cx="600" cy="110" r="6" fill="#6b7280"/>
-          <text x="580" y="114" text-anchor="end" fill="#9ca3af" font-size="12" font-family="system-ui">Same state</text>
+          <circle cx="600" cy="110" r="6" fill="#334155"/>
+          <text x="580" y="114" text-anchor="end" fill="#475569" font-size="12" font-family="system-ui">Same state</text>
 
-          <circle cx="600" cy="160" r="6" fill="#6b7280"/>
-          <rect x="462" y="148" width="120" height="24" rx="4" fill="transparent" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
-          <text x="522" y="164" text-anchor="middle" fill="#9ca3af" font-size="12" font-family="system-ui">No decision made</text>
+          <circle cx="600" cy="160" r="6" fill="#334155"/>
+          <rect x="462" y="148" width="120" height="24" rx="4" fill="transparent" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="522" y="164" text-anchor="middle" fill="#475569" font-size="12" font-family="system-ui">No decision made</text>
 
-          <circle cx="600" cy="210" r="6" fill="#6b7280"/>
-          <text x="580" y="214" text-anchor="end" fill="#9ca3af" font-size="12" font-family="system-ui">No action</text>
+          <circle cx="600" cy="210" r="6" fill="#334155"/>
+          <text x="580" y="214" text-anchor="end" fill="#475569" font-size="12" font-family="system-ui">No action</text>
 
-          <circle cx="600" cy="270" r="8" fill="#6b7280"/>
-          <rect x="462" y="258" width="120" height="24" rx="4" fill="transparent" stroke="#6b7280" stroke-width="1" stroke-dasharray="4 3"/>
-          <text x="522" y="274" text-anchor="middle" fill="#9ca3af" font-size="12" font-family="system-ui">Outcome: $85K</text>
+          <circle cx="600" cy="270" r="8" fill="#334155"/>
+          <rect x="462" y="258" width="120" height="24" rx="4" fill="transparent" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
+          <text x="522" y="274" text-anchor="middle" fill="#475569" font-size="12" font-family="system-ui">Outcome: $85K</text>
 
           <!-- Causal Impact comparison -->
-          <rect x="348" y="254" width="104" height="32" rx="6" fill="#f59e0b" fill-opacity="0.10" stroke="#f59e0b" stroke-width="1.5"/>
-          <text x="400" y="266" text-anchor="middle" fill="#fbbf24" font-size="11" font-weight="600" font-family="system-ui">CAUSAL IMPACT</text>
-          <text x="400" y="280" text-anchor="middle" fill="#fcd34d" font-size="13" font-weight="700" font-family="system-ui">+$35K</text>
+          <rect x="348" y="254" width="104" height="32" rx="6" fill="#d4a017" fill-opacity="0.10" stroke="#d4a017" stroke-width="1.5"/>
+          <text x="400" y="266" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600" font-family="system-ui">CAUSAL IMPACT</text>
+          <text x="400" y="280" text-anchor="middle" fill="#b45309" font-size="13" font-weight="700" font-family="system-ui">+$35K</text>
 
-          <line x1="283" y1="270" x2="346" y2="270" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#arrowR)"/>
-          <line x1="460" y1="270" x2="517" y2="270" stroke="#f59e0b" stroke-width="1.5" marker-start="url(#arrowL)"/>
+          <line x1="283" y1="270" x2="346" y2="270" stroke="#d4a017" stroke-width="1.5" marker-end="url(#arrowR)"/>
+          <line x1="460" y1="270" x2="517" y2="270" stroke="#d4a017" stroke-width="1.5" marker-start="url(#arrowL)"/>
 
-          <text x="400" y="320" text-anchor="middle" fill="#6b7280" font-size="10" font-family="system-ui">TIME →</text>
+          <text x="400" y="320" text-anchor="middle" fill="#334155" font-size="10" font-family="system-ui">TIME →</text>
         </svg>
       </div>
     </div>
   </section>
 
+  <!-- Stat Cards -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <div class="mx-auto max-w-4xl">
-        <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-4 not-prose">
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-            <div class="text-3xl font-bold text-amber-400">+$35K</div>
-            <p class="mt-2 text-sm text-gray-400">causal impact identified per decision</p>
-            <p class="mt-1 text-xs text-gray-600">Counterfactual analysis</p>
-          </div>
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-            <div class="text-3xl font-bold text-amber-400">70%</div>
-            <p class="mt-2 text-sm text-gray-400">of expedites found unnecessary by causal analysis</p>
-            <p class="mt-1 text-xs text-gray-600">Correlation ≠ causation</p>
-          </div>
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-            <div class="text-3xl font-bold text-amber-400">3x</div>
-            <p class="mt-2 text-sm text-gray-400">more accurate agent learning vs. outcome-only training</p>
-            <p class="mt-1 text-xs text-gray-600">Causal attribution</p>
-          </div>
-          <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-            <div class="text-3xl font-bold text-amber-400">100%</div>
-            <p class="mt-2 text-sm text-gray-400">of decisions tracked with counterfactual</p>
-            <p class="mt-1 text-xs text-gray-600">Full auditability</p>
-          </div>
+      <div class="mx-auto max-w-5xl grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">+$35K</div>
+          <p class="mt-2 text-sm text-ink-700">causal impact identified per decision</p>
+          <p class="mt-1 text-xs text-ink-500">Counterfactual analysis</p>
+        </div>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">70%</div>
+          <p class="mt-2 text-sm text-ink-700">of expedites found unnecessary by causal analysis</p>
+          <p class="mt-1 text-xs text-ink-500">Correlation ≠ causation</p>
+        </div>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">3x</div>
+          <p class="mt-2 text-sm text-ink-700">more accurate agent learning vs. outcome-only training</p>
+          <p class="mt-1 text-xs text-ink-500">Causal attribution</p>
+        </div>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">100%</div>
+          <p class="mt-2 text-sm text-ink-700">of decisions tracked with counterfactual</p>
+          <p class="mt-1 text-xs text-ink-500">Full auditability</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- The Core Problem -->
-  <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>The Attribution Problem</h2>
-      <p>
-        An agent raises a purchase order and the customer receives their delivery on time.
-        Did the PO cause the on-time delivery? Or would it have arrived on time anyway
-        from existing stock? Without answering this question, you can't know whether
-        the agent made a good decision; you only know the outcome was good.
-      </p>
-      <p>
-        This is the fundamental problem with measuring decision quality by outcomes alone.
-        Good outcomes can follow bad decisions (luck), and bad outcomes can follow good
-        decisions (variance). The only way to separate skill from luck is to ask:
-        <strong>what would have happened if the agent had decided differently?</strong>
-      </p>
-      <p>
-        This is counterfactual reasoning (the foundation of causal AI) and it changes
-        everything about how Autonomy evaluates, learns from, and improves decisions.
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">The Attribution Problem</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          An agent raises a purchase order and the customer receives their delivery on time.
+          Did the PO cause the on-time delivery? Or would it have arrived on time anyway
+          from existing stock? Without answering this question, you can't know whether
+          the agent made a good decision; you only know the outcome was good.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          This is the fundamental problem with measuring decision quality by outcomes alone.
+          Good outcomes can follow bad decisions (luck), and bad outcomes can follow good
+          decisions (variance). The only way to separate skill from luck is to ask:
+          <strong class="text-ink-900">what would have happened if the agent had decided differently?</strong>
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          This is counterfactual reasoning, the foundation of causal AI, and it changes
+          everything about how Autonomy evaluates, learns from, and improves the decisions
+          flowing across
+          <a href="/domains" class="text-primary-700 hover:text-primary-600">all six decision domains</a>.
+        </p>
 
-      <h2>Why Correlation Fails</h2>
-      <p>
-        Consider a simple scenario: an agent expedites a shipment whenever inventory
-        drops below a threshold. Service levels stay high. A correlation-based system
-        would conclude: "expediting works, keep doing it." But the causal question is
-        different: <em>of the expedites the agent triggered, how many actually prevented
-        a stockout?</em>
-      </p>
-      <p>
-        Causal analysis might reveal that 70% of those expedites were unnecessary -
-        normal replenishment would have arrived in time. The agent was spending money
-        without causing better outcomes. Only causal reasoning can distinguish the
-        30% of expedites that genuinely prevented stockouts from the 70% that were
-        wasteful.
-      </p>
+        <h2 class="mt-10 text-3xl font-semibold text-ink-900">Why Correlation Fails</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Consider a simple scenario: an agent expedites a shipment whenever inventory
+          drops below a threshold. Service levels stay high. A correlation-based system
+          would conclude: "expediting works, keep doing it." But the causal question is
+          different: <em>of the expedites the agent triggered, how many actually prevented
+          a stockout?</em>
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Causal analysis might reveal that 70% of those expedites were unnecessary —
+          normal replenishment would have arrived in time. The agent was spending money
+          without causing better outcomes. Only causal reasoning can distinguish the
+          30% of expedites that genuinely prevented stockouts from the 70% that were
+          wasteful.
+        </p>
 
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Causal inference is essential for any system that makes decisions. If you're optimizing based on correlations, you're optimizing based on luck—and luck runs out."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Susan Athey</span>, Professor of Economics, Stanford University
-          <span class="ml-2 text-xs text-gray-600">(Stanford HAI, "Causal Inference and Machine Learning," 2024)</span>
-        </footer>
-      </blockquote>
+        <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"Causal inference is essential for any system that makes decisions. If you're optimizing based on correlations, you're optimizing based on luck, and luck runs out."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Susan Athey</span>, Professor of Economics, Stanford University
+            <span class="ml-2 text-xs text-ink-500">(Stanford HAI, "Causal Inference and Machine Learning," 2024)</span>
+          </footer>
+        </blockquote>
+      </div>
     </div>
   </section>
 
-  <!-- How It Works — Visual -->
-  <section class="section-padding bg-surface">
+  <!-- How It Works, Visual -->
+  <section class="section-padding bg-surface-50">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-3xl font-medium text-gray-300">Counterfactual Decision Evaluation</h2>
-        <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+        <h2 class="text-center text-3xl font-semibold text-ink-900">Counterfactual Decision Evaluation</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-ink-600">
           Every agent decision is evaluated against what would have happened without it.
         </p>
 
         <div class="mt-12 grid gap-6 md:grid-cols-3">
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6 text-center">
-            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary-500/10 ring-2 ring-primary-500/30">
-              <svg class="h-6 w-6 text-primary-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <div class="rounded-xl bg-white ring-1 ring-gray-200 shadow-soft-sm p-6 text-center">
+            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary-50 ring-1 ring-primary-200">
+              <svg class="h-6 w-6 text-primary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
               </svg>
             </div>
-            <h3 class="mt-4 text-sm font-semibold text-white">1. Record the Decision</h3>
-            <p class="mt-2 text-xs text-gray-400">
+            <h3 class="mt-4 text-sm font-semibold text-ink-900">1. Record the Decision</h3>
+            <p class="mt-2 text-xs text-ink-600">
               The agent makes a decision and records the full context: what it saw, what it considered, and what it chose.
             </p>
           </div>
 
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6 text-center">
-            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-amber-500/10 ring-2 ring-amber-500/30">
-              <svg class="h-6 w-6 text-amber-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <div class="rounded-xl bg-white ring-1 ring-gray-200 shadow-soft-sm p-6 text-center">
+            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent-50 ring-1 ring-accent-200">
+              <svg class="h-6 w-6 text-accent-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
               </svg>
             </div>
-            <h3 class="mt-4 text-sm font-semibold text-white">2. Simulate the Counterfactual</h3>
-            <p class="mt-2 text-xs text-gray-400">
-              The system models what would have happened if the agent had chosen differently - or not acted at all.
+            <h3 class="mt-4 text-sm font-semibold text-ink-900">2. Simulate the Counterfactual</h3>
+            <p class="mt-2 text-xs text-ink-600">
+              The system models what would have happened if the agent had chosen differently, or not acted at all.
             </p>
           </div>
 
-          <div class="rounded-xl bg-white/[0.04] ring-1 ring-white/[0.08] p-6 text-center">
-            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-emerald-500/10 ring-2 ring-emerald-500/30">
-              <svg class="h-6 w-6 text-emerald-400" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+          <div class="rounded-xl bg-white ring-1 ring-gray-200 shadow-soft-sm p-6 text-center">
+            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-emerald-50 ring-1 ring-emerald-200">
+              <svg class="h-6 w-6 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
                 <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
               </svg>
             </div>
-            <h3 class="mt-4 text-sm font-semibold text-white">3. Measure Causal Impact</h3>
-            <p class="mt-2 text-xs text-gray-400">
-              Compare actual outcome vs. counterfactual. The difference is the causal effect - the value the decision actually created.
+            <h3 class="mt-4 text-sm font-semibold text-ink-900">3. Measure Causal Impact</h3>
+            <p class="mt-2 text-xs text-ink-600">
+              Compare actual outcome vs. counterfactual. The difference is the causal effect, the value the decision actually created.
             </p>
           </div>
         </div>
@@ -240,143 +257,156 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Three Applications -->
-  <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>How Autonomy Uses Causal AI</h2>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">How Autonomy Uses Causal AI</h2>
 
-      <h3>Agent Learning</h3>
-      <p>
-        Agents don't just learn from outcomes - they learn from <em>causal impact</em>.
-        A decision that caused a $50K cost saving gets high training weight. A decision
-        that preceded a good outcome but didn't cause it gets low weight. This prevents
-        agents from reinforcing lucky decisions and ignoring skillful ones that happened
-        to coincide with bad luck.
-      </p>
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Agent Learning</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Agents don't just learn from outcomes, they learn from <em>causal impact</em>.
+          A decision that caused a $50K cost saving gets high training weight. A decision
+          that preceded a good outcome but didn't cause it gets low weight. This prevents
+          agents from reinforcing lucky decisions and ignoring skillful ones that happened
+          to coincide with bad luck.
+        </p>
 
-      <h3>Override Evaluation</h3>
-      <p>
-        When a human overrides an agent, the system tracks both what actually happened
-        (the override outcome) and what <em>would</em> have happened (the agent's
-        original decision, simulated forward). This is the only honest way to evaluate
-        overrides. Did the human's judgment actually improve the outcome, or would the
-        agent's decision have worked just as well?
-      </p>
-      <p>
-        Overrides that causally improve outcomes increase the human's override
-        effectiveness score. Overrides that don't are surfaced - not as criticism,
-        but as learning opportunities for both the human and the agent.
-      </p>
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Override Evaluation</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          When a human overrides an agent under <a href="/aiio" class="text-primary-700 hover:text-primary-600">AIIO</a>,
+          the system tracks both what actually happened (the override outcome) and what
+          <em>would</em> have happened (the agent's original decision, simulated forward).
+          This is the only honest way to evaluate overrides. Did the human's judgment
+          actually improve the outcome, or would the agent's decision have worked just as well?
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Overrides that causally improve outcomes increase the human's override
+          effectiveness score. Overrides that don't are surfaced, not as criticism,
+          but as learning opportunities for both the human and the agent.
+        </p>
 
-      <h3>Guardrail Calibration</h3>
-      <p>
-        Autonomy boundaries (the guardrails within which agents act autonomously)
-        expand or contract based on causal evidence. If an agent consistently makes
-        decisions that cause positive outcomes within a domain, its authority boundary
-        widens. If causal analysis reveals that outcomes in a domain are driven more
-        by external factors than agent decisions, boundaries stay tight and human
-        inspection is maintained.
-      </p>
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Guardrail Calibration</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy boundaries, the guardrails within which agents decide autonomously —
+          expand or contract based on causal evidence. If an agent consistently makes
+          decisions that cause positive outcomes within a domain, its authority boundary
+          widens. If causal analysis reveals that outcomes in a domain are driven more
+          by external factors than agent decisions, boundaries stay tight and human
+          inspection is maintained.
+        </p>
+      </div>
     </div>
   </section>
 
   <section class="section-padding bg-surface-50">
-    <div class="container-narrow">
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"The ability to reason about interventions and counterfactuals is what separates genuine intelligence from pattern matching. A system that can ask 'what if I had done differently?' is fundamentally more capable than one that can only ask 'what happened?'"</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Elias Bareinboim</span>, Associate Professor, Columbia University
-          <span class="ml-2 text-xs text-gray-600">(Columbia Causal AI Lab, 2024)</span>
-        </footer>
-      </blockquote>
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">"The ability to reason about interventions and counterfactuals is what separates genuine intelligence from pattern matching. A system that can ask 'what if I had done differently?' is fundamentally more capable than one that can only ask 'what happened?'"</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Elias Bareinboim</span>, Associate Professor, Columbia University
+            <span class="ml-2 text-xs text-ink-500">(Columbia Causal AI Lab, 2024)</span>
+          </footer>
+        </blockquote>
+      </div>
 
-      <div class="mt-8 grid gap-4 sm:grid-cols-2 lg:grid-cols-3 not-prose">
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">2x</div>
-          <p class="mt-2 text-sm text-gray-400">faster agent improvement with causal learning</p>
-          <p class="mt-1 text-xs text-gray-600">vs. correlation-based</p>
+      <div class="mx-auto mt-8 max-w-5xl grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">2x</div>
+          <p class="mt-2 text-sm text-ink-700">faster agent improvement with causal learning</p>
+          <p class="mt-1 text-xs text-ink-500">vs. correlation-based</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">45%</div>
-          <p class="mt-2 text-sm text-gray-400">reduction in wasteful interventions</p>
-          <p class="mt-1 text-xs text-gray-600">Causal override evaluation</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">45%</div>
+          <p class="mt-2 text-sm text-ink-700">reduction in wasteful interventions</p>
+          <p class="mt-1 text-xs text-ink-500">Causal override evaluation</p>
         </div>
-        <div class="rounded-xl bg-white/[0.04] p-5 ring-1 ring-white/[0.08] text-center">
-          <div class="text-3xl font-bold text-amber-400">Turing Award</div>
-          <p class="mt-2 text-sm text-gray-400">Judea Pearl's causal revolution</p>
-          <p class="mt-1 text-xs text-gray-600">Foundation of causal AI</p>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
+          <div class="text-3xl font-bold text-accent-600">Turing Award</div>
+          <p class="mt-2 text-sm text-ink-700">Judea Pearl's causal revolution</p>
+          <p class="mt-1 text-xs text-ink-500">Foundation of causal AI</p>
         </div>
       </div>
     </div>
   </section>
 
   <!-- The Closed Loop -->
-  <section class="section-padding bg-surface">
+  <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-3xl font-medium text-gray-300">The Causal Learning Loop</h2>
-        <p class="mx-auto mt-4 max-w-2xl text-center text-gray-400">
+        <h2 class="text-center text-3xl font-semibold text-ink-900">The Causal Learning Loop</h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-ink-600">
           Causal AI closes the loop between decisions and outcomes, creating a system
-          that gets genuinely smarter - not just more confident in its habits.
+          that gets genuinely smarter, not just more confident in its habits.
         </p>
 
         <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="rounded-xl bg-primary-500/10 p-5 ring-1 ring-primary-500/30">
-            <p class="text-sm font-semibold text-primary-400">Decide</p>
-            <p class="mt-2 text-sm text-gray-400">Agent makes a decision based on current state, likelihood score, and policy.</p>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-primary-200">
+            <p class="text-sm font-semibold text-primary-700">Decide</p>
+            <p class="mt-2 text-sm text-ink-700">Agent makes a decision based on current state, likelihood score, and policy.</p>
           </div>
-          <div class="rounded-xl bg-amber-500/10 p-5 ring-1 ring-amber-500/30">
-            <p class="text-sm font-semibold text-amber-400">Observe</p>
-            <p class="mt-2 text-sm text-gray-400">Track the actual outcome and simulate the counterfactual - what would have happened otherwise.</p>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-accent-200">
+            <p class="text-sm font-semibold text-accent-700">Observe</p>
+            <p class="mt-2 text-sm text-ink-700">Track the actual outcome and simulate the counterfactual, what would have happened otherwise.</p>
           </div>
-          <div class="rounded-xl bg-emerald-500/10 p-5 ring-1 ring-emerald-500/30">
-            <p class="text-sm font-semibold text-emerald-400">Attribute</p>
-            <p class="mt-2 text-sm text-gray-400">Measure the causal effect: did the decision cause the outcome, or was it incidental?</p>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-emerald-200">
+            <p class="text-sm font-semibold text-emerald-700">Attribute</p>
+            <p class="mt-2 text-sm text-ink-700">Measure the causal effect: did the decision cause the outcome, or was it incidental?</p>
           </div>
-          <div class="rounded-xl bg-blue-500/10 p-5 ring-1 ring-blue-500/30">
-            <p class="text-sm font-semibold text-blue-400">Learn</p>
-            <p class="mt-2 text-sm text-gray-400">Weight training data by causal impact. Agents improve from skill, not luck.</p>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-blue-200">
+            <p class="text-sm font-semibold text-blue-700">Learn</p>
+            <p class="mt-2 text-sm text-ink-700">Weight training data by causal impact. Agents improve from skill, not luck.</p>
           </div>
         </div>
       </div>
     </div>
   </section>
 
-  <section class="section-padding bg-surface">
-    <div class="container-narrow">
-      <blockquote class="mt-8 rounded-xl bg-white/[0.04] p-6 ring-1 ring-white/[0.08]">
-        <p class="text-base italic text-gray-300">"Every autonomous system needs a way to tell skill from luck. Without causal reasoning, you end up with automation that reinforces its own biases."</p>
-        <footer class="mt-3 text-sm text-gray-500">
-          — <span class="font-medium text-white">Viktor Mayer-Schönberger</span>, Professor, Oxford Internet Institute
-        </footer>
-      </blockquote>
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">"Every autonomous system needs a way to tell skill from luck. Without causal reasoning, you end up with automation that reinforces its own biases."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+           , <span class="font-medium text-ink-900">Viktor Mayer-Schönberger</span>, Professor, Oxford Internet Institute
+          </footer>
+        </blockquote>
+      </div>
     </div>
   </section>
 
   <!-- Why This Matters -->
-  <section class="section-padding bg-surface-50">
-    <div class="container-narrow prose prose-invert prose-lg max-w-none">
-      <h2>Without Causal AI, Autonomous Agents Are Dangerous</h2>
-      <p>
-        An autonomous system that learns from correlation will eventually reinforce
-        the wrong behaviors. It will keep expediting when it shouldn't, keep building
-        safety stock that isn't needed, keep making decisions that look good in
-        hindsight but don't actually cause better outcomes.
-      </p>
-      <p>
-        Causal AI is what makes autonomy trustworthy. It ensures that when we say
-        an agent is improving, we mean it is making decisions that <em>cause</em>
-        better outcomes - not decisions that happen to coincide with them.
-      </p>
-      <p>
-        This is why causal reasoning is a foundational pillar of the Autonomy platform,
-        not an optional add-on. Without it, you have automation. With it, you have
-        intelligence.
-      </p>
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">Without Causal AI, Autonomous Agents Are Dangerous</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          An autonomous system that learns from correlation will eventually reinforce
+          the wrong behaviors. It will keep expediting when it shouldn't, keep building
+          safety stock that isn't needed, keep making decisions that look good in
+          hindsight but don't actually cause better outcomes.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Causal AI is what makes autonomy trustworthy. It ensures that when we say
+          an agent is improving, we mean it is making decisions that <em>cause</em>
+          better outcomes, not decisions that happen to coincide with them.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          This is why causal reasoning is a foundational pillar of
+          <a href="/platform/world-model" class="text-primary-700 hover:text-primary-600">the shared world model</a>,
+          not an optional add-on. Without it, you have automation. With it, you have
+          intelligence.
+        </p>
+      </div>
     </div>
   </section>
 
   <CTA
     title="See causal AI in action"
     description="Watch how counterfactual reasoning evaluates every agent decision and drives genuine improvement."
+    primaryLabel="See the Decision Stream"
+    primaryHref="/#decision-stream"
+    secondaryLabel="Read how agents learn"
+    secondaryHref="/autonomy/how-agents-learn"
   />
 </PageLayout>
