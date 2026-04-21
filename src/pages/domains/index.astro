@@ -1,0 +1,122 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+
+const domains = [
+  {
+    name: 'Portfolio & Lifecycle',
+    href: '/domains/portfolio',
+    status: 'roadmap',
+    summary: 'NPI launch planning, phase-in / phase-out curves, cannibalization, EOL sequencing.',
+    users: 'Portfolio planners · Category managers · Finance',
+  },
+  {
+    name: 'Demand Shaping',
+    href: '/domains/demand-shaping',
+    status: 'roadmap',
+    summary: 'Promotion planning, price elasticity, trade spend, retailer calendar alignment.',
+    users: 'Demand planners · Revenue growth managers · Brand teams',
+  },
+  {
+    name: 'Supply Planning',
+    href: '/autonomy/planning',
+    status: 'live',
+    summary: 'Demand forecasting, net requirements, multi-level BOM explosion, multi-sourcing, inventory buffers.',
+    users: 'Supply planners · S&OP directors · MPS managers',
+  },
+  {
+    name: 'Production Scheduling',
+    href: '/domains/production',
+    status: 'roadmap',
+    summary: 'Factory scheduling, sequencing, changeover optimization, yield-aware load balancing.',
+    users: 'Production planners · Plant managers',
+  },
+  {
+    name: 'Transport',
+    href: '/domains/transport',
+    status: 'beta',
+    summary: 'Dispatch, carrier selection, mode optimization, appointment-window coordination.',
+    users: 'Transport planners · Dispatchers · Carrier teams',
+  },
+  {
+    name: 'Warehouse',
+    href: '/domains/warehouse',
+    status: 'roadmap',
+    summary: 'Task assignment, pick-face allocation, labor scheduling, slot optimization.',
+    users: 'Warehouse managers · Operations supervisors',
+  },
+];
+
+const statusBadge: Record<string, { label: string; classes: string }> = {
+  live: { label: 'Live', classes: 'bg-emerald-50 text-emerald-700 ring-emerald-200' },
+  beta: { label: 'Beta', classes: 'bg-amber-50 text-amber-700 ring-amber-200' },
+  roadmap: { label: 'Roadmap', classes: 'bg-surface-50 text-ink-500 ring-gray-200' },
+};
+---
+
+<PageLayout
+  title="Decision Domains, Where Autonomy makes decisions"
+  description="Portfolio, demand, supply, production, transport, and warehouse decisions, unified on one world model and surfaced through one Decision Stream."
+>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="container-wide relative pt-16 pb-12 sm:pt-20 sm:pb-16">
+      <div class="mx-auto max-w-4xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Scope</p>
+        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">
+          Decision Domains
+        </h1>
+        <p class="mt-4 text-lg text-ink-700 sm:text-xl">
+          Six domains. One world model. One Decision Stream.
+        </p>
+        <p class="mx-auto mt-6 max-w-3xl text-base text-ink-600">
+          Autonomy is not a supply-chain planning tool with modules bolted on.
+          Every domain reads and writes the same
+          <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">shared world model</a>
+          and is surfaced through the same
+          <a href="/#decision-stream" class="text-primary-600 hover:text-primary-700 font-medium">Decision Stream</a> —
+          so expanding scope doesn't create integration debt.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Domain grid -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto grid max-w-6xl gap-6 md:grid-cols-2 lg:grid-cols-3">
+        {domains.map((d) => (
+          <a href={d.href} class="group rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm transition-all duration-200 hover:ring-primary-400/60 hover:shadow-soft-lg hover:-translate-y-0.5">
+            <div class="flex items-start justify-between gap-3">
+              <h3 class="text-lg font-semibold text-ink-900 group-hover:text-primary-700">{d.name}</h3>
+              <span class={`shrink-0 inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium ring-1 ring-inset ${statusBadge[d.status].classes}`}>
+                {statusBadge[d.status].label}
+              </span>
+            </div>
+            <p class="mt-3 text-sm text-ink-700">{d.summary}</p>
+            <p class="mt-4 text-xs uppercase tracking-wider text-ink-500">Users</p>
+            <p class="mt-1 text-sm text-ink-600">{d.users}</p>
+            <p class="mt-5 text-sm font-medium text-primary-600">
+              {d.status === 'live' ? 'See capabilities →' : d.status === 'beta' ? 'What is shipping →' : 'See the design →'}
+            </p>
+          </a>
+        ))}
+      </div>
+
+      <p class="mx-auto mt-12 max-w-2xl text-center text-sm italic text-ink-500">
+        "Sequence by how much new state you have to model, not perceived customer demand —
+        because the state model is what compounds."
+      </p>
+    </div>
+  </section>
+
+  <CTA
+    title="One world model. Six domains. Demand to delivery."
+    description="See how Autonomy's shared state and AIIO operating model turn domain expansion from an integration project into a policy upgrade."
+    primaryLabel="See the world model"
+    primaryHref="/platform/world-model"
+    secondaryLabel="How AIIO works"
+    secondaryHref="/aiio"
+  />
+</PageLayout>
