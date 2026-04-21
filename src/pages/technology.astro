@@ -6,7 +6,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
 
 <PageLayout
   title="Technology"
-  description="The Decision Intelligence architecture and research foundations behind Autonomy's five-tier AI, stochastic planning, and digital twin capabilities."
+  description="The Decision Intelligence architecture and research foundations behind Autonomy's four-tier AI, stochastic planning, and digital twin capabilities."
 >
   <!-- Hero -->
   <section class="relative overflow-hidden bg-white">
@@ -23,7 +23,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
         <p class="mx-auto mt-6 max-w-2xl text-base text-ink-600">
           The engine behind the <a href="/#decision-stream" class="text-primary-600 hover:text-primary-700 font-medium">Decision Stream</a>:
           one <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">shared world model</a>,
-          five tiers of coordination, and the <a href="/aiio" class="text-primary-600 hover:text-primary-700 font-medium">AIIO</a> operating model.
+          four tiers of coordination, and the <a href="/aiio" class="text-primary-600 hover:text-primary-700 font-medium">AIIO</a> operating model.
         </p>
       </div>
     </div>
@@ -638,16 +638,16 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
         <p class="mt-4 text-center text-ink-700 max-w-2xl mx-auto">
           A unified sequential decision framework provides
           the theoretical foundation for Autonomy's decision architecture,
-          mapping directly to our five-tier decision hierarchy.
+          mapping directly to our four-tier decision hierarchy.
         </p>
 
         <!-- Three Technology Layers Diagram -->
         <div class="mt-12">
           <svg viewBox="0 0 800 300" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
-            <!-- Tier 3: Simulation / Strategic -->
+            <!-- Simulation / Strategic -->
             <rect x="100" y="10" width="600" height="75" rx="12" fill="rgba(168,85,247,0.06)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5"/>
             <rect x="110" y="18" width="8" height="59" rx="4" fill="rgba(168,85,247,0.4)"/>
-            <text x="140" y="38" fill="#7c3aed" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">TIER 3 - STRATEGIC</text>
+            <text x="140" y="38" fill="#7c3aed" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">STRATEGIC</text>
             <text x="140" y="56" fill="#0F172A" font-size="14" font-weight="700" font-family="system-ui">Simulation-Based Scenario Planning</text>
             <text x="140" y="73" fill="#475569" font-size="11" font-family="system-ui">Digital twins, stochastic models, scenario simulation, what-if analysis</text>
             <!-- Icon -->
@@ -665,10 +665,10 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
               <path d="M10 12 L15 20 L20 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none"/>
             </svg>
 
-            <!-- Tier 2: Agent-Driven / Tactical -->
+            <!-- Agent-Driven / Tactical -->
             <rect x="100" y="110" width="600" height="75" rx="12" fill="rgba(250,204,21,0.04)" stroke="rgba(250,204,21,0.3)" stroke-width="1.5"/>
             <rect x="110" y="118" width="8" height="59" rx="4" fill="rgba(250,204,21,0.4)"/>
-            <text x="140" y="138" fill="#b45309" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">TIER 2 - TACTICAL</text>
+            <text x="140" y="138" fill="#b45309" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">TACTICAL</text>
             <text x="140" y="156" fill="#0F172A" font-size="14" font-weight="700" font-family="system-ui">Agent-Driven Learning</text>
             <text x="140" y="173" fill="#475569" font-size="11" font-family="system-ui">Reinforcement learning, multi-agent coordination, causal attribution</text>
             <!-- Icon -->
@@ -688,10 +688,10 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
               <path d="M10 12 L15 20 L20 12" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none"/>
             </svg>
 
-            <!-- Tier 1: Deterministic / Operational -->
+            <!-- Deterministic / Operational -->
             <rect x="100" y="210" width="600" height="75" rx="12" fill="rgba(59,130,246,0.04)" stroke="rgba(59,130,246,0.3)" stroke-width="1.5"/>
             <rect x="110" y="218" width="8" height="59" rx="4" fill="rgba(59,130,246,0.4)"/>
-            <text x="140" y="238" fill="#93c5fd" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">TIER 1 - OPERATIONAL</text>
+            <text x="140" y="238" fill="#93c5fd" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">OPERATIONAL</text>
             <text x="140" y="256" fill="#0F172A" font-size="14" font-weight="700" font-family="system-ui">Deterministic Rules</text>
             <text x="140" y="273" fill="#475569" font-size="11" font-family="system-ui">Business constraints, safety guardrails, compliance rules, hard bounds</text>
             <!-- Icon -->
@@ -1180,7 +1180,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
         <!-- SCOR Pyramid Diagram -->
         <div class="mt-12">
           <svg viewBox="0 0 800 380" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
-            <!-- Tier 1: Assess (Strategic) - Narrowest -->
+            <!-- Assess (Strategic) - Narrowest -->
             <path d="M300 30 L500 30 L530 105 L270 105 Z" fill="rgba(168,85,247,0.06)" stroke="rgba(168,85,247,0.35)" stroke-width="1.5"/>
             <text x="400" y="52" text-anchor="middle" fill="#7c3aed" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">ASSESS - STRATEGIC</text>
             <text x="400" y="72" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700" font-family="system-ui">Executive Health Check</text>
@@ -1191,7 +1191,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
             <line x1="400" y1="108" x2="400" y2="125" stroke="rgba(250,204,21,0.4)" stroke-width="1.5"/>
             <path d="M396 120 L400 128 L404 120" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none"/>
 
-            <!-- Tier 2: Diagnose (Tactical) - Medium -->
+            <!-- Diagnose (Tactical) - Medium -->
             <path d="M230 130 L570 130 L610 225 L190 225 Z" fill="rgba(250,204,21,0.04)" stroke="rgba(250,204,21,0.3)" stroke-width="1.5"/>
             <text x="400" y="155" text-anchor="middle" fill="#b45309" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">DIAGNOSE - TACTICAL</text>
             <text x="400" y="175" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700" font-family="system-ui">Cash-Flow Diagnostics</text>
@@ -1202,7 +1202,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
             <line x1="400" y1="228" x2="400" y2="245" stroke="rgba(250,204,21,0.4)" stroke-width="1.5"/>
             <path d="M396 240 L400 248 L404 240" stroke="rgba(250,204,21,0.5)" stroke-width="1.5" fill="none"/>
 
-            <!-- Tier 3: Correct (Operational) - Widest -->
+            <!-- Correct (Operational) - Widest -->
             <path d="M140 250 L660 250 L700 345 L100 345 Z" fill="rgba(59,130,246,0.04)" stroke="rgba(59,130,246,0.25)" stroke-width="1.5"/>
             <text x="400" y="275" text-anchor="middle" fill="#93c5fd" font-size="10" font-weight="600" font-family="system-ui" letter-spacing="1.5">CORRECT - OPERATIONAL</text>
             <text x="400" y="295" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="700" font-family="system-ui">Root Cause and Action</text>
