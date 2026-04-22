@@ -5,10 +5,10 @@ import CTA from '../../components/sections/CTA.astro';
 const agents = [
   { name: 'ATP Executor', role: 'Scout', scope: 'Per order, <10ms', description: 'Allocated Available-to-Promise with priority consumption sequence.' },
   { name: 'Order Tracking', role: 'Scout', scope: 'Per order, continuous', description: 'Exception detection with recommended actions for at-risk orders.' },
-  { name: 'PO Creation', role: 'Forager', scope: 'Per product-location', description: 'PO timing and quantity based on net requirements and supplier lead times.' },
-  { name: 'Inventory Rebalancing', role: 'Forager', scope: 'Cross-location, daily', description: 'Transfer recommendations to balance inventory across the network.' },
+  { name: 'PO Creation', role: 'Forager', scope: 'Per product-site', description: 'PO timing and quantity based on net requirements and supplier lead times.' },
+  { name: 'Inventory Rebalancing', role: 'Forager', scope: 'Cross-site, daily', description: 'Transfer recommendations to balance inventory across the network.' },
   { name: 'Subcontracting', role: 'Forager', scope: 'Per make-vs-buy', description: 'Internal vs external manufacturing routing with split options.' },
-  { name: 'Inventory Buffer', role: 'Nurse', scope: 'Per product-location', description: 'Buffer parameter adjustment and reoptimization based on demand patterns.' },
+  { name: 'Inventory Buffer', role: 'Nurse', scope: 'Per product-site', description: 'Buffer parameter adjustment and reoptimization based on demand patterns.' },
   { name: 'Forecast Adjustment', role: 'Nurse', scope: 'Per signal', description: 'Signal-driven forecast adjustments from email, voice, or market intelligence.' },
   { name: 'Quality Disposition', role: 'Guard', scope: 'Per quality order', description: 'Accept, reject, rework, scrap, or use-as-is decisions.' },
   { name: 'Maintenance Scheduling', role: 'Guard', scope: 'Per asset/work order', description: 'Preventive maintenance scheduling, deferral, and outsourcing.' },
