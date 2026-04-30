@@ -30,7 +30,7 @@ interface Component {
 const components: Component[] = [
   { name: 'Rule extractors', description: 'Threshold and pattern rules over canonical state. singleSourcedFor when supplier count = 1; concentrationExceeds when share > 80%; commitmentExceedsCapacity when sum > capacity.', status: 'beta' },
   { name: 'Graph-algorithm extractors', description: 'NetworkX-backed algorithm wrappers over five canonical graph views — bom_dag, lane_graph, supplier_product, integrated, time-expanded. Twelve algorithms producing controlled-vocabulary risk predicates.', status: 'beta' },
-  { name: 'GNN extractors', description: 'GraphSAGE on the integrated DAG, trained on historical disruption outcomes. Captures correlated failure patterns no individual algorithm flags.', status: 'roadmap' },
+  { name: 'NN extractors', description: 'Neural Net on the integrated DAG, trained on historical disruption outcomes. Captures correlated failure patterns no individual algorithm flags.', status: 'roadmap' },
   { name: 'LLM canonical-linker', description: 'Resolves Context Engine signals from coarse tags ("auto-parts", "southeast-US") to canonical entity IDs. Emits candidate risk edges with verbatim evidence quotes; never asserts a fact not present in the source signal.', status: 'roadmap' },
   { name: 'Audience-tiered narration', description: 'Same risk edge, four narrations: executive (one sentence, dollar-anchored), planner (action-anchored), analyst (structural), auditor (full provenance). Bounded paraphrase only — every fact must appear in the structured record.', status: 'beta' },
   { name: 'Value scoring', description: 'Orthogonal to confidence. Combines confidence × source authority × business impact × reuse × freshness × specificity. The Decision Stream sorts by value, not by confidence.', status: 'beta' },
@@ -130,8 +130,8 @@ const statusLabel: Record<string, string> = {
           </div>
           <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Layer 3</div>
-            <h3 class="mt-2 text-lg font-semibold text-ink-900">GNN (learned)</h3>
-            <p class="mt-2 text-sm text-ink-700">GraphSAGE on the integrated DAG, trained on historical disruption outcomes. Captures correlations classical algorithms miss — combinations of stresses that no individual algorithm flags.</p>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">NN (learned)</h3>
+            <p class="mt-2 text-sm text-ink-700">Neural Net on the integrated DAG, trained on historical disruption outcomes. Captures correlations classical algorithms miss — combinations of stresses that no individual algorithm flags.</p>
           </div>
           <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Layer 4</div>
@@ -316,7 +316,7 @@ const statusLabel: Record<string, string> = {
         </div>
 
         <p class="mx-auto mt-10 max-w-3xl text-center text-sm italic text-ink-500">
-          The framework is designed; the rules / graph / scoring / narration / provenance layers are in beta. The GNN and LLM linker layers wait on the Context Engine's event-awareness P0 — events as first-class entities, structured FK arrays, geometry, source tier — without which the linker would over-fetch and the GNN would train on noisy entity tags.
+          The framework is designed; the rules / graph / scoring / narration / provenance layers are in beta. The NN and LLM linker layers wait on the Context Engine's event-awareness P0 — events as first-class entities, structured FK arrays, geometry, source tier — without which the linker would over-fetch and the NN would train on noisy entity tags.
         </p>
       </div>
     </div>
