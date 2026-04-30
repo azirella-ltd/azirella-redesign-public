@@ -1,0 +1,192 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+---
+
+<PageLayout
+  title="We Already Have the Graph"
+  description="Most AI-native risk products are solving the wrong problem — extracting a supply-chain graph from text. Autonomy starts from the other direction. The technique stack inverts."
+>
+  <section class="section-padding bg-surface">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <a href="/blog" class="text-sm font-medium text-ink-600 hover:text-ink-900">&larr; Back to Blog</a>
+        <div class="mt-4 flex items-center gap-3">
+          <span class="inline-flex rounded-full bg-primary-500/10 px-3 py-1 text-xs font-medium text-primary-700">Technical</span>
+          <span class="text-sm text-ink-500">April 2026</span>
+        </div>
+        <h1 class="mt-3 text-4xl font-medium tracking-tight text-ink-700">We Already Have the Graph</h1>
+        <p class="mt-4 text-lg text-ink-600">
+          Why most AI-native risk products are solving the wrong problem — and what changes when canonical state is the system of record.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow prose prose-lg max-w-none prose-headings:text-ink-900 prose-p:text-ink-700 prose-strong:text-ink-900 prose-a:text-primary-600 hover:prose-a:text-primary-700 prose-blockquote:text-ink-700 prose-ol:text-ink-700 prose-ul:text-ink-700 prose-li:text-ink-700">
+
+      <h2>The standard story</h2>
+      <p>
+        A risk-intelligence platform — pick any of the well-known names — does something hard, and does it well. It crawls news, regulatory filings, court records, customs data, financial disclosures, and a list of paid feeds. From that corpus it <em>extracts</em> a graph: nodes for suppliers, products, geographies, customers; edges for "supplies to," "located in," "subsidiary of," "exposed to."
+      </p>
+      <p>
+        Then it overlays risk on that graph. A factory fire in Shenzhen lights up the supplier node. A typhoon track lights up a region. A sanctions update lights up a corporate hierarchy. Customers subscribe and watch the dashboard.
+      </p>
+      <p>
+        This is the right thing to do <strong>if you are a third-party intelligence provider with no privileged view of any one customer's supply chain</strong>. You don't have the graph. You have to build it from text. So you build it from text. Resilinc, Everstream, Interos, Sphera, Sayari and the rest are doing this well; the work is real.
+      </p>
+
+      <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+        <p class="text-base italic text-ink-700">
+          The graph is the output. The risk is the overlay. The customer is on the outside.
+        </p>
+      </blockquote>
+
+      <h2>The Autonomy story</h2>
+      <p>
+        Autonomy starts from the other direction. The canonical supply-chain DAG — sites, lanes, BOMs, suppliers, commitments, capacities — <strong>already exists</strong> as the system of record inside the platform. Every customer's tenant carries it. It's not extracted from documents; it's the operational truth that drives planning.
+      </p>
+      <p>
+        So the problem inverts. We don't need to <em>build</em> the graph. We need to <em>derive which relationships in it are dangerous</em>.
+      </p>
+
+      <div class="mt-8 grid gap-4 sm:grid-cols-2 not-prose">
+        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200">
+          <p class="text-xs font-semibold uppercase tracking-wider text-ink-500">Third-party platform</p>
+          <p class="mt-2 text-sm font-semibold text-ink-900">Text → graph → risk overlay</p>
+          <p class="mt-2 text-sm text-ink-700">Hard NLP problem first. Risk second. Customer watches a dashboard.</p>
+        </div>
+        <div class="rounded-xl bg-white p-5 ring-1 ring-primary-200 ring-2">
+          <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">Autonomy Risk Engine</p>
+          <p class="mt-2 text-sm font-semibold text-ink-900">Canonical graph → risk-edge derivation → narration</p>
+          <p class="mt-2 text-sm text-ink-700">Graph is the operational truth. Risk is a typed edge. The agent acts on it.</p>
+        </div>
+      </div>
+
+      <h2>What changes when the graph is given</h2>
+
+      <h3>The technique stack inverts</h3>
+      <p>
+        Building a graph from text means leaning on LLMs and named-entity recognition for the extraction itself. Errors there are <em>fact errors</em>: a wrong supplier name, a missed subsidiary relationship, a hallucinated edge. The architecture has to compensate downstream.
+      </p>
+      <p>
+        Starting from canonical state means classical graph algorithms — shortest path, betweenness, min-cut, k-edge-connectivity, topological cascade order, time-respecting paths — are the right <em>first</em> extractor. They're deterministic, explainable, training-free. They produce typed risk predicates over a graph whose entities you already know exist.
+      </p>
+
+      <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+        <p class="text-base italic text-ink-700">
+          When the graph is given, "edge betweenness 0.42 on lane LAN-447" is a precise statement about a specific edge in a specific snapshot — not a probabilistic guess from a language model.
+        </p>
+      </blockquote>
+
+      <p>
+        GNNs supplement algorithms at the tactical tier — capturing correlated failure patterns no individual algorithm flags. They don't replace algorithms. LLMs play exactly two narrow, structured roles: <strong>linker</strong> (mapping coarse external-signal tags to canonical entity IDs) and <strong>narrator</strong> (turning structured records into prose for human consumption). They never assert facts.
+      </p>
+
+      <h3>The trust story is verifiable</h3>
+      <p>
+        When an LLM extracts "Supplier X depends on raw material Y from region Z" from a news article, you have a fact-shaped claim with no in-system grounding. The fact lives or dies on the LLM's output. There's no record to point to.
+      </p>
+      <p>
+        When the Risk Engine emits a structured edge — <code>criticalLaneFor(LAN-447, [customer-set])</code> with provenance, value score, evidence quote, and a versioned algorithm reference — and a narrator turns it into "Lane LAN-447 is your most fragile lane this week" — you have something verifiable. Every entity, number, and date in the prose must appear in the structured record. Post-hoc validation enforces this. Mismatch → narration regenerated.
+      </p>
+
+      <div class="mt-6 grid gap-4 sm:grid-cols-2 not-prose">
+        <div class="rounded-xl border-l-4 border-red-500 bg-surface-50 p-5 ring-1 ring-gray-200">
+          <p class="text-sm font-semibold text-red-600">LLM as fact source</p>
+          <p class="mt-2 text-sm text-ink-600">"The model said it. We're showing it. Hope it's right."</p>
+        </div>
+        <div class="rounded-xl border-l-4 border-green-500 bg-surface-50 p-5 ring-1 ring-gray-200">
+          <p class="text-sm font-semibold text-green-600">LLM as narrator</p>
+          <p class="mt-2 text-sm text-ink-600">"Here's the structured record. The prose is bounded paraphrase, validated against it."</p>
+        </div>
+      </div>
+
+      <h3>The audit story is real</h3>
+      <p>
+        Every Risk Engine edge carries enough provenance to answer six questions:
+      </p>
+      <ol>
+        <li>Which source generated this?</li>
+        <li>When was it extracted?</li>
+        <li>By what method (which algorithm version, which prompt version, which rule)?</li>
+        <li>Verified by whom?</li>
+        <li>What evidence supports it?</li>
+        <li>Has the source changed since?</li>
+      </ol>
+      <p>
+        Implementation is JSONB on the risk-edge row, not a separate triple store, but the field shape is PROV-O-aligned so we can export RDF when consumers ask. This is what lets a regulated customer treat the engine as evidence in a SOC II audit, and it's what a third-party platform structurally cannot offer at the same fidelity — because it doesn't own the underlying graph.
+      </p>
+
+      <h2>The failure mode this avoids</h2>
+
+      <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+        <p class="text-base italic text-ink-700">
+          The dominant failure mode of LLM-backed knowledge graphs is letting the model assert a fact, then post-hoc justifying it. The Risk Engine treats that as a regression, not a feature.
+        </p>
+      </blockquote>
+
+      <p>
+        The architectural posture is simple: <strong>the structured record is always the source of truth</strong>. Algorithms produce records. Rules produce records. The GNN produces records. The LLM linker produces <em>candidate</em> records that go through validation, scoring, and human review before they reach the Decision Stream. The narrator produces prose <em>from</em> records.
+      </p>
+      <p>
+        At no point is the LLM's output the unbacked source of a fact a planner sees. That separation is what makes the system inspectable, debuggable, and — when the inevitable model-version change comes — measurably better or worse against a fixed benchmark.
+      </p>
+
+      <h2>What this means for buyers</h2>
+      <p>
+        If you already have a third-party risk-intelligence subscription, this is not an either/or. The Risk Engine consumes structured risk feeds — your existing intelligence vendor becomes a high-authority source flowing through the <a href="/platform/context-engine">Context Engine</a> into the value-scoring formula. Their work is amplified, not replaced.
+      </p>
+      <p>
+        What changes is the <em>action</em> side. Instead of a dashboard your planners watch, you get:
+      </p>
+
+      <div class="mt-6 space-y-3 not-prose">
+        <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-sm font-bold text-primary-600">1</span>
+          <div>
+            <p class="font-semibold text-accent-600">Structured risk edges over your canonical state</p>
+            <p class="mt-1 text-sm text-ink-600">Not "there's a risk in your supply chain." Specifically: "<em>this</em> lane, <em>these</em> commitments, <em>this</em> dollar exposure."</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-sm font-bold text-primary-600">2</span>
+          <div>
+            <p class="font-semibold text-accent-600">Audience-tiered narration</p>
+            <p class="mt-1 text-sm text-ink-600">Same edge, four narrations. Executive: dollar-anchored. Planner: action-anchored. Analyst: structural. Auditor: full provenance.</p>
+          </div>
+        </div>
+        <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+          <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-sm font-bold text-primary-600">3</span>
+          <div>
+            <p class="font-semibold text-accent-600">Decision Stream routing, not dashboard alerts</p>
+            <p class="mt-1 text-sm text-ink-600">High-value edges with full provenance can act under guardrails. Mid-value edges go to inspect. Everything sorted by <em>value</em>, not confidence.</p>
+          </div>
+        </div>
+      </div>
+
+      <h2>Closing thought</h2>
+      <p>
+        The AI-native risk story everyone is telling right now is centred on language models extracting graphs from text. That story is true for vendors without the graph.
+      </p>
+      <p>
+        It's the wrong story for a planning platform that already has it.
+      </p>
+
+      <p class="mt-4">
+        The <a href="/platform/risk-engine">Risk Engine</a> is in beta today, sequenced behind the Context Engine event-awareness upgrade. We'll write more as it lands.
+      </p>
+
+    </div>
+  </section>
+
+  <CTA
+    title="See the Risk Engine"
+    description="Layered extractors over canonical state. LLMs at the edges, not the centre. Bounded paraphrase, never fact assertion."
+    primaryLabel="Risk Engine"
+    primaryHref="/platform/risk-engine"
+    secondaryLabel="Context Engine"
+    secondaryHref="/platform/context-engine"
+  />
+</PageLayout>

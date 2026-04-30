@@ -1,6 +1,7 @@
 ---
 import PageLayout from '../../layouts/PageLayout.astro';
 import CTA from '../../components/sections/CTA.astro';
+import PlaneVenn from '../../components/diagrams/PlaneVenn.astro';
 
 type Shape = 'peer' | 'hierarchical' | 'hub';
 
@@ -210,6 +211,34 @@ const shapeMeta: Record<Shape, { label: string; description: string; classes: st
 
         <p class="mt-10 text-center text-sm italic text-ink-500">
           Knowing the shape lets us pick the right protocol without reinventing it each time.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- A worked-example Venn: DP × SCP × TMS -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <div class="text-center">
+          <h2 class="text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+            Three planes, seven zones
+          </h2>
+          <p class="mx-auto mt-4 max-w-3xl text-lg text-ink-600">
+            Demand Planning, Supply Chain Planning, and Transportation Management are peer
+            planes — none subsumes another. They share state at three pairwise intersections
+            and one triple intersection. The Venn below is the visual summary; every zone is
+            a contract in the catalogue that follows.
+          </p>
+        </div>
+
+        <div class="mt-12">
+          <PlaneVenn />
+        </div>
+
+        <p class="mx-auto mt-10 max-w-3xl text-center text-sm italic text-ink-500">
+          The triple intersection — the commitment ledger — is what makes the demand-to-delivery
+          loop a coordinated transaction rather than three sequential systems passing files.
         </p>
       </div>
     </div>

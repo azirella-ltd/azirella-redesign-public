@@ -1,0 +1,377 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+
+interface Algo {
+  algorithm: string;
+  predicate: string;
+  surfaces: string;
+}
+
+const algos: Algo[] = [
+  { algorithm: 'Shortest path (cost / time / risk-weighted)', predicate: 'primaryPathFor', surfaces: 'Current best route under chosen objective' },
+  { algorithm: 'k-shortest paths', predicate: 'alternateRouteCount', surfaces: 'Resilience: how many alternates exist' },
+  { algorithm: 'Edge betweenness', predicate: 'criticalLaneFor', surfaces: 'Lanes whose failure displaces the most flow' },
+  { algorithm: 'Vertex betweenness', predicate: 'criticalSiteFor / criticalSupplierFor', surfaces: 'Bridge nodes' },
+  { algorithm: 'Min-cut / max-flow', predicate: 'capacityBottleneckBetween', surfaces: 'Throughput-constraining edge sets' },
+  { algorithm: 'k-edge / k-vertex connectivity', predicate: 'fragileDependencyOf', surfaces: 'Single-failure-disconnects pairs' },
+  { algorithm: 'Topological sort on bom_dag', predicate: 'shortageCascadeOrder', surfaces: 'Sequence of finished-good shortages' },
+  { algorithm: 'PageRank (revenue-weighted)', predicate: 'revenueImportance', surfaces: 'Which risks to surface first' },
+  { algorithm: 'Time-respecting paths', predicate: 'commitmentReachable', surfaces: 'Can a commitment be met given cumulative lead times' },
+  { algorithm: 'Iterative removal + reroute', predicate: 'cascadeImpact', surfaces: 'Failure-propagation footprint' },
+];
+
+interface Component {
+  name: string;
+  description: string;
+  status: 'live' | 'beta' | 'roadmap';
+}
+
+const components: Component[] = [
+  { name: 'Rule extractors', description: 'Threshold and pattern rules over canonical state. singleSourcedFor when supplier count = 1; concentrationExceeds when share > 80%; commitmentExceedsCapacity when sum > capacity.', status: 'beta' },
+  { name: 'Graph-algorithm extractors', description: 'NetworkX-backed algorithm wrappers over five canonical graph views — bom_dag, lane_graph, supplier_product, integrated, time-expanded. Twelve algorithms producing controlled-vocabulary risk predicates.', status: 'beta' },
+  { name: 'GNN extractors', description: 'GraphSAGE on the integrated DAG, trained on historical disruption outcomes. Captures correlated failure patterns no individual algorithm flags.', status: 'roadmap' },
+  { name: 'LLM canonical-linker', description: 'Resolves Context Engine signals from coarse tags ("auto-parts", "southeast-US") to canonical entity IDs. Emits candidate risk edges with verbatim evidence quotes; never asserts a fact not present in the source signal.', status: 'roadmap' },
+  { name: 'Audience-tiered narration', description: 'Same risk edge, four narrations: executive (one sentence, dollar-anchored), planner (action-anchored), analyst (structural), auditor (full provenance). Bounded paraphrase only — every fact must appear in the structured record.', status: 'beta' },
+  { name: 'Value scoring', description: 'Orthogonal to confidence. Combines confidence × source authority × business impact × reuse × freshness × specificity. The Decision Stream sorts by value, not by confidence.', status: 'beta' },
+  { name: 'PROV-O provenance', description: 'Every risk edge carries enough lineage to answer six questions: which source, when, by what method, verified by whom, what evidence, has the source changed.', status: 'beta' },
+];
+
+const statusClass: Record<string, string> = {
+  live: 'bg-emerald-50 text-emerald-700 ring-emerald-200',
+  beta: 'bg-amber-50 text-amber-700 ring-amber-200',
+  roadmap: 'bg-surface-50 text-ink-500 ring-gray-200',
+};
+
+const statusLabel: Record<string, string> = {
+  live: 'Live',
+  beta: 'Beta',
+  roadmap: 'Roadmap',
+};
+---
+
+<PageLayout
+  title="Risk Engine, We already have the graph"
+  description="Risk relationships are derived edges over canonical supply-chain state — produced by deterministic algorithms first, learned models second, with LLMs used only to narrate. The downstream half of the Context Engine."
+>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-accent-500/10 blur-3xl"></div>
+
+    <div class="container-wide relative pt-16 pb-12 sm:pt-20 sm:pb-16">
+      <div class="mx-auto max-w-4xl text-center">
+        <div class="flex items-center justify-center gap-3">
+          <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The architecture</p>
+          <span class="inline-flex items-center rounded-full bg-amber-50 px-2.5 py-0.5 text-xs font-medium text-amber-700 ring-1 ring-amber-200 ring-inset">Beta</span>
+        </div>
+        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">
+          Risk Engine
+        </h1>
+        <p class="mt-4 text-lg text-ink-700 sm:text-xl">
+          We already have the graph.
+        </p>
+        <p class="mx-auto mt-6 max-w-3xl text-base text-ink-600">
+          Most risk-intelligence platforms build a graph of suppliers, products, and
+          geographies <em>from a corpus of news and documents</em>. Autonomy starts from the
+          other direction. The canonical supply-chain DAG — sites, lanes, BOMs, suppliers,
+          commitments, capacities — already exists as the system of record. Risk extraction is
+          the inverse of the typical problem: we already have the graph; we need to derive
+          which relationships in it are dangerous.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The single load-bearing claim -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <div class="rounded-2xl bg-white p-8 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-xs font-semibold uppercase tracking-wider text-accent-600">The single load-bearing claim</p>
+          <p class="mt-3 text-xl font-semibold leading-snug text-ink-900">
+            Risks are derived edges over the canonical supply-chain DAG, produced by
+            deterministic algorithms first and learned models second, with LLMs used only to
+            <em>narrate</em>, never to <em>assert</em>, the resulting facts.
+          </p>
+          <p class="mt-4 text-sm text-ink-600">
+            Three corollaries follow. The technique stack inverts relative to third-party
+            risk-intelligence platforms. Classical graph algorithms come first because they are
+            deterministic, explainable, and training-free. And graph-algorithm outputs are
+            humanly opaque, which is why narration exists — and why the structured risk edge,
+            not the prose, is always the source of truth.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Layered extractors -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900">
+          Four extractor layers
+        </h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
+          Cheap-and-explainable first. Learned-and-opaque last. The order is the routing logic: rule outputs can act automatically; learned outputs route to inspect.
+        </p>
+
+        <div class="mt-10 grid gap-4 md:grid-cols-2">
+          <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Layer 1</div>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">Rules</h3>
+            <p class="mt-2 text-sm text-ink-700">Threshold and pattern rules over canonical state. Deterministic, low compute, fully explainable. Most business-logic risks fit here. Suitable for action-by-rule.</p>
+          </div>
+          <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Layer 2</div>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">Graph algorithms</h3>
+            <p class="mt-2 text-sm text-ink-700">Twelve named algorithms across five canonical graph views, each producing a typed risk predicate. Conformal-bounded and time-respecting variants are first-class.</p>
+          </div>
+          <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Layer 3</div>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">GNN (learned)</h3>
+            <p class="mt-2 text-sm text-ink-700">GraphSAGE on the integrated DAG, trained on historical disruption outcomes. Captures correlations classical algorithms miss — combinations of stresses that no individual algorithm flags.</p>
+          </div>
+          <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Layer 4</div>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">LLM canonical-linker</h3>
+            <p class="mt-2 text-sm text-ink-700">Resolves Context Engine signals from coarse tags to canonical entity IDs. The LLM does entity resolution, not text mining — every fact already exists in the upstream signal.</p>
+          </div>
+        </div>
+
+        <p class="mt-10 text-center text-sm italic text-ink-500">
+          Layers compound. A risk edge can be produced by one extractor and corroborated by another, and the value-scoring layer rewards corroboration.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The (graph, weight, algorithm) unit -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 text-center">
+          The (graph, weight, algorithm) unit
+        </h2>
+        <p class="mt-4 text-center text-lg text-ink-600">
+          Same algorithm, different weight, different risk. Shortest-path on cost-weighted lanes surfaces routing risk; shortest-path on conformal-P90-lead-time-weighted lanes surfaces commitment-reachability risk. Same graph, same algorithm, completely different business meaning.
+        </p>
+
+        <div class="mt-10 overflow-hidden rounded-2xl ring-1 ring-gray-200 shadow-soft-sm">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-white text-xs uppercase tracking-wider text-ink-500">
+              <tr>
+                <th class="px-6 py-4 font-semibold">Algorithm</th>
+                <th class="px-6 py-4 font-semibold">Risk predicate</th>
+                <th class="px-6 py-4 font-semibold">Surfaces</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 bg-white">
+              {algos.map((a) => (
+                <tr class="transition-colors hover:bg-surface-50">
+                  <td class="px-6 py-4 font-semibold text-ink-900">{a.algorithm}</td>
+                  <td class="px-6 py-4 font-mono text-xs text-primary-700">{a.predicate}</td>
+                  <td class="px-6 py-4 text-ink-700">{a.surfaces}</td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <p class="mt-6 text-sm italic text-ink-500 text-center">
+          Twelve algorithms, five canonical graph views, an open registry of weight functions. Products register the weights their plane cares about; Core owns the algorithm wrappers.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The two LLM roles, separated -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900">
+          Two LLM roles, separated by design
+        </h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
+          Conflating these is the failure mode of every LLM-backed knowledge graph. The Risk Engine separates them sharply.
+        </p>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-2">
+          <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Linker</div>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">Entity resolution, not text mining</h3>
+            <p class="mt-3 text-sm text-ink-700">
+              <strong class="text-ink-900">Input:</strong> a Context Engine signal that's already been ingested, scored, and tagged.
+            </p>
+            <p class="mt-2 text-sm text-ink-700">
+              <strong class="text-ink-900">Output:</strong> candidate risk edges grounded in that signal, with subject and object resolved from coarse tags ("auto-parts", "southeast-US") to canonical entity IDs.
+            </p>
+            <p class="mt-3 rounded-lg border-l-4 border-primary-500 bg-white px-4 py-3 text-sm text-ink-800">
+              <strong class="text-ink-900">The trust boundary:</strong> the LLM is doing entity resolution. Every fact has already been asserted by the upstream signal. The linker just maps a string to an ID.
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Narrator</div>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">Bounded paraphrase, not fact assertion</h3>
+            <p class="mt-3 text-sm text-ink-700">
+              <strong class="text-ink-900">Input:</strong> a structured risk-edge record produced by any of the four extractor layers.
+            </p>
+            <p class="mt-2 text-sm text-ink-700">
+              <strong class="text-ink-900">Output:</strong> human-readable explanation tiered by audience — executive, planner, analyst, auditor.
+            </p>
+            <p class="mt-3 rounded-lg border-l-4 border-accent-500 bg-white px-4 py-3 text-sm text-ink-800">
+              <strong class="text-ink-900">The trust boundary:</strong> every entity, number, and date in the narration must appear in the structured record. Post-hoc validation enforces this. The structured record is always the source of truth.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Audience-tiered narration -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 text-center">
+          One risk, four narrations
+        </h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
+          Same structured record. Different framings for different readers. The narration chooses which facts to surface and how to phrase them — never which facts exist.
+        </p>
+
+        <div class="mt-10 space-y-4">
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Executive</span>
+              <span class="text-xs text-ink-500">One sentence, dollar-anchored</span>
+            </div>
+            <p class="mt-3 text-base text-ink-800">
+              "$4.2M of committed revenue is exposed via a single-carrier dependency on Lane LAN-447 over the next 14 days."
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Planner</span>
+              <span class="text-xs text-ink-500">Two-to-three sentences, action-anchored</span>
+            </div>
+            <p class="mt-3 text-base text-ink-800">
+              "Lane LAN-447 is your most fragile lane this week. If it goes down, 14 customer commitments worth $4.2M would reroute through paths averaging 2.3 days longer than today's lead time — long enough to breach 6 of those commitments. You have one alternate carrier on file, contracted for 40% of the volume."
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Analyst</span>
+              <span class="text-xs text-ink-500">Structural detail, comparative framing</span>
+            </div>
+            <p class="mt-3 text-base text-ink-800">
+              "LAN-447 has edge-betweenness 0.42 (top 1% of all lanes; next-highest 0.31). Removing it from the lane graph and re-running shortest-path with conformal P90 lead-time weights gives a path-time distribution whose P90 exceeds 6 customer commitment deadlines. k-edge-connectivity to those 6 customers drops to 1 without an additional carrier on file."
+            </p>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="flex items-center gap-3">
+              <span class="inline-flex items-center rounded-full bg-primary-50 px-2.5 py-0.5 text-xs font-bold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">Auditor</span>
+              <span class="text-xs text-ink-500">Full provenance</span>
+            </div>
+            <p class="mt-3 text-sm font-mono text-ink-800">
+              Risk edge <code class="rounded bg-surface-50 px-1 py-0.5 text-primary-700">criticalLaneFor</code> produced by <code class="rounded bg-surface-50 px-1 py-0.5 text-primary-700">algo:edge_betweenness:lane_graph:cost_weighted:v1.3</code> against snapshot 2026-04-30T05:00Z, plus <code class="rounded bg-surface-50 px-1 py-0.5 text-primary-700">algo:k_shortest_paths:lane_graph:lead_time_p90:v2.1</code> for impact estimation. Inputs: 482 lanes, 6,391 commitments, conformal calibration set 2026-Q1. Reviewed by: planner@tenant on 2026-04-30T11:14Z. Override status: none.
+            </p>
+          </div>
+        </div>
+
+        <p class="mx-auto mt-10 max-w-3xl text-center text-sm italic text-ink-500">
+          The structured record contains every fact. The narration chooses <em>which</em> facts to surface and <em>how to phrase</em> them. Stale narration past valid_until is regenerated; never cached past expiry.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Components and shipping status -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 text-center">
+          Components and shipping status
+        </h2>
+        <p class="mt-4 text-center text-lg text-ink-600">
+          Honest about what's in production today and what's sequenced behind the Context Engine event-awareness upgrade.
+        </p>
+
+        <div class="mt-10 space-y-3">
+          {components.map((c) => (
+            <div class="rounded-2xl bg-surface-50 p-5 ring-1 ring-gray-200">
+              <div class="flex items-start justify-between gap-4">
+                <h3 class="text-base font-semibold text-ink-900">{c.name}</h3>
+                <span class={`shrink-0 inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium ring-1 ring-inset ${statusClass[c.status]}`}>
+                  {statusLabel[c.status]}
+                </span>
+              </div>
+              <p class="mt-2 text-sm text-ink-700">{c.description}</p>
+            </div>
+          ))}
+        </div>
+
+        <p class="mx-auto mt-10 max-w-3xl text-center text-sm italic text-ink-500">
+          The framework is designed; the rules / graph / scoring / narration / provenance layers are in beta. The GNN and LLM linker layers wait on the Context Engine's event-awareness P0 — events as first-class entities, structured FK arrays, geometry, source tier — without which the linker would over-fetch and the GNN would train on noisy entity tags.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why this is different -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 text-center">
+          What's different about this
+        </h2>
+
+        <div class="mt-10 grid gap-6 sm:grid-cols-2">
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">Inverted technique stack</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Most risk-intelligence platforms build a graph from text. Autonomy starts from canonical state — the platform is already the system of record for sites, lanes, BOMs, suppliers, commitments, capacities — and overlays external evidence on top. That inversion changes the technique stack from "extract entities from documents" to "rank relationships in a known graph."
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">LLMs at the edges, not the centre</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              LLMs play two narrow, structured roles: linker (string → canonical ID) and narrator (record → prose). They never assert facts. Every entity, number, and date in narration is validated against the structured record. The architectural choice that distinguishes the engine from products that let an LLM assert and post-hoc justify.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">Value, not confidence, drives action</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              The Decision Stream sorts risk edges by value_score, which combines confidence with source authority, business impact, reuse, freshness, and predicate specificity. A high-confidence trivial risk doesn't beat a moderate-confidence revenue-anchored one.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">Provenance is first-class</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Every risk edge carries enough lineage to answer six questions: which source, when extracted, by what method, verified by whom, what evidence supports it, has the source changed since. PROV-O-aligned, exportable as RDF when consumers ask.
+            </p>
+          </div>
+        </div>
+
+        <p class="mt-12 text-center text-base text-ink-700">
+          The Risk Engine is the downstream half of the
+          <a href="/platform/context-engine" class="font-medium text-primary-600 hover:text-primary-700">Context Engine</a>.
+          Together they are how external evidence becomes ranked operator action.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CTA
+    title="See how risk edges become decisions"
+    description="The Risk Engine produces structured records. The Decision Stream sorts them by value and routes them to inform, inspect, or act. One coherent path from supply-chain physics to operator screen."
+    primaryLabel="See the Decision Stream"
+    primaryHref="/#decision-stream"
+    secondaryLabel="See the Context Engine"
+    secondaryHref="/platform/context-engine"
+  />
+</PageLayout>

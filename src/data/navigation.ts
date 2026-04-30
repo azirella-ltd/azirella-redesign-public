@@ -10,10 +10,12 @@ export const mainNav: NavItem[] = [
     href: '/autonomy',
     children: [
       { label: 'Overview', href: '/autonomy' },
-      // Architecture, the four named concepts that organize the platform
+      // Architecture, the named concepts that organize the platform
       { label: 'AIIO, Operating Model', href: '/aiio' },
       { label: 'The World Model', href: '/platform/world-model' },
       { label: 'Intersections', href: '/platform/intersections' },
+      { label: 'Context Engine', href: '/platform/context-engine' },
+      { label: 'Risk Engine', href: '/platform/risk-engine' },
       { label: 'Decision Stream', href: '/#decision-stream' },
       // Techniques, how the architecture is implemented
       { label: 'Decision Intelligence', href: '/autonomy/decision-intelligence' },
@@ -78,6 +80,8 @@ export const footerNav = {
     { label: 'AIIO, Operating Model', href: '/aiio' },
     { label: 'The World Model', href: '/platform/world-model' },
     { label: 'Intersections', href: '/platform/intersections' },
+    { label: 'Context Engine', href: '/platform/context-engine' },
+    { label: 'Risk Engine', href: '/platform/risk-engine' },
     { label: 'Decision Stream', href: '/#decision-stream' },
     { label: 'Decision Intelligence', href: '/autonomy/decision-intelligence' },
     { label: 'AI Agents', href: '/autonomy/ai-agents' },

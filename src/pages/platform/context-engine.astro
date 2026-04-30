@@ -1,0 +1,336 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+
+interface Source {
+  name: string;
+  category: string;
+  description: string;
+  status: 'live' | 'beta' | 'roadmap';
+}
+
+const baseSources: Source[] = [
+  { name: 'FRED', category: 'Economic', description: 'Federal Reserve Economic Data, headline indicators and yield curves.', status: 'live' },
+  { name: 'Open-Meteo / NWS', category: 'Weather', description: 'Forecasts, watches, warnings, and severe-event geometry.', status: 'live' },
+  { name: 'EIA', category: 'Energy', description: 'Diesel and electricity prices, refinery and grid status.', status: 'live' },
+  { name: 'GDELT', category: 'Geopolitical', description: 'Global event database, real-time geopolitical and trade signals.', status: 'live' },
+  { name: 'openFDA', category: 'Regulatory', description: 'Drug, device, and food enforcement actions and recalls.', status: 'live' },
+  { name: 'Google Trends', category: 'Sentiment', description: 'Search-interest signal across product categories and brands.', status: 'live' },
+  { name: 'Reddit', category: 'Sentiment', description: 'Topic-tagged community sentiment for early demand and risk signals.', status: 'live' },
+  { name: 'DOT Disruptions', category: 'Transport', description: 'Federal-DOT incident and infrastructure disruption feed.', status: 'live' },
+  { name: 'FMCSA · DAT · SONAR · MarineTraffic', category: 'Transport (TMS)', description: 'Carrier safety, freight rate, and ocean-AIS feeds for the TMS plane.', status: 'beta' },
+];
+
+const upgradeItems = [
+  {
+    name: 'External-event entity',
+    p: 'P0',
+    description: 'A single hurricane, port closure, or commodity shock currently appears as 3–5 separate signals across NWS, GDELT, Reddit, weather APIs, and DOT. The new event entity correlates them so risk edges attach to events, not to redundant signal copies.',
+    status: 'beta',
+  },
+  {
+    name: 'Structured entity FKs',
+    p: 'P0',
+    description: 'Today, affected_product_tags and affected_region_tags are coarse strings ("auto-parts", "southeast-US"). Adding affected_site_ids / affected_lane_ids / affected_supplier_ids / affected_product_ids — populated by a deterministic resolver — narrows risk edges to specific entities instead of whole product families.',
+    status: 'roadmap',
+  },
+  {
+    name: 'Geographic geometry',
+    p: 'P0',
+    description: 'PostGIS geometry on every signal and event so "which sites fall inside this hurricane cone?" is a single SQL query rather than a tag-match heuristic. Populated from each source\'s native format (NWS UGC zones, FIPS, lat/lon, polygons).',
+    status: 'roadmap',
+  },
+  {
+    name: 'Source-authority tier',
+    p: 'P0',
+    description: 'Enum on every source: gov_official / industry_data / news_aggregator / social_signal. Propagates into risk-edge value scoring so an NWS warning and a Reddit post are not implicitly equal.',
+    status: 'roadmap',
+  },
+  {
+    name: 'Severity schemas + event windows',
+    p: 'P1',
+    description: 'Per-category severity tiers (NWS Watch / Advisory / Warning + Saffir-Simpson; FDA Class I/II/III; transport minor / major / critical), plus event_start / event_end distinct from signal_date. A hurricane forecast issued today projects landfall in 4 days; the risk window is the landfall window.',
+    status: 'roadmap',
+  },
+  {
+    name: 'Clearing / anti-signals',
+    p: 'P1',
+    description: 'When a watch ends, a recall is resolved, or a strike clears, link the close-out record to the original event and automatically deactivate dependent risk edges. No more "exposed-to-hurricane" two days after landfall passed.',
+    status: 'roadmap',
+  },
+  {
+    name: 'Probabilistic forecasts',
+    p: 'P2',
+    description: 'Encode "70% chance of Cat 3 landfall Tuesday" with multiple scenario branches. Feeds the conformal-bounded risk derivation in the Risk Engine.',
+    status: 'roadmap',
+  },
+  {
+    name: 'Webhook / streaming refresh',
+    p: 'P2',
+    description: 'Today every fetch is daily-cadenced. Risk-relevant sources (NWS warnings, port APIs, supplier RSS) need event-driven push so the Risk Engine acts on minutes, not on the next overnight pull.',
+    status: 'roadmap',
+  },
+];
+
+const statusClass: Record<string, string> = {
+  live: 'bg-emerald-50 text-emerald-700 ring-emerald-200',
+  beta: 'bg-amber-50 text-amber-700 ring-amber-200',
+  roadmap: 'bg-surface-50 text-ink-500 ring-gray-200',
+};
+
+const statusLabel: Record<string, string> = {
+  live: 'Live',
+  beta: 'Beta',
+  roadmap: 'Roadmap',
+};
+---
+
+<PageLayout
+  title="Context Engine, How external signals reach the agents"
+  description="The substrate that ingests, scores, and routes external signals — economic, weather, regulatory, sentiment, transport — into the agent layer. The upstream half of the Risk Engine."
+>
+  <!-- Hero -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide relative pt-16 pb-12 sm:pt-20 sm:pb-16">
+      <div class="mx-auto max-w-4xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The architecture</p>
+        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">
+          Context Engine
+        </h1>
+        <p class="mt-4 text-lg text-ink-700 sm:text-xl">
+          One ingestion substrate. Eight signal categories. Every plane reads the same world.
+        </p>
+        <p class="mx-auto mt-6 max-w-3xl text-base text-ink-600">
+          Most planning systems treat external signals as someone else's problem — a dashboard
+          to look at, an alert to acknowledge. Autonomy ingests them as first-class state. The
+          Context Engine is the substrate that fetches, scores, and routes external evidence
+          to the agents that need to act on it, with tenant-scoped relevance filtering and a
+          single audit trail.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- What flows in today -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 text-center">
+          What flows in today
+        </h2>
+        <p class="mt-4 text-center text-lg text-ink-600">
+          Eight categories of external signal. Public, paid, and partner-provided sources, normalised to one record shape.
+        </p>
+
+        <div class="mt-10 overflow-hidden rounded-2xl ring-1 ring-gray-200 shadow-soft-sm">
+          <table class="w-full text-left text-sm">
+            <thead class="bg-white text-xs uppercase tracking-wider text-ink-500">
+              <tr>
+                <th class="px-6 py-4 font-semibold">Source</th>
+                <th class="px-6 py-4 font-semibold">Category</th>
+                <th class="px-6 py-4 font-semibold">What it carries</th>
+                <th class="px-6 py-4 font-semibold">Status</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 bg-white">
+              {baseSources.map((s) => (
+                <tr class="transition-colors hover:bg-surface-50">
+                  <td class="px-6 py-4 font-semibold text-ink-900">{s.name}</td>
+                  <td class="px-6 py-4 text-ink-700">{s.category}</td>
+                  <td class="px-6 py-4 text-ink-700">{s.description}</td>
+                  <td class="px-6 py-4">
+                    <span class={`inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium ring-1 ring-inset ${statusClass[s.status]}`}>
+                      {statusLabel[s.status]}
+                    </span>
+                  </td>
+                </tr>
+              ))}
+            </tbody>
+          </table>
+        </div>
+
+        <p class="mt-6 text-sm italic text-ink-500 text-center">
+          The source registry is open for tenant-specific extension. New sources land as registry entries, not as new fetcher code.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Every signal gets the same shape -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900">
+          Every signal gets the same shape
+        </h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
+          One record, eight pre-computed fields. The agents downstream don't care where it came from.
+        </p>
+
+        <div class="mt-10 grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Category</div>
+            <p class="mt-2 text-sm text-ink-700">economic, weather, energy, geopolitical, sentiment, regulatory, commodity, trade, plus product-specific extensions.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Relevance score</div>
+            <p class="mt-2 text-sm text-ink-700">Pre-computed against the tenant's canonical state. A weather signal is irrelevant if no tenant site or lane sits in its footprint.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Urgency × magnitude</div>
+            <p class="mt-2 text-sm text-ink-700">Two orthogonal scores. Magnitude is "how big is this thing"; urgency is "how soon does it bite."</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Impact tags</div>
+            <p class="mt-2 text-sm text-ink-700">affected_product_tags · affected_region_tags · affected_trm_types — the coarse routing primitives, with structured FK upgrades in flight.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Lifecycle</div>
+            <p class="mt-2 text-sm text-ink-700">signal_date and expires_at on every record. Stale signals decay automatically; nothing stays "in scope" past its half-life.</p>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Embedding-ready</div>
+            <p class="mt-2 text-sm text-ink-700">summary, title, and embedding_text for retrieval. The Risk Engine's narrator and the agent layer's RAG paths read from the same field.</p>
+          </div>
+        </div>
+
+        <p class="mt-10 text-center text-sm italic text-ink-500">
+          Same eight fields whether the source is a federal API, a paid commercial feed, or a partner integration. The substrate normalises; the agents specialise.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Context Broker -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900">
+          The Context Broker
+        </h2>
+        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
+          One fact, three orthogonal axes, the right consumer.
+        </p>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-3">
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Horizon</div>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">When does it land?</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              A diesel-price spike is operational tomorrow; a GDP revision is strategic next quarter. The broker routes by when the signal acts, not by what it is about.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Duration</div>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">How long does it bite?</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              A tornado warning is hours; a port strike is weeks; a regulatory rule change is permanent. Duration determines which planning loop owns the response.
+            </p>
+          </div>
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Scope</div>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">Who does it touch?</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              One supplier, one corridor, one product family, the whole enterprise. Scope tightens or widens the routing without re-classifying the signal.
+            </p>
+          </div>
+        </div>
+
+        <p class="mx-auto mt-10 max-w-3xl text-center text-base text-ink-700">
+          As time passes, classifications re-mature. A signal that was strategic in February becomes operational in May. The broker re-classifies on its own cadence so consumers always see the right tier.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Event-awareness upgrade -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 text-center">
+          Event-awareness upgrade, in flight
+        </h2>
+        <p class="mt-4 text-center text-lg text-ink-600">
+          Today the engine is signal-shaped — each record is "a thing we ingested." The upgrade reframes it as event-shaped — "a thing happening in the world that could hurt us." Every concrete change below is a consequence of that reframe.
+        </p>
+
+        <div class="mt-10 space-y-3">
+          {upgradeItems.map((u) => (
+            <div class="rounded-2xl bg-surface-50 p-5 ring-1 ring-gray-200">
+              <div class="flex items-start justify-between gap-4">
+                <div class="flex items-center gap-3">
+                  <span class="shrink-0 inline-flex items-center rounded-full bg-primary-50 px-2 py-0.5 text-[11px] font-bold uppercase tracking-wider text-primary-700 ring-1 ring-primary-200">{u.p}</span>
+                  <h3 class="text-base font-semibold text-ink-900">{u.name}</h3>
+                </div>
+                <span class={`shrink-0 inline-flex items-center rounded-full px-2.5 py-0.5 text-xs font-medium ring-1 ring-inset ${statusClass[u.status]}`}>
+                  {statusLabel[u.status]}
+                </span>
+              </div>
+              <p class="mt-3 text-sm text-ink-700">{u.description}</p>
+            </div>
+          ))}
+        </div>
+
+        <p class="mx-auto mt-10 max-w-3xl text-center text-sm italic text-ink-500">
+          P0 is required for Risk Engine v1; P1 ships once v1 risk edges are flowing; P2 is opportunistic and driven by observed gaps.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why this matters -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 text-center">
+          Why a substrate, not a feed
+        </h2>
+
+        <div class="mt-10 grid gap-6 sm:grid-cols-2">
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">Tenant-scoped relevance</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              A tornado watch in a region with no tenant site or lane is a zero-relevance signal. The engine pre-filters before the agents see it. No alert fatigue.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">One audit trail</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              Every signal stores its raw payload, its fetched-at timestamp, and the source URL. Every downstream decision can be traced back to the exact wire-format input.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">Sources are pluggable</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              A new source — federal API, paid commercial feed, partner integration — lands as a registry entry that conforms to the standard fetcher contract. No bespoke pipeline per vendor.
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <h3 class="font-semibold text-ink-900">The same record drives every plane</h3>
+            <p class="mt-2 text-sm text-ink-700">
+              A single hurricane signal can route to the demand plane (regional purchasing patterns), the supply plane (inbound disruption), and the transport plane (lane reroute) simultaneously. One signal, one shape, three downstream effects.
+            </p>
+          </div>
+        </div>
+
+        <p class="mt-12 text-center text-base text-ink-700">
+          The Context Engine is the upstream half of the
+          <a href="/platform/risk-engine" class="font-medium text-primary-600 hover:text-primary-700">Risk Engine</a>.
+          Risk relationships are derived edges; the Context Engine is what makes those edges grounded in something other than the canonical state.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CTA
+    title="See how external signals become decisions"
+    description="The Context Engine feeds the Risk Engine, which feeds the Decision Stream. One coherent path from external evidence to ranked operator action."
+    primaryLabel="See the Risk Engine"
+    primaryHref="/platform/risk-engine"
+    secondaryLabel="See the World Model"
+    secondaryHref="/platform/world-model"
+  />
+</PageLayout>

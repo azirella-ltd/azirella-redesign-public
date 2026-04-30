@@ -1,0 +1,191 @@
+---
+/**
+ * Plane-overlap Venn — DP × SCP × TMS.
+ *
+ * Three peer decision planes with overlapping ownership of canonical state.
+ * Visual at the top; richer per-zone content in a legend below for accessibility.
+ */
+
+interface Zone {
+  id: string;
+  label: string;
+  audience: 'DP' | 'SCP' | 'TMS' | 'DP∩SCP' | 'SCP∩TMS' | 'DP∩TMS' | 'all';
+  bullets: string[];
+}
+
+const zones: Zone[] = [
+  {
+    id: 'dp',
+    label: 'DP only',
+    audience: 'DP',
+    bullets: [
+      'Forecast generation (P10 / P50 / P90)',
+      'Demand sensing & lift attribution',
+      'Cannibalization matrices, elasticity surfaces',
+      'DemandEnvelope contract — the hand-off downstream',
+    ],
+  },
+  {
+    id: 'scp',
+    label: 'SCP only',
+    audience: 'SCP',
+    bullets: [
+      'MPS / MRP, supply plan of record',
+      'Inventory positioning, safety-stock policies',
+      'Supplier allocation, sourcing decisions',
+      'Constrained solve (LP / MILP) for committed plan',
+    ],
+  },
+  {
+    id: 'tms',
+    label: 'TMS only',
+    audience: 'TMS',
+    bullets: [
+      'Load building, carrier procurement',
+      'FreightTender waterfall, rate management',
+      'Dock scheduling, appointment windows',
+      'Real-time visibility (project44) and exception resolution',
+    ],
+  },
+  {
+    id: 'dp-scp',
+    label: 'DP ∩ SCP',
+    audience: 'DP∩SCP',
+    bullets: [
+      'Forecast envelope hand-off (P10 / P50 / P90 → supply commitment)',
+      'Pre-build / pre-position decisions for promo and launch',
+      'Demand–supply rebalance during disruption',
+    ],
+  },
+  {
+    id: 'scp-tms',
+    label: 'SCP ∩ TMS',
+    audience: 'SCP∩TMS',
+    bullets: [
+      'Transfer orders — SCP commits, TMS executes',
+      'Lane capacity feasibility feeding back into SCP solver',
+      'Transportation plan reconciled against supply plan',
+    ],
+  },
+  {
+    id: 'dp-tms',
+    label: 'DP ∩ TMS',
+    audience: 'DP∩TMS',
+    bullets: [
+      'Launch-window and promo-window carrier-capacity reservations',
+      'Last-mile / parcel demand spikes triggering carrier pre-buy',
+      'Regional demand shifts driving outbound carrier-mix changes',
+    ],
+  },
+  {
+    id: 'all',
+    label: 'DP ∩ SCP ∩ TMS',
+    audience: 'all',
+    bullets: [
+      'The full demand-to-delivery commitment loop',
+      'Promo and launch: DP volume → SCP pre-position → TMS booking',
+      'Disruption response cascade across all three planes',
+      'The commitment ledger — every promise every plane has made',
+    ],
+  },
+];
+
+const audienceClass: Record<string, string> = {
+  DP: 'bg-purple-50 text-purple-700 ring-purple-200',
+  SCP: 'bg-amber-50 text-amber-700 ring-amber-200',
+  TMS: 'bg-teal-50 text-teal-700 ring-teal-200',
+  'DP∩SCP': 'bg-rose-50 text-rose-700 ring-rose-200',
+  'SCP∩TMS': 'bg-lime-50 text-lime-700 ring-lime-200',
+  'DP∩TMS': 'bg-sky-50 text-sky-700 ring-sky-200',
+  all: 'bg-ink-900/5 text-ink-900 ring-gray-300',
+};
+---
+
+<div class="not-prose">
+  <!-- The Venn -->
+  <div class="mx-auto max-w-3xl">
+    <svg
+      viewBox="0 0 800 560"
+      role="img"
+      aria-labelledby="plane-venn-title plane-venn-desc"
+      class="w-full h-auto"
+    >
+      <title id="plane-venn-title">Decision-plane overlaps: DP, SCP, and TMS</title>
+      <desc id="plane-venn-desc">
+        A three-circle Venn diagram showing the Demand Planning, Supply Chain Planning, and
+        Transportation Management decision planes and the seven zones of unique and shared
+        ownership across them.
+      </desc>
+
+      <!-- DP circle (top) — purple #7c3aed -->
+      <circle cx="400" cy="220" r="190" fill="#7c3aed" fill-opacity="0.22" stroke="#6d28d9" stroke-width="1.5" />
+
+      <!-- SCP circle (bottom left) — gold #d4a017 -->
+      <circle cx="290" cy="380" r="190" fill="#d4a017" fill-opacity="0.22" stroke="#92691e" stroke-width="1.5" />
+
+      <!-- TMS circle (bottom right) — teal #0d9488 -->
+      <circle cx="510" cy="380" r="190" fill="#0d9488" fill-opacity="0.22" stroke="#0f766e" stroke-width="1.5" />
+
+      <!-- Plane name labels (in the unique zone of each circle) -->
+      <text x="400" y="100" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#6d28d9">DP</text>
+      <text x="400" y="122" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#6d28d9" opacity="0.85">Demand Planning</text>
+
+      <text x="160" y="470" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#92691e">SCP</text>
+      <text x="160" y="492" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#92691e" opacity="0.85">Supply Chain Planning</text>
+
+      <text x="640" y="470" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-weight="700" font-size="22" fill="#0f766e">TMS</text>
+      <text x="640" y="492" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0f766e" opacity="0.85">Transportation Mgmt</text>
+
+      <!-- Zone keyword labels -->
+      <!-- DP only — top of DP circle -->
+      <text x="400" y="180" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600">Forecast envelope</text>
+      <text x="400" y="200" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Lift &amp; cannibalization</text>
+
+      <!-- SCP only — bottom-left -->
+      <text x="220" y="430" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600">MPS / MRP</text>
+      <text x="220" y="450" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Inventory policy</text>
+
+      <!-- TMS only — bottom-right -->
+      <text x="580" y="430" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600">Carrier &amp; dock</text>
+      <text x="580" y="450" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Tender / visibility</text>
+
+      <!-- DP ∩ SCP — left middle -->
+      <text x="290" y="290" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">Pre-build /</text>
+      <text x="290" y="305" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">pre-position</text>
+
+      <!-- DP ∩ TMS — right middle -->
+      <text x="510" y="290" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">Launch-window</text>
+      <text x="510" y="305" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">carrier reserve</text>
+
+      <!-- SCP ∩ TMS — bottom middle -->
+      <text x="400" y="475" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">Transfer orders</text>
+      <text x="400" y="490" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">Lane feasibility</text>
+
+      <!-- Triple ∩ — centre -->
+      <text x="400" y="365" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="700">Commitment</text>
+      <text x="400" y="380" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="700">ledger</text>
+    </svg>
+  </div>
+
+  <!-- Legend / per-zone detail -->
+  <div class="mt-12 grid gap-4 lg:grid-cols-2">
+    {zones.map((z) => (
+      <div class="rounded-2xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm">
+        <div class="flex items-start justify-between gap-3">
+          <h3 class="text-sm font-semibold text-ink-900">{z.label}</h3>
+          <span class={`shrink-0 inline-flex items-center rounded-full px-2.5 py-0.5 text-[11px] font-medium uppercase tracking-wider ring-1 ring-inset ${audienceClass[z.audience]}`}>
+            {z.audience}
+          </span>
+        </div>
+        <ul class="mt-3 space-y-1.5 text-sm text-ink-700">
+          {z.bullets.map((b) => (
+            <li class="flex gap-2">
+              <span class="mt-1 inline-block h-1 w-1 shrink-0 rounded-full bg-ink-400"></span>
+              <span>{b}</span>
+            </li>
+          ))}
+        </ul>
+      </div>
+    ))}
+  </div>
+</div>
