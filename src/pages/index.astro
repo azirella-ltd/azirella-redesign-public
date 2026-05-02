@@ -97,11 +97,10 @@ const stats = [
     </div>
   </section>
 
-  <!-- Decision Stream, the engine that drives AIIO -->
+  <!-- Decision Stream — compressed: triad heading, routing paragraph, screenshot -->
   <section id="decision-stream" class="section-padding bg-surface-50">
     <div class="container-wide">
 
-      <!-- Bridging line -->
       <div class="mx-auto max-w-3xl text-center">
         <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The engine</p>
         <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
@@ -110,14 +109,16 @@ const stats = [
           <span class="mt-4 block sm:mt-6">You apply <span class="text-primary-600">judgment</span>.</span>
         </h2>
         <p class="mt-4 text-lg text-ink-600">
-          AIIO tells you what the agent and human each do. The Decision Stream is
-          <em>how</em> the system decides which mode fires, by scoring every decision on
-          urgency and the agent's calibrated likelihood of a good outcome, and routing accordingly.
+          AIIO names what the agent and the human each do. The Decision Stream is how
+          the system chooses which mode fires, every decision scored on urgency (how
+          soon it bites) and the agent's calibrated likelihood of a good outcome.
+          High likelihood routes to <strong class="text-ink-900">Automate</strong>.
+          High urgency with low likelihood routes to <strong class="text-ink-900">Inform</strong>.
+          The decisions where your judgment creates value are the only ones that reach you.
         </p>
       </div>
 
-      <!-- Screenshot -->
-      <div class="relative mt-14 mx-auto max-w-[75%]">
+      <div class="relative mt-12 mx-auto max-w-[75%]">
         <div class="overflow-hidden rounded-2xl ring-1 ring-gray-200 shadow-soft-xl">
           <img
             src="/images/screenshots/DecisionStream.png"
@@ -128,102 +129,158 @@ const stats = [
         <div class="absolute -inset-4 -z-10 rounded-3xl bg-primary-500/10 blur-2xl"></div>
       </div>
 
-      <!-- Engine concepts (kept distinct from AIIO verbs) -->
-      <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-
-        <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
-          <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-red-50">
-            <svg class="h-5 w-5 text-red-500" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M12 8v4l3 3m6-3a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-          </div>
-          <h3 class="mt-3 font-semibold text-ink-900">Urgency Score</h3>
-          <p class="mt-1 text-sm text-ink-600">
-            Time-sensitivity rated by downstream impact, cost-of-delay, and cascading
-            network risk. The decisions where waiting costs real money surface first.
-          </p>
-        </div>
-
-        <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
-          <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-emerald-50">
-            <svg class="h-5 w-5 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-          </div>
-          <h3 class="mt-3 font-semibold text-ink-900">Likelihood Score</h3>
-          <p class="mt-1 text-sm text-ink-600">
-            Calibrated likelihood, via conformal prediction, that the agent's action
-            will produce the intended outcome. Low likelihood on urgent decisions
-            triggers Inform.
-          </p>
-        </div>
-
-        <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
-          <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-primary-50">
-            <svg class="h-5 w-5 text-primary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M13 16h-1v-4h-1m1-4h.01M21 12a9 9 0 11-18 0 9 9 0 0118 0z" />
-            </svg>
-          </div>
-          <h3 class="mt-3 font-semibold text-ink-900">Full Reasoning On Demand</h3>
-          <p class="mt-1 text-sm text-ink-600">
-            Expand any decision to see exactly why the agent decided, what alternatives
-            were scored, and what the outcome trajectory looks like. Every action is auditable.
-          </p>
-        </div>
-
-        <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
-          <div class="flex h-10 w-10 items-center justify-center rounded-lg bg-accent-50">
-            <svg class="h-5 w-5 text-accent-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-              <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 3v4M3 5h4M6 17v4m-2-2h4m5-16l2.286 6.857L21 12l-5.714 2.143L13 21l-2.286-6.857L5 12l5.714-2.143L13 3z" />
-            </svg>
-          </div>
-          <h3 class="mt-3 font-semibold text-ink-900">Smart Triage</h3>
-          <p class="mt-1 text-sm text-ink-600">
-            High likelihood + any urgency → agent decides. Low urgency + low likelihood →
-            agent abandons. High urgency + low likelihood → Inform. Your time goes only
-            where it matters.
-          </p>
-        </div>
-
-      </div>
-
-      <!-- One Decision Stream, unified decision layer across planning functions -->
-      <div class="mx-auto mt-16 max-w-4xl rounded-2xl bg-white p-8 ring-1 ring-gray-200 shadow-soft-sm sm:p-10">
-        <h3 class="text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          One Decision Stream.
-        </h3>
-        <p class="mt-5 text-lg leading-relaxed text-ink-700">
-          A unified decision layer across demand planning, demand shaping, product
-          portfolio and life-cycle planning, supply planning, capacity planning,
-          inventory planning, production planning, transport planning, and warehouse
-          management.
-        </p>
-        <ul class="mt-6 space-y-2 text-lg text-ink-800">
-          <li class="flex items-start gap-3">
-            <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary-600"></span>
-            <span>One world model.</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary-600"></span>
-            <span>One decision plane.</span>
-          </li>
-          <li class="flex items-start gap-3">
-            <span class="mt-2 h-1.5 w-1.5 shrink-0 rounded-full bg-primary-600"></span>
-            <span>One ranked stream of decisions.</span>
-          </li>
-        </ul>
-        <p class="mt-8 text-lg font-medium text-ink-900">
-          Agents decide by default, you intervene only where your judgment creates value.
-        </p>
-      </div>
-
-      <p class="mt-12 text-center text-sm italic text-ink-500">Agents do the work. You make the decisions that matter.</p>
+      <p class="mt-10 text-center text-sm italic text-ink-500">Agents do the work. You make the decisions that matter.</p>
 
     </div>
   </section>
 
-  <!-- AIIO: the operating model (how Automate / Inform / Inspect / Override work together) -->
+  <!-- Anchor 1: Intent ⇌ OKRs -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Intent &harr; OKRs</p>
+        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+          The strategy you wrote, and the plan you got.
+        </h2>
+        <p class="mt-6 text-lg leading-relaxed text-ink-700">
+          Remember the strategy doc everyone agreed on at the offsite. The CFO was
+          talking about cash. The board wanted to defend share. The COO wanted
+          resilience. Three weeks later, the planning system was still optimising
+          for unit cost, because that's what its objective function had said for the
+          last six years and nobody had rewritten it.
+        </p>
+        <p class="mt-4 text-lg leading-relaxed text-ink-700">
+          Remember the steering committee, six months in, where someone asked
+          "is the strategy actually working?" and three different dashboards gave
+          three different answers, and the conversation moved on without resolving it.
+        </p>
+        <p class="mt-6 text-lg leading-relaxed text-ink-800">
+          <strong class="text-ink-900">An Objective is Intent in plain English.</strong>
+          A Key Result is how the system tells you whether the agents got there.
+          Autonomy compiles your strategy docs, OKRs, and executive directives into
+          the guardrails, KPI targets, and AIIO thresholds that govern every agent &mdash;
+          one world model, one decision plane, one ranked stream of decisions, all
+          serving the same Objective. The strategy and the plan stop drifting apart,
+          because the same Intent is on both sides of the wall.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Anchor 2: Waiting -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Waiting</p>
+        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+          The decision takes five minutes. It waits three weeks to be made.
+        </h2>
+
+        <blockquote class="mt-8 border-l-4 border-primary-500 bg-white px-6 py-5 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-lg italic leading-relaxed text-ink-800">
+            "Products and services receive value for only 0.05 to 5 percent of the
+            time they spend in a company's system. The rest is waiting."
+          </p>
+          <footer class="mt-2 text-sm not-italic text-ink-500">
+            George Stalk Jr. &amp; Thomas M. Hout, <em>Competing Against Time</em> (1990)
+          </footer>
+        </blockquote>
+
+        <p class="mt-6 text-lg leading-relaxed text-ink-700">
+          Stalk was writing about physical goods on a factory floor. The same rule
+          applies to decisions. A demand-spike signal sits in a report for three days,
+          then in an exception queue for two more, then waits a week for the next
+          planning cycle. A procurement analyst takes five minutes to decide to
+          expedite a purchase order. The decision itself is fast. The time it spends
+          in the system is weeks.
+        </p>
+        <p class="mt-4 text-lg leading-relaxed text-ink-700">
+          Stalk found waiting time splits roughly into thirds: a third waiting for
+          enough information to accumulate, a third waiting for prior decisions in
+          the queue, a third waiting for organisational bandwidth to process it.
+          Remember the supplier delay you found out about Tuesday morning, finance
+          found out about Friday, and the customer found out about Monday. Three
+          days of waiting that nobody owned.
+        </p>
+        <p class="mt-6 text-lg font-medium leading-relaxed text-ink-900">
+          Autonomy doesn't make decisions better. It eliminates the wait between them.
+        </p>
+        <p class="mt-3 text-sm italic text-ink-500">
+          Adapted from <a href="/blog/decision-flow-problem" class="font-medium text-primary-600 hover:text-primary-700">The Decision Flow Problem</a>.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Anchor 3: Learning — leads into the AIIO diagram as visual proof -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Learning</p>
+        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+          The next analyst starts where the last one finished.
+        </h2>
+        <p class="mt-6 text-lg leading-relaxed text-ink-700">
+          Remember the customer whose PO format never matched yours. You trained
+          three new analysts on the translation. Each one inherited a half-finished
+          cheatsheet and a Slack thread of edge cases. The fourth one hit every
+          pothole anyway, because the institutional knowledge had walked out the
+          door with the second one.
+        </p>
+        <p class="mt-4 text-lg leading-relaxed text-ink-700">
+          Remember the "lessons learned" deck from last quarter's S&amp;OP review
+          that nobody opened before the next one. The corrections went in. The
+          patterns didn't compound. By the next review, half the team had reproduced
+          last quarter's mistakes.
+        </p>
+        <p class="mt-6 text-lg leading-relaxed text-ink-800">
+          Every decision becomes a measured outcome. Every override becomes
+          <a href="/autonomy/experiential-knowledge" class="font-medium text-primary-700 hover:text-primary-800">Experiential Knowledge</a>,
+          the system learns the pattern, not just the correction. The next decision
+          isn't only better, it's <em>more confident</em>, because the agent's
+          calibration tightens on every cycle. Measurement runs on every decision,
+          not only the contested ones, so the learning signal is unbiased and the
+          institution's experience compounds instead of leaking.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- AIIO: visual proof of the Learning story above -->
   <AIIO />
+
+  <!-- Adoption progression: evidence that the loop is actually tightening -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-3xl">
+        <h3 class="text-center text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl">
+          The loop tightens, on a measurable curve.
+        </h3>
+        <p class="mx-auto mt-3 max-w-xl text-center text-base text-ink-600">
+          Auto-executed decisions as a share of total volume. Trust earned by
+          measurement, not granted by trial.
+        </p>
+        <div class="mt-8 grid gap-4 sm:grid-cols-3">
+          <div class="rounded-lg bg-white p-4 ring-1 ring-gray-200">
+            <p class="text-sm font-semibold text-primary-600">Week 1</p>
+            <p class="mt-1 text-2xl font-bold text-ink-900">~45%</p>
+            <p class="text-sm text-ink-500">Auto-executed decisions</p>
+          </div>
+          <div class="rounded-lg bg-white p-4 ring-1 ring-gray-200">
+            <p class="text-sm font-semibold text-primary-600">Week 12</p>
+            <p class="mt-1 text-2xl font-bold text-ink-900">~72%</p>
+            <p class="text-sm text-ink-500">Auto-executed decisions</p>
+          </div>
+          <div class="rounded-lg bg-white p-4 ring-1 ring-gray-200">
+            <p class="text-sm font-semibold text-primary-600">Steady State</p>
+            <p class="mt-1 text-2xl font-bold text-ink-900">~85%</p>
+            <p class="text-sm text-ink-500">Auto-executed, &lt;10% overridden</p>
+          </div>
+        </div>
+        <p class="mt-6 text-center text-sm italic text-primary-600/80">Velocity creates value.</p>
+      </div>
+    </div>
+  </section>
 
   <!-- 847 → 14 narrative, annotated with AIIO modes -->
   <section class="section-padding bg-white">
@@ -286,29 +343,6 @@ const stats = [
             humans can focus on the decisions that truly matter.
           </p>
         </div>
-
-        <!-- Adoption progression -->
-        <div class="mx-auto mt-10 max-w-3xl">
-          <h3 class="text-center text-lg font-semibold text-ink-900">Adoption builds trust through measurement</h3>
-          <div class="mt-6 grid gap-4 sm:grid-cols-3">
-            <div class="rounded-lg bg-surface-50 p-4 ring-1 ring-gray-200">
-              <p class="text-sm font-semibold text-primary-600">Week 1</p>
-              <p class="mt-1 text-2xl font-bold text-ink-900">~45%</p>
-              <p class="text-sm text-ink-500">Auto-executed decisions</p>
-            </div>
-            <div class="rounded-lg bg-surface-50 p-4 ring-1 ring-gray-200">
-              <p class="text-sm font-semibold text-primary-600">Week 12</p>
-              <p class="mt-1 text-2xl font-bold text-ink-900">~72%</p>
-              <p class="text-sm text-ink-500">Auto-executed decisions</p>
-            </div>
-            <div class="rounded-lg bg-surface-50 p-4 ring-1 ring-gray-200">
-              <p class="text-sm font-semibold text-primary-600">Steady State</p>
-              <p class="mt-1 text-2xl font-bold text-ink-900">~85%</p>
-              <p class="text-sm text-ink-500">Auto-executed, &lt;10% overridden</p>
-            </div>
-          </div>
-        </div>
-        <p class="mt-6 text-center text-sm italic text-primary-600/80">Remember: Velocity creates value.</p>
       </div>
     </div>
   </section>
