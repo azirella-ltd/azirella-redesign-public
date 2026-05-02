@@ -190,6 +190,9 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
               <!-- Cross-cutting footer annotations -->
               <div class="mt-4 flex flex-col gap-1.5">
                 <div class="text-[10px] italic text-ink-700">
+                  <span class="font-semibold not-italic text-ink-900">Context Engine</span> &mdash; compiles strategic intent (strategy docs &middot; OKRs &middot; executive directives) into the cascading guardrails, KPI targets, and AIIO thresholds that constrain every tier. The intent-engineering layer most platforms force you to write yourself.
+                </div>
+                <div class="text-[10px] italic text-ink-700">
                   <span class="font-semibold not-italic text-ink-900">Digital Twin</span> &mdash; training environment (virtual clock, scenario engine). Feeds L1 pre-training and L2&ndash;L4 provisioning. <span class="italic">Not a planning surface.</span>
                 </div>
                 <div class="text-[10px] italic text-ink-700">
@@ -323,11 +326,14 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
 
             <!-- CONTEXT ENGINE, Five Input Channels -->
             <div class="mb-2">
+              <div class="mb-1 text-center">
+                <span class="text-[9px] font-semibold uppercase tracking-widest text-accent-700">Strategic Intent &amp; Operational Signals In</span>
+              </div>
               <!-- Channel cards, row 1 -->
               <div class="grid grid-cols-5 gap-1.5">
                 <div class="rounded-lg bg-white px-1.5 py-1 text-center ring-1 ring-gray-200">
                   <div class="text-[8px] font-semibold text-ink-900">Internal Sources</div>
-                  <div class="text-[7px] text-ink-800">Strategy &middot; Policies &middot; Reports</div>
+                  <div class="text-[7px] text-ink-800">Strategy &middot; OKRs &middot; Policies</div>
                 </div>
                 <div class="rounded-lg bg-white px-1.5 py-1 text-center ring-1 ring-gray-200">
                   <div class="text-[8px] font-semibold text-ink-900">External Sources</div>
