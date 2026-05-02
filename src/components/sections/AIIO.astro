@@ -5,6 +5,83 @@ interface Props {
 }
 
 const { variant = 'full', showHeader = true } = Astro.props;
+
+interface Node {
+  step: number;
+  letter: string;
+  title: string;
+  role: 'agent' | 'human' | 'system';
+  tagline: string;
+  body: string;
+}
+
+const nodes: Node[] = [
+  {
+    step: 1,
+    letter: 'A',
+    title: 'Automate',
+    role: 'agent',
+    tagline: 'Agent · everything by default',
+    body: 'Agent decides and acts continuously, within declared bounds. No approval queue. No waiting for Tuesday.',
+  },
+  {
+    step: 2,
+    letter: 'I',
+    title: 'Inform',
+    role: 'agent',
+    tagline: 'Agent · when calibrated confidence is low',
+    body: 'Agent has acted, but its calibrated confidence is low and stakes are high. It tells you why you should look. Action committed.',
+  },
+  {
+    step: 3,
+    letter: 'I',
+    title: 'Inspect',
+    role: 'human',
+    tagline: 'Human · to understand',
+    body: "Human queries the reasoning, data, counterfactual, and calibrated confidence behind the decision. Inspection is how trust is built.",
+  },
+  {
+    step: 4,
+    letter: 'O',
+    title: 'Override',
+    role: 'human',
+    tagline: 'Human · only when you know more',
+    body: "Human supersedes the agent's decision with additional knowledge. Not undo, a new, better-informed decision. Every override is captured as Experiential Knowledge.",
+  },
+  {
+    step: 5,
+    letter: 'M',
+    title: 'Measure',
+    role: 'system',
+    tagline: 'System · every outcome, counterfactually',
+    body: 'Every decision (and every override) gets its outcome scored against the counterfactual. Cost avoided, revenue protected, error magnitude — all observable.',
+  },
+  {
+    step: 6,
+    letter: 'L',
+    title: 'Learn',
+    role: 'system',
+    tagline: 'System · from outcomes and overrides',
+    body: 'Agents retrain on every (decision, outcome, override) triple. Calibration tightens. Confidence rises where rising is earned, so more decisions safely move into Automate.',
+  },
+];
+
+const roleStyles: Record<Node['role'], { ring: string; bg: string; badge: string; tagline: string }> = {
+  agent:  { ring: 'border-primary-200', bg: 'bg-primary-50',  badge: 'bg-primary-600',  tagline: 'text-primary-700' },
+  human:  { ring: 'border-accent-200',  bg: 'bg-accent-50/60', badge: 'bg-accent-600',   tagline: 'text-accent-700' },
+  system: { ring: 'border-emerald-200', bg: 'bg-emerald-50/60',badge: 'bg-emerald-600',  tagline: 'text-emerald-700' },
+};
+
+// Desktop hexagonal placement: clockwise from top.
+// Grid is 3 cols × 4 rows. Center (col 2, rows 2-3) is the AIIO label.
+const desktopPlacement: Record<number, string> = {
+  1: 'lg:col-start-2 lg:row-start-1', // Automate (top)
+  2: 'lg:col-start-3 lg:row-start-2', // Inform   (right-top)
+  3: 'lg:col-start-3 lg:row-start-3', // Inspect  (right-bottom)
+  4: 'lg:col-start-2 lg:row-start-4', // Override (bottom)
+  5: 'lg:col-start-1 lg:row-start-3', // Measure  (left-bottom)
+  6: 'lg:col-start-1 lg:row-start-2', // Learn    (left-top)
+};
 ---
 
 <section class="section-padding bg-white">
@@ -13,103 +90,113 @@ const { variant = 'full', showHeader = true } = Astro.props;
       <div class="mx-auto max-w-3xl text-center">
         <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The operating model</p>
         <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          AIIO: How humans and agents work together
+          AIIO: a closed decision loop, not a queue
         </h2>
         <p class="mt-4 text-lg text-ink-600">
-          Most enterprise AI puts the human in the loop.
-          AIIO takes the human <em>out</em> of the loop —
-          and gives them four precisely defined ways to stay in control.
+          Most enterprise AI puts the human in the loop. AIIO takes the human
+          <em>out</em> of the loop, and gives them four precisely defined ways
+          to stay in control. Then the system <em>measures</em> every outcome
+          and <em>learns</em> from it, so the next decision is both better
+          <em>and</em> more confident.
+        </p>
+        <p class="mx-auto mt-3 max-w-2xl text-sm text-ink-500">
+          Observe → Orient → Decide → Act → Measure → Learn. The OODA loop,
+          in continuous time, with the agent on point.
         </p>
       </div>
     )}
 
-    <!-- Mirrored-roles 2x2 grid -->
-    <div class="mx-auto mt-14 max-w-5xl">
-      <!-- Column headers -->
-      <div class="mb-3 grid grid-cols-[auto_1fr_1fr] items-center gap-4">
-        <div></div>
-        <div class="text-center text-xs font-semibold uppercase tracking-wider text-primary-600">Agent</div>
-        <div class="text-center text-xs font-semibold uppercase tracking-wider text-accent-600">Human</div>
-      </div>
-
-      <!-- Row: Action -->
-      <div class="grid grid-cols-[auto_1fr_1fr] items-stretch gap-4">
-        <div class="flex items-center justify-end pr-2">
-          <span class="rotate-180 text-xs font-semibold uppercase tracking-wider text-ink-500" style="writing-mode: vertical-rl;">Action</span>
-        </div>
-        <!-- Automate -->
-        <div class="rounded-xl border-2 border-primary-200 bg-primary-50 p-6">
-          <div class="flex items-center gap-2">
-            <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-primary-600 text-white font-bold text-sm">A</span>
-            <h3 class="text-lg font-semibold text-ink-900">Automate</h3>
-            <span class="text-sm text-primary-700 italic">(everything)</span>
-          </div>
-          <p class="mt-3 text-sm text-ink-700">
-            Agent decides and acts by default, continuously, within declared bounds.
-            No approval queue. No waiting for Tuesday.
-          </p>
-        </div>
-        <!-- Override -->
-        <div class="rounded-xl border-2 border-accent-200 bg-accent-50/60 p-6">
-          <div class="flex items-center gap-2">
-            <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-accent-600 text-white font-bold text-sm">O</span>
-            <h3 class="text-lg font-semibold text-ink-900">Override</h3>
-            <span class="text-sm text-accent-700 italic">(only when you know more)</span>
-          </div>
-          <p class="mt-3 text-sm text-ink-700">
-            Human supersedes the agent's decision with additional knowledge.
-            Not undo, a new, better-informed decision. Every override trains the agent.
-          </p>
-        </div>
-      </div>
-
-      <!-- Row: Knowledge -->
-      <div class="mt-4 grid grid-cols-[auto_1fr_1fr] items-stretch gap-4">
-        <div class="flex items-center justify-end pr-2">
-          <span class="rotate-180 text-xs font-semibold uppercase tracking-wider text-ink-500" style="writing-mode: vertical-rl;">Knowledge</span>
-        </div>
-        <!-- Inform -->
-        <div class="rounded-xl border border-primary-200 bg-white p-6">
-          <div class="flex items-center gap-2">
-            <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-primary-600/90 text-white font-bold text-sm">I</span>
-            <h3 class="text-lg font-semibold text-ink-900">Inform</h3>
-            <span class="text-sm text-primary-700 italic">(when necessary)</span>
-          </div>
-          <p class="mt-3 text-sm text-ink-700">
-            Agent has already acted, but its calibrated confidence is low and the stakes
-            are high. It tells you why you should look. Action committed, outcome will be measured.
-          </p>
-        </div>
-        <!-- Inspect -->
-        <div class="rounded-xl border border-accent-200 bg-white p-6">
-          <div class="flex items-center gap-2">
-            <span class="inline-flex h-8 w-8 items-center justify-center rounded-lg bg-accent-600/90 text-white font-bold text-sm">I</span>
-            <h3 class="text-lg font-semibold text-ink-900">Inspect</h3>
-            <span class="text-sm text-accent-700 italic">(to understand)</span>
-          </div>
-          <p class="mt-3 text-sm text-ink-700">
-            Human queries the reasoning, data, counterfactual, and calibrated confidence
-            behind any decision. Inspection is how trust is built.
-          </p>
-        </div>
-      </div>
-
-      <!-- Bottom caption -->
-      <p class="mt-8 text-center text-base text-ink-700">
-        <span class="font-medium text-ink-900">The agent decides. The human knows.</span>
-        Each invokes the other only when it matters.
-      </p>
+    <!-- Legend -->
+    <div class="mx-auto mt-12 flex max-w-2xl flex-wrap items-center justify-center gap-x-6 gap-y-2 text-xs font-semibold uppercase tracking-wider">
+      <div class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-primary-600"></span><span class="text-primary-700">Agent</span></div>
+      <div class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-accent-600"></span><span class="text-accent-700">Human</span></div>
+      <div class="flex items-center gap-2"><span class="h-2.5 w-2.5 rounded-full bg-emerald-600"></span><span class="text-emerald-700">System</span></div>
     </div>
 
+    <!-- Hexagonal cycle on desktop, stacked with arrows on mobile -->
+    <div
+      class="mx-auto mt-8 grid max-w-5xl grid-cols-1 gap-y-3 lg:mt-10 lg:grid-cols-[1fr_minmax(180px,240px)_1fr] lg:grid-rows-[auto_auto_auto_auto] lg:gap-x-8 lg:gap-y-4"
+    >
+      {nodes.map((node, i) => {
+        const styles = roleStyles[node.role];
+        const placement = desktopPlacement[node.step];
+        return (
+          <>
+            <div class={`rounded-xl border-2 ${styles.ring} ${styles.bg} p-5 ${placement}`}>
+              <div class="flex items-center gap-2">
+                <span class="inline-flex h-7 w-7 items-center justify-center rounded-full bg-ink-900/90 text-[11px] font-bold text-white">{node.step}</span>
+                <span class={`inline-flex h-8 w-8 items-center justify-center rounded-lg ${styles.badge} text-sm font-bold text-white`}>{node.letter}</span>
+                <h3 class="text-lg font-semibold text-ink-900">{node.title}</h3>
+              </div>
+              <p class={`mt-1 text-xs italic ${styles.tagline}`}>{node.tagline}</p>
+              <p class="mt-2 text-sm text-ink-700">{node.body}</p>
+            </div>
+            {/* Mobile-only arrow between cards */}
+            {i < nodes.length - 1 && (
+              <div class="flex justify-center lg:hidden" aria-hidden="true">
+                <svg class="h-5 w-5 text-ink-400" viewBox="0 0 20 20" fill="currentColor">
+                  <path d="M10 3a1 1 0 011 1v9.586l3.293-3.293a1 1 0 111.414 1.414l-5 5a1 1 0 01-1.414 0l-5-5a1 1 0 111.414-1.414L9 13.586V4a1 1 0 011-1z" />
+                </svg>
+              </div>
+            )}
+          </>
+        );
+      })}
+
+      <!-- Center label, only on desktop -->
+      <div class="hidden lg:col-start-2 lg:row-start-2 lg:row-span-2 lg:flex lg:items-center lg:justify-center">
+        <div class="relative flex h-full w-full items-center justify-center">
+          <!-- Circular arrow ring -->
+          <svg class="absolute inset-0 h-full w-full text-primary-200/70" viewBox="0 0 200 200" fill="none" aria-hidden="true">
+            <defs>
+              <marker id="aiio-arrow" markerWidth="8" markerHeight="8" refX="4" refY="4" orient="auto">
+                <path d="M0,0 L8,4 L0,8 Z" fill="currentColor" />
+              </marker>
+            </defs>
+            <circle cx="100" cy="100" r="78" stroke="currentColor" stroke-width="2" stroke-dasharray="6 6" />
+            <path
+              d="M 100 22 A 78 78 0 0 1 178 100"
+              stroke="currentColor"
+              stroke-width="3"
+              fill="none"
+              marker-end="url(#aiio-arrow)"
+            />
+          </svg>
+          <div class="relative z-10 px-3 text-center">
+            <p class="text-[10px] font-semibold uppercase tracking-[0.18em] text-primary-600">A continuous</p>
+            <p class="mt-1 text-2xl font-bold tracking-tight text-ink-900">AIIO Loop</p>
+            <p class="mt-2 text-[11px] leading-snug text-ink-600">
+              Decide. Act. Measure. Learn. Decide again, with more confidence.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- Mobile-only loop-back indicator -->
+      <div class="flex flex-col items-center gap-2 rounded-xl bg-surface-50 px-4 py-3 ring-1 ring-gray-200 lg:hidden" aria-hidden="true">
+        <p class="text-[11px] font-semibold uppercase tracking-wider text-primary-600">↻ Loop continues</p>
+        <p class="text-center text-xs text-ink-600">Back to Automate, with tighter calibration and more confidence.</p>
+      </div>
+    </div>
+
+    <!-- Bottom caption -->
+    <p class="mx-auto mt-10 max-w-3xl text-center text-base text-ink-700">
+      <span class="font-medium text-ink-900">The agent decides. The human knows. The system learns.</span>
+      Every cycle of the loop tightens calibration and shifts more decisions
+      safely into Automate.
+    </p>
+
     {variant === 'full' && (
-      <div class="mx-auto mt-14 max-w-3xl rounded-2xl bg-surface-50 p-8 ring-1 ring-gray-200">
+      <div class="mx-auto mt-12 max-w-3xl rounded-2xl bg-surface-50 p-8 ring-1 ring-gray-200">
         <p class="text-center text-lg italic text-ink-800">
-          "Waiting costs more than acting on imperfect judgment."
+          "Waiting costs more than acting on imperfect judgment, when the
+          system measures every outcome and gets sharper with each one."
         </p>
         <p class="mt-3 text-center text-sm text-ink-500">
-          The principle underneath AIIO. Even low-confidence decisions don't wait, the agent
-          acts on its best current policy and informs. Doing nothing is a valid human response;
-          the decision proceeds and the outcome is measured.
+          The principle underneath AIIO. Even low-confidence decisions don't
+          wait, the agent acts on its best current policy and informs.
+          Outcomes are measured. Calibration tightens. The next decision is
+          made with more confidence than the last.
         </p>
       </div>
     )}
