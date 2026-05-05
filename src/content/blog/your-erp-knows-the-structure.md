@@ -4,7 +4,7 @@ description: 'Why the most critical layer of supply chain knowledge has never be
 pubDate: 2026-03-01
 author: 'Trevor Miles'
 tags: ['technical']
-draft: true
+draft: false
 ---
 
 ## Two Conversations That Should Be One

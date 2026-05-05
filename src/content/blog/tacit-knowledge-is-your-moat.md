@@ -4,7 +4,7 @@ description: "Why Berkeley's \"next competitive moat\" isn't a metaphor — and 
 pubDate: 2026-05-01
 author: 'Trevor Miles'
 tags: ['strategy']
-draft: true
+draft: false
 ---
 
 ## A short prior post first
