@@ -40,6 +40,27 @@ overview instead. The marketing site must never leak implementation detail.
   "cutting-edge", "best-in-class" filler. Claims need numbers or examples.
 - All outbound links to product repos use the azirella-ltd GitHub org URL
 
+### Content collections
+
+Only the `blog` collection is currently active. The `learn`, `products`, and
+`solutions` collections were defined in `content.config.ts` historically but
+never had a `src/content/<name>/` directory or any `getCollection` callers,
+so they emitted glob-loader warnings on every build/dev start. Removed on
+**2026-05-05** as part of the blog → content-collection migration.
+
+If you want to reintroduce one of those collections (e.g., a real `/learn/`
+content tree replacing the hand-coded `src/pages/learn/*.astro` pages):
+
+1. Re-add the `defineCollection` block to [src/content.config.ts](src/content.config.ts).
+2. Create `src/content/<name>/` and put at least one `.md` / `.mdx` file in it
+   *before* you run `npm run build` (an empty directory still produces the
+   glob-loader warning).
+3. Add a route file (e.g., `src/pages/learn/[...slug].astro`) that calls
+   `getCollection('<name>')`.
+
+Never define a collection without populating it — the warning is loud, gets
+ignored, and masks real misconfigurations.
+
 ## Development Commands
 
 ```bash

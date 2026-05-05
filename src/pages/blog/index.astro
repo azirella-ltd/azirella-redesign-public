@@ -1,47 +1,40 @@
 ---
+import { getCollection } from 'astro:content';
 import PageLayout from '../../layouts/PageLayout.astro';
 
-const posts = [
-  {
-    title: 'We Already Have the Graph',
-    description: 'Most AI-native risk products are solving the wrong problem — extracting a supply-chain graph from text. Autonomy starts from the other direction. The technique stack inverts.',
-    date: 'April 2026',
-    tag: 'Technical',
-    href: '/blog/we-already-have-the-graph',
-  },
-  {
-    title: 'The Decision Flow Problem',
-    description: 'Why your supply chain planners spend 95% of their time not planning, and how BCG\'s Rules of Response apply to information flow.',
-    date: 'March 2026',
-    tag: 'Strategy',
-    href: '/blog/decision-flow-problem',
-    pdf: '/pdfs/04-decision-flow-problem.pdf',
-  },
-  {
-    title: 'Why We Built Autonomy',
-    description: 'The supply chain planning industry is stuck. Here\'s our diagnosis, our guiding policy, and the coherent actions we\'re taking to fix it.',
-    date: 'March 2026',
-    tag: 'Company',
-    href: '/blog/why-we-built-autonomy',
-    pdf: '/pdfs/01-why-we-built-autonomy.pdf',
-  },
-  {
-    title: 'The Agentic Inversion in Supply Chain',
-    description: 'Jordi Visser\'s thesis on how digital economic activity transitions from human-constrained labor to machine-driven execution, and what it means for planners.',
-    date: 'March 2026',
-    tag: 'Industry',
-    href: '/blog/agentic-inversion',
-    pdf: '/pdfs/02-agentic-inversion-supply-chain.pdf',
-  },
-  {
-    title: 'Stop Using Averages for Safety Stock',
-    description: 'A supplier with a 10-day average lead time that varies from 5 to 25 days is not the same as one that consistently delivers in 9-11 days. Distribution fitting changes everything.',
-    date: 'March 2026',
-    tag: 'Technical',
-    href: '/blog/stop-using-averages',
-    pdf: '/pdfs/03-stop-using-averages-safety-stock.pdf',
-  },
-];
+// PDF download mapping by slug. Schema is intentionally not extended with a
+// `pdf` field (kept stable per content.config.ts); a slug-keyed lookup keeps
+// the optional asset out of frontmatter while staying easy to update.
+const pdfBySlug: Record<string, string> = {
+  'decision-flow-problem': '/pdfs/04-decision-flow-problem.pdf',
+  'why-we-built-autonomy': '/pdfs/01-why-we-built-autonomy.pdf',
+  'agentic-inversion': '/pdfs/02-agentic-inversion-supply-chain.pdf',
+  'stop-using-averages': '/pdfs/03-stop-using-averages-safety-stock.pdf',
+  'tacit-knowledge-is-your-moat': '/pdfs/05-tacit-knowledge-is-your-moat.pdf',
+};
+
+const entries = await getCollection('blog', ({ data }) =>
+  import.meta.env.PROD ? data.draft !== true : true,
+);
+
+const posts = entries
+  .sort((a, b) => b.data.pubDate.valueOf() - a.data.pubDate.valueOf())
+  .map((entry) => {
+    const tag = entry.data.tags[0] ?? '';
+    const tagLabel = tag ? tag.charAt(0).toUpperCase() + tag.slice(1) : '';
+    return {
+      title: entry.data.title,
+      description: entry.data.description,
+      date: entry.data.pubDate.toLocaleDateString('en-US', {
+        month: 'long',
+        year: 'numeric',
+      }),
+      tag: tagLabel,
+      href: `/blog/${entry.slug}`,
+      pdf: pdfBySlug[entry.slug],
+      draft: entry.data.draft,
+    };
+  });
 ---
 
 <PageLayout
@@ -73,8 +66,13 @@ const posts = [
         {posts.map((post) => (
           <article class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm transition-all duration-200 hover:ring-primary-400/60 hover:shadow-soft-lg hover:-translate-y-0.5">
             <div class="flex items-center gap-3">
-              <span class="rounded-full bg-primary-600/10 px-3 py-1 text-xs font-medium text-primary-700 ring-1 ring-primary-200">{post.tag}</span>
+              {post.tag && (
+                <span class="rounded-full bg-primary-600/10 px-3 py-1 text-xs font-medium text-primary-700 ring-1 ring-primary-200">{post.tag}</span>
+              )}
               <span class="text-sm text-ink-500">{post.date}</span>
+              {post.draft && (
+                <span class="rounded-full bg-amber-500/10 px-3 py-1 text-xs font-medium text-amber-700 ring-1 ring-amber-200">Draft</span>
+              )}
             </div>
             <h2 class="mt-3 text-xl font-semibold text-ink-900">
               <a href={post.href} class="hover:text-primary-700 transition-colors">{post.title}</a>

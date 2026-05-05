@@ -1,9 +1,10 @@
-# Your ERP Knows the Structure. It Doesn't Know the Planner.
-
-*Why the most critical layer of supply chain knowledge has never been captured — and what changes now.*
-
-**Trevor Miles** | Azirella Ltd | March 2026
-
+---
+title: "Your ERP Knows the Structure. It Doesn't Know the Planner."
+description: 'Why the most critical layer of supply chain knowledge has never been captured — and what changes now.'
+pubDate: 2026-03-01
+author: 'Trevor Miles'
+tags: ['technical']
+draft: true
 ---
 
 ## Two Conversations That Should Be One
@@ -312,6 +313,10 @@ For thirty years, the planner was the system. It's time to capture what they kno
 - [Dataiku, *Supply Chain AI Trends 2026*](https://www.dataiku.com/stories/blog/supply-chain-ai-trends-2026)
 - [*The Aging Supply Chains: Demographics Reshaping Global Logistics*](https://medium.com/@dixitjigar/the-aging-supply-chain-demographics-reshaping-global-logistics-ca594781fe46)
 
+<!-- ═══════════════════════════════════════════════════════════
+     DRAFT METADATA — does not render. Strip or move before publishing.
+     ═══════════════════════════════════════════════════════════
+
 **Suggested graphics (7 total):**
 1. 3-Layer Stack: Industrial ↔ Supply Chain mapping (SVG, hero-width)
 2. The Vanishing Override: SAP before vs Autonomy after (SVG, two-panel)
@@ -320,3 +325,6 @@ For thirty years, the planner was the system. It's time to capture what they kno
 5. GENUINE vs COMPENSATING: side-by-side cards (SVG or styled HTML)
 6. Progressive Autonomy: Copilot → Supervised → Autonomous (SVG)
 7. The Knowledge Capture Window: urgency timeline (SVG)
+
+═══════════════════════════════════════════════════════════ -->
+
