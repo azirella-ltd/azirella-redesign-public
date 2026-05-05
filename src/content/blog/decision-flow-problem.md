@@ -29,42 +29,34 @@ the decision to move it to the next step.
 That third category of waiting is where things get interesting for us.
 
 <!-- Graphic 1: The 0.05-5% Rule Applied to Decisions -->
-<div class="mt-8 mb-8 not-prose">
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 260" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
           <rect width="700" height="260" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-
           <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">THE 0.05 TO 5% RULE, APPLIED TO DECISIONS</text>
-
           <!-- Physical goods bar -->
           <text x="30" y="62" fill="#334155" font-size="11">Physical Goods</text>
           <rect x="130" y="48" width="540" height="24" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
           <rect x="130" y="48" width="27" height="24" rx="4" fill="#dcfce7" stroke="#22c55e" stroke-width="0.75"/>
           <text x="143" y="64" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">5%</text>
           <text x="400" y="64" text-anchor="middle" fill="#334155" font-size="11">95% waiting, batches, queues, management decisions</text>
-
           <!-- Supply chain decisions bar -->
           <text x="30" y="102" fill="#334155" font-size="11">SC Decisions</text>
           <rect x="130" y="88" width="540" height="24" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
           <rect x="130" y="88" width="14" height="24" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.75"/>
           <text x="150" y="104" fill="#b45309" font-size="11" font-weight="600">~2%</text>
           <text x="400" y="104" text-anchor="middle" fill="#334155" font-size="11">98% gathering context, waiting for cycles, coordinating across functions</text>
-
           <!-- The 3/3 Rule breakdown -->
           <text x="350" y="140" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">The 3/3 Rule: Where the Waiting Time Goes</text>
-
           <!-- Three equal bars -->
           <rect x="50" y="155" width="190" height="45" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
           <text x="145" y="175" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">⅓ Information Batching</text>
           <text x="145" y="190" text-anchor="middle" fill="#334155" font-size="11">Waiting for enough data to accumulate</text>
-
           <rect x="255" y="155" width="190" height="45" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
           <text x="350" y="175" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="600">⅓ Decision Queue</text>
           <text x="350" y="190" text-anchor="middle" fill="#334155" font-size="11">Waiting for other decisions ahead in line</text>
-
           <rect x="460" y="155" width="190" height="45" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
           <text x="555" y="175" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">⅓ Org Bandwidth</text>
           <text x="555" y="190" text-anchor="middle" fill="#334155" font-size="11">Waiting for people to process it</text>
-
           <text x="350" y="230" text-anchor="middle" fill="#334155" font-size="11">Source: Stalk &amp; Hout, "Competing Against Time" (1990), adapted for decision flow</text>
           <text x="350" y="245" text-anchor="middle" fill="#334155" font-size="11">BCG Perspectives No. 317, "Rules of Response" (1987)</text>
         </svg>
@@ -116,52 +108,41 @@ monthly was the right cadence for decisions, it was because prediction was expen
 enough that you had to batch it to justify the cost.
 
 <!-- Graphic 2: Anatomy of a Decision -->
-<div class="mt-8 mb-8 not-prose">
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 180" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
           <defs>
             <marker id="df-arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
               <path d="M0,0 L8,3 L0,6Z" fill="#f59e0b"/>
             </marker>
           </defs>
-
           <rect width="700" height="180" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-
           <text x="350" y="26" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">ANATOMY OF A DECISION</text>
           <text x="350" y="42" text-anchor="middle" fill="#334155" font-size="11">Agrawal, Gans &amp; Goldfarb, Prediction Machines (2018)</text>
-
           <!-- Four boxes -->
           <rect x="40" y="60" width="130" height="55" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
           <text x="105" y="83" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">Data</text>
           <text x="105" y="100" text-anchor="middle" fill="#334155" font-size="11">Inventory, demand,</text>
           <text x="105" y="110" text-anchor="middle" fill="#334155" font-size="11">supplier status, capacity</text>
-
           <line x1="175" y1="87" x2="210" y2="87" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#df-arrow)"/>
-
           <rect x="215" y="60" width="130" height="55" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
           <text x="280" y="83" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">Prediction</text>
           <text x="280" y="100" text-anchor="middle" fill="#334155" font-size="11">What will happen if</text>
           <text x="280" y="110" text-anchor="middle" fill="#334155" font-size="11">we do X vs. Y?</text>
-
           <line x1="350" y1="87" x2="385" y2="87" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#df-arrow)"/>
-
           <rect x="390" y="60" width="130" height="55" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
           <text x="455" y="83" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">Judgment</text>
           <text x="455" y="100" text-anchor="middle" fill="#334155" font-size="11">What trade-offs</text>
           <text x="455" y="110" text-anchor="middle" fill="#334155" font-size="11">are acceptable?</text>
-
           <line x1="525" y1="87" x2="560" y2="87" stroke="#f59e0b" stroke-width="1.5" marker-end="url(#df-arrow)"/>
-
           <rect x="565" y="60" width="100" height="55" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
           <text x="615" y="83" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">Action</text>
           <text x="615" y="100" text-anchor="middle" fill="#334155" font-size="11">Execute the</text>
           <text x="615" y="110" text-anchor="middle" fill="#334155" font-size="11">decision</text>
-
           <!-- Time annotations -->
           <text x="105" y="135" text-anchor="middle" fill="#b45309" font-size="11">45 min gathering</text>
           <text x="280" y="135" text-anchor="middle" fill="#b45309" font-size="11">10 min analyzing</text>
           <text x="455" y="135" text-anchor="middle" fill="#b45309" font-size="11">5 min deciding</text>
           <text x="615" y="135" text-anchor="middle" fill="#15803d" font-size="11">seconds</text>
-
           <!-- Bottom line -->
           <line x1="60" y1="150" x2="640" y2="150" stroke="#cbd5e1" stroke-width="1"/>
           <text x="350" y="168" text-anchor="middle" fill="#334155" font-size="11">When prediction becomes cheap, the entire chain collapses from hours to seconds</text>
@@ -237,34 +218,27 @@ between decisions.
 ## Stalk's Rules, Reframed
 
 <!-- Graphic 3: The 1/4-2-20 Rule Compounding -->
-<div class="mt-4 mb-8 not-prose">
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 280" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
           <rect width="700" height="280" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-
           <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">THE 1/4-2-20 RULE, COMPOUNDING CYCLE TIME REDUCTION</text>
           <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Each quartering of cycle time doubles productivity and cuts costs by 20%</text>
-
           <!-- Cycle time bars (shrinking) -->
           <text x="58" y="75" text-anchor="end" fill="#334155" font-size="11">Weekly</text>
           <rect x="65" y="63" width="500" height="22" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
           <text x="315" y="78" text-anchor="middle" fill="#334155" font-size="11">Baseline: 20-30 decisions/day &middot; Cost: 100% &middot; Productivity: 1x</text>
-
           <text x="58" y="113" text-anchor="end" fill="#334155" font-size="11">Daily</text>
           <rect x="65" y="101" width="375" height="22" rx="4" fill="#dbeafe" stroke="#3b82f6" stroke-width="0.75"/>
           <text x="252" y="116" text-anchor="middle" fill="#1d4ed8" font-size="11">¼ cycle time &middot; Cost: 80% &middot; Productivity: 2x</text>
-
           <text x="58" y="151" text-anchor="end" fill="#334155" font-size="11">Hourly</text>
           <rect x="65" y="139" width="280" height="22" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="0.75"/>
           <text x="205" y="154" text-anchor="middle" fill="#6d28d9" font-size="11">¼ again &middot; Cost: 64% &middot; Productivity: 4x</text>
-
           <text x="58" y="189" text-anchor="end" fill="#334155" font-size="11">Minutes</text>
           <rect x="65" y="177" width="210" height="22" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.75"/>
           <text x="170" y="192" text-anchor="middle" fill="#b45309" font-size="11">¼ again &middot; Cost: 51% &middot; Productivity: 8x</text>
-
           <text x="58" y="227" text-anchor="end" fill="#334155" font-size="11">Seconds</text>
           <rect x="65" y="215" width="155" height="22" rx="4" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
           <text x="143" y="230" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">¼ again &middot; Cost: 41% &middot; Productivity: 16x</text>
-
           <text x="350" y="262" text-anchor="middle" fill="#334155" font-size="11">Not 20% once. Twenty percent compounded across four quarterings of cycle time.</text>
         </svg>
 </div>

@@ -32,7 +32,7 @@ Consider two suppliers, both with a **10-day average lead time**:
   </div>
 </div>
 
-<div class="mt-6 mb-8 not-prose">
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 200" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif">
     <rect width="700" height="200" rx="12" fill="#F9FAFB" stroke="rgba(15,23,42,0.12)" stroke-width="1"/>
     <text x="350" y="22" text-anchor="middle" fill="#b45309" font-size="12" font-weight="600">Same average: 10 days. Very different risk.</text>

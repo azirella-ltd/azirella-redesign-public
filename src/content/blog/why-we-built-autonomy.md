@@ -128,7 +128,7 @@ She spends her morning on the 14 decisions where the agent needs help most: high
 
 ## The Self-Reinforcing Advantage
 
-<div class="mt-6 mb-8 not-prose">
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 100" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif">
     <rect width="700" height="100" rx="12" fill="#F9FAFB" stroke="rgba(16,185,129,0.3)" stroke-width="1"/>
     <text x="350" y="35" text-anchor="middle" fill="#047857" font-size="13" font-weight="700">More decisions &rarr; Better AI &rarr; Less human effort &rarr; More decisions handled &rarr; ...</text>
