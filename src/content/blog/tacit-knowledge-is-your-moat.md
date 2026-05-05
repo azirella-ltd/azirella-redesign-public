@@ -1,5 +1,5 @@
 ---
-title: "Tacit Knowledge Is Your Moat. Here's the Math."
+title: "Tacit Knowledge Is Your Moat. Here's How We Fill It."
 description: "Why Berkeley's \"next competitive moat\" isn't a metaphor — and what it takes to actually fill it."
 pubDate: 2026-05-01
 author: 'Trevor Miles'
