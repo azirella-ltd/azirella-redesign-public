@@ -20,19 +20,15 @@ Replace "physics" with "structure" and "plant" with "planner," and you have the 
 Every planning system ever built — MRP, APS, IBP, the latest AI-native platforms — captures structural knowledge: BOMs, lead times, safety stocks, reorder points, capacity constraints. This is van Schalkwyk's Layer 1. It's necessary. It's not remotely sufficient.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-
 <svg viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="480" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">VAN SCHALKWYK'S 3-LAYER STACK, MAPPED TO SUPPLY CHAIN PLANNING</text>
   <text x="350" y="44" text-anchor="middle" fill="#475569" font-size="9">Same structure, same gap — for thirty years the top layer was a person, not a system.</text>
-
   <!-- Column headers -->
   <rect x="40" y="60" width="295" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
   <text x="187" y="80" text-anchor="middle" fill="#475569" font-size="11" font-weight="700">INDUSTRIAL OPERATIONS</text>
   <rect x="365" y="60" width="295" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
   <text x="512" y="80" text-anchor="middle" fill="#475569" font-size="11" font-weight="700">SUPPLY CHAIN PLANNING</text>
-
   <!-- Layer 3 -->
   <rect x="40" y="104" width="295" height="120" rx="8" fill="#fee2e2" stroke="#ef4444" stroke-width="1"/>
   <text x="187" y="124" text-anchor="middle" fill="#b91c1c" font-size="10" font-weight="700">LAYER 3 — Socio-Technical /</text>
@@ -41,7 +37,6 @@ Every planning system ever built — MRP, APS, IBP, the latest AI-native platfor
   <text x="58" y="174" fill="#334155" font-size="9" font-style="italic">unacceptable human, safety, or</text>
   <text x="58" y="188" fill="#334155" font-size="9" font-style="italic">business side-effects?"</text>
   <text x="58" y="210" fill="#475569" font-size="8">— van Schalkwyk &amp; Green</text>
-
   <rect x="365" y="104" width="295" height="120" rx="8" fill="#fee2e2" stroke="#ef4444" stroke-width="1"/>
   <text x="512" y="124" text-anchor="middle" fill="#b91c1c" font-size="10" font-weight="700">EXPERIENTIAL KNOWLEDGE</text>
   <text x="383" y="146" fill="#334155" font-size="9">Why planners override. Behavioral</text>
@@ -49,11 +44,9 @@ Every planning system ever built — MRP, APS, IBP, the latest AI-native platfor
   <rect x="383" y="170" width="259" height="22" rx="6" fill="#fecaca" stroke="#ef4444" stroke-width="0.75"/>
   <text x="512" y="185" text-anchor="middle" fill="#b91c1c" font-size="9" font-weight="700">NEVER CAPTURED by any system</text>
   <text x="383" y="208" fill="#475569" font-size="8" font-style="italic">Alicke: "The Planner Was the System"</text>
-
   <!-- Connector arrows -->
   <line x1="335" y1="164" x2="365" y2="164" stroke="#cbd5e1" stroke-width="1.5"/>
   <polygon points="365,164 358,160 358,168" fill="#cbd5e1"/>
-
   <!-- Layer 2 -->
   <rect x="40" y="236" width="295" height="100" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
   <text x="187" y="256" text-anchor="middle" fill="#6d28d9" font-size="10" font-weight="700">LAYER 2 — Operational /</text>
@@ -61,37 +54,29 @@ Every planning system ever built — MRP, APS, IBP, the latest AI-native platfor
   <text x="58" y="294" fill="#334155" font-size="9" font-style="italic">"What happens to throughput,</text>
   <text x="58" y="308" fill="#334155" font-size="9" font-style="italic">grade, recovery, energy?"</text>
   <text x="58" y="324" fill="#475569" font-size="8">— van Schalkwyk &amp; Green</text>
-
   <rect x="365" y="236" width="295" height="100" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
   <text x="512" y="256" text-anchor="middle" fill="#6d28d9" font-size="10" font-weight="700">PLANNING LOGIC</text>
   <text x="383" y="278" fill="#334155" font-size="9">MRP netting, safety stock calculations,</text>
   <text x="383" y="292" fill="#334155" font-size="9">ATP allocation, capacity smoothing.</text>
   <text x="383" y="316" fill="#475569" font-size="9" font-weight="600">What APS systems add on top of the ERP.</text>
-
   <line x1="335" y1="286" x2="365" y2="286" stroke="#cbd5e1" stroke-width="1.5"/>
   <polygon points="365,286 358,282 358,290" fill="#cbd5e1"/>
-
   <!-- Layer 1 -->
   <rect x="40" y="348" width="295" height="100" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
   <text x="187" y="368" text-anchor="middle" fill="#1d4ed8" font-size="10" font-weight="700">LAYER 1 — Physical /</text>
   <text x="187" y="382" text-anchor="middle" fill="#1d4ed8" font-size="10" font-weight="700">World Dynamics</text>
   <text x="58" y="406" fill="#334155" font-size="9" font-style="italic">"What happens next physically?"</text>
   <text x="58" y="436" fill="#475569" font-size="8">— van Schalkwyk &amp; Green</text>
-
   <rect x="365" y="348" width="295" height="100" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
   <text x="512" y="368" text-anchor="middle" fill="#1d4ed8" font-size="10" font-weight="700">STRUCTURAL KNOWLEDGE</text>
   <text x="383" y="390" fill="#334155" font-size="9">BOMs, routings, lead times, capacity</text>
   <text x="383" y="404" fill="#334155" font-size="9">constraints, bills of distribution.</text>
   <text x="383" y="428" fill="#475569" font-size="9" font-weight="600">What every ERP captures.</text>
-
   <line x1="335" y1="398" x2="365" y2="398" stroke="#cbd5e1" stroke-width="1.5"/>
   <polygon points="365,398 358,394 358,402" fill="#cbd5e1"/>
-
   <text x="350" y="468" text-anchor="middle" fill="#475569" font-size="9">Each layer is necessary. Without the top, technically optimal plans fail in practice.</text>
 </svg>
-
 <p class="text-center text-sm italic text-gray-500 mt-2">Adapted from van Schalkwyk &amp; Green, <a href="https://www.linkedin.com/pulse/your-world-model-knows-physics-doesnt-know-plant-pieter-van-schalkwyk-vy8kc/"><em>Your World Model Knows the Physics. It Doesn't Know the Plant</em></a> (March 2026).</p>
-
 </div>
 
 ## The Layer That Was Never Built
@@ -118,21 +103,16 @@ Here is the part that should alarm every supply chain leader:
 **No planning system has ever even recorded whether a planner changed a number, let alone why.**
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-
 <svg viewBox="0 0 700 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">THE VANISHING OVERRIDE</text>
   <text x="350" y="44" text-anchor="middle" fill="#475569" font-size="9">Same planner. Same override. The substrate either remembers what just happened, or it doesn't.</text>
-
   <!-- LEFT PANEL: SAP today -->
   <rect x="30" y="62" width="320" height="384" rx="10" fill="#fee2e2" stroke="#ef4444" stroke-width="1"/>
   <rect x="30" y="62" width="320" height="32" rx="10" fill="#fecaca" stroke="#ef4444" stroke-width="1"/>
   <text x="190" y="83" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="700">What happens in SAP today</text>
-
   <text x="50" y="118" fill="#334155" font-size="10" font-weight="600">Safety Stock: Material 4711</text>
   <text x="50" y="134" fill="#475569" font-size="9">Plant: 1000</text>
-
   <rect x="50" y="148" width="280" height="60" rx="6" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
   <text x="60" y="170" fill="#475569" font-size="9">System value:</text>
   <text x="155" y="170" fill="#334155" font-size="14" font-weight="700">500</text>
@@ -140,9 +120,7 @@ Here is the part that should alarm every supply chain leader:
   <polygon points="220,166 213,162 213,170" fill="#ef4444"/>
   <text x="248" y="170" fill="#b91c1c" font-size="14" font-weight="700">750</text>
   <text x="190" y="195" text-anchor="middle" fill="#475569" font-size="8" font-style="italic">Planner overrides</text>
-
   <text x="50" y="232" fill="#b91c1c" font-size="10" font-weight="700">All discarded:</text>
-
   <text x="60" y="256" fill="#b91c1c" font-size="11">✗</text>
   <text x="78" y="256" fill="#334155" font-size="9">No record of the old value</text>
   <text x="60" y="278" fill="#b91c1c" font-size="11">✗</text>
@@ -153,20 +131,16 @@ Here is the part that should alarm every supply chain leader:
   <text x="78" y="322" fill="#334155" font-size="9">No record of what happened next</text>
   <text x="60" y="344" fill="#b91c1c" font-size="11">✗</text>
   <text x="78" y="344" fill="#334155" font-size="9">No record of whether it helped</text>
-
   <rect x="50" y="364" width="280" height="60" rx="6" fill="#fecaca" stroke="#ef4444" stroke-width="0.75"/>
   <text x="190" y="385" text-anchor="middle" fill="#b91c1c" font-size="9" font-weight="700">Knowledge vanishes into the new number.</text>
   <text x="190" y="402" text-anchor="middle" fill="#475569" font-size="8">When the planner retires,</text>
   <text x="190" y="415" text-anchor="middle" fill="#475569" font-size="8">none of this exists in any system.</text>
-
   <!-- RIGHT PANEL: Autonomy captures -->
   <rect x="370" y="62" width="300" height="384" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <rect x="370" y="62" width="300" height="32" rx="10" fill="#bbf7d0" stroke="#22c55e" stroke-width="1"/>
   <text x="520" y="83" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">What Autonomy captures</text>
-
   <text x="390" y="118" fill="#334155" font-size="10" font-weight="600">Override #4,217</text>
   <text x="390" y="134" fill="#475569" font-size="9">Agent: Inventory Buffer · SS 4711/1000</text>
-
   <text x="390" y="160" fill="#15803d" font-size="11">✓</text>
   <text x="408" y="160" fill="#334155" font-size="9">Agent recommended: <tspan font-weight="600">500</tspan></text>
   <text x="390" y="182" fill="#15803d" font-size="11">✓</text>
@@ -182,7 +156,6 @@ Here is the part that should alarm every supply chain leader:
   <text x="408" y="282" fill="#334155" font-size="9">Classification: <tspan font-weight="700" fill="#15803d">GENUINE</tspan></text>
   <text x="390" y="304" fill="#15803d" font-size="11">✓</text>
   <text x="408" y="304" fill="#334155" font-size="9">Fed into RL training pipeline</text>
-
   <rect x="390" y="328" width="260" height="96" rx="6" fill="#bbf7d0" stroke="#22c55e" stroke-width="0.75"/>
   <text x="520" y="350" text-anchor="middle" fill="#15803d" font-size="9" font-weight="700">The override is the data.</text>
   <text x="520" y="368" text-anchor="middle" fill="#334155" font-size="9">Recommendation, choice, reasoning,</text>
@@ -190,7 +163,6 @@ Here is the part that should alarm every supply chain leader:
   <text x="520" y="396" text-anchor="middle" fill="#334155" font-size="9">all routed to the agents that learn.</text>
   <text x="520" y="416" text-anchor="middle" fill="#15803d" font-size="9" font-weight="600">Knowledge persists past the planner.</text>
 </svg>
-
 </div>
 
 Think about that. A planner logs into SAP, overrides the safety stock from 500 to 750 for a specific material at a specific plant. The system stores 750. The old value — 500 — is gone. There is no record of:
@@ -222,7 +194,6 @@ The breakthrough is not building a documentation system for planner knowledge. I
 The breakthrough is capturing experiential knowledge **as a byproduct of normal work**.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-
 <svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <defs>
     <marker id="erp-flow-arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
@@ -232,12 +203,9 @@ The breakthrough is capturing experiential knowledge **as a byproduct of normal 
       <path d="M0,0 L8,3 L0,6Z" fill="#22c55e"/>
     </marker>
   </defs>
-
   <rect width="700" height="360" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">OVERRIDE → KNOWLEDGE → AGENT TRAINING</text>
   <text x="350" y="44" text-anchor="middle" fill="#475569" font-size="9">A pipeline, not a knowledge base. Each cycle, the substrate gets measurably smarter.</text>
-
   <!-- Stage 1: CAPTURE -->
   <rect x="30" y="80" width="150" height="120" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
   <text x="105" y="104" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">CAPTURE</text>
@@ -247,9 +215,7 @@ The breakthrough is capturing experiential knowledge **as a byproduct of normal 
   <text x="105" y="166" text-anchor="middle" fill="#475569" font-size="8">recommendation,</text>
   <text x="105" y="178" text-anchor="middle" fill="#475569" font-size="8">choice, reasoning,</text>
   <text x="105" y="190" text-anchor="middle" fill="#475569" font-size="8">state, outcome.</text>
-
   <line x1="184" y1="140" x2="208" y2="140" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#erp-flow-arrow)"/>
-
   <!-- Stage 2: PATTERN DETECTION -->
   <rect x="212" y="80" width="150" height="120" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
   <text x="287" y="104" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">PATTERN DETECTION</text>
@@ -259,9 +225,7 @@ The breakthrough is capturing experiential knowledge **as a byproduct of normal 
   <text x="287" y="166" text-anchor="middle" fill="#475569" font-size="8">Recurrent behaviour</text>
   <text x="287" y="178" text-anchor="middle" fill="#475569" font-size="8">across SKUs, lanes,</text>
   <text x="287" y="190" text-anchor="middle" fill="#475569" font-size="8">or time of year.</text>
-
   <line x1="366" y1="140" x2="390" y2="140" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#erp-flow-arrow)"/>
-
   <!-- Stage 3: CLASSIFY -->
   <rect x="394" y="80" width="150" height="120" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
   <text x="469" y="104" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">CLASSIFY</text>
@@ -271,9 +235,7 @@ The breakthrough is capturing experiential knowledge **as a byproduct of normal 
   <text x="469" y="166" text-anchor="middle" fill="#475569" font-size="8">Causal AI on outcome</text>
   <text x="469" y="178" text-anchor="middle" fill="#475569" font-size="8">history under matched</text>
   <text x="469" y="190" text-anchor="middle" fill="#475569" font-size="8">conditions.</text>
-
   <line x1="548" y1="140" x2="572" y2="140" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#erp-flow-arrow)"/>
-
   <!-- Stage 4: RL TRAINING -->
   <rect x="576" y="80" width="150" height="120" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <text x="651" y="104" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">RL TRAINING</text>
@@ -283,17 +245,13 @@ The breakthrough is capturing experiential knowledge **as a byproduct of normal 
   <text x="651" y="166" text-anchor="middle" fill="#475569" font-size="8">conformal calibration,</text>
   <text x="651" y="178" text-anchor="middle" fill="#475569" font-size="8">simulator modifiers</text>
   <text x="651" y="190" text-anchor="middle" fill="#475569" font-size="8">in the digital twin.</text>
-
   <!-- Feedback loop -->
   <path d="M 651 200 L 651 248 L 105 248 L 105 200" fill="none" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#erp-loop-arrow)"/>
-
   <rect x="200" y="262" width="300" height="56" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <text x="350" y="284" text-anchor="middle" fill="#15803d" font-size="10" font-weight="700">Agent gets smarter with every cycle.</text>
   <text x="350" y="302" text-anchor="middle" fill="#334155" font-size="10" font-weight="600">Knowledge persists permanently.</text>
-
   <text x="350" y="342" text-anchor="middle" fill="#475569" font-size="9">Override → pattern → label → training signal — captured as a byproduct of normal work.</text>
 </svg>
-
 </div>
 
 When an AI agent makes a decision and a planner overrides it, you now have:
@@ -309,72 +267,55 @@ Do this systematically across every override, every coaching signal, every direc
 Alicke draws a critical distinction that van Schalkwyk's framework also implies. Not all experiential knowledge is equal:
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-
 <svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="420" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">GENUINE vs COMPENSATING</text>
   <text x="350" y="44" text-anchor="middle" fill="#475569" font-size="9">Two kinds of override. The substrate routes them differently.</text>
-
   <!-- LEFT card: GENUINE -->
   <rect x="30" y="62" width="320" height="332" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <rect x="30" y="62" width="320" height="36" rx="10" fill="#bbf7d0" stroke="#22c55e" stroke-width="1"/>
   <text x="190" y="86" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">GENUINE</text>
-
   <text x="50" y="120" fill="#334155" font-size="10" font-weight="600">Real behavioural patterns that remain</text>
   <text x="50" y="134" fill="#334155" font-size="10" font-weight="600">true regardless of data quality.</text>
-
   <rect x="50" y="148" width="280" height="78" rx="6" fill="#ffffff" stroke="#22c55e" stroke-width="0.75"/>
   <text x="60" y="166" fill="#15803d" font-size="9" font-weight="700">Example</text>
   <text x="60" y="184" fill="#334155" font-size="9" font-style="italic">"Supplier X's lead time follows a</text>
   <text x="60" y="198" fill="#334155" font-size="9" font-style="italic">lognormal distribution with a heavy</text>
   <text x="60" y="212" fill="#334155" font-size="9" font-style="italic">right tail in winter."</text>
-
   <text x="50" y="252" fill="#15803d" font-size="11">→</text>
   <text x="68" y="252" fill="#334155" font-size="9" font-weight="600">Feeds into RL training</text>
   <text x="50" y="272" fill="#15803d" font-size="11">→</text>
   <text x="68" y="272" fill="#334155" font-size="9" font-weight="600">Agent learns permanently</text>
-
   <line x1="50" y1="300" x2="330" y2="300" stroke="#22c55e" stroke-width="0.5" opacity="0.5"/>
-
   <text x="50" y="324" fill="#475569" font-size="9" font-weight="600">Van Schalkwyk:</text>
   <text x="155" y="324" fill="#15803d" font-size="9" font-weight="700">Layer 3</text>
   <text x="50" y="344" fill="#475569" font-size="9" font-weight="600">Alicke:</text>
   <text x="100" y="344" fill="#15803d" font-size="9" font-weight="700">Experiential ontology</text>
-
   <rect x="50" y="358" width="280" height="26" rx="6" fill="#bbf7d0" stroke="#22c55e" stroke-width="0.75"/>
   <text x="190" y="375" text-anchor="middle" fill="#15803d" font-size="9" font-weight="600">The reality of your supply chain.</text>
-
   <!-- RIGHT card: COMPENSATING -->
   <rect x="370" y="62" width="300" height="332" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
   <rect x="370" y="62" width="300" height="36" rx="10" fill="#fde68a" stroke="#f59e0b" stroke-width="1"/>
   <text x="520" y="86" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">COMPENSATING</text>
-
   <text x="390" y="120" fill="#334155" font-size="10" font-weight="600">Workarounds for system or data</text>
   <text x="390" y="134" fill="#334155" font-size="10" font-weight="600">deficiencies. Fix the root cause</text>
   <text x="390" y="148" fill="#334155" font-size="10" font-weight="600">and the override vanishes.</text>
-
   <rect x="390" y="162" width="260" height="64" rx="6" fill="#ffffff" stroke="#f59e0b" stroke-width="0.75"/>
   <text x="400" y="180" fill="#b45309" font-size="9" font-weight="700">Example</text>
   <text x="400" y="198" fill="#334155" font-size="9" font-style="italic">"Forecast model is bad for this</text>
   <text x="400" y="212" fill="#334155" font-size="9" font-style="italic">category, so I always add 20%."</text>
-
   <text x="390" y="252" fill="#b45309" font-size="11">→</text>
   <text x="408" y="252" fill="#334155" font-size="9" font-weight="600">Triggers system improvement</text>
   <text x="390" y="272" fill="#b45309" font-size="11">→</text>
   <text x="408" y="272" fill="#334155" font-size="9" font-weight="600">Auto-superseded when fixed</text>
-
   <line x1="390" y1="300" x2="650" y2="300" stroke="#f59e0b" stroke-width="0.5" opacity="0.5"/>
-
   <text x="390" y="324" fill="#475569" font-size="9" font-weight="600">Van Schalkwyk:</text>
   <text x="495" y="324" fill="#b45309" font-size="9" font-weight="700">Layer 2 failure</text>
   <text x="390" y="344" fill="#475569" font-size="9" font-weight="600">Alicke:</text>
   <text x="440" y="344" fill="#b45309" font-size="9" font-weight="700">Compensating knowledge</text>
-
   <rect x="390" y="358" width="260" height="26" rx="6" fill="#fde68a" stroke="#f59e0b" stroke-width="0.75"/>
   <text x="520" y="375" text-anchor="middle" fill="#b45309" font-size="9" font-weight="600">A symptom, not a signal.</text>
 </svg>
-
 </div>
 
 **GENUINE knowledge** reflects real behavioral patterns that remain true regardless of data quality. "This supplier's lead time follows a lognormal distribution with a heavy right tail in winter." This is van Schalkwyk's Layer 3 — organisational and environmental dynamics that first-principles models cannot capture.

@@ -22,20 +22,15 @@ Berkeley's California Management Review published *[Tacit Knowledge Is Your Next
 This is not a metaphor. There is forty-year-old reinforcement-learning mathematics that says exactly when tacit knowledge constitutes a moat and when it is just folklore. The operative concept is the **value function**.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-
 <svg viewBox="0 0 700 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">TWO COMPANIES, ONE ERP, DIVERGENT FUTURES</text>
   <text x="350" y="44" text-anchor="middle" fill="#475569" font-size="9">Same stack on day one. Eighteen months later, one of them has a moat.</text>
-
   <!-- Column headers -->
   <rect x="40" y="60" width="280" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
   <text x="180" y="80" text-anchor="middle" fill="#475569" font-size="11" font-weight="700">COMPANY A</text>
-
   <rect x="380" y="60" width="280" height="32" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <text x="520" y="80" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">COMPANY B</text>
-
   <!-- t=0 row -->
   <text x="20" y="118" fill="#475569" font-size="9" font-weight="600">t = 0</text>
   <rect x="40" y="104" width="280" height="40" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
@@ -44,11 +39,9 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
   <rect x="380" y="104" width="280" height="40" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="0.75"/>
   <text x="520" y="120" text-anchor="middle" fill="#15803d" font-size="9" font-weight="600">Same ERP, APS, AI agent</text>
   <text x="520" y="134" text-anchor="middle" fill="#334155" font-size="8">Identical starting state</text>
-
   <!-- arrows down -->
   <line x1="180" y1="148" x2="180" y2="160" stroke="#cbd5e1" stroke-width="1.5"/>
   <line x1="520" y1="148" x2="520" y2="160" stroke="#22c55e" stroke-width="1.5"/>
-
   <!-- t=6mo row -->
   <text x="20" y="180" fill="#475569" font-size="9" font-weight="600">t = 6mo</text>
   <rect x="40" y="164" width="280" height="48" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
@@ -59,10 +52,8 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
   <text x="520" y="182" text-anchor="middle" fill="#15803d" font-size="9" font-weight="600">Override captured + reasoned</text>
   <text x="520" y="196" text-anchor="middle" fill="#334155" font-size="8">Training signal logged into</text>
   <text x="520" y="207" text-anchor="middle" fill="#334155" font-size="8">the substrate</text>
-
   <line x1="180" y1="216" x2="180" y2="228" stroke="#cbd5e1" stroke-width="1.5"/>
   <line x1="520" y1="216" x2="520" y2="228" stroke="#22c55e" stroke-width="1.5"/>
-
   <!-- t=12mo row -->
   <text x="20" y="248" fill="#475569" font-size="9" font-weight="600">t = 12mo</text>
   <rect x="40" y="232" width="280" height="48" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
@@ -73,10 +64,8 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
   <text x="520" y="250" text-anchor="middle" fill="#15803d" font-size="9" font-weight="600">Planner retires</text>
   <text x="520" y="264" text-anchor="middle" fill="#334155" font-size="8">After EK interview +</text>
   <text x="520" y="275" text-anchor="middle" fill="#334155" font-size="8">trajectory shadow</text>
-
   <line x1="180" y1="284" x2="180" y2="296" stroke="#cbd5e1" stroke-width="1.5"/>
   <line x1="520" y1="284" x2="520" y2="296" stroke="#22c55e" stroke-width="1.5"/>
-
   <!-- t=18mo row -->
   <text x="20" y="316" fill="#475569" font-size="9" font-weight="600">t = 18mo</text>
   <rect x="40" y="300" width="280" height="60" rx="6" fill="#fee2e2" stroke="#ef4444" stroke-width="0.75"/>
@@ -89,15 +78,12 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
   <text x="520" y="333" text-anchor="middle" fill="#334155" font-size="8">Disruption hits — system has</text>
   <text x="520" y="344" text-anchor="middle" fill="#334155" font-size="8">prior.</text>
   <text x="520" y="355" text-anchor="middle" fill="#15803d" font-size="8" font-weight="600">Quick recovery.</text>
-
   <!-- Centre callout -->
   <rect x="120" y="380" width="460" height="58" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
   <text x="350" y="402" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">Same software. Different moat.</text>
   <text x="350" y="420" text-anchor="middle" fill="#334155" font-size="9">The difference is the experience the AI was allowed to inherit.</text>
 </svg>
-
 <p class="text-center text-sm italic text-gray-500 mt-2">Framing inspired by California Management Review (Berkeley), <a href="https://cmr.berkeley.edu/2026/03/tacit-knowledge-is-your-next-competitive-moat/"><em>Tacit Knowledge Is Your Next Competitive Moat</em></a> (March 2026).</p>
-
 </div>
 
 Imagine two manufacturers running the same ERP, the same APS, the same planning cadence. Tomorrow, both fire up the same off-the-shelf AI planning agent.
@@ -115,21 +101,16 @@ This is what CMR means. The moat is not the AI. The moat is *the experience the 
 Management theory has had a blueprint for tacit-to-explicit knowledge conversion for thirty years. Ikujirō Nonaka's [SECI model](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02730/full) — built on Michael Polanyi's foundational insight that *we know more than we can tell* — describes four modes of conversion:
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-
 <svg viewBox="0 0 700 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="520" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">NONAKA'S SECI SPIRAL, WITH AUTONOMY CHANNELS</text>
   <text x="350" y="44" text-anchor="middle" fill="#475569" font-size="9">Each conversion mode mechanized by a concrete channel into the substrate.</text>
-
   <!-- Axis labels -->
   <text x="200" y="72" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">INDIVIDUAL</text>
   <text x="500" y="72" text-anchor="middle" fill="#475569" font-size="10" font-weight="600">COLLECTIVE</text>
-
   <!-- Vertical axis label rotated -->
   <text x="40" y="180" fill="#475569" font-size="10" font-weight="600" transform="rotate(-90 40 180)">TACIT</text>
   <text x="40" y="380" fill="#475569" font-size="10" font-weight="600" transform="rotate(-90 40 380)">EXPLICIT</text>
-
   <!-- Top-left: Socialization (tacit -> tacit, individual) -->
   <rect x="70" y="84" width="295" height="180" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
   <text x="217" y="106" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">SOCIALIZATION</text>
@@ -141,7 +122,6 @@ Management theory has had a blueprint for tacit-to-explicit knowledge conversion
   <text x="217" y="222" text-anchor="middle" fill="#334155" font-size="9">Trajectory shadowing</text>
   <text x="217" y="236" text-anchor="middle" fill="#475569" font-size="8">(imitation learning over recorded</text>
   <text x="217" y="248" text-anchor="middle" fill="#475569" font-size="8">planner decisions, including non-actions)</text>
-
   <!-- Top-right: Externalization (tacit -> explicit, collective) -->
   <rect x="370" y="84" width="295" height="180" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
   <text x="517" y="106" text-anchor="middle" fill="#6d28d9" font-size="12" font-weight="700">EXTERNALIZATION</text>
@@ -153,7 +133,6 @@ Management theory has had a blueprint for tacit-to-explicit knowledge conversion
   <text x="517" y="222" text-anchor="middle" fill="#334155" font-size="9">Override-with-reasoning</text>
   <text x="517" y="236" text-anchor="middle" fill="#334155" font-size="9">+ EK Interview Skill</text>
   <text x="517" y="250" text-anchor="middle" fill="#475569" font-size="8">(structured priors, BSC weights, guardrails)</text>
-
   <!-- Bottom-left: Internalization (explicit -> tacit, individual) -->
   <rect x="70" y="274" width="295" height="180" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <text x="217" y="296" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">INTERNALIZATION</text>
@@ -165,7 +144,6 @@ Management theory has had a blueprint for tacit-to-explicit knowledge conversion
   <text x="217" y="412" text-anchor="middle" fill="#334155" font-size="9">Counterfactual walkthrough</text>
   <text x="217" y="426" text-anchor="middle" fill="#334155" font-size="9">→ agent training (RL)</text>
   <text x="217" y="440" text-anchor="middle" fill="#475569" font-size="8">(twin replays disruption, planner decides)</text>
-
   <!-- Bottom-right: Combination (explicit -> explicit, collective) -->
   <rect x="370" y="274" width="295" height="180" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
   <text x="517" y="296" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">COMBINATION</text>
@@ -177,15 +155,12 @@ Management theory has had a blueprint for tacit-to-explicit knowledge conversion
   <text x="517" y="412" text-anchor="middle" fill="#334155" font-size="9">Prior synthesis →</text>
   <text x="517" y="426" text-anchor="middle" fill="#334155" font-size="9">BSC weights + guardrail directives</text>
   <text x="517" y="440" text-anchor="middle" fill="#475569" font-size="8">(per-tenant operating priors)</text>
-
   <!-- Bottom annotation -->
   <rect x="70" y="468" width="595" height="42" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
   <text x="367" y="486" text-anchor="middle" fill="#334155" font-size="9" font-weight="600">The bottleneck has never been Nonaka's theory.</text>
   <text x="367" y="500" text-anchor="middle" fill="#475569" font-size="9">The bottleneck has been where the explicit knowledge lives — a binder nobody opens, or a substrate that acts on it.</text>
 </svg>
-
 <p class="text-center text-sm italic text-gray-500 mt-2">SECI framework: Nonaka &amp; Takeuchi (1995). Operationalization per <a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02730/full">Frontiers in Psychology (2019), <em>Managing Knowledge in Organizations: A Nonaka's SECI Model Operationalization</em></a>.</p>
-
 </div>
 
 - **Socialization** (tacit → tacit): two people work side by side; one absorbs the other's judgment without it ever being written down.
@@ -202,13 +177,10 @@ What is new in 2026 is that the substrate finally exists. Externalized knowledge
 Strip away the marketing layer of any modern operations AI and you find the same formal object: a **Markov Decision Process**. A state space (the world), an action space (what the system can do), a transition rule (what happens next), and a reward (how good the outcome was). The system's job is to learn a *value function* — for each possible state, the expected long-run reward of being there if you keep acting well. From the value function, the right action falls out almost for free. This is what *value iteration* does. The canonical treatment is Chapter 4 of [Sutton & Barto's *Reinforcement Learning: An Introduction*](http://incompleteideas.net/book/the-book-2nd.html); [Berkeley's CS188 §4.3](https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html) covers the same material in gentler form, with interactive visualizations.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-
 <svg viewBox="0 0 700 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="520" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">AUTONOMY AS A MARKOV DECISION PROCESS</text>
   <text x="350" y="44" text-anchor="middle" fill="#475569" font-size="9">The formal MDP elements, mapped to the actual substrate.</text>
-
   <!-- State (top-left) -->
   <rect x="40" y="64" width="295" height="180" rx="10" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
   <text x="187" y="86" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="700">STATE (s)</text>
@@ -220,7 +192,6 @@ Strip away the marketing layer of any modern operations AI and you find the same
   <rect x="58" y="198" width="259" height="36" rx="6" fill="#f8fafc" stroke="#3b82f6" stroke-width="0.5"/>
   <text x="187" y="215" text-anchor="middle" fill="#1d4ed8" font-size="9" font-weight="600">What the senior planner has been</text>
   <text x="187" y="227" text-anchor="middle" fill="#475569" font-size="8">deciding against for thirty-one years.</text>
-
   <!-- Action (top-right) -->
   <rect x="365" y="64" width="295" height="180" rx="10" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
   <text x="512" y="86" text-anchor="middle" fill="#6d28d9" font-size="12" font-weight="700">ACTION (a)</text>
@@ -232,7 +203,6 @@ Strip away the marketing layer of any modern operations AI and you find the same
   <rect x="383" y="198" width="259" height="36" rx="6" fill="#f8fafc" stroke="#7c3aed" stroke-width="0.5"/>
   <text x="512" y="215" text-anchor="middle" fill="#6d28d9" font-size="9" font-weight="600">The same shape of action she</text>
   <text x="512" y="227" text-anchor="middle" fill="#475569" font-size="8">takes when she overrides a number.</text>
-
   <!-- Transition (bottom-left) -->
   <rect x="40" y="262" width="295" height="180" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
   <text x="187" y="284" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">TRANSITION  P(s' | s, a)</text>
@@ -244,7 +214,6 @@ Strip away the marketing layer of any modern operations AI and you find the same
   <rect x="58" y="396" width="259" height="36" rx="6" fill="#f8fafc" stroke="#f59e0b" stroke-width="0.5"/>
   <text x="187" y="413" text-anchor="middle" fill="#b45309" font-size="9" font-weight="600">Where "what would have happened"</text>
   <text x="187" y="425" text-anchor="middle" fill="#475569" font-size="8">becomes a counterfactual she can walk through.</text>
-
   <!-- Reward (bottom-right) -->
   <rect x="365" y="262" width="295" height="180" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <text x="512" y="284" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">REWARD  R(s, a, s')</text>
@@ -256,21 +225,17 @@ Strip away the marketing layer of any modern operations AI and you find the same
   <rect x="383" y="396" width="259" height="36" rx="6" fill="#f8fafc" stroke="#22c55e" stroke-width="0.5"/>
   <text x="512" y="413" text-anchor="middle" fill="#15803d" font-size="9" font-weight="600">Weighted to each tenant's strategy —</text>
   <text x="512" y="425" text-anchor="middle" fill="#475569" font-size="8">not a global, hard-coded objective.</text>
-
   <!-- Center callout overlay -->
   <rect x="180" y="216" width="340" height="74" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
   <text x="350" y="240" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">Across millions of episodes — synthetic and real —</text>
   <text x="350" y="258" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">a value function V(s) is learned.</text>
   <text x="350" y="280" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700" font-style="italic">We call it Experiential Knowledge.</text>
-
   <!-- Side note -->
   <rect x="40" y="462" width="620" height="42" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
   <text x="350" y="480" text-anchor="middle" fill="#475569" font-size="9" font-weight="600">Value iteration: the canonical algorithm for solving this object.</text>
   <text x="350" y="494" text-anchor="middle" fill="#475569" font-size="8">See Sutton &amp; Barto, <tspan font-style="italic">Reinforcement Learning: An Introduction</tspan>, Ch. 4 — or Berkeley CS188 §4.3 for a gentler walkthrough.</text>
 </svg>
-
 <p class="text-center text-sm italic text-gray-500 mt-2">References: <a href="http://incompleteideas.net/book/the-book-2nd.html">Sutton &amp; Barto, <em>Reinforcement Learning: An Introduction</em></a>, Chapter 4. <a href="https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html">UC Berkeley CS188 §4.3 — Value Iteration</a>.</p>
-
 </div>
 
 Now consider what a senior planner has accumulated over thirty-one years. She has been observing states (your inventory positions, demand signals, supplier behaviour), taking actions (overrides, escalations, expedites), and getting feedback (what happened next). Each event has been a gradient update on a value function in her head. She does not think of it that way. But that is what it is. Her judgment *is* a value function. That is why it is hard to articulate. That is why a checklist of her practices does not reproduce her competence.
@@ -293,13 +258,10 @@ If the platform's competence is a value function built from trajectories, then t
 Map the four SECI conversion modes to four concrete channels:
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-
 <svg viewBox="0 0 700 600" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="600" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">FOUR CHANNELS INTO THE SUBSTRATE</text>
   <text x="350" y="44" text-anchor="middle" fill="#475569" font-size="9">Each SECI conversion mode mapped to a concrete capture mechanism, and what it feeds.</text>
-
   <!-- Header row -->
   <rect x="30" y="60" width="55" height="28" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
   <text x="57" y="78" text-anchor="middle" fill="#475569" font-size="9" font-weight="700">#</text>
@@ -309,7 +271,6 @@ Map the four SECI conversion modes to four concrete channels:
   <text x="467" y="78" text-anchor="middle" fill="#475569" font-size="9" font-weight="700">SECI MODE</text>
   <rect x="550" y="60" width="120" height="28" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
   <text x="610" y="78" text-anchor="middle" fill="#475569" font-size="9" font-weight="700">FEEDS</text>
-
   <!-- Row 1: Override-with-reasoning -->
   <rect x="30" y="96" width="640" height="110" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
   <circle cx="57" cy="151" r="16" fill="#7c3aed"/>
@@ -321,7 +282,6 @@ Map the four SECI conversion modes to four concrete channels:
   <text x="100" y="188" fill="#334155" font-size="9">override classifier into the retraining loop.</text>
   <text x="467" y="151" text-anchor="middle" fill="#6d28d9" font-size="9" font-weight="600">Externalization</text>
   <text x="610" y="151" text-anchor="middle" fill="#6d28d9" font-size="9" font-weight="600">Agent retraining</text>
-
   <!-- Row 2: Trajectory shadowing -->
   <rect x="30" y="216" width="640" height="110" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
   <circle cx="57" cy="271" r="16" fill="#3b82f6"/>
@@ -335,7 +295,6 @@ Map the four SECI conversion modes to four concrete channels:
   <text x="467" y="280" text-anchor="middle" fill="#475569" font-size="8">(mechanized)</text>
   <text x="610" y="266" text-anchor="middle" fill="#1d4ed8" font-size="9" font-weight="600">Agent learns from</text>
   <text x="610" y="280" text-anchor="middle" fill="#1d4ed8" font-size="9" font-weight="600">demonstration</text>
-
   <!-- Row 3: Structured EK interviews -->
   <rect x="30" y="336" width="640" height="110" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
   <circle cx="57" cy="391" r="16" fill="#f59e0b"/>
@@ -349,7 +308,6 @@ Map the four SECI conversion modes to four concrete channels:
   <text x="467" y="400" text-anchor="middle" fill="#475569" font-size="8">(deliberate)</text>
   <text x="610" y="386" text-anchor="middle" fill="#b45309" font-size="9" font-weight="600">Operating priors</text>
   <text x="610" y="400" text-anchor="middle" fill="#b45309" font-size="9" font-weight="600">+ guardrails</text>
-
   <!-- Row 4: Counterfactual walkthroughs -->
   <rect x="30" y="456" width="640" height="110" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <circle cx="57" cy="511" r="16" fill="#22c55e"/>
@@ -364,12 +322,10 @@ Map the four SECI conversion modes to four concrete channels:
   <text x="467" y="528" text-anchor="middle" fill="#475569" font-size="8">(closes the loop)</text>
   <text x="610" y="507" text-anchor="middle" fill="#15803d" font-size="9" font-weight="600">Agent training</text>
   <text x="610" y="521" text-anchor="middle" fill="#15803d" font-size="9" font-weight="600">curriculum</text>
-
   <!-- Bottom callout -->
   <rect x="60" y="578" width="580" height="14" rx="0" fill="none"/>
   <text x="350" y="588" text-anchor="middle" fill="#334155" font-size="10" font-weight="700">Each rotation through these four modes deposits more knowledge into the substrate. The substrate compounds. The moat grows.</text>
 </svg>
-
 </div>
 
 **1. Override-with-reasoning** *(externalization).* Covered in detail in the prior post. Every override carries a free-text reason; an override classifier routes the highest-signal corrections back into the retraining loop.
