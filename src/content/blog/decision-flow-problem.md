@@ -225,20 +225,20 @@ between decisions.
           <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Each quartering of cycle time doubles productivity and cuts costs by 20%</text>
           <!-- Cycle time bars (shrinking) -->
           <text x="58" y="75" text-anchor="end" fill="#334155" font-size="11">Weekly</text>
-          <rect x="65" y="63" width="500" height="22" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
-          <text x="315" y="78" text-anchor="middle" fill="#334155" font-size="11">Baseline: 20-30 decisions/day &middot; Cost: 100% &middot; Productivity: 1x</text>
+          <rect x="65" y="63" width="620" height="22" rx="4" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
+          <text x="375" y="78" text-anchor="middle" fill="#334155" font-size="11">Baseline: 20-30 decisions/day &middot; Cost: 100% &middot; Productivity: 1x</text>
           <text x="58" y="113" text-anchor="end" fill="#334155" font-size="11">Daily</text>
-          <rect x="65" y="101" width="375" height="22" rx="4" fill="#dbeafe" stroke="#3b82f6" stroke-width="0.75"/>
-          <text x="252" y="116" text-anchor="middle" fill="#1d4ed8" font-size="11">¼ cycle time &middot; Cost: 80% &middot; Productivity: 2x</text>
+          <rect x="65" y="101" width="490" height="22" rx="4" fill="#dbeafe" stroke="#3b82f6" stroke-width="0.75"/>
+          <text x="310" y="116" text-anchor="middle" fill="#1d4ed8" font-size="11">¼ cycle time &middot; Cost: 80% &middot; Productivity: 2x</text>
           <text x="58" y="151" text-anchor="end" fill="#334155" font-size="11">Hourly</text>
-          <rect x="65" y="139" width="280" height="22" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="0.75"/>
-          <text x="205" y="154" text-anchor="middle" fill="#6d28d9" font-size="11">¼ again &middot; Cost: 64% &middot; Productivity: 4x</text>
+          <rect x="65" y="139" width="390" height="22" rx="4" fill="#ede9fe" stroke="#7c3aed" stroke-width="0.75"/>
+          <text x="260" y="154" text-anchor="middle" fill="#6d28d9" font-size="11">¼ again &middot; Cost: 64% &middot; Productivity: 4x</text>
           <text x="58" y="189" text-anchor="end" fill="#334155" font-size="11">Minutes</text>
-          <rect x="65" y="177" width="210" height="22" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.75"/>
-          <text x="170" y="192" text-anchor="middle" fill="#b45309" font-size="11">¼ again &middot; Cost: 51% &middot; Productivity: 8x</text>
+          <rect x="65" y="177" width="305" height="22" rx="4" fill="#fef3c7" stroke="#f59e0b" stroke-width="0.75"/>
+          <text x="217" y="192" text-anchor="middle" fill="#b45309" font-size="11">¼ again &middot; Cost: 51% &middot; Productivity: 8x</text>
           <text x="58" y="227" text-anchor="end" fill="#334155" font-size="11">Seconds</text>
-          <rect x="65" y="215" width="155" height="22" rx="4" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
-          <text x="143" y="230" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">¼ again &middot; Cost: 41% &middot; Productivity: 16x</text>
+          <rect x="65" y="215" width="240" height="22" rx="4" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
+          <text x="185" y="230" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">¼ again &middot; Cost: 41% &middot; Productivity: 16x</text>
           <text x="350" y="262" text-anchor="middle" fill="#334155" font-size="11">Not 20% once. Twenty percent compounded across four quarterings of cycle time.</text>
         </svg>
 </div>

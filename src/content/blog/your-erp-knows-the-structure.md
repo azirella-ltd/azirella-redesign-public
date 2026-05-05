@@ -207,46 +207,46 @@ The breakthrough is capturing experiential knowledge **as a byproduct of normal 
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">OVERRIDE → KNOWLEDGE → AGENT TRAINING</text>
   <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">A pipeline, not a knowledge base. Each cycle, the substrate gets measurably smarter.</text>
   <!-- Stage 1: CAPTURE -->
-  <rect x="30" y="80" width="150" height="120" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
-  <text x="105" y="104" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">CAPTURE</text>
-  <line x1="50" y1="114" x2="160" y2="114" stroke="#3b82f6" stroke-width="0.5" opacity="0.5"/>
-  <text x="105" y="134" text-anchor="middle" fill="#334155" font-size="11">Override recorded</text>
-  <text x="105" y="148" text-anchor="middle" fill="#334155" font-size="11">with full context:</text>
-  <text x="105" y="166" text-anchor="middle" fill="#334155" font-size="11">recommendation,</text>
-  <text x="105" y="178" text-anchor="middle" fill="#334155" font-size="11">choice, reasoning,</text>
-  <text x="105" y="190" text-anchor="middle" fill="#334155" font-size="11">state, outcome.</text>
-  <line x1="184" y1="140" x2="208" y2="140" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#erp-flow-arrow)"/>
+  <rect x="30" y="80" width="145" height="120" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
+  <text x="103" y="104" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">CAPTURE</text>
+  <line x1="45" y1="114" x2="160" y2="114" stroke="#3b82f6" stroke-width="0.5" opacity="0.5"/>
+  <text x="103" y="134" text-anchor="middle" fill="#334155" font-size="11">Override recorded</text>
+  <text x="103" y="148" text-anchor="middle" fill="#334155" font-size="11">with full context:</text>
+  <text x="103" y="166" text-anchor="middle" fill="#334155" font-size="11">recommendation,</text>
+  <text x="103" y="178" text-anchor="middle" fill="#334155" font-size="11">choice, reasoning,</text>
+  <text x="103" y="190" text-anchor="middle" fill="#334155" font-size="11">state, outcome.</text>
+  <line x1="178" y1="140" x2="197" y2="140" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#erp-flow-arrow)"/>
   <!-- Stage 2: PATTERN DETECTION -->
-  <rect x="212" y="80" width="150" height="120" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
-  <text x="287" y="104" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">PATTERN DETECTION</text>
-  <line x1="232" y1="114" x2="342" y2="114" stroke="#7c3aed" stroke-width="0.5" opacity="0.5"/>
-  <text x="287" y="134" text-anchor="middle" fill="#334155" font-size="11">3+ similar overrides</text>
-  <text x="287" y="148" text-anchor="middle" fill="#334155" font-size="11">→ candidate entity.</text>
-  <text x="287" y="166" text-anchor="middle" fill="#334155" font-size="11">Recurrent behaviour</text>
-  <text x="287" y="178" text-anchor="middle" fill="#334155" font-size="11">across SKUs, lanes,</text>
-  <text x="287" y="190" text-anchor="middle" fill="#334155" font-size="11">or time of year.</text>
-  <line x1="366" y1="140" x2="390" y2="140" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#erp-flow-arrow)"/>
+  <rect x="200" y="80" width="145" height="120" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+  <text x="272" y="104" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">PATTERN DETECTION</text>
+  <line x1="215" y1="114" x2="330" y2="114" stroke="#7c3aed" stroke-width="0.5" opacity="0.5"/>
+  <text x="272" y="134" text-anchor="middle" fill="#334155" font-size="11">3+ similar overrides</text>
+  <text x="272" y="148" text-anchor="middle" fill="#334155" font-size="11">→ candidate entity.</text>
+  <text x="272" y="166" text-anchor="middle" fill="#334155" font-size="11">Recurrent behaviour</text>
+  <text x="272" y="178" text-anchor="middle" fill="#334155" font-size="11">across SKUs, lanes,</text>
+  <text x="272" y="190" text-anchor="middle" fill="#334155" font-size="11">or time of year.</text>
+  <line x1="348" y1="140" x2="367" y2="140" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#erp-flow-arrow)"/>
   <!-- Stage 3: CLASSIFY -->
-  <rect x="394" y="80" width="150" height="120" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
-  <text x="469" y="104" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">CLASSIFY</text>
-  <line x1="414" y1="114" x2="524" y2="114" stroke="#f59e0b" stroke-width="0.5" opacity="0.5"/>
-  <text x="469" y="134" text-anchor="middle" fill="#334155" font-size="11">GENUINE vs.</text>
-  <text x="469" y="148" text-anchor="middle" fill="#334155" font-size="11">COMPENSATING</text>
-  <text x="469" y="166" text-anchor="middle" fill="#334155" font-size="11">Causal AI on outcome</text>
-  <text x="469" y="178" text-anchor="middle" fill="#334155" font-size="11">history under matched</text>
-  <text x="469" y="190" text-anchor="middle" fill="#334155" font-size="11">conditions.</text>
-  <line x1="548" y1="140" x2="572" y2="140" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#erp-flow-arrow)"/>
+  <rect x="370" y="80" width="145" height="120" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <text x="442" y="104" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">CLASSIFY</text>
+  <line x1="385" y1="114" x2="500" y2="114" stroke="#f59e0b" stroke-width="0.5" opacity="0.5"/>
+  <text x="442" y="134" text-anchor="middle" fill="#334155" font-size="11">GENUINE vs.</text>
+  <text x="442" y="148" text-anchor="middle" fill="#334155" font-size="11">COMPENSATING</text>
+  <text x="442" y="166" text-anchor="middle" fill="#334155" font-size="11">Causal AI on outcome</text>
+  <text x="442" y="178" text-anchor="middle" fill="#334155" font-size="11">history under matched</text>
+  <text x="442" y="190" text-anchor="middle" fill="#334155" font-size="11">conditions.</text>
+  <line x1="518" y1="140" x2="537" y2="140" stroke="#7c3aed" stroke-width="1.5" marker-end="url(#erp-flow-arrow)"/>
   <!-- Stage 4: RL TRAINING -->
-  <rect x="576" y="80" width="150" height="120" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
-  <text x="651" y="104" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">RL TRAINING</text>
-  <line x1="596" y1="114" x2="706" y2="114" stroke="#22c55e" stroke-width="0.5" opacity="0.5"/>
-  <text x="651" y="134" text-anchor="middle" fill="#334155" font-size="11">State augmentation,</text>
-  <text x="651" y="148" text-anchor="middle" fill="#334155" font-size="11">reward shaping,</text>
-  <text x="651" y="166" text-anchor="middle" fill="#334155" font-size="11">conformal calibration,</text>
-  <text x="651" y="178" text-anchor="middle" fill="#334155" font-size="11">simulator modifiers</text>
-  <text x="651" y="190" text-anchor="middle" fill="#334155" font-size="11">in the digital twin.</text>
+  <rect x="540" y="80" width="145" height="120" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
+  <text x="612" y="104" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">RL TRAINING</text>
+  <line x1="555" y1="114" x2="670" y2="114" stroke="#22c55e" stroke-width="0.5" opacity="0.5"/>
+  <text x="612" y="134" text-anchor="middle" fill="#334155" font-size="11">State augmentation,</text>
+  <text x="612" y="148" text-anchor="middle" fill="#334155" font-size="11">reward shaping,</text>
+  <text x="612" y="166" text-anchor="middle" fill="#334155" font-size="11">conformal calibration,</text>
+  <text x="612" y="178" text-anchor="middle" fill="#334155" font-size="11">simulator modifiers</text>
+  <text x="612" y="190" text-anchor="middle" fill="#334155" font-size="11">in the digital twin.</text>
   <!-- Feedback loop -->
-  <path d="M 651 200 L 651 248 L 105 248 L 105 200" fill="none" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#erp-loop-arrow)"/>
+  <path d="M 612 200 L 612 248 L 103 248 L 103 200" fill="none" stroke="#22c55e" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#erp-loop-arrow)"/>
   <rect x="200" y="262" width="300" height="56" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <text x="350" y="284" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">Agent gets smarter with every cycle.</text>
   <text x="350" y="302" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Knowledge persists permanently.</text>
