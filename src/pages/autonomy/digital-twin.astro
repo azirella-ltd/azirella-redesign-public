@@ -57,44 +57,44 @@ import CTA from '../../components/sections/CTA.astro';
             <!-- Layer 1: Your Planning Rules (static) -->
             <rect x="40" y="20" width="720" height="80" rx="10" fill="rgba(59,130,246,0.06)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
             <text x="400" y="42" text-anchor="middle" fill="rgba(29,78,216,1)" font-size="11" font-weight="700">YOUR PLANNING RULES (DETERMINISTIC)</text>
-            <text x="400" y="60" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Reorder points &middot; Safety stocks &middot; Lot sizes &middot; MRP types &middot; Procurement types</text>
-            <text x="400" y="74" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="7.5">Imported from your ERP, per product, per site, exactly as configured today</text>
-            <text x="400" y="88" text-anchor="middle" fill="rgba(29,78,216,0.7)" font-size="7">STATIC during simulation</text>
+            <text x="400" y="60" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="11">Reorder points &middot; Safety stocks &middot; Lot sizes &middot; MRP types &middot; Procurement types</text>
+            <text x="400" y="74" text-anchor="middle" fill="rgba(71,85,105,0.75)" font-size="11">Imported from your ERP, per product, per site, exactly as configured today</text>
+            <text x="400" y="88" text-anchor="middle" fill="rgba(29,78,216,0.7)" font-size="11">STATIC during simulation</text>
 
             <!-- Arrow down: runs against -->
-            <text x="400" y="115" text-anchor="middle" fill="rgba(180,83,9,0.9)" font-size="8" font-weight="500">runs against</text>
+            <text x="400" y="115" text-anchor="middle" fill="rgba(180,83,9,0.9)" font-size="11" font-weight="500">runs against</text>
             <line x1="400" y1="120" x2="400" y2="140" stroke="rgba(212,160,23,0.6)" stroke-width="1.5" marker-end="url(#dt-arrow)"/>
 
             <!-- Layer 2: Stochastic Reality -->
             <rect x="40" y="144" width="720" height="90" rx="10" fill="rgba(212,160,23,0.06)" stroke="rgba(212,160,23,0.5)" stroke-width="1.5"/>
             <text x="400" y="166" text-anchor="middle" fill="rgba(180,83,9,1)" font-size="11" font-weight="700">STOCHASTIC REALITY</text>
-            <text x="400" y="182" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Customer demand &middot; Supplier lead times &middot; Inter-plant transfer times</text>
-            <text x="400" y="196" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Production yield &middot; Throughput rates &middot; Quality pass rates &middot; Machine availability &middot; Changeover times</text>
-            <text x="400" y="214" text-anchor="middle" fill="rgba(180,83,9,0.7)" font-size="7.5">Each variable randomized per entity in your network &middot; Distributions fitted from your historical data</text>
-            <text x="400" y="226" text-anchor="middle" fill="rgba(180,83,9,0.7)" font-size="7">STOCHASTIC, 50-100 Monte Carlo trials per training run</text>
+            <text x="400" y="182" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="11">Customer demand &middot; Supplier lead times &middot; Inter-plant transfer times</text>
+            <text x="400" y="196" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="11">Production yield &middot; Throughput rates &middot; Quality pass rates &middot; Machine availability &middot; Changeover times</text>
+            <text x="400" y="214" text-anchor="middle" fill="rgba(180,83,9,0.7)" font-size="11">Each variable randomized per entity in your network &middot; Distributions fitted from your historical data</text>
+            <text x="400" y="226" text-anchor="middle" fill="rgba(180,83,9,0.7)" font-size="11">STOCHASTIC, 50-100 Monte Carlo trials per training run</text>
 
             <!-- Arrow down: produces -->
-            <text x="400" y="250" text-anchor="middle" fill="rgba(180,83,9,0.9)" font-size="8" font-weight="500">produces</text>
+            <text x="400" y="250" text-anchor="middle" fill="rgba(180,83,9,0.9)" font-size="11" font-weight="500">produces</text>
             <line x1="400" y1="255" x2="400" y2="275" stroke="rgba(212,160,23,0.6)" stroke-width="1.5" marker-end="url(#dt-arrow)"/>
 
             <!-- Layer 3: Decisions + Outcomes -->
             <rect x="40" y="279" width="340" height="60" rx="10" fill="rgba(16,185,129,0.06)" stroke="rgba(16,185,129,0.5)" stroke-width="1.5"/>
-            <text x="210" y="301" text-anchor="middle" fill="rgba(4,120,87,1)" font-size="10" font-weight="700">DECISIONS</text>
-            <text x="210" y="316" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">PO creation &middot; ATP allocation</text>
-            <text x="210" y="329" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">MO release &middot; Inventory positioning</text>
+            <text x="210" y="301" text-anchor="middle" fill="rgba(4,120,87,1)" font-size="11" font-weight="700">DECISIONS</text>
+            <text x="210" y="316" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="11">PO creation &middot; ATP allocation</text>
+            <text x="210" y="329" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="11">MO release &middot; Inventory positioning</text>
 
             <rect x="420" y="279" width="340" height="60" rx="10" fill="rgba(124,58,237,0.06)" stroke="rgba(124,58,237,0.5)" stroke-width="1.5"/>
-            <text x="590" y="301" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="10" font-weight="700">OUTCOMES</text>
-            <text x="590" y="316" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">OTIF &middot; Fill rate &middot; Cycle time</text>
-            <text x="590" y="329" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="8">Stockouts &middot; Excess &middot; Cost</text>
+            <text x="590" y="301" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="11" font-weight="700">OUTCOMES</text>
+            <text x="590" y="316" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="11">OTIF &middot; Fill rate &middot; Cycle time</text>
+            <text x="590" y="329" text-anchor="middle" fill="rgba(71,85,105,0.85)" font-size="11">Stockouts &middot; Excess &middot; Cost</text>
 
             <!-- Arrow down: observed by -->
-            <text x="400" y="355" text-anchor="middle" fill="rgba(109,40,217,0.9)" font-size="8" font-weight="500">observed by</text>
+            <text x="400" y="355" text-anchor="middle" fill="rgba(109,40,217,0.9)" font-size="11" font-weight="500">observed by</text>
             <line x1="400" y1="360" x2="400" y2="378" stroke="rgba(124,58,237,0.6)" stroke-width="1.5" marker-end="url(#dt-arrow-purple)"/>
 
             <!-- Layer 4: AI Agents learn -->
             <rect x="150" y="382" width="500" height="30" rx="8" fill="rgba(124,58,237,0.08)" stroke="rgba(124,58,237,0.4)" stroke-width="1"/>
-            <text x="400" y="401" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="9" font-weight="600">AI AGENTS LEARN WHERE YOUR CURRENT HEURISTICS FAIL</text>
+            <text x="400" y="401" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="11" font-weight="600">AI AGENTS LEARN WHERE YOUR CURRENT HEURISTICS FAIL</text>
           </svg>
         </div>
       </div>

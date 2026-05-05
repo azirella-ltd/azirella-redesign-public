@@ -61,6 +61,49 @@ content tree replacing the hand-coded `src/pages/learn/*.astro` pages):
 Never define a collection without populating it — the warning is loud, gets
 ignored, and masks real misconfigurations.
 
+## Diagram Standards
+
+Inline SVG diagrams across the site (blog posts, learn pages, platform pages) follow these rules. They exist because the light-theme migration left dark-mode SVGs unreadable on white, and a later shrink-the-wrapper round dropped text below 9pt. Keeping the rules in one place stops the drift.
+
+**Font-size: ≥ 11 in viewBox units.** Renders at ≈9pt against the prose width. Below 11 is illegible at normal viewing distance — no captions or footnotes at 7–10.
+
+**Text fill: `#334155` (slate-700) or darker.** Never `#475569` (slate-600) or lighter for any `<text>` fill. Body, captions, sub-headings, footnotes — all the same dark slate. Muted greys read on dark backdrops; on white they fade out.
+
+**Wrapper for figures:**
+
+```html
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+  <svg viewBox="0 0 700 N" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+    ...
+  </svg>
+  <p class="text-center text-sm italic text-gray-500 mt-2">Optional attribution caption.</p>
+</div>
+```
+
+- viewBox: `700` units wide is the established convention; height varies.
+- Do **not** add `max-w-*` to the wrapper — full prose width keeps text legible.
+- Do **not** add blank lines inside the `<div>` wrapper — per CommonMark, a blank line ends a block-level HTML element, and Astro's parser will then re-parse the SVG markup as Markdown text. (Was the bug behind empty white boxes on first deploy of the Tacit Knowledge / Your ERP diagrams.)
+- Plain `.md` content collection files (no MDX) — inline SVG only, no Astro components.
+
+**Palette (use these exact hex values):**
+
+- Backdrop rect: fill `#f8fafc` / stroke `#cbd5e1`
+- Body text: `#334155`
+- Blue: text `#1d4ed8` / fill `#dbeafe` / stroke `#3b82f6`
+- Purple: text `#6d28d9` / fill `#ede9fe` / stroke `#7c3aed`
+- Green: text `#15803d` / fill `#dcfce7` / stroke `#22c55e`
+- Amber: text `#b45309` / fill `#fef3c7` / stroke `#f59e0b`
+- Red: text `#b91c1c` / fill `#fee2e2` / stroke `#ef4444`
+- Slate-muted baseline ("third-party / Company A / 100% bar"): fill `#f1f5f9` / stroke `#cbd5e1` / text `#334155`
+
+**Round corners:** `rx="6"` chips · `rx="8"` cells · `rx="12"` outer frames.
+
+**Pre-merge audit (zero hits in your changed files):**
+
+```bash
+grep -rIE 'font-size="([0-9]|10)(\.[0-9]+)?"|fill="#475569"' src/ | head
+```
+
 ## Development Commands
 
 ```bash

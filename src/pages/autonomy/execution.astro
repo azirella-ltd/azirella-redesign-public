@@ -65,7 +65,7 @@ import CTA from '../../components/sections/CTA.astro';
           <!-- Customer Order node -->
           <rect x="20" y="60" width="120" height="60" rx="8" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.5)" stroke-width="1.5"/>
           <text x="80" y="85" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">Customer</text>
-          <text x="80" y="102" text-anchor="middle" fill="#475569" font-size="11">Order</text>
+          <text x="80" y="102" text-anchor="middle" fill="#334155" font-size="11">Order</text>
 
           <!-- Arrow from order to tiers -->
           <line x1="140" y1="90" x2="190" y2="90" stroke="rgba(124,58,237,0.7)" stroke-width="1.5" marker-end="url(#atp-arrow)"/>
@@ -78,7 +78,7 @@ import CTA from '../../components/sections/CTA.astro';
           <!-- Priority Tiers -->
           <rect x="200" y="25" width="260" height="30" rx="4" fill="rgba(174,127,46,0.55)" stroke="rgba(174,127,46,0.7)" stroke-width="1"/>
           <text x="210" y="44" fill="#b45309" font-size="11" font-weight="600">Tier 1 - Strategic</text>
-          <text x="450" y="44" text-anchor="end" fill="#b45309" font-size="10">Highest</text>
+          <text x="450" y="44" text-anchor="end" fill="#b45309" font-size="11">Highest</text>
 
           <rect x="200" y="60" width="260" height="30" rx="4" fill="rgba(59,130,246,0.15)" stroke="rgba(59,130,246,0.4)" stroke-width="1"/>
           <text x="210" y="79" fill="rgba(59,130,246,0.9)" font-size="11" font-weight="600">Tier 2 - Key Accounts</text>
@@ -88,10 +88,10 @@ import CTA from '../../components/sections/CTA.astro';
 
           <rect x="200" y="130" width="260" height="30" rx="4" fill="rgba(107,114,128,0.15)" stroke="rgba(107,114,128,0.4)" stroke-width="1"/>
           <text x="210" y="149" fill="#334155" font-size="11" font-weight="600">Tier 4 - Spot</text>
-          <text x="450" y="149" text-anchor="end" fill="#334155" font-size="10">Lowest</text>
+          <text x="450" y="149" text-anchor="end" fill="#334155" font-size="11">Lowest</text>
 
           <!-- Consumption sequence annotation -->
-          <text x="330" y="175" text-anchor="middle" fill="#475569" font-size="9" font-style="italic">Own tier first, then bottom-up from lowest</text>
+          <text x="330" y="175" text-anchor="middle" fill="#334155" font-size="11" font-style="italic">Own tier first, then bottom-up from lowest</text>
 
           <!-- Arrow from tiers to result -->
           <line x1="460" y1="90" x2="510" y2="90" stroke="rgba(124,58,237,0.7)" stroke-width="1.5" marker-end="url(#atp-arrow)"/>
@@ -99,10 +99,10 @@ import CTA from '../../components/sections/CTA.astro';
           <!-- Allocation Result node -->
           <rect x="520" y="50" width="155" height="70" rx="8" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.4)" stroke-width="1.5"/>
           <text x="597" y="77" text-anchor="middle" fill="#0F172A" font-size="12" font-weight="600">Allocation</text>
-          <text x="597" y="94" text-anchor="middle" fill="#475569" font-size="11">Result</text>
+          <text x="597" y="94" text-anchor="middle" fill="#334155" font-size="11">Result</text>
           <!-- <10ms badge -->
           <rect x="567" y="100" width="60" height="18" rx="9" fill="rgba(16,185,129,0.25)" stroke="rgba(16,185,129,0.5)" stroke-width="1"/>
-          <text x="597" y="113" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="10" font-weight="700">&lt;10ms</text>
+          <text x="597" y="113" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="11" font-weight="700">&lt;10ms</text>
         </svg>
       </div>
 
@@ -186,40 +186,40 @@ import CTA from '../../components/sections/CTA.astro';
 
           <!-- Node 1: Created -->
           <polygon points="55,15 85,30 85,60 55,75 25,60 25,30" fill="rgba(174,127,46,0.45)" stroke="rgba(174,127,46,0.75)" stroke-width="1.5"/>
-          <text x="55" y="48" text-anchor="middle" fill="#b45309" font-size="9" font-weight="700">Created</text>
+          <text x="55" y="48" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">Created</text>
 
           <line x1="88" y1="45" x2="130" y2="45" stroke="rgba(174,127,46,0.7)" stroke-width="1.5" marker-end="url(#order-arrow)"/>
 
           <!-- Node 2: Allocated -->
           <polygon points="170,15 200,30 200,60 170,75 140,60 140,30" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.6)" stroke-width="1.5"/>
-          <text x="170" y="48" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="9" font-weight="700">Allocated</text>
+          <text x="170" y="48" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="11" font-weight="700">Allocated</text>
 
           <line x1="203" y1="45" x2="245" y2="45" stroke="rgba(174,127,46,0.7)" stroke-width="1.5" marker-end="url(#order-arrow)"/>
 
           <!-- Node 3: Picked -->
           <polygon points="285,15 315,30 315,60 285,75 255,60 255,30" fill="rgba(124,58,237,0.14)" stroke="rgba(124,58,237,0.7)" stroke-width="1.5"/>
-          <text x="285" y="48" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="9" font-weight="700">Picked</text>
+          <text x="285" y="48" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="11" font-weight="700">Picked</text>
 
           <line x1="318" y1="45" x2="360" y2="45" stroke="rgba(174,127,46,0.7)" stroke-width="1.5" marker-end="url(#order-arrow)"/>
 
           <!-- Node 4: Packed -->
           <polygon points="400,15 430,30 430,60 400,75 370,60 370,30" fill="rgba(124,58,237,0.14)" stroke="rgba(124,58,237,0.7)" stroke-width="1.5"/>
-          <text x="400" y="48" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="9" font-weight="700">Packed</text>
+          <text x="400" y="48" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="11" font-weight="700">Packed</text>
 
           <line x1="433" y1="45" x2="475" y2="45" stroke="rgba(174,127,46,0.7)" stroke-width="1.5" marker-end="url(#order-arrow)"/>
 
           <!-- Node 5: Shipped -->
           <polygon points="515,15 545,30 545,60 515,75 485,60 485,30" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.6)" stroke-width="1.5"/>
-          <text x="515" y="48" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="9" font-weight="700">Shipped</text>
+          <text x="515" y="48" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="11" font-weight="700">Shipped</text>
 
           <line x1="548" y1="45" x2="590" y2="45" stroke="rgba(174,127,46,0.7)" stroke-width="1.5" marker-end="url(#order-arrow)"/>
 
           <!-- Node 6: Delivered -->
           <polygon points="630,15 660,30 660,60 630,75 600,60 600,30" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.6)" stroke-width="1.5"/>
-          <text x="630" y="48" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="9" font-weight="700">Delivered</text>
+          <text x="630" y="48" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="11" font-weight="700">Delivered</text>
 
           <!-- Labels -->
-          <text x="370" y="95" text-anchor="middle" fill="#475569" font-size="9" font-style="italic">Order Lifecycle, hexagonal stages from creation to delivery</text>
+          <text x="370" y="95" text-anchor="middle" fill="#334155" font-size="11" font-style="italic">Order Lifecycle, hexagonal stages from creation to delivery</text>
         </svg>
       </div>
 
@@ -251,62 +251,62 @@ import CTA from '../../components/sections/CTA.astro';
           <!-- Hexagon function for each node -->
           <!-- Node 1: ATP (gold) -->
           <polygon points="57,20 87,35 87,65 57,80 27,65 27,35" fill="rgba(174,127,46,0.45)" stroke="rgba(174,127,46,0.75)" stroke-width="1.5"/>
-          <text x="57" y="53" text-anchor="middle" fill="#b45309" font-size="10" font-weight="700">ATP</text>
+          <text x="57" y="53" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">ATP</text>
 
           <!-- Arrow 1-2 -->
           <line x1="90" y1="50" x2="125" y2="50" stroke="rgba(124,58,237,0.6)" stroke-width="1.5" marker-end="url(#lifecycle-arrow)"/>
 
           <!-- Node 2: CTP (blue) -->
           <polygon points="162,20 192,35 192,65 162,80 132,65 132,35" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.6)" stroke-width="1.5"/>
-          <text x="162" y="53" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="10" font-weight="700">CTP</text>
+          <text x="162" y="53" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="11" font-weight="700">CTP</text>
 
           <!-- Arrow 2-3 -->
           <line x1="195" y1="50" x2="230" y2="50" stroke="rgba(124,58,237,0.6)" stroke-width="1.5" marker-end="url(#lifecycle-arrow)"/>
 
           <!-- Node 3: Order Mgmt (purple) -->
           <polygon points="272,20 302,35 302,65 272,80 242,65 242,35" fill="rgba(124,58,237,0.14)" stroke="rgba(124,58,237,0.7)" stroke-width="1.5"/>
-          <text x="272" y="48" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="9" font-weight="700">Order</text>
-          <text x="272" y="60" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="9" font-weight="700">Mgmt</text>
+          <text x="272" y="48" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="11" font-weight="700">Order</text>
+          <text x="272" y="60" text-anchor="middle" fill="rgba(109,40,217,1)" font-size="11" font-weight="700">Mgmt</text>
 
           <!-- Arrow 3-4 -->
           <line x1="305" y1="50" x2="340" y2="50" stroke="rgba(124,58,237,0.6)" stroke-width="1.5" marker-end="url(#lifecycle-arrow)"/>
 
           <!-- Node 4: MO Exec (green) -->
           <polygon points="382,20 412,35 412,65 382,80 352,65 352,35" fill="rgba(16,185,129,0.12)" stroke="rgba(16,185,129,0.6)" stroke-width="1.5"/>
-          <text x="382" y="48" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="9" font-weight="700">MO</text>
-          <text x="382" y="60" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="9" font-weight="700">Exec</text>
+          <text x="382" y="48" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="11" font-weight="700">MO</text>
+          <text x="382" y="60" text-anchor="middle" fill="rgba(16,185,129,1)" font-size="11" font-weight="700">Exec</text>
 
           <!-- Arrow 4-5 -->
           <line x1="415" y1="50" x2="450" y2="50" stroke="rgba(124,58,237,0.6)" stroke-width="1.5" marker-end="url(#lifecycle-arrow)"/>
 
           <!-- Node 5: TO Exec (blue) -->
           <polygon points="492,20 522,35 522,65 492,80 462,65 462,35" fill="rgba(59,130,246,0.12)" stroke="rgba(59,130,246,0.6)" stroke-width="1.5"/>
-          <text x="492" y="48" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="9" font-weight="700">TO</text>
-          <text x="492" y="60" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="9" font-weight="700">Exec</text>
+          <text x="492" y="48" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="11" font-weight="700">TO</text>
+          <text x="492" y="60" text-anchor="middle" fill="rgba(59,130,246,1)" font-size="11" font-weight="700">Exec</text>
 
           <!-- Arrow 5-6 -->
           <line x1="525" y1="50" x2="560" y2="50" stroke="rgba(124,58,237,0.6)" stroke-width="1.5" marker-end="url(#lifecycle-arrow)"/>
 
           <!-- Node 6: Quality (red) -->
           <polygon points="602,20 632,35 632,65 602,80 572,65 572,35" fill="rgba(239,68,68,0.12)" stroke="rgba(239,68,68,0.6)" stroke-width="1.5"/>
-          <text x="602" y="53" text-anchor="middle" fill="rgba(239,68,68,1)" font-size="9" font-weight="700">Quality</text>
+          <text x="602" y="53" text-anchor="middle" fill="rgba(239,68,68,1)" font-size="11" font-weight="700">Quality</text>
 
           <!-- Arrow 6-7 -->
           <line x1="635" y1="50" x2="670" y2="50" stroke="rgba(124,58,237,0.6)" stroke-width="1.5" marker-end="url(#lifecycle-arrow)"/>
 
           <!-- Node 7: Maintenance (gold) -->
           <polygon points="712,20 742,35 742,65 712,80 682,65 682,35" fill="rgba(174,127,46,0.45)" stroke="rgba(174,127,46,0.75)" stroke-width="1.5"/>
-          <text x="712" y="48" text-anchor="middle" fill="#b45309" font-size="8" font-weight="700">Maint-</text>
-          <text x="712" y="59" text-anchor="middle" fill="#b45309" font-size="8" font-weight="700">enance</text>
+          <text x="712" y="48" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">Maint-</text>
+          <text x="712" y="59" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">enance</text>
 
           <!-- Labels below hexagons -->
-          <text x="57" y="100" text-anchor="middle" fill="#334155" font-size="8">Promising</text>
-          <text x="162" y="100" text-anchor="middle" fill="#334155" font-size="8">Feasibility</text>
-          <text x="272" y="100" text-anchor="middle" fill="#334155" font-size="8">Lifecycle</text>
-          <text x="382" y="100" text-anchor="middle" fill="#334155" font-size="8">Shop Floor</text>
-          <text x="492" y="100" text-anchor="middle" fill="#334155" font-size="8">Logistics</text>
-          <text x="602" y="100" text-anchor="middle" fill="#334155" font-size="8">Disposition</text>
-          <text x="712" y="100" text-anchor="middle" fill="#334155" font-size="8">Scheduling</text>
+          <text x="57" y="100" text-anchor="middle" fill="#334155" font-size="11">Promising</text>
+          <text x="162" y="100" text-anchor="middle" fill="#334155" font-size="11">Feasibility</text>
+          <text x="272" y="100" text-anchor="middle" fill="#334155" font-size="11">Lifecycle</text>
+          <text x="382" y="100" text-anchor="middle" fill="#334155" font-size="11">Shop Floor</text>
+          <text x="492" y="100" text-anchor="middle" fill="#334155" font-size="11">Logistics</text>
+          <text x="602" y="100" text-anchor="middle" fill="#334155" font-size="11">Disposition</text>
+          <text x="712" y="100" text-anchor="middle" fill="#334155" font-size="11">Scheduling</text>
         </svg>
       </div>
     </div>

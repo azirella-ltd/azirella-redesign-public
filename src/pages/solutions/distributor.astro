@@ -62,23 +62,23 @@ import CTA from '../../components/sections/CTA.astro';
           <svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Multi-echelon network topology diagram">
             <style>
               .node-label { font-family: system-ui, sans-serif; fill: #0F172A; text-anchor: middle; }
-              .zone-label { font-family: system-ui, sans-serif; fill: #475569; text-anchor: middle; font-size: 9px; }
+              .zone-label { font-family: system-ui, sans-serif; fill: #334155; text-anchor: middle; font-size: 9px; }
               .diagram-label { font-family: system-ui, sans-serif; fill: #b45309; text-anchor: middle; font-size: 11px; }
             </style>
 
             <!-- Central DC -->
             <circle cx="350" cy="40" r="22" fill="rgba(124,58,237,0.35)" stroke="rgba(109,40,217,0.85)" stroke-width="2"/>
-            <text x="350" y="44" class="node-label" font-size="10">Central DC</text>
+            <text x="350" y="44" class="node-label" font-size="11">Central DC</text>
 
             <!-- Regional DCs -->
             <circle cx="150" cy="120" r="18" fill="rgba(59,130,246,0.2)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
-            <text x="150" y="124" class="node-label" font-size="9">Regional West</text>
+            <text x="150" y="124" class="node-label" font-size="11">Regional West</text>
 
             <circle cx="350" cy="120" r="18" fill="rgba(59,130,246,0.2)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
-            <text x="350" y="124" class="node-label" font-size="9">Regional Central</text>
+            <text x="350" y="124" class="node-label" font-size="11">Regional Central</text>
 
             <circle cx="550" cy="120" r="18" fill="rgba(59,130,246,0.2)" stroke="rgba(59,130,246,0.7)" stroke-width="1.5"/>
-            <text x="550" y="124" class="node-label" font-size="9">Regional East</text>
+            <text x="550" y="124" class="node-label" font-size="11">Regional East</text>
 
             <!-- Inventory flow lines (gold, Central to Regional) -->
             <line x1="335" y1="58" x2="165" y2="105" stroke="rgba(174,127,46,0.75)" stroke-width="1.5"/>
@@ -135,7 +135,7 @@ import CTA from '../../components/sections/CTA.astro';
             <style>
               .rb-label { font-family: system-ui, sans-serif; fill: #0F172A; text-anchor: middle; font-size: 13px; font-weight: 600; }
               .rb-stat { font-family: system-ui, sans-serif; text-anchor: middle; font-size: 11px; }
-              .rb-factor { font-family: system-ui, sans-serif; fill: #475569; text-anchor: middle; font-size: 9px; }
+              .rb-factor { font-family: system-ui, sans-serif; fill: #334155; text-anchor: middle; font-size: 9px; }
               .rb-arrow-label { font-family: system-ui, sans-serif; fill: #b45309; text-anchor: middle; font-size: 11px; font-weight: 500; }
             </style>
 
@@ -204,8 +204,8 @@ import CTA from '../../components/sections/CTA.astro';
           <svg viewBox="0 0 700 180" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Traditional vs dynamic buffer replenishment diagram">
             <style>
               .rep-title { font-family: system-ui, sans-serif; text-anchor: middle; font-size: 13px; font-weight: 600; }
-              .rep-label { font-family: system-ui, sans-serif; fill: #475569; font-size: 9px; }
-              .rep-label-center { font-family: system-ui, sans-serif; fill: #475569; text-anchor: middle; font-size: 9px; }
+              .rep-label { font-family: system-ui, sans-serif; fill: #334155; font-size: 9px; }
+              .rep-label-center { font-family: system-ui, sans-serif; fill: #334155; text-anchor: middle; font-size: 9px; }
             </style>
 
             <!-- Divider -->
@@ -217,12 +217,12 @@ import CTA from '../../components/sections/CTA.astro';
             <!-- Axes -->
             <line x1="40" y1="140" x2="330" y2="140" stroke="rgba(15,23,42,0.22)" stroke-width="1"/>
             <line x1="40" y1="40" x2="40" y2="140" stroke="rgba(15,23,42,0.22)" stroke-width="1"/>
-            <text x="35" y="38" class="rep-label" text-anchor="end" fill="#475569">Qty</text>
+            <text x="35" y="38" class="rep-label" text-anchor="end" fill="#334155">Qty</text>
             <text x="330" y="153" class="rep-label-center">Time</text>
 
             <!-- Fixed reorder point line -->
             <line x1="40" y1="95" x2="330" y2="95" stroke="rgba(174,127,46,0.65)" stroke-width="1" stroke-dasharray="6,3"/>
-            <text x="335" y="98" class="rep-label" fill="#b45309" text-anchor="start" font-size="8">Reorder Point</text>
+            <text x="335" y="98" class="rep-label" fill="#b45309" text-anchor="start" font-size="11">Reorder Point</text>
 
             <!-- Sawtooth pattern hitting stockout -->
             <polyline points="40,50 90,95 90,55 140,95 140,60 190,105 190,50 240,110 240,65 280,140 280,55 330,100"
@@ -233,7 +233,7 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="260" y="158" class="rep-label-center" fill="rgba(239,68,68,0.9)">Stockout</text>
 
             <!-- Zero line label -->
-            <text x="35" y="143" class="rep-label" text-anchor="end" fill="#475569">0</text>
+            <text x="35" y="143" class="rep-label" text-anchor="end" fill="#334155">0</text>
 
             <!-- RIGHT: Dynamic Buffer -->
             <text x="530" y="22" class="rep-title" fill="#0F172A">Dynamic Buffer</text>
@@ -241,13 +241,13 @@ import CTA from '../../components/sections/CTA.astro';
             <!-- Axes -->
             <line x1="400" y1="140" x2="680" y2="140" stroke="rgba(15,23,42,0.22)" stroke-width="1"/>
             <line x1="400" y1="40" x2="400" y2="140" stroke="rgba(15,23,42,0.22)" stroke-width="1"/>
-            <text x="395" y="38" class="rep-label" text-anchor="end" fill="#475569">Qty</text>
+            <text x="395" y="38" class="rep-label" text-anchor="end" fill="#334155">Qty</text>
             <text x="680" y="153" class="rep-label-center">Time</text>
 
             <!-- Adaptive buffer line (moves with demand) -->
             <polyline points="400,95 440,90 480,85 520,92 560,80 600,88 640,82 680,86"
               fill="none" stroke="rgba(16,185,129,0.5)" stroke-width="1.5" stroke-dasharray="6,3"/>
-            <text x="685" y="85" class="rep-label" fill="rgba(16,185,129,0.9)" text-anchor="start" font-size="8">Buffer</text>
+            <text x="685" y="85" class="rep-label" fill="rgba(16,185,129,0.9)" text-anchor="start" font-size="11">Buffer</text>
 
             <!-- Inventory pattern stays above zero -->
             <polyline points="400,50 440,85 440,52 480,80 480,48 520,88 520,55 560,75 560,45 600,82 600,50 640,78 640,48 680,80"
@@ -258,7 +258,7 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="540" y="158" class="rep-label-center" fill="rgba(16,185,129,0.9)">No stockouts - buffer adapts to demand</text>
 
             <!-- Zero line label -->
-            <text x="395" y="143" class="rep-label" text-anchor="end" fill="#475569">0</text>
+            <text x="395" y="143" class="rep-label" text-anchor="end" fill="#334155">0</text>
           </svg>
         </div>
       </div>

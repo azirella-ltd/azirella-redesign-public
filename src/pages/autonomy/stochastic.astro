@@ -62,7 +62,7 @@ import CTA from '../../components/sections/CTA.astro';
           <!-- Origin point -->
           <circle cx="60" cy="150" r="8" fill="#d4a017" opacity="0.2" stroke="#d4a017" stroke-width="2"/>
           <circle cx="60" cy="150" r="3" fill="#d4a017"/>
-          <text x="60" y="180" text-anchor="middle" fill="#475569" font-size="11" font-family="system-ui">Demand Signal</text>
+          <text x="60" y="180" text-anchor="middle" fill="#334155" font-size="11" font-family="system-ui">Demand Signal</text>
 
           <!-- Fan-out paths, varying opacity for probability density -->
           <path d="M68 150 Q200 150 400 30" stroke="#d4a017" stroke-width="1" opacity="0.12"/>
@@ -117,14 +117,14 @@ import CTA from '../../components/sections/CTA.astro';
 
           <!-- P10 / P50 / P90 markers -->
           <line x1="515" y1="79" x2="760" y2="79" stroke="#dc2626" stroke-width="1" stroke-dasharray="4 3"/>
-          <text x="765" y="83" fill="#dc2626" font-size="10" font-family="system-ui">P10</text>
+          <text x="765" y="83" fill="#dc2626" font-size="11" font-family="system-ui">P10</text>
           <line x1="515" y1="155" x2="760" y2="155" stroke="#059669" stroke-width="1.5" stroke-dasharray="4 3"/>
-          <text x="765" y="159" fill="#059669" font-size="10" font-family="system-ui">P50</text>
+          <text x="765" y="159" fill="#059669" font-size="11" font-family="system-ui">P50</text>
           <line x1="515" y1="230" x2="760" y2="230" stroke="#dc2626" stroke-width="1" stroke-dasharray="4 3"/>
-          <text x="765" y="234" fill="#dc2626" font-size="10" font-family="system-ui">P90</text>
+          <text x="765" y="234" fill="#dc2626" font-size="11" font-family="system-ui">P90</text>
 
           <!-- Labels -->
-          <text x="240" y="20" text-anchor="middle" fill="#475569" font-size="10" font-family="system-ui">1,000+ Scenarios</text>
+          <text x="240" y="20" text-anchor="middle" fill="#334155" font-size="11" font-family="system-ui">1,000+ Scenarios</text>
           <text x="650" y="20" text-anchor="middle" fill="#0F172A" font-size="11" font-weight="500" font-family="system-ui">Outcome Distribution</text>
         </svg>
       </div>
@@ -211,39 +211,39 @@ import CTA from '../../components/sections/CTA.astro';
             <rect x="40" y="60" width="720" height="8" rx="4" fill="url(#spectrumGrad)"/>
 
             <!-- Simple label -->
-            <text x="40" y="100" fill="#475569" font-size="11" font-family="system-ui">Simple</text>
+            <text x="40" y="100" fill="#334155" font-size="11" font-family="system-ui">Simple</text>
             <!-- Complex label -->
-            <text x="760" y="100" text-anchor="end" fill="#475569" font-size="11" font-family="system-ui">Complex</text>
+            <text x="760" y="100" text-anchor="end" fill="#334155" font-size="11" font-family="system-ui">Complex</text>
 
             <!-- Normal -->
             <circle cx="80" cy="64" r="5" fill="#d4a017" opacity="0.9"/>
             <path d="M64 44 Q72 20 80 44 Q88 20 96 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
-            <text x="80" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Normal</text>
+            <text x="80" y="30" text-anchor="middle" fill="#0F172A" font-size="11" font-family="system-ui">Normal</text>
 
             <!-- Lognormal -->
             <circle cx="195" cy="64" r="5" fill="#d4a017" opacity="0.8"/>
             <path d="M179 44 Q185 22 192 36 Q199 44 211 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
-            <text x="195" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Lognormal</text>
+            <text x="195" y="30" text-anchor="middle" fill="#0F172A" font-size="11" font-family="system-ui">Lognormal</text>
 
             <!-- Gamma -->
             <circle cx="310" cy="64" r="5" fill="#d4a017" opacity="0.7"/>
             <path d="M294 44 Q300 24 308 36 Q316 44 326 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
-            <text x="310" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Gamma</text>
+            <text x="310" y="30" text-anchor="middle" fill="#0F172A" font-size="11" font-family="system-ui">Gamma</text>
 
             <!-- Weibull -->
             <circle cx="425" cy="64" r="5" fill="#d4a017" opacity="0.6"/>
             <path d="M409 44 Q415 28 422 36 Q429 42 441 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
-            <text x="425" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Weibull</text>
+            <text x="425" y="30" text-anchor="middle" fill="#0F172A" font-size="11" font-family="system-ui">Weibull</text>
 
             <!-- Beta -->
             <circle cx="540" cy="64" r="5" fill="#d4a017" opacity="0.5"/>
             <path d="M524 44 Q530 28 540 24 Q550 28 556 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
-            <text x="540" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Beta</text>
+            <text x="540" y="30" text-anchor="middle" fill="#0F172A" font-size="11" font-family="system-ui">Beta</text>
 
             <!-- Mixture -->
             <circle cx="650" cy="64" r="5" fill="#d4a017" opacity="0.4"/>
             <path d="M634 44 Q640 30 646 38 Q650 44 654 38 Q660 30 666 44" stroke="#d4a017" stroke-width="1.5" fill="none" opacity="0.85"/>
-            <text x="650" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Mixture</text>
+            <text x="650" y="30" text-anchor="middle" fill="#0F172A" font-size="11" font-family="system-ui">Mixture</text>
 
             <!-- Empirical -->
             <circle cx="740" cy="64" r="5" fill="#d4a017" opacity="0.35"/>
@@ -252,7 +252,7 @@ import CTA from '../../components/sections/CTA.astro';
             <rect x="738" y="36" width="4" height="8" fill="#d4a017" opacity="0.6"/>
             <rect x="743" y="34" width="4" height="10" fill="#d4a017" opacity="0.65"/>
             <rect x="748" y="38" width="4" height="6" fill="#d4a017" opacity="0.55"/>
-            <text x="740" y="30" text-anchor="middle" fill="#0F172A" font-size="10" font-family="system-ui">Empirical</text>
+            <text x="740" y="30" text-anchor="middle" fill="#0F172A" font-size="11" font-family="system-ui">Empirical</text>
           </svg>
         </div>
 
