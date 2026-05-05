@@ -19,7 +19,7 @@ Replace "physics" with "structure" and "plant" with "planner," and you have the 
 
 Every planning system ever built — MRP, APS, IBP, the latest AI-native platforms — captures structural knowledge: BOMs, lead times, safety stocks, reorder points, capacity constraints. This is van Schalkwyk's Layer 1. It's necessary. It's not remotely sufficient.
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="480" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">VAN SCHALKWYK'S 3-LAYER STACK, MAPPED TO SUPPLY CHAIN PLANNING</text>
@@ -102,7 +102,7 @@ Here is the part that should alarm every supply chain leader:
 
 **No planning system has ever even recorded whether a planner changed a number, let alone why.**
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">THE VANISHING OVERRIDE</text>
@@ -193,7 +193,7 @@ The breakthrough is not building a documentation system for planner knowledge. I
 
 The breakthrough is capturing experiential knowledge **as a byproduct of normal work**.
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <defs>
     <marker id="erp-flow-arrow" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
@@ -266,7 +266,7 @@ Do this systematically across every override, every coaching signal, every direc
 
 Alicke draws a critical distinction that van Schalkwyk's framework also implies. Not all experiential knowledge is equal:
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="420" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">GENUINE vs COMPENSATING</text>

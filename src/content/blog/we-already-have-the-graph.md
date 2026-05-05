@@ -27,7 +27,7 @@ Autonomy starts from the other direction. The canonical supply-chain DAG — sit
 
 So the problem inverts. We don't need to *build* the graph. We need to *derive which relationships in it are dangerous*.
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
     <rect width="700" height="360" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
     <text x="350" y="26" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">THE TWO STACKS, INVERTED</text>
@@ -129,7 +129,7 @@ Building a graph from text means leaning on LLMs and named-entity recognition fo
 
 Starting from canonical state means classical graph algorithms — shortest path, betweenness, min-cut, k-edge-connectivity, topological cascade order, time-respecting paths — are the right *first* extractor. They're deterministic, explainable, training-free. They produce typed risk predicates over a graph whose entities you already know exist.
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
     <rect width="700" height="360" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
     <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">THE 4-LAYER EXTRACTOR STACK</text>
@@ -211,7 +211,7 @@ Every Risk Engine edge carries enough provenance to answer six questions:
 
 Implementation is JSONB on the risk-edge row, not a separate triple store, but the field shape is PROV-O-aligned so we can export RDF when consumers ask. This is what lets a regulated customer treat the engine as evidence in a SOC II audit, and it's what a third-party platform structurally cannot offer at the same fidelity — because it doesn't own the underlying graph.
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
     <rect width="700" height="320" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
     <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">SIX QUESTIONS, ONE PROVENANCE BLOCK</text>
@@ -311,7 +311,7 @@ What changes is the *action* side. Instead of a dashboard your planners watch, y
   </div>
 </div>
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
     <rect width="700" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
     <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">ONE RISK EDGE, FOUR NARRATIONS</text>

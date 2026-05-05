@@ -21,7 +21,7 @@ Berkeley's California Management Review published *[Tacit Knowledge Is Your Next
 
 This is not a metaphor. There is forty-year-old reinforcement-learning mathematics that says exactly when tacit knowledge constitutes a moat and when it is just folklore. The operative concept is the **value function**.
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">TWO COMPANIES, ONE ERP, DIVERGENT FUTURES</text>
@@ -100,7 +100,7 @@ This is what CMR means. The moat is not the AI. The moat is *the experience the 
 
 Management theory has had a blueprint for tacit-to-explicit knowledge conversion for thirty years. Ikujirō Nonaka's [SECI model](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02730/full) — built on Michael Polanyi's foundational insight that *we know more than we can tell* — describes four modes of conversion:
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="520" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">NONAKA'S SECI SPIRAL, WITH AUTONOMY CHANNELS</text>
@@ -176,9 +176,9 @@ What is new in 2026 is that the substrate finally exists. Externalized knowledge
 
 Strip away the marketing layer of any modern operations AI and you find the same formal object: a **Markov Decision Process**. A state space (the world), an action space (what the system can do), a transition rule (what happens next), and a reward (how good the outcome was). The system's job is to learn a *value function* — for each possible state, the expected long-run reward of being there if you keep acting well. From the value function, the right action falls out almost for free. This is what *value iteration* does. The canonical treatment is Chapter 4 of [Sutton & Barto's *Reinforcement Learning: An Introduction*](http://incompleteideas.net/book/the-book-2nd.html); [Berkeley's CS188 §4.3](https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html) covers the same material in gentler form, with interactive visualizations.
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-<svg viewBox="0 0 700 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
-  <rect width="700" height="520" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<svg viewBox="0 0 700 540" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+  <rect width="700" height="540" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">AUTONOMY AS A MARKOV DECISION PROCESS</text>
   <text x="350" y="44" text-anchor="middle" fill="#475569" font-size="9">The formal MDP elements, mapped to the actual substrate.</text>
   <!-- State (top-left) -->
@@ -225,15 +225,13 @@ Strip away the marketing layer of any modern operations AI and you find the same
   <rect x="383" y="396" width="259" height="36" rx="6" fill="#f8fafc" stroke="#22c55e" stroke-width="0.5"/>
   <text x="512" y="413" text-anchor="middle" fill="#15803d" font-size="9" font-weight="600">Weighted to each tenant's strategy —</text>
   <text x="512" y="425" text-anchor="middle" fill="#475569" font-size="8">not a global, hard-coded objective.</text>
-  <!-- Center callout overlay -->
-  <rect x="180" y="216" width="340" height="74" rx="10" fill="#ffffff" stroke="#334155" stroke-width="1.5"/>
-  <text x="350" y="240" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">Across millions of episodes — synthetic and real —</text>
-  <text x="350" y="258" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">a value function V(s) is learned.</text>
-  <text x="350" y="280" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700" font-style="italic">We call it Experiential Knowledge.</text>
-  <!-- Side note -->
-  <rect x="40" y="462" width="620" height="42" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
-  <text x="350" y="480" text-anchor="middle" fill="#475569" font-size="9" font-weight="600">Value iteration: the canonical algorithm for solving this object.</text>
-  <text x="350" y="494" text-anchor="middle" fill="#475569" font-size="8">See Sutton &amp; Barto, <tspan font-style="italic">Reinforcement Learning: An Introduction</tspan>, Ch. 4 — or Berkeley CS188 §4.3 for a gentler walkthrough.</text>
+  <!-- Experiential Knowledge banner (below the 2x2, no overlap) -->
+  <rect x="40" y="458" width="620" height="32" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
+  <text x="350" y="478" text-anchor="middle" fill="#334155" font-size="10" font-weight="600">Across millions of episodes — synthetic and real — a value function V(s) is learned. <tspan fill="#6d28d9" font-style="italic">We call it Experiential Knowledge.</tspan></text>
+  <!-- Reference banner -->
+  <rect x="40" y="498" width="620" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
+  <text x="350" y="514" text-anchor="middle" fill="#475569" font-size="9" font-weight="600">Value iteration: the canonical algorithm for solving this object.</text>
+  <text x="350" y="526" text-anchor="middle" fill="#475569" font-size="8">See Sutton &amp; Barto, <tspan font-style="italic">Reinforcement Learning: An Introduction</tspan>, Ch. 4 — or Berkeley CS188 §4.3 for a gentler walkthrough.</text>
 </svg>
 <p class="text-center text-sm italic text-gray-500 mt-2">References: <a href="http://incompleteideas.net/book/the-book-2nd.html">Sutton &amp; Barto, <em>Reinforcement Learning: An Introduction</em></a>, Chapter 4. <a href="https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html">UC Berkeley CS188 §4.3 — Value Iteration</a>.</p>
 </div>
@@ -257,7 +255,7 @@ If the platform's competence is a value function built from trajectories, then t
 
 Map the four SECI conversion modes to four concrete channels:
 
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<div class="my-8 mx-auto max-w-xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 600" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="600" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">FOUR CHANNELS INTO THE SUBSTRATE</text>
