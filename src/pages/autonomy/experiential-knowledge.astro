@@ -69,14 +69,86 @@ import CTA from '../../components/sections/CTA.astro';
     </div>
   </section>
 
+  <!-- Four Capture Channels -->
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl">
+        <h2 class="text-3xl font-semibold text-ink-900">Four Capture Channels into the Substrate</h2>
+        <p class="mt-4 text-base text-ink-700 leading-relaxed">
+          Capturing experiential knowledge means more than logging overrides. Autonomy captures
+          it through four distinct channels, each mapped to one of Nonaka's four
+          <a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02730/full" target="_blank" rel="noopener" class="text-primary-700 hover:text-primary-600">SECI conversion modes</a>,
+          the canonical framework for turning tacit knowledge into something a system can hold.
+          Together they cover the spectrum from individual judgment surfacing in the moment of an
+          override, to systematic articulation before a senior planner retires.
+        </p>
+      </div>
+    </div>
+
+    <div class="container-wide mt-10">
+      <div class="mx-auto max-w-5xl grid gap-4 sm:grid-cols-2">
+        <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <div class="flex items-baseline gap-3">
+            <span class="text-xs font-bold text-primary-700 uppercase tracking-wider">Channel 1</span>
+            <span class="text-xs italic text-ink-500">Externalisation</span>
+          </div>
+          <h3 class="mt-2 text-lg font-semibold text-ink-900">Override-with-reasoning</h3>
+          <p class="mt-3 text-sm text-ink-700">
+            The planner overrides an agent decision and records why. The reasoning text is routed
+            by an override classifier into the retraining loop. <strong class="text-ink-900">GENUINE</strong>
+            overrides feed reward shaping; <strong class="text-ink-900">COMPENSATING</strong> overrides
+            trigger system improvement.
+          </p>
+        </div>
+        <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <div class="flex items-baseline gap-3">
+            <span class="text-xs font-bold text-primary-700 uppercase tracking-wider">Channel 2</span>
+            <span class="text-xs italic text-ink-500">Socialisation, mechanised</span>
+          </div>
+          <h3 class="mt-2 text-lg font-semibold text-ink-900">Trajectory shadowing</h3>
+          <p class="mt-3 text-sm text-ink-700">
+            The platform records the planner's decisions across months, including the moments when
+            she watches the agent and decides <em>not</em> to intervene. That non-intervention is
+            signal too. Apprentice-shadows-master, with perfect recall.
+          </p>
+        </div>
+        <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <div class="flex items-baseline gap-3">
+            <span class="text-xs font-bold text-primary-700 uppercase tracking-wider">Channel 3</span>
+            <span class="text-xs italic text-ink-500">Externalisation, deliberate</span>
+          </div>
+          <h3 class="mt-2 text-lg font-semibold text-ink-900">Structured EK interviews</h3>
+          <p class="mt-3 text-sm text-ink-700">
+            A long-context language model, tenant-local, sits with a retiring planner for a few
+            hours. Scenarios are walked through; judgment is captured; transcripts are paraphrased
+            into structured priors on Balanced Scorecard weights and guardrail directives. The
+            planner talks; she does not write.
+          </p>
+        </div>
+        <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <div class="flex items-baseline gap-3">
+            <span class="text-xs font-bold text-primary-700 uppercase tracking-wider">Channel 4</span>
+            <span class="text-xs italic text-ink-500">Externalisation + Internalisation</span>
+          </div>
+          <h3 class="mt-2 text-lg font-semibold text-ink-900">Counterfactual walkthroughs</h3>
+          <p class="mt-3 text-sm text-ink-700">
+            The digital twin replays a historical disruption, or invents a plausible new one. The
+            planner makes the calls. Her decisions become labelled training examples, especially
+            valuable for the compound disruptions a fresh agent is most lost on.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- How It Works -->
   <section class="section-padding bg-white">
     <div class="container-narrow">
       <div class="mx-auto max-w-3xl">
-        <h2 class="text-3xl font-semibold text-ink-900">From Override to Knowledge Entity</h2>
+        <h2 class="text-3xl font-semibold text-ink-900">From Capture to Knowledge Entity</h2>
         <p class="mt-4 text-base text-ink-700 leading-relaxed">
-          The Experiential Knowledge pipeline transforms individual overrides into structured,
-          reusable knowledge through four stages:
+          The Experiential Knowledge pipeline transforms captured signal, from any of the four
+          channels above, into structured, reusable knowledge through four stages:
         </p>
       </div>
     </div>
@@ -86,8 +158,10 @@ import CTA from '../../components/sections/CTA.astro';
         <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
           <div class="text-xs font-bold text-blue-700 uppercase tracking-wider">1. Capture</div>
           <p class="mt-3 text-sm text-ink-700">
-            Every override is recorded with full context, agent recommendation, planner decision,
-            reasoning, and the conditions that triggered it.
+            Each of the four channels records full context. Overrides bring agent recommendation,
+            planner decision, reasoning, and triggering conditions. Trajectory shadows bring
+            observed decisions and non-interventions. Interviews and counterfactuals bring
+            structured priors and labelled judgments.
           </p>
         </div>
         <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">

@@ -109,29 +109,29 @@ In February 2026, Jordi Visser published "The Agentic Inversion": a thesis on ho
 
 When the cost of running an agent approaches zero, you deploy thousands.
 
-## From Copilot to Autonomous
+## From Decision Support to Automation
 
-The transition to autonomous planning is deliberate, not a switch flip:
+The transition to autonomous planning is deliberate, not a switch flip. Each Autonomy agent moves through three deployment stages, governed by measured decision quality rather than arbitrary trust:
 
 <div class="mt-6 space-y-3 not-prose">
   <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
     <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-sm font-bold text-primary-600">1</span>
     <div>
-      <p class="font-semibold text-accent-600">Copilot Mode</p>
+      <p class="font-semibold text-accent-600">Decision Support <span class="text-ink-500 font-normal">(Copilot)</span></p>
       <p class="mt-1 text-sm text-ink-600">AI recommends, human decides. Every recommendation comes with reasoning. Every human decision is recorded. <strong class="text-ink-900">This is the training signal.</strong></p>
     </div>
   </div>
   <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
     <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-sm font-bold text-primary-600">2</span>
     <div>
-      <p class="font-semibold text-accent-600">Supervised Autonomous</p>
+      <p class="font-semibold text-accent-600">Augmentation <span class="text-ink-500 font-normal">(Supervised Autonomous)</span></p>
       <p class="mt-1 text-sm text-ink-600">AI decides within guardrails, human inspects. Guardrails tighten as confidence grows. <strong class="text-ink-900">Override patterns reveal where human judgment adds value.</strong></p>
     </div>
   </div>
   <div class="flex items-start gap-4 rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
     <span class="flex h-8 w-8 shrink-0 items-center justify-center rounded-full bg-primary-500/20 text-sm font-bold text-primary-600">3</span>
     <div>
-      <p class="font-semibold text-accent-600">Fully Autonomous</p>
+      <p class="font-semibold text-accent-600">Automation <span class="text-ink-500 font-normal">(Fully Autonomous)</span></p>
       <p class="mt-1 text-sm text-ink-600">AI decides within expanded guardrails. <strong class="text-ink-900">Humans focus on governance, exception inspection, and strategic decisions</strong> that require creativity and judgment.</p>
     </div>
   </div>
@@ -305,7 +305,15 @@ The agentic inversion is not a future prediction: it's happening now. The questi
 
 **The playbook is clear:**
 
-1. **Start in copilot mode** - capture every human decision as training data
+1. **Start in Decision Support** - capture every human decision as training data
 2. **Measure override quality** - learn whose judgment adds value where
-3. **Expand autonomy progressively** - governed by measured decision quality, not arbitrary trust
+3. **Graduate from Augmentation to Automation** - governed by measured decision quality, not arbitrary trust
 4. **Build the judgment layer** - this becomes your unique, non-replicable competitive advantage
+
+## References
+
+- Visser, J. (2026). [*The Agentic Inversion*](https://jordivisser.substack.com/p/the-agentic-inversion). Substack, February 2026.
+- Agrawal, A., Gans, J., &amp; Goldfarb, A. (2018). *Prediction Machines: The Simple Economics of Artificial Intelligence*. Harvard Business Review Press. The "prediction becomes cheap, judgment becomes scarce" framing is the economic underpinning of the inversion.
+- Agrawal, A., Gans, J., &amp; Goldfarb, A. (2022). *Power and Prediction: The Disruptive Economics of Artificial Intelligence*. Harvard Business Review Press.
+- *Tacit Knowledge Is Your Next Competitive Moat*, [California Management Review](https://cmr.berkeley.edu/2026/03/tacit-knowledge-is-your-next-competitive-moat/) (Berkeley), March 2026. The judgment layer captured during the overlap is what Berkeley calls the next competitive moat.
+- Stöckl, N. (2021). *Watching a Language Model Learning Chess*. RANLP 2021.

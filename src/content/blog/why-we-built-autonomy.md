@@ -89,7 +89,7 @@ Autonomy doesn't replace planners. It restructures what they spend their time on
   </div>
   <div class="grid grid-cols-[100px_1fr] gap-4 rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
     <span class="text-sm font-bold text-accent-700">Inspect</span>
-    <span class="text-sm text-ink-700">Actions requiring human inspection: significant cost impact, cross-functional trade-offs, novel situations.</span>
+    <span class="text-sm text-ink-700">The agent has acted. The planner can examine any decision &mdash; reasoning, alternatives considered, calibrated confidence &mdash; at any time. The agent surfaces the ones most likely to need attention (high urgency, low confidence) at the top of the queue.</span>
   </div>
   <div class="grid grid-cols-[100px_1fr] gap-4 rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
     <span class="text-sm font-bold text-accent-700">Override</span>
@@ -124,7 +124,7 @@ What happens when an enterprise planner arrives Monday morning:
   </div>
 </div>
 
-She spends her morning on the 14 decisions where the agent needs help most: high urgency, low likelihood. She inspects each one, sees the agent's reasoning, and overrides where her judgment is better. **Every override teaches the system for next time.**
+All 847 decisions were handled by the agent overnight; none waited for her approval. The 14 at the top of her inspection queue are the ones the agent flagged for review, high urgency and low calibrated confidence. She spends her morning on those: she inspects each, examines the reasoning and the alternatives considered, and overrides where her judgment differs. **Every override teaches the system for next time.**
 
 ## The Self-Reinforcing Advantage
 
@@ -185,3 +185,11 @@ We are not building another forecasting tool or dashboard. We are building a uni
     <p class="mt-2 text-sm text-ink-700">AWS SC Entities</p>
   </div>
 </div>
+
+## References
+
+- *Tacit Knowledge Is Your Next Competitive Moat*, [California Management Review](https://cmr.berkeley.edu/2026/03/tacit-knowledge-is-your-next-competitive-moat/) (Berkeley), March 2026. The judgment layer Autonomy captures, override-by-override, is what Berkeley names the next competitive moat.
+- Agrawal, A., Gans, J., &amp; Goldfarb, A. (2018). *Prediction Machines: The Simple Economics of Artificial Intelligence*. Harvard Business Review Press. The economic case for treating decisions, not predictions, as the unit of value.
+- Agrawal, A., Gans, J., &amp; Goldfarb, A. (2022). *Power and Prediction: The Disruptive Economics of Artificial Intelligence*. Harvard Business Review Press. Why decision systems, not point-solution AI, are the durable architecture.
+- Visser, J. (2026). [*The Agentic Inversion*](https://jordivisser.substack.com/p/the-agentic-inversion). Substack, February 2026. The "overlap moment" framing.
+- Gartner (2025-2026). *AI Hype Cycle* and inaugural *Magic Quadrant for Decision Intelligence Platforms*.

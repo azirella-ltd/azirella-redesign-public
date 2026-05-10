@@ -330,11 +330,11 @@ Causal AI can make this distinction automatically by tracking override outcomes 
 
 Van Schalkwyk describes a progression from Shadow Mode to Collaborative Autonomous — each phase generating the calibration data the next phase requires. This maps precisely to the agentic inversion that Jordi Visser describes:
 
-1. **Copilot Mode**: AI recommends, human decides. Every human decision is recorded. This is the training signal.
-2. **Supervised Autonomous**: AI decides within guardrails, human inspects. Guardrails tighten as confidence grows. Override patterns reveal where human judgment adds value.
-3. **Fully Autonomous**: AI decides within expanded guardrails. Humans focus on governance, exception inspection, and strategic decisions that require creativity and judgment.
+1. **Decision Support** *(Copilot Mode)*: AI recommends, human decides. Every human decision is recorded. This is the training signal.
+2. **Augmentation** *(Supervised Autonomous)*: AI decides within guardrails, human inspects. Guardrails tighten as confidence grows. Override patterns reveal where human judgment adds value.
+3. **Automation** *(Fully Autonomous)*: AI decides within expanded guardrails. Humans focus on governance, exception inspection, and strategic decisions that require creativity and judgment.
 
-The critical insight is that **overrides during the copilot phase are not friction — they are the most valuable data the system will ever receive.** Each override is a senior planner encoding decades of experiential knowledge into a format that agents can learn from. Van Schalkwyk says it perfectly:
+The critical insight is that **overrides during the Decision Support phase are not friction, they are the most valuable data the system will ever receive.** Each override is a senior planner encoding decades of experiential knowledge into a format that agents can learn from. Van Schalkwyk says it perfectly:
 
 > "Each override teaches the system about constraints it had not captured."
 
