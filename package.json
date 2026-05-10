@@ -6,7 +6,9 @@
     "dev": "astro dev",
     "build": "astro build",
     "preview": "astro preview",
-    "astro": "astro"
+    "astro": "astro",
+    "pdfs": "node scripts/render-blog-pdfs.mjs",
+    "pdfs:install": "playwright install --with-deps chromium"
   },
   "dependencies": {
     "astro": "^5.17.1",
@@ -16,5 +18,8 @@
     "tailwindcss": "^3.4.17",
     "@tailwindcss/typography": "^0.5.16",
     "sharp": "^0.33.5"
+  },
+  "devDependencies": {
+    "playwright": "^1.49.0"
   }
 }

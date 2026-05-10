@@ -114,6 +114,23 @@ npm run preview    # Preview built site locally
 npx wrangler pages deploy dist --project-name azirella-com   # Deploy
 ```
 
+## Blog PDFs (`public/pdfs/`)
+
+The numbered PDFs under [public/pdfs/](public/pdfs/) (`01-why-we-built-autonomy.pdf`, etc.) are static copies of the corresponding blog posts that the marketing team links to as downloadable collateral. They are **not** auto-rebuilt; if you edit a post in [src/content/blog/](src/content/blog/), the PDF goes stale until you regenerate it.
+
+Regenerate with the Playwright-driven script:
+
+```bash
+npm install                     # first time, picks up the playwright devDependency
+npm run pdfs:install            # first time, installs the headless Chromium binary
+npm run pdfs                    # render every post in the manifest
+npm run pdfs -- agentic-inversion   # render only one slug
+```
+
+The slug → filename manifest lives at the top of [scripts/render-blog-pdfs.mjs](scripts/render-blog-pdfs.mjs); add a new entry there when you publish a post that should also have a PDF download.
+
+The script runs `astro build` (if `dist/` is missing) and boots `astro preview` itself, so you don't need to start the server separately. Set `RENDER_PDF_PORT` if 4321 is in use, or pass `--no-server` to point at a preview server you've already started.
+
 ## Deployment Notes
 
 - The live custom domain is `azirella.com` (apex) + `www.azirella.com`
