@@ -53,56 +53,62 @@ import CTA from '../components/sections/CTA.astro';
         creates the moat.
       </p>
 
-      <div class="mt-8 mb-8 not-prose">
-        <svg viewBox="0 0 700 140" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+      <div class="mt-8 mb-8 not-prose rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+        <svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
           <defs>
-            <linearGradient id="arrowGrad1" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="rgba(107,114,128,1)"/>
-              <stop offset="100%" stop-color="rgba(109,40,217,1)"/>
+            <linearGradient id="arrowGrad1" x1="155" y1="110" x2="265" y2="110" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#64748b"/>
+              <stop offset="100%" stop-color="#7c3aed"/>
             </linearGradient>
-            <linearGradient id="arrowGrad2" x1="0" y1="0" x2="1" y2="0">
-              <stop offset="0%" stop-color="rgba(109,40,217,1)"/>
-              <stop offset="100%" stop-color="rgba(146,105,30,1)"/>
+            <linearGradient id="arrowGrad2" x1="425" y1="110" x2="555" y2="110" gradientUnits="userSpaceOnUse">
+              <stop offset="0%" stop-color="#7c3aed"/>
+              <stop offset="100%" stop-color="#b45309"/>
             </linearGradient>
-            <marker id="ah1" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-              <path d="M0,0 L8,3 L0,6Z" fill="rgba(109,40,217,1)"/>
+            <marker id="ah1" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+              <path d="M0,0 L9,3.5 L0,7 Z" fill="#7c3aed"/>
             </marker>
-            <marker id="ah2" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-              <path d="M0,0 L8,3 L0,6Z" fill="rgba(146,105,30,1)"/>
+            <marker id="ah2" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+              <path d="M0,0 L9,3.5 L0,7 Z" fill="#b45309"/>
             </marker>
-            <marker id="ah3" markerWidth="8" markerHeight="6" refX="8" refY="3" orient="auto">
-              <path d="M0,0 L8,3 L0,6Z" fill="rgba(16,185,129,1)"/>
+            <marker id="ah3" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+              <path d="M0,0 L9,3.5 L0,7 Z" fill="#15803d"/>
             </marker>
           </defs>
 
+          <!-- Callout 1 (just above arrow 1→2) -->
+          <text x="210" y="89" text-anchor="middle" fill="#334155" font-size="11" font-weight="500">Overrides =</text>
+          <text x="210" y="102" text-anchor="middle" fill="#334155" font-size="11" font-weight="500">training signal</text>
+
+          <!-- Callout 2 (just above arrow 2→3) -->
+          <text x="490" y="89" text-anchor="middle" fill="#334155" font-size="11" font-weight="500">Measured quality</text>
+          <text x="490" y="102" text-anchor="middle" fill="#334155" font-size="11" font-weight="500">governs expansion</text>
+
           <!-- Stage 1: Decision Support -->
-          <rect x="10" y="30" width="150" height="80" rx="12" fill="#F1F5F9" stroke="rgba(100,116,139,1)" stroke-width="1.5"/>
-          <text x="85" y="62" text-anchor="middle" fill="#0F172A" font-size="13" font-weight="600">Decision Support</text>
-          <text x="85" y="82" text-anchor="middle" fill="#334155" font-size="11">Human in the loop</text>
+          <rect x="15" y="70" width="140" height="80" rx="12" fill="#f1f5f9" stroke="#64748b" stroke-width="1.5"/>
+          <text x="85" y="105" text-anchor="middle" fill="#0f172a" font-size="13" font-weight="600">Decision Support</text>
+          <text x="85" y="125" text-anchor="middle" fill="#334155" font-size="12">Human in the loop</text>
 
           <!-- Arrow 1→2 -->
-          <line x1="165" y1="70" x2="230" y2="70" stroke="url(#arrowGrad1)" stroke-width="2" marker-end="url(#ah1)"/>
-          <text x="198" y="54" text-anchor="middle" fill="#334155" font-size="11">Overrides =</text>
-          <text x="198" y="65" text-anchor="middle" fill="#334155" font-size="11">training signal</text>
+          <line x1="155" y1="110" x2="265" y2="110" stroke="url(#arrowGrad1)" stroke-width="2.25" marker-end="url(#ah1)"/>
 
           <!-- Stage 2: Decision Augmentation -->
-          <rect x="237" y="30" width="170" height="80" rx="12" fill="rgba(124,58,237,0.14)" stroke="rgba(109,40,217,1)" stroke-width="1.5"/>
-          <text x="322" y="62" text-anchor="middle" fill="rgba(124,58,237,1)" font-size="13" font-weight="600">Decision Augmentation</text>
-          <text x="322" y="82" text-anchor="middle" fill="rgba(124,58,237,0.8)" font-size="11">Human on the loop</text>
+          <rect x="265" y="70" width="160" height="80" rx="12" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+          <text x="345" y="105" text-anchor="middle" fill="#6d28d9" font-size="13" font-weight="600">Decision Augmentation</text>
+          <text x="345" y="125" text-anchor="middle" fill="#334155" font-size="12">Human on the loop</text>
 
           <!-- Arrow 2→3 -->
-          <line x1="412" y1="70" x2="480" y2="70" stroke="url(#arrowGrad2)" stroke-width="2" marker-end="url(#ah2)"/>
-          <text x="446" y="54" text-anchor="middle" fill="#334155" font-size="11">Measured quality</text>
-          <text x="446" y="65" text-anchor="middle" fill="#334155" font-size="11">governs expansion</text>
+          <line x1="425" y1="110" x2="555" y2="110" stroke="url(#arrowGrad2)" stroke-width="2.25" marker-end="url(#ah2)"/>
 
           <!-- Stage 3: Decision Automation -->
-          <rect x="487" y="30" width="165" height="80" rx="12" fill="rgba(212,160,23,0.12)" stroke="rgba(212,160,23,1)" stroke-width="1.5"/>
-          <text x="570" y="62" text-anchor="middle" fill="rgba(180,83,9,1)" font-size="13" font-weight="600">Decision Automation</text>
-          <text x="570" y="82" text-anchor="middle" fill="rgba(180,83,9,0.85)" font-size="11">Human out of the loop</text>
+          <rect x="555" y="70" width="140" height="80" rx="12" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+          <text x="625" y="105" text-anchor="middle" fill="#b45309" font-size="13" font-weight="600">Decision Automation</text>
+          <text x="625" y="125" text-anchor="middle" fill="#334155" font-size="12">Human out of the loop</text>
 
-          <!-- Self-reinforcing loop arrow (curved from stage 3 back toward middle) -->
-          <path d="M530,112 Q530,135 400,135 Q270,135 270,112" fill="none" stroke="rgba(5,150,105,1)" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#ah3)"/>
-          <text x="400" y="132" text-anchor="middle" fill="rgba(5,150,105,1)" font-size="11" font-weight="500">Self-reinforcing loop</text>
+          <!-- 3-segment self-reinforcing loop: down from box3, across, up into box2 -->
+          <polyline points="625,150 625,180 345,180 345,150" fill="none" stroke="#15803d" stroke-width="1.75" stroke-dasharray="5,3" marker-end="url(#ah3)"/>
+
+          <!-- Loop label (below the horizontal segment, font matches forward callouts) -->
+          <text x="485" y="200" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Self-reinforcing loop</text>
         </svg>
       </div>
 
@@ -129,8 +135,8 @@ import CTA from '../components/sections/CTA.astro';
       <p class="mt-4 text-ink-700 leading-relaxed italic">
         The planner's role inverts: from a doer of tasks to a manager of decisions.
       </p>
-      <p class="mt-6 text-center text-sm italic text-ink-600">Agents do the laborious work. You do the creative work.</p>
-        <p class="mt-6 text-center text-sm italic text-primary-600">Remember: Velocity creates value.</p>
+      <p class="mt-8 text-center text-2xl italic text-ink-700">Agents do the <span class="font-semibold text-primary-600 not-italic">laborious</span> work. You do the <span class="font-semibold text-primary-600 not-italic">creative</span> work.</p>
+      <p class="mt-4 text-center text-2xl italic text-primary-600">Remember: <span class="font-semibold text-green-600 not-italic">Velocity</span> creates value.</p>
 
       <p>
         And unlike human planners, agents never sleep, never take holidays, and
