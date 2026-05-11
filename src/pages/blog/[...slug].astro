@@ -1,5 +1,5 @@
 ---
-import { getCollection, type CollectionEntry } from 'astro:content';
+import { getCollection, render, type CollectionEntry } from 'astro:content';
 import PageLayout from '../../layouts/PageLayout.astro';
 import CTA from '../../components/sections/CTA.astro';
 
@@ -8,7 +8,7 @@ export async function getStaticPaths() {
     import.meta.env.PROD ? data.draft !== true : true,
   );
   return entries.map((entry) => ({
-    params: { slug: entry.slug },
+    params: { slug: entry.id },
     props: { entry },
   }));
 }
@@ -18,7 +18,7 @@ interface Props {
 }
 
 const { entry } = Astro.props;
-const { Content } = await entry.render();
+const { Content } = await render(entry);
 
 const tag = entry.data.tags[0] ?? '';
 const tagLabel = tag ? tag.charAt(0).toUpperCase() + tag.slice(1) : '';

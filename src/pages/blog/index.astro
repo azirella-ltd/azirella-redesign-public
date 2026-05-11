@@ -30,8 +30,8 @@ const posts = entries
         year: 'numeric',
       }),
       tag: tagLabel,
-      href: `/blog/${entry.slug}`,
-      pdf: pdfBySlug[entry.slug],
+      href: `/blog/${entry.id}`,
+      pdf: pdfBySlug[entry.id],
       draft: entry.data.draft,
     };
   });
