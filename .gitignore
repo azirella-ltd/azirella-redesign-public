@@ -26,3 +26,6 @@ pnpm-debug.log*
 
 # Claude Code local session state
 .claude/settings.local.json
+
+# Google Drive sync folder — personal/business artefacts, not website source
+docs/GDrive/
