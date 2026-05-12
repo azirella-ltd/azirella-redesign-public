@@ -5,7 +5,7 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Causal AI"
-  description="The only rigorous way to know whether a decision worked. Counterfactual reasoning separates decisions that caused good outcomes from decisions that got lucky."
+  description="The only rigorous way to know whether a decision caused an outcome. A three-tier architecture: direct observation for clean events, twin-based counterfactual replay for aggregate state, statistical estimators for longitudinal outcomes."
 >
   <!-- Hero -->
   <section class="relative overflow-hidden bg-white">
@@ -15,14 +15,20 @@ import CTA from '../../components/sections/CTA.astro';
     <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
       <div class="mx-auto max-w-3xl">
         <a href="/autonomy" class="text-sm font-medium text-primary-700 hover:text-primary-600">&larr; Back to Autonomy</a>
-        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Foundation</p>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Four pillars &middot; Causal AI</p>
         <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">Causal AI</h1>
         <p class="mt-4 text-lg text-ink-700">
-          Correlation tells you what happened. Causal AI tells you <em>why</em> it happened —
-          and whether your decision actually caused the outcome. This is the only rigorous way
-          to know if an agent's action worked, and the signal that separates a real
-          <a href="/#decision-stream" class="text-primary-700 hover:text-primary-600">Decision Stream</a>
-          from a dashboard of lucky outcomes.
+          Correlation tells you what happened. Causal AI tells you <em>why</em>, and whether
+          a decision actually caused the outcome. This is the only rigorous way to know if an
+          agent is improving rather than getting lucky, and the only way to attribute impact
+          to the parts of a decision sequence that actually drove the result.
+        </p>
+        <p class="mt-4 text-lg text-ink-700">
+          Autonomy's architecture rests on a single insight: the
+          <a href="/platform/world-model" class="text-primary-700 hover:text-primary-600">digital twin</a>
+          is the causal model. A well-calibrated twin is, by construction, a structural causal
+          model in Pearl's sense, and counterfactual replay through it is causal inference, not
+          statistical correlation.
         </p>
       </div>
     </div>
@@ -33,17 +39,17 @@ import CTA from '../../components/sections/CTA.astro';
     <div class="container-wide">
       <div class="mx-auto max-w-3xl grid gap-6 md:grid-cols-2">
         <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
-          <p class="text-base italic text-ink-700">"You cannot answer causal questions with statistical methods alone. To claim that an action caused an outcome, you need a causal model—not just data."</p>
+          <p class="text-base italic text-ink-700">"You cannot answer causal questions with statistical methods alone. To claim that an action caused an outcome, you need a causal model &mdash; not just data."</p>
           <footer class="mt-3 text-sm text-ink-500">
-           , <span class="font-medium text-ink-900">Judea Pearl</span>, Professor, UCLA; Turing Award winner
-            <span class="ml-2 text-xs text-ink-500">(The Book of Why, Basic Books, 2018)</span>
+            <span class="font-medium text-ink-900">Judea Pearl</span>, Professor, UCLA; Turing Award winner
+            <span class="ml-2 text-xs text-ink-500">(<em>The Book of Why</em>, Basic Books, 2018)</span>
           </footer>
         </blockquote>
 
         <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
           <p class="text-base italic text-ink-700">"The next frontier for AI is moving from pattern recognition to causal reasoning. Systems that understand cause and effect will be fundamentally more robust and trustworthy than those that merely learn correlations."</p>
           <footer class="mt-3 text-sm text-ink-500">
-           , <span class="font-medium text-ink-900">Yoshua Bengio</span>, Professor, Université de Montréal; Turing Award winner
+            <span class="font-medium text-ink-900">Yoshua Bengio</span>, Professor, Université de Montréal; Turing Award winner
             <span class="ml-2 text-xs text-ink-500">(NeurIPS Keynote, 2023)</span>
           </footer>
         </blockquote>
@@ -51,324 +57,288 @@ import CTA from '../../components/sections/CTA.astro';
     </div>
   </section>
 
-  <!-- Counterfactual Comparison Diagram -->
-  <section class="section-padding bg-white">
-    <div class="container-wide">
-      <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-3xl font-semibold text-ink-900">The Counterfactual Comparison</h2>
-        <p class="mx-auto mt-3 max-w-2xl text-center text-ink-600">
-          Every agent decision is evaluated against what would have happened without it.
-        </p>
-        <svg viewBox="0 0 800 350" xmlns="http://www.w3.org/2000/svg" class="w-full mt-10" role="img" aria-label="Counterfactual comparison: actual outcome vs what would have happened">
-          <defs>
-            <marker id="arrowR" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0,0 L8,4 L0,8" fill="#d4a017"/></marker>
-            <marker id="arrowL" markerWidth="8" markerHeight="8" refX="1" refY="4" orient="auto"><path d="M8,0 L0,4 L8,8" fill="#d4a017"/></marker>
-          </defs>
-
-          <!-- Left: What Happened -->
-          <text x="200" y="32" text-anchor="middle" fill="#0F172A" font-size="16" font-weight="600" font-family="system-ui">What Happened</text>
-          <text x="200" y="52" text-anchor="middle" fill="#334155" font-size="12" font-family="system-ui">(Actual outcome after agent decision)</text>
-
-          <!-- Right: What Would Have Happened -->
-          <text x="600" y="32" text-anchor="middle" fill="#0F172A" font-size="16" font-weight="600" font-family="system-ui">What Would Have Happened</text>
-          <text x="600" y="52" text-anchor="middle" fill="#334155" font-size="12" font-family="system-ui">(Counterfactual, no decision)</text>
-
-          <!-- Left timeline -->
-          <line x1="200" y1="80" x2="200" y2="300" stroke="#94a3b8" stroke-width="1"/>
-          <line x1="200" y1="116" x2="200" y2="154" stroke="#10b981" stroke-width="2"/>
-          <line x1="200" y1="166" x2="200" y2="204" stroke="#10b981" stroke-width="2"/>
-          <line x1="200" y1="216" x2="200" y2="262" stroke="#10b981" stroke-width="2"/>
-
-          <circle cx="200" cy="110" r="6" fill="#10b981"/>
-          <text x="220" y="114" fill="#334155" font-size="12" font-family="system-ui">State observed</text>
-
-          <circle cx="200" cy="160" r="6" fill="#10b981"/>
-          <rect x="218" y="148" width="120" height="24" rx="4" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
-          <text x="278" y="164" text-anchor="middle" fill="#047857" font-size="12" font-weight="600" font-family="system-ui">Agent decides</text>
-
-          <circle cx="200" cy="210" r="6" fill="#10b981"/>
-          <text x="220" y="214" fill="#334155" font-size="12" font-family="system-ui">Action executes</text>
-
-          <circle cx="200" cy="270" r="8" fill="#10b981"/>
-          <rect x="218" y="258" width="130" height="24" rx="4" fill="#10b981" fill-opacity="0.15" stroke="#10b981" stroke-width="1"/>
-          <text x="283" y="274" text-anchor="middle" fill="#047857" font-size="12" font-weight="600" font-family="system-ui">Outcome: $120K</text>
-
-          <!-- Right timeline (dashed) -->
-          <line x1="600" y1="80" x2="600" y2="300" stroke="#94a3b8" stroke-width="1" stroke-dasharray="6 4"/>
-          <line x1="600" y1="116" x2="600" y2="154" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
-          <line x1="600" y1="166" x2="600" y2="204" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
-          <line x1="600" y1="216" x2="600" y2="262" stroke="#94a3b8" stroke-width="2" stroke-dasharray="6 4"/>
-
-          <circle cx="600" cy="110" r="6" fill="#334155"/>
-          <text x="580" y="114" text-anchor="end" fill="#334155" font-size="12" font-family="system-ui">Same state</text>
-
-          <circle cx="600" cy="160" r="6" fill="#334155"/>
-          <rect x="462" y="148" width="120" height="24" rx="4" fill="transparent" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
-          <text x="522" y="164" text-anchor="middle" fill="#334155" font-size="12" font-family="system-ui">No decision made</text>
-
-          <circle cx="600" cy="210" r="6" fill="#334155"/>
-          <text x="580" y="214" text-anchor="end" fill="#334155" font-size="12" font-family="system-ui">No action</text>
-
-          <circle cx="600" cy="270" r="8" fill="#334155"/>
-          <rect x="462" y="258" width="120" height="24" rx="4" fill="transparent" stroke="#94a3b8" stroke-width="1" stroke-dasharray="4 3"/>
-          <text x="522" y="274" text-anchor="middle" fill="#334155" font-size="12" font-family="system-ui">Outcome: $85K</text>
-
-          <!-- Causal Impact comparison -->
-          <rect x="348" y="254" width="104" height="32" rx="6" fill="#d4a017" fill-opacity="0.10" stroke="#d4a017" stroke-width="1.5"/>
-          <text x="400" y="266" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600" font-family="system-ui">CAUSAL IMPACT</text>
-          <text x="400" y="280" text-anchor="middle" fill="#b45309" font-size="13" font-weight="700" font-family="system-ui">+$35K</text>
-
-          <line x1="283" y1="270" x2="346" y2="270" stroke="#d4a017" stroke-width="1.5" marker-end="url(#arrowR)"/>
-          <line x1="460" y1="270" x2="517" y2="270" stroke="#d4a017" stroke-width="1.5" marker-start="url(#arrowL)"/>
-
-          <text x="400" y="320" text-anchor="middle" fill="#334155" font-size="11" font-family="system-ui">TIME →</text>
-        </svg>
-      </div>
-    </div>
-  </section>
-
-  <!-- Stat Cards -->
-  <section class="section-padding bg-surface-50">
-    <div class="container-wide">
-      <div class="mx-auto max-w-5xl grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-          <div class="text-3xl font-bold text-accent-600">+$35K</div>
-          <p class="mt-2 text-sm text-ink-700">causal impact identified per decision</p>
-          <p class="mt-1 text-xs text-ink-500">Counterfactual analysis</p>
-        </div>
-        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-          <div class="text-3xl font-bold text-accent-600">70%</div>
-          <p class="mt-2 text-sm text-ink-700">of expedites found unnecessary by causal analysis</p>
-          <p class="mt-1 text-xs text-ink-500">Correlation ≠ causation</p>
-        </div>
-        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-          <div class="text-3xl font-bold text-accent-600">3x</div>
-          <p class="mt-2 text-sm text-ink-700">more accurate agent learning vs. outcome-only training</p>
-          <p class="mt-1 text-xs text-ink-500">Causal attribution</p>
-        </div>
-        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-          <div class="text-3xl font-bold text-accent-600">100%</div>
-          <p class="mt-2 text-sm text-ink-700">of decisions tracked with counterfactual</p>
-          <p class="mt-1 text-xs text-ink-500">Full auditability</p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- The Core Problem -->
+  <!-- The Attribution Problem -->
   <section class="section-padding bg-white">
     <div class="container-narrow">
       <div class="mx-auto max-w-3xl space-y-5">
-        <h2 class="text-3xl font-semibold text-ink-900">The Attribution Problem</h2>
+        <h2 class="text-3xl font-semibold text-ink-900">The attribution problem</h2>
         <p class="text-base text-ink-700 leading-relaxed">
-          An agent raises a purchase order and the customer receives their delivery on time.
-          Did the PO cause the on-time delivery? Or would it have arrived on time anyway
-          from existing stock? Without answering this question, you can't know whether
-          the agent made a good decision; you only know the outcome was good.
+          An agent raises a purchase order. The customer's delivery arrives on time. Did the PO
+          cause the on-time delivery, or would it have arrived on time from existing stock?
+          Without answering this, you cannot know whether the agent made a good decision; you
+          only know the outcome was good.
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
           This is the fundamental problem with measuring decision quality by outcomes alone.
-          Good outcomes can follow bad decisions (luck), and bad outcomes can follow good
-          decisions (variance). The only way to separate skill from luck is to ask:
+          Good outcomes can follow bad decisions (luck); bad outcomes can follow good decisions
+          (variance). The only way to separate skill from luck is to ask:
           <strong class="text-ink-900">what would have happened if the agent had decided differently?</strong>
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
-          This is counterfactual reasoning, the foundation of causal AI, and it changes
-          everything about how Autonomy evaluates, learns from, and improves the decisions
-          flowing across
-          <a href="/domains" class="text-primary-700 hover:text-primary-600">all six decision domains</a>.
+          In supply chain that question is harder than it looks. Some outcomes are clean events
+          with a single decision behind them &mdash; a PO arrives, a shipment lands on time, a
+          line fills. Other outcomes emerge from the interaction of many decisions over many
+          weeks &mdash; an inventory level on a given day, a resource's utilisation over a
+          quarter, end-customer service across a region. The same attribution machinery cannot
+          credibly answer both.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- The twin IS the causal model -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">The twin is the causal model</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          A digital twin under
+          <a href="/platform/world-model" class="text-primary-700 hover:text-primary-600">PLAN_PRODUCTION</a>
+          mode encodes the physics of how supply chain decisions propagate to outcomes. Lead
+          times, capacity constraints, BOM explosions, allocation rules, inventory dynamics
+          &mdash; all of it. When the twin is well-calibrated, it is precisely what Judea Pearl
+          calls a structural causal model: a system that lets you answer <em>do-questions</em>
+          (&ldquo;what happens if I intervene to do X?&rdquo;) instead of just observational
+          questions (&ldquo;what tends to happen when X is observed?&rdquo;).
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          That means Autonomy already has the central piece of Causal AI infrastructure other
+          stacks have to build separately. The twin doesn't need to be augmented with a causal
+          engine; the twin <em>is</em> the causal engine. The question becomes architectural:
+          when do you run the twin to attribute a decision, and when is the twin the wrong tool?
         </p>
 
-        <h2 class="mt-10 text-3xl font-semibold text-ink-900">Why Correlation Fails</h2>
-        <p class="text-base text-ink-700 leading-relaxed">
-          Consider a simple scenario: an agent expedites a shipment whenever inventory
-          drops below a threshold. Service levels stay high. A correlation-based system
-          would conclude: "expediting works, keep doing it." But the causal question is
-          different: <em>of the expedites the agent triggered, how many actually prevented
-          a stockout?</em>
-        </p>
-        <p class="text-base text-ink-700 leading-relaxed">
-          Causal analysis might reveal that 70% of those expedites were unnecessary —
-          normal replenishment would have arrived in time. The agent was spending money
-          without causing better outcomes. Only causal reasoning can distinguish the
-          30% of expedites that genuinely prevented stockouts from the 70% that were
-          wasteful.
-        </p>
-
-        <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
-          <p class="text-base italic text-ink-700">"Causal inference is essential for any system that makes decisions. If you're optimizing based on correlations, you're optimizing based on luck, and luck runs out."</p>
+        <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">"A causal model is a tool for answering questions about interventions. You ask: what would happen if I forced this variable to take a different value? The structural model gives the answer."</p>
           <footer class="mt-3 text-sm text-ink-500">
-           , <span class="font-medium text-ink-900">Susan Athey</span>, Professor of Economics, Stanford University
-            <span class="ml-2 text-xs text-ink-500">(Stanford HAI, "Causal Inference and Machine Learning," 2024)</span>
+            <span class="font-medium text-ink-900">Judea Pearl</span>, <em>Causality</em> (Cambridge University Press, 2009)
           </footer>
         </blockquote>
       </div>
     </div>
   </section>
 
-  <!-- How It Works, Visual -->
-  <section class="section-padding bg-surface-50">
+  <!-- Three Tiers Diagram -->
+  <section class="section-padding bg-white">
     <div class="container-wide">
-      <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-3xl font-semibold text-ink-900">Counterfactual Decision Evaluation</h2>
-        <p class="mx-auto mt-4 max-w-2xl text-center text-ink-600">
-          Every agent decision is evaluated against what would have happened without it.
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-semibold text-ink-900">Three tiers of impact assessment</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-center text-ink-600">
+          Each outcome class goes to the tier that can credibly measure it. The three tiers fail
+          in different ways, so they compose rather than compete.
         </p>
 
-        <div class="mt-12 grid gap-6 md:grid-cols-3">
-          <div class="rounded-xl bg-white ring-1 ring-gray-200 shadow-soft-sm p-6 text-center">
-            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-primary-50 ring-1 ring-primary-200">
-              <svg class="h-6 w-6 text-primary-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5H7a2 2 0 00-2 2v12a2 2 0 002 2h10a2 2 0 002-2V7a2 2 0 00-2-2h-2M9 5a2 2 0 002 2h2a2 2 0 002-2M9 5a2 2 0 012-2h2a2 2 0 012 2" />
-              </svg>
-            </div>
-            <h3 class="mt-4 text-sm font-semibold text-ink-900">1. Record the Decision</h3>
-            <p class="mt-2 text-xs text-ink-600">
-              The agent makes a decision and records the full context: what it saw, what it considered, and what it chose.
-            </p>
-          </div>
+        <div class="mt-10 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+          <svg viewBox="0 0 800 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
 
-          <div class="rounded-xl bg-white ring-1 ring-gray-200 shadow-soft-sm p-6 text-center">
-            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-accent-50 ring-1 ring-accent-200">
-              <svg class="h-6 w-6 text-accent-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M8 7h12m0 0l-4-4m4 4l-4 4m0 6H4m0 0l4 4m-4-4l4-4" />
-              </svg>
-            </div>
-            <h3 class="mt-4 text-sm font-semibold text-ink-900">2. Simulate the Counterfactual</h3>
-            <p class="mt-2 text-xs text-ink-600">
-              The system models what would have happened if the agent had chosen differently, or not acted at all.
-            </p>
-          </div>
+            <!-- Tier 1 -->
+            <rect x="15" y="20" width="770" height="115" rx="12" fill="#dcfce7" stroke="#15803d" stroke-width="1.5"/>
+            <text x="35" y="44" fill="#15803d" font-size="11" font-weight="700">TIER 1</text>
+            <text x="35" y="68" fill="#0f172a" font-size="15" font-weight="600">Direct observation</text>
+            <text x="35" y="86" fill="#334155" font-size="12">Outcome is a single event with a clean before/after</text>
+            <text x="35" y="106" fill="#334155" font-size="11">Examples: PO arrival, on-time delivery, line fill, ATP commitment honoured</text>
+            <text x="35" y="124" fill="#334155" font-size="11">Failure mode: not applicable when the outcome isn't a discrete event</text>
 
-          <div class="rounded-xl bg-white ring-1 ring-gray-200 shadow-soft-sm p-6 text-center">
-            <div class="mx-auto flex h-12 w-12 items-center justify-center rounded-full bg-emerald-50 ring-1 ring-emerald-200">
-              <svg class="h-6 w-6 text-emerald-600" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-                <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 19v-6a2 2 0 00-2-2H5a2 2 0 00-2 2v6a2 2 0 002 2h2a2 2 0 002-2zm0 0V9a2 2 0 012-2h2a2 2 0 012 2v10m-6 0a2 2 0 002 2h2a2 2 0 002-2m0 0V5a2 2 0 012-2h2a2 2 0 012 2v14a2 2 0 01-2 2h-2a2 2 0 01-2-2z" />
-              </svg>
-            </div>
-            <h3 class="mt-4 text-sm font-semibold text-ink-900">3. Measure Causal Impact</h3>
-            <p class="mt-2 text-xs text-ink-600">
-              Compare actual outcome vs. counterfactual. The difference is the causal effect, the value the decision actually created.
-            </p>
-          </div>
+            <rect x="540" y="40" width="225" height="76" rx="8" fill="#bbf7d0" stroke="#15803d" stroke-width="0.75"/>
+            <text x="652.5" y="60" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">Built today</text>
+            <text x="652.5" y="78" text-anchor="middle" fill="#334155" font-size="11">Promised time / qty</text>
+            <text x="652.5" y="92" text-anchor="middle" fill="#334155" font-size="11">vs observed time / qty</text>
+            <text x="652.5" y="108" text-anchor="middle" fill="#334155" font-size="11">No twin replay needed</text>
+
+            <!-- Tier 2 -->
+            <rect x="15" y="150" width="770" height="115" rx="12" fill="#fef3c7" stroke="#b45309" stroke-width="1.5"/>
+            <text x="35" y="174" fill="#b45309" font-size="11" font-weight="700">TIER 2</text>
+            <text x="35" y="198" fill="#0f172a" font-size="15" font-weight="600">Twin-based counterfactual replay</text>
+            <text x="35" y="216" fill="#334155" font-size="12">Outcome is aggregate state at a future point; many decisions interact</text>
+            <text x="35" y="236" fill="#334155" font-size="11">Examples: inventory at a site, capacity utilisation, fill-rate across a horizon</text>
+            <text x="35" y="254" fill="#334155" font-size="11">Failure mode: incomplete twin coverage (e.g., customer-churn dynamics)</text>
+
+            <rect x="540" y="170" width="225" height="76" rx="8" fill="#fde68a" stroke="#b45309" stroke-width="0.75"/>
+            <text x="652.5" y="190" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">Roadmap (naive today)</text>
+            <text x="652.5" y="208" text-anchor="middle" fill="#334155" font-size="11">Today: action substituted</text>
+            <text x="652.5" y="222" text-anchor="middle" fill="#334155" font-size="11">into observed environment</text>
+            <text x="652.5" y="237" text-anchor="middle" fill="#334155" font-size="11">Roadmap: twin replay</text>
+
+            <!-- Tier 3 -->
+            <rect x="15" y="280" width="770" height="115" rx="12" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.5"/>
+            <text x="35" y="304" fill="#6d28d9" font-size="11" font-weight="700">TIER 3</text>
+            <text x="35" y="328" fill="#0f172a" font-size="15" font-weight="600">Statistical causal estimators</text>
+            <text x="35" y="346" fill="#334155" font-size="12">Outcome spans many sites / products / time; twin is too coarse or too slow</text>
+            <text x="35" y="366" fill="#334155" font-size="11">Examples: network-wide cost, supplier-portfolio risk, working-capital deltas</text>
+            <text x="35" y="384" fill="#334155" font-size="11">Failure mode: thin observational data, unobserved confounders</text>
+
+            <rect x="540" y="300" width="225" height="76" rx="8" fill="#ddd6fe" stroke="#6d28d9" stroke-width="0.75"/>
+            <text x="652.5" y="320" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">Roadmap</text>
+            <text x="652.5" y="338" text-anchor="middle" fill="#334155" font-size="11">CausalImpact / CATE /</text>
+            <text x="652.5" y="352" text-anchor="middle" fill="#334155" font-size="11">X-learner with twin replay</text>
+            <text x="652.5" y="367" text-anchor="middle" fill="#334155" font-size="11">as validation oracle</text>
+
+          </svg>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Three Applications -->
+  <!-- Tier-by-tier Detail -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <h2 class="text-3xl font-semibold text-ink-900">Each tier in detail</h2>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier 1 &mdash; Direct observation</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Some outcomes are clean events with one decision behind them. The agent commits to a
+          PO with an expected receipt date and quantity. The receipt event eventually fires
+          with an actual date and quantity. Impact is the difference between promise and
+          observation; the attribution is unambiguous because no other agent decision could
+          have changed this specific event's outcome.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The right outcome metrics for Tier 1 are line-level: on-time delivery, line fill,
+          ATP commitment honoured, individual PO accuracy. These are observable in the ERP
+          change-data-capture stream the moment the underlying event happens. No twin replay,
+          no statistical inference, no roadmap dependency &mdash; this tier is live today and
+          drives the per-decision BSC reward signal that feeds into agent training.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier 2 &mdash; Twin-based counterfactual replay</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Other outcomes are aggregate state at a future point: inventory level at a site on
+          day 30, capacity utilisation on a constrained resource over a shift, fill-rate
+          across a customer segment over a quarter. These outcomes can't be measured against
+          any single decision because <em>many</em> decisions interact to produce them. The
+          agent's order quantity, the carrier's lane choice, the production planner's
+          sequencing, the finance team's expedite approval &mdash; all contribute.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The right attribution method is twin-based counterfactual replay. Take the actual
+          decision history. Swap the agent's decision under test for the heuristic baseline
+          (or the planner's override). Replay the twin forward from the swap point to the
+          same future time. Diff the aggregate state. The difference, by construction, is the
+          causal impact of that decision &mdash; this is Pearl's <em>do</em>-operator executed
+          on the structural causal model the twin represents.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Today, the
+          <code class="text-sm text-ink-900">agent_counterfactual_reward</code> channel
+          computes a <em>naive</em> counterfactual for overridden decisions: the agent's
+          recommended action is substituted into the actually-observed environment and
+          re-scored. That gives a useful per-decision delta for override-effectiveness
+          calibration, but it is not a structural counterfactual &mdash; the twin is not
+          re-simulated, so downstream effects of the swap are not propagated.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The near-term roadmap replaces this with twin-based replay (the
+          <em>do</em>-operator above), then extends it to multi-decision blocks and
+          multi-step horizons so a coherent policy change can be attributed as a single unit
+          rather than as the sum of its individual swaps.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier 3 &mdash; Statistical causal estimators on observational data</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Some outcomes are out of reach for the twin. The twin doesn't natively model customer
+          churn dynamics, the cash conversion cycle, working-capital tax timing, or
+          supplier-portfolio risk shifts. For these outcomes the right tool is observational
+          causal inference: Bayesian structural time-series methods in the style of Google's
+          CausalImpact, conditional average treatment effect (CATE) estimators, X-learners,
+          synthetic-control methods over comparable sites.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          These methods don't need a twin to run, but they benefit enormously from one: the
+          twin replay from Tier 2 acts as a validation oracle, letting you check that a
+          longitudinal causal estimator agrees with the structural model on outcomes the twin
+          <em>does</em> cover. Where the two disagree, the estimator's assumptions get scrutinised.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Tier 3 is on the near-term roadmap. The data model already captures the longitudinal
+          inputs these estimators need (decision history, outcomes, contextual variables); the
+          estimator implementations are the work that remains.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Why Three Tiers -->
   <section class="section-padding bg-white">
     <div class="container-narrow">
       <div class="mx-auto max-w-3xl space-y-5">
-        <h2 class="text-3xl font-semibold text-ink-900">How Autonomy Uses Causal AI</h2>
-
-        <h3 class="mt-6 text-xl font-semibold text-ink-900">Agent Learning</h3>
+        <h2 class="text-3xl font-semibold text-ink-900">Why three tiers, not one</h2>
         <p class="text-base text-ink-700 leading-relaxed">
-          Agents don't just learn from outcomes, they learn from <em>causal impact</em>.
-          A decision that caused a $50K cost saving gets high training weight. A decision
-          that preceded a good outcome but didn't cause it gets low weight. This prevents
-          agents from reinforcing lucky decisions and ignoring skillful ones that happened
-          to coincide with bad luck.
+          A single attribution mechanism cannot honestly serve all outcome classes. The three
+          tiers compose because they fail in different ways, and the failure modes don't
+          overlap:
+        </p>
+        <ul class="list-disc pl-6 space-y-2 text-base text-ink-700 leading-relaxed">
+          <li><strong class="text-ink-900">Tier 1</strong> fails when the outcome isn't a clean event. There is no &ldquo;the&rdquo; observation to point at.</li>
+          <li><strong class="text-ink-900">Tier 2</strong> fails when the twin's coverage is incomplete. The twin doesn't model what it doesn't model.</li>
+          <li><strong class="text-ink-900">Tier 3</strong> fails when the observational data is too thin, too noisy, or too confounded by unobserved variables.</li>
+        </ul>
+        <p class="text-base text-ink-700 leading-relaxed">
+          By routing each metric to the tier that can credibly measure it, the BSC reward
+          function ends up consuming the most trustworthy number for every outcome. Skill is
+          told from luck on every metric, not just on the ones the simplest method happens to
+          handle.
         </p>
 
-        <h3 class="mt-6 text-xl font-semibold text-ink-900">Override Evaluation</h3>
-        <p class="text-base text-ink-700 leading-relaxed">
-          When a human overrides an agent under <a href="/aiio" class="text-primary-700 hover:text-primary-600">AIIO</a>,
-          the system tracks both what actually happened (the override outcome) and what
-          <em>would</em> have happened (the agent's original decision, simulated forward).
-          This is the only honest way to evaluate overrides. Did the human's judgment
-          actually improve the outcome, or would the agent's decision have worked just as well?
-        </p>
-        <p class="text-base text-ink-700 leading-relaxed">
-          Overrides that causally improve outcomes increase the human's override
-          effectiveness score. Overrides that don't are surfaced, not as criticism,
-          but as learning opportunities for both the human and the agent.
-        </p>
-
-        <h3 class="mt-6 text-xl font-semibold text-ink-900">Guardrail Calibration</h3>
-        <p class="text-base text-ink-700 leading-relaxed">
-          Autonomy boundaries, the guardrails within which agents decide autonomously —
-          expand or contract based on causal evidence. If an agent consistently makes
-          decisions that cause positive outcomes within a domain, its authority boundary
-          widens. If causal analysis reveals that outcomes in a domain are driven more
-          by external factors than agent decisions, boundaries stay tight and human
-          inspection is maintained.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <section class="section-padding bg-surface-50">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl">
-        <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
-          <p class="text-base italic text-ink-700">"The ability to reason about interventions and counterfactuals is what separates genuine intelligence from pattern matching. A system that can ask 'what if I had done differently?' is fundamentally more capable than one that can only ask 'what happened?'"</p>
+        <blockquote class="mt-6 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"Causal inference is essential for any system that makes decisions. If you're optimising based on correlations, you're optimising based on luck, and luck runs out."</p>
           <footer class="mt-3 text-sm text-ink-500">
-           , <span class="font-medium text-ink-900">Elias Bareinboim</span>, Associate Professor, Columbia University
-            <span class="ml-2 text-xs text-ink-500">(Columbia Causal AI Lab, 2024)</span>
+            <span class="font-medium text-ink-900">Susan Athey</span>, Professor of Economics, Stanford University
+            <span class="ml-2 text-xs text-ink-500">(Stanford HAI, &ldquo;Causal Inference and Machine Learning,&rdquo; 2024)</span>
           </footer>
         </blockquote>
       </div>
-
-      <div class="mx-auto mt-8 max-w-5xl grid gap-4 sm:grid-cols-2 lg:grid-cols-3">
-        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-          <div class="text-3xl font-bold text-accent-600">2x</div>
-          <p class="mt-2 text-sm text-ink-700">faster agent improvement with causal learning</p>
-          <p class="mt-1 text-xs text-ink-500">vs. correlation-based</p>
-        </div>
-        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-          <div class="text-3xl font-bold text-accent-600">45%</div>
-          <p class="mt-2 text-sm text-ink-700">reduction in wasteful interventions</p>
-          <p class="mt-1 text-xs text-ink-500">Causal override evaluation</p>
-        </div>
-        <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-          <div class="text-3xl font-bold text-accent-600">Turing Award</div>
-          <p class="mt-2 text-sm text-ink-700">Judea Pearl's causal revolution</p>
-          <p class="mt-1 text-xs text-ink-500">Foundation of causal AI</p>
-        </div>
-      </div>
     </div>
   </section>
 
-  <!-- The Closed Loop -->
-  <section class="section-padding bg-white">
-    <div class="container-wide">
-      <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-3xl font-semibold text-ink-900">The Causal Learning Loop</h2>
-        <p class="mx-auto mt-4 max-w-2xl text-center text-ink-600">
-          Causal AI closes the loop between decisions and outcomes, creating a system
-          that gets genuinely smarter, not just more confident in its habits.
-        </p>
-
-        <div class="mt-12 grid gap-4 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-primary-200">
-            <p class="text-sm font-semibold text-primary-700">Decide</p>
-            <p class="mt-2 text-sm text-ink-700">Agent makes a decision based on current state, likelihood score, and policy.</p>
-          </div>
-          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-accent-200">
-            <p class="text-sm font-semibold text-accent-700">Observe</p>
-            <p class="mt-2 text-sm text-ink-700">Track the actual outcome and simulate the counterfactual, what would have happened otherwise.</p>
-          </div>
-          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-emerald-200">
-            <p class="text-sm font-semibold text-emerald-700">Attribute</p>
-            <p class="mt-2 text-sm text-ink-700">Measure the causal effect: did the decision cause the outcome, or was it incidental?</p>
-          </div>
-          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-blue-200">
-            <p class="text-sm font-semibold text-blue-700">Learn</p>
-            <p class="mt-2 text-sm text-ink-700">Weight training data by causal impact. Agents improve from skill, not luck.</p>
-          </div>
-        </div>
-      </div>
-    </div>
-  </section>
-
+  <!-- Today vs Roadmap -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-semibold text-ink-900">Today versus near-term roadmap</h2>
+        <p class="mx-auto mt-3 max-w-2xl text-center text-ink-600">
+          Causal AI is one of Autonomy's
+          <a href="/autonomy" class="text-primary-700 hover:text-primary-600">Four Pillars</a>.
+          The architecture is in place; the implementation is staged.
+        </p>
+
+        <div class="mt-10 grid gap-6 md:grid-cols-2">
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Today</div>
+            <h3 class="mt-2 text-xl font-semibold text-ink-900">What's built</h3>
+            <ul class="mt-3 list-disc pl-6 space-y-2 text-sm leading-relaxed text-ink-700">
+              <li>Tier 1 direct attribution for every decision with a clean event-level outcome (PO, TO, shipment, ATP).</li>
+              <li>The digital twin runs in PLAN_PRODUCTION (deterministic) and TRAINING (stochastic) modes with the structural-causal-model invariants enforced at runtime.</li>
+              <li>Naive single-decision counterfactual for overridden decisions: the agent's action is substituted into the observed environment and re-scored (the <code class="text-xs text-ink-900">agent_counterfactual_reward</code> field). Twin replay is not yet wired in.</li>
+              <li>Bayesian posterior over per-user override effectiveness fed by the naive counterfactual, used for governance dashboards and TRM training-weight calibration.</li>
+              <li>Conformal P10 / P50 / P90 bands around plans so impact is measured against probabilistic ground truth, not point forecasts.</li>
+            </ul>
+          </div>
+
+          <div class="rounded-2xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <div class="text-xs font-semibold uppercase tracking-wider text-primary-700">Near-term roadmap</div>
+            <h3 class="mt-2 text-xl font-semibold text-ink-900">What's coming</h3>
+            <ul class="mt-3 list-disc pl-6 space-y-2 text-sm leading-relaxed text-ink-700">
+              <li>Multi-decision block counterfactual replay (Tier 2 full): attribute a coherent policy shift, not just an individual decision.</li>
+              <li>Multi-step horizon replay for aggregate state metrics (inventory levels, capacity utilisation, fill-rate).</li>
+              <li>Longitudinal causal estimators (Tier 3): CausalImpact-style Bayesian structural time series, CATE estimators, X-learners.</li>
+              <li>The twin used as the validation oracle for the Tier-3 estimators on the metrics it does cover.</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Bareinboim quote -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
       <div class="mx-auto max-w-3xl">
-        <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
-          <p class="text-base italic text-ink-700">"Every autonomous system needs a way to tell skill from luck. Without causal reasoning, you end up with automation that reinforces its own biases."</p>
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">"The ability to reason about interventions and counterfactuals is what separates genuine intelligence from pattern matching. A system that can ask 'what if I had done differently?' is fundamentally more capable than one that can only ask 'what happened?'"</p>
           <footer class="mt-3 text-sm text-ink-500">
-           , <span class="font-medium text-ink-900">Viktor Mayer-Schönberger</span>, Professor, Oxford Internet Institute
+            <span class="font-medium text-ink-900">Elias Bareinboim</span>, Associate Professor, Columbia University
+            <span class="ml-2 text-xs text-ink-500">(Columbia Causal AI Lab)</span>
           </footer>
         </blockquote>
       </div>
@@ -376,37 +346,47 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <!-- Why This Matters -->
-  <section class="section-padding bg-white">
+  <section class="section-padding bg-surface-50">
     <div class="container-narrow">
       <div class="mx-auto max-w-3xl space-y-5">
-        <h2 class="text-3xl font-semibold text-ink-900">Without Causal AI, Autonomous Agents Are Dangerous</h2>
+        <h2 class="text-3xl font-semibold text-ink-900">Why this matters for autonomy</h2>
         <p class="text-base text-ink-700 leading-relaxed">
-          An autonomous system that learns from correlation will eventually reinforce
-          the wrong behaviors. It will keep expediting when it shouldn't, keep building
-          safety stock that isn't needed, keep making decisions that look good in
-          hindsight but don't actually cause better outcomes.
+          An autonomous system that learns from correlation will eventually reinforce the wrong
+          behaviours. It will keep expediting when it shouldn't, keep building safety stock
+          that isn't needed, keep making decisions that look good in hindsight but don't
+          actually cause better outcomes. The system gets more confident in its habits while
+          quietly drifting from skill into superstition.
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
-          Causal AI is what makes autonomy trustworthy. It ensures that when we say
-          an agent is improving, we mean it is making decisions that <em>cause</em>
-          better outcomes, not decisions that happen to coincide with them.
+          Causal AI is what keeps autonomy honest. It is the mechanism by which we can claim
+          that an agent is improving and mean it &mdash; that the agent is making decisions
+          that <em>cause</em> better outcomes, not decisions that happen to coincide with them.
+          Without it, you have automation that scales its own biases. With it, you have a
+          system that can be trusted to take more responsibility over time.
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
-          This is why causal reasoning is a foundational pillar of
-          <a href="/platform/world-model" class="text-primary-700 hover:text-primary-600">the shared world model</a>,
-          not an optional add-on. Without it, you have automation. With it, you have
-          intelligence.
+          This is why Causal AI is a foundational pillar of the
+          <a href="/platform/world-model" class="text-primary-700 hover:text-primary-600">shared world model</a>,
+          not an optional add-on. The full three-tier architecture is the difference between
+          measuring outcomes and attributing them.
         </p>
+
+        <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">"Every autonomous system needs a way to tell skill from luck. Without causal reasoning, you end up with automation that reinforces its own biases."</p>
+          <footer class="mt-3 text-sm text-ink-500">
+            <span class="font-medium text-ink-900">Viktor Mayer-Schönberger</span>, Professor, Oxford Internet Institute
+          </footer>
+        </blockquote>
       </div>
     </div>
   </section>
 
   <CTA
-    title="See causal AI in action"
-    description="Watch how counterfactual reasoning evaluates every agent decision and drives genuine improvement."
-    primaryLabel="See the Decision Stream"
-    primaryHref="/#decision-stream"
-    secondaryLabel="Read how agents learn"
-    secondaryHref="/autonomy/how-agents-learn"
+    title="See how Causal AI shapes agent learning"
+    description="Walk through the impact-assessment loop from clean events to twin-based counterfactual replay to longitudinal estimators."
+    primaryLabel="How agents learn"
+    primaryHref="/autonomy/how-agents-learn"
+    secondaryLabel="The Decision Stream"
+    secondaryHref="/#decision-stream"
   />
 </PageLayout>
