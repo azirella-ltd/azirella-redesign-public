@@ -472,10 +472,13 @@ import CTA from '../../components/sections/CTA.astro';
           when a planner overrides an agent, the agent's recommended action is substituted
           into the observed environment and re-scored (the
           <code class="text-sm text-ink-900">agent_counterfactual_reward</code> channel).
-          Full
-          <a href="/autonomy/causal-ai" class="text-primary-700 hover:text-primary-600">Causal AI</a>
-          &mdash; structural counterfactual replay through the twin for the noisy outcomes,
-          and longitudinal causal estimators where the twin is too coarse &mdash; is on the
+          A first structural counterfactual is live in narrow scope &mdash; inventory-buffer
+          overrides in the SCP plane are replayed forward through the digital twin with the
+          agent's recommended buffer installed at the swap point, and the resulting service-
+          level / inventory trajectory is what the override is scored against. Extending this
+          to all overrides &mdash; full
+          <a href="/autonomy/causal-ai" class="text-primary-700 hover:text-primary-600">Causal AI</a>,
+          with longitudinal causal estimators where the twin is too coarse &mdash; is on the
           near-term roadmap and is one of Autonomy's Four Pillars.
         </p>
 

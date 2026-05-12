@@ -228,10 +228,14 @@ import CTA from '../../components/sections/CTA.astro';
           re-simulated, so downstream effects of the swap are not propagated.
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
-          The near-term roadmap replaces this with twin-based replay (the
-          <em>do</em>-operator above), then extends it to multi-decision blocks and
-          multi-step horizons so a coherent policy change can be attributed as a single unit
-          rather than as the sum of its individual swaps.
+          A first structural counterfactual is live in narrow scope: inventory-buffer
+          overrides in the SCP plane are now replayed forward through the digital twin with
+          the agent's recommended buffer installed at the swap point. The naive path remains
+          the default everywhere else &mdash; extending twin replay to ATP promises,
+          PO-timing decisions, and the TMS / DP planes is the immediate next step, after
+          which the multi-decision and multi-step extensions (a coherent policy change
+          attributed as a single unit rather than as the sum of its individual swaps)
+          become tractable.
         </p>
 
         <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier 3 &mdash; Statistical causal estimators on observational data</h3>
