@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 600" font-family="Arial, Helvetica, sans-serif">
+<rect width="820" height="600" fill="#FFFFFF"/>
+<text x="410" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#1F3A5F">Retrofit stack vs. AI-native stack</text>
+<text x="410" y="58" text-anchor="middle" font-size="13" fill="#555555">The retrofit puts AI on top. The AI-native stack puts the decision on top.</text>
+<rect x="40" y="90" width="340" height="36" rx="4" fill="#FCEEEC" stroke="#C24D45"/>
+<text x="210" y="114" text-anchor="middle" font-size="14" font-weight="bold" fill="#C24D45">Retrofit (AI bolted on)</text>
+<rect x="440" y="90" width="340" height="36" rx="4" fill="#E8F5EF" stroke="#2E8B6B"/>
+<text x="610" y="114" text-anchor="middle" font-size="14" font-weight="bold" fill="#2E8B6B">AI-native (decision-down)</text>
+<rect x="40" y="140" width="340" height="50" rx="4" fill="#FCEEEC" stroke="#C24D45" stroke-width="1.5"/>
+<text x="210" y="162" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">Chat panel</text>
+<text x="210" y="178" text-anchor="middle" font-size="10" fill="#555555">NL interface reading the screen</text>
+<rect x="40" y="200" width="340" height="50" rx="4" fill="#FCEEEC" stroke="#C24D45" stroke-width="1.5"/>
+<text x="210" y="222" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">Pre-baked single-purpose agents</text>
+<text x="210" y="238" text-anchor="middle" font-size="10" fill="#555555">Wrap a solver call in plain English</text>
+<rect x="40" y="260" width="340" height="50" rx="4" fill="#FCEEEC" stroke="#C24D45" stroke-width="1.5"/>
+<text x="210" y="282" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">Solver / forecasting engine</text>
+<text x="210" y="298" text-anchor="middle" font-size="10" fill="#555555">Unchanged from pre-AI product</text>
+<rect x="40" y="320" width="340" height="50" rx="4" fill="#FCEEEC" stroke="#C24D45" stroke-width="1.5"/>
+<text x="210" y="342" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">Planner UI (grids, exception lists)</text>
+<text x="210" y="358" text-anchor="middle" font-size="10" fill="#555555">Primary surface for human work</text>
+<rect x="40" y="380" width="340" height="50" rx="4" fill="#FCEEEC" stroke="#C24D45" stroke-width="1.5"/>
+<text x="210" y="402" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">Relational data warehouse</text>
+<text x="210" y="418" text-anchor="middle" font-size="10" fill="#555555">Designed for batch loads, human queries</text>
+<rect x="40" y="450" width="340" height="46" rx="4" fill="#FFFFFF" stroke="#C24D45" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="210" y="470" text-anchor="middle" font-size="11" font-weight="bold" fill="#C24D45">The decision lives nowhere durable</text>
+<text x="210" y="486" text-anchor="middle" font-size="10" fill="#555555">Planner head, spreadsheet, ERP transaction</text>
+<rect x="440" y="140" width="340" height="50" rx="4" fill="#E8F5EF" stroke="#2E8B6B" stroke-width="1.5"/>
+<text x="610" y="162" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">Decision Stream</text>
+<text x="610" y="178" text-anchor="middle" font-size="10" fill="#555555">First-class decision objects (inputs, logic, owner, outcome)</text>
+<rect x="440" y="200" width="340" height="50" rx="4" fill="#E8F5EF" stroke="#2E8B6B" stroke-width="1.5"/>
+<text x="610" y="222" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">Agent layer</text>
+<text x="610" y="238" text-anchor="middle" font-size="10" fill="#555555">Temporal GNN + TRM-class reasoners + LLMs (routed)</text>
+<rect x="440" y="260" width="340" height="50" rx="4" fill="#E8F5EF" stroke="#2E8B6B" stroke-width="1.5"/>
+<text x="610" y="282" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">AIIO control plane</text>
+<text x="610" y="298" text-anchor="middle" font-size="10" fill="#555555">Urgency × likelihood routing, autonomy graduation</text>
+<rect x="440" y="320" width="340" height="50" rx="4" fill="#E8F5EF" stroke="#2E8B6B" stroke-width="1.5"/>
+<text x="610" y="342" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">Shared world model</text>
+<text x="610" y="358" text-anchor="middle" font-size="10" fill="#555555">Temporal graph of operating reality</text>
+<rect x="440" y="380" width="340" height="50" rx="4" fill="#E8F5EF" stroke="#2E8B6B" stroke-width="1.5"/>
+<text x="610" y="402" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">Models and data, human surface</text>
+<text x="610" y="418" text-anchor="middle" font-size="10" fill="#555555">Foundation models as tools; humans set policy and inspect</text>
+<rect x="440" y="450" width="340" height="46" rx="4" fill="#FFFFFF" stroke="#2E8B6B" stroke-width="1.5" stroke-dasharray="4,3"/>
+<text x="610" y="470" text-anchor="middle" font-size="11" font-weight="bold" fill="#2E8B6B">The decision is the system</text>
+<text x="610" y="486" text-anchor="middle" font-size="10" fill="#555555">Auditable, governable, learnable, automatable</text>
+</svg>

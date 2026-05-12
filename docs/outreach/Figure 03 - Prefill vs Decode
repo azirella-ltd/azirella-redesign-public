@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" font-family="Arial, Helvetica, sans-serif">
+<rect width="820" height="500" fill="#FFFFFF"/>
+<text x="410" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#1F3A5F">Why decode is the bottleneck</text>
+<text x="410" y="58" text-anchor="middle" font-size="13" fill="#555555">Prefill is parallel and compute-bound. Decode is sequential and memory-bound.</text>
+<rect x="40" y="90" width="340" height="320" rx="8" fill="#E8EDF5" stroke="#4A7AB8" stroke-width="1.5"/>
+<text x="210" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#1F3A5F">PREFILL phase</text>
+<text x="210" y="138" text-anchor="middle" font-size="11" fill="#555555">All input tokens at once, parallel, GPU-friendly</text>
+<rect x="80" y="170" width="40" height="28" fill="#4A7AB8"/>
+<rect x="125" y="170" width="40" height="28" fill="#4A7AB8"/>
+<rect x="170" y="170" width="40" height="28" fill="#4A7AB8"/>
+<rect x="215" y="170" width="40" height="28" fill="#4A7AB8"/>
+<rect x="260" y="170" width="40" height="28" fill="#4A7AB8"/>
+<rect x="305" y="170" width="40" height="28" fill="#4A7AB8"/>
+<text x="210" y="218" text-anchor="middle" font-size="11" fill="#555555">Input tokens, all processed simultaneously</text>
+<line x1="210" y1="230" x2="210" y2="258" stroke="#1F3A5F" stroke-width="2"/>
+<rect x="80" y="265" width="260" height="48" rx="4" fill="#1F3A5F"/>
+<text x="210" y="284" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">Single parallel forward pass</text>
+<text x="210" y="302" text-anchor="middle" font-size="11" fill="#B8C2CC">GPU fully utilised, compute-bound</text>
+<rect x="80" y="340" width="260" height="50" rx="4" fill="#FFFFFF" stroke="#4A7AB8" stroke-width="1.5"/>
+<text x="210" y="362" text-anchor="middle" font-size="12" fill="#1F3A5F">KV cache populated for use in decode</text>
+<text x="210" y="378" text-anchor="middle" font-size="10" fill="#555555">Grows linearly with context length</text>
+<rect x="440" y="90" width="340" height="320" rx="8" fill="#FCEEEC" stroke="#C24D45" stroke-width="1.5"/>
+<text x="610" y="118" text-anchor="middle" font-size="14" font-weight="bold" fill="#1F3A5F">DECODE phase</text>
+<text x="610" y="138" text-anchor="middle" font-size="11" fill="#555555">One token at a time, autoregressive, memory-bound</text>
+<rect x="475" y="170" width="40" height="28" fill="#C24D45"/>
+<text x="495" y="190" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">t1</text>
+<text x="525" y="190" font-size="14" fill="#555555">→</text>
+<rect x="540" y="170" width="40" height="28" fill="#C24D45"/>
+<text x="560" y="190" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">t2</text>
+<text x="590" y="190" font-size="14" fill="#555555">→</text>
+<rect x="605" y="170" width="40" height="28" fill="#C24D45"/>
+<text x="625" y="190" text-anchor="middle" font-size="12" font-weight="bold" fill="#FFFFFF">t3</text>
+<text x="655" y="190" font-size="14" fill="#555555">→</text>
+<text x="685" y="190" font-size="14" fill="#555555">…</text>
+<text x="610" y="220" text-anchor="middle" font-size="11" fill="#555555">Each step requires a full read of all weights from HBM.</text>
+<rect x="475" y="245" width="270" height="100" rx="4" fill="#FFFFFF" stroke="#C24D45" stroke-width="1.5"/>
+<text x="610" y="266" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">The hard floor</text>
+<text x="485" y="288" font-size="11" fill="#1A1A1A">70B model at FP16 = 140 GB</text>
+<text x="485" y="305" font-size="11" fill="#1A1A1A">H100 HBM bandwidth = 3.35 TB/s</text>
+<text x="485" y="322" font-size="11" font-weight="bold" fill="#C24D45">Floor ≈ 42 ms / token at batch=1</text>
+<text x="485" y="338" font-size="10" fill="#555555">More FLOPs do not move this number.</text>
+<text x="610" y="375" text-anchor="middle" font-size="11" fill="#1F3A5F">The bus, not the arithmetic, is saturated.</text>
+<text x="40" y="448" font-size="11" fill="#555555">Sources: Patterson and Ma 2026; NVIDIA H100 specifications.</text>
+</svg>

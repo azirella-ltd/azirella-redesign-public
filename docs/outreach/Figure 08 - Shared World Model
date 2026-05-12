@@ -1,0 +1,58 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 540" font-family="Arial, Helvetica, sans-serif">
+<rect width="820" height="540" fill="#FFFFFF"/>
+<text x="410" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#1F3A5F">The shared world model: a temporal graph of operating reality</text>
+<text x="410" y="58" text-anchor="middle" font-size="13" fill="#555555">Demand-side and supply-side agents reason from the same continuously-updated state.</text>
+<rect x="40" y="100" width="160" height="40" rx="4" fill="#E8F5EF" stroke="#2E8B6B" stroke-width="1.5"/>
+<text x="120" y="125" text-anchor="middle" font-size="13" font-weight="bold" fill="#2E8B6B">Demand-side agents</text>
+<text x="40" y="170" font-size="11" fill="#1A1A1A">Forecasting</text>
+<text x="40" y="186" font-size="11" fill="#1A1A1A">Promotion shaping</text>
+<text x="40" y="202" font-size="11" fill="#1A1A1A">Lifecycle pricing</text>
+<text x="40" y="218" font-size="11" fill="#1A1A1A">Channel coordination</text>
+<rect x="620" y="100" width="160" height="40" rx="4" fill="#E8EDF5" stroke="#4A7AB8" stroke-width="1.5"/>
+<text x="700" y="125" text-anchor="middle" font-size="13" font-weight="bold" fill="#4A7AB8">Supply-side agents</text>
+<text x="620" y="170" font-size="11" fill="#1A1A1A">Replenishment</text>
+<text x="620" y="186" font-size="11" fill="#1A1A1A">Allocation</text>
+<text x="620" y="202" font-size="11" fill="#1A1A1A">Substitution</text>
+<text x="620" y="218" font-size="11" fill="#1A1A1A">Supplier risk</text>
+<rect x="220" y="100" width="380" height="320" rx="10" fill="#FAFBFD" stroke="#1F3A5F" stroke-width="2"/>
+<text x="410" y="126" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F3A5F">Temporal graph: nodes, edges, time-varying embeddings</text>
+<circle cx="290" cy="180" r="22" fill="#4A7AB8"/>
+<text x="290" y="184" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">SKU</text>
+<circle cx="380" cy="160" r="22" fill="#4A7AB8"/>
+<text x="380" y="164" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">Store</text>
+<circle cx="470" cy="180" r="22" fill="#4A7AB8"/>
+<text x="470" y="184" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">DC</text>
+<circle cx="540" cy="220" r="22" fill="#4A7AB8"/>
+<text x="540" y="224" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">Supplier</text>
+<circle cx="290" cy="290" r="22" fill="#2E8B6B"/>
+<text x="290" y="294" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">Promo</text>
+<circle cx="370" cy="320" r="22" fill="#2E8B6B"/>
+<text x="370" y="324" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">Order</text>
+<circle cx="470" cy="320" r="22" fill="#4A7AB8"/>
+<text x="470" y="324" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">Carrier</text>
+<circle cx="540" cy="290" r="22" fill="#2E8B6B"/>
+<text x="540" y="294" text-anchor="middle" font-size="10" font-weight="bold" fill="#FFFFFF">Cust.</text>
+<line x1="290" y1="180" x2="380" y2="160" stroke="#555555" stroke-width="1.5"/>
+<line x1="380" y1="160" x2="470" y2="180" stroke="#555555" stroke-width="1.5"/>
+<line x1="470" y1="180" x2="540" y2="220" stroke="#555555" stroke-width="1.5"/>
+<line x1="290" y1="180" x2="290" y2="290" stroke="#555555" stroke-width="1.5"/>
+<line x1="290" y1="290" x2="370" y2="320" stroke="#555555" stroke-width="1.5"/>
+<line x1="370" y1="320" x2="470" y2="320" stroke="#555555" stroke-width="1.5"/>
+<line x1="470" y1="320" x2="540" y2="290" stroke="#555555" stroke-width="1.5"/>
+<line x1="290" y1="180" x2="370" y2="320" stroke="#555555" stroke-width="1" stroke-dasharray="3,3"/>
+<line x1="380" y1="160" x2="540" y2="290" stroke="#555555" stroke-width="1" stroke-dasharray="3,3"/>
+<rect x="240" y="360" width="340" height="46" rx="4" fill="#E8EDF5" stroke="#4A7AB8" stroke-width="1"/>
+<text x="410" y="380" text-anchor="middle" font-size="12" font-weight="bold" fill="#1F3A5F">Learned embeddings, jointly trained with decision tasks</text>
+<text x="410" y="396" text-anchor="middle" font-size="10" fill="#555555">GraphSAGE-derived inductive backbone, supports new SKUs / stores at inference time</text>
+<line x1="200" y1="200" x2="265" y2="200" stroke="#2E8B6B" stroke-width="2"/>
+<line x1="200" y1="220" x2="265" y2="220" stroke="#2E8B6B" stroke-width="2" stroke-dasharray="3,3"/>
+<text x="160" y="190" text-anchor="middle" font-size="10" fill="#555555">read</text>
+<text x="160" y="240" text-anchor="middle" font-size="10" fill="#555555">write</text>
+<line x1="620" y1="200" x2="565" y2="200" stroke="#4A7AB8" stroke-width="2"/>
+<line x1="620" y1="220" x2="565" y2="220" stroke="#4A7AB8" stroke-width="2" stroke-dasharray="3,3"/>
+<text x="660" y="190" text-anchor="middle" font-size="10" fill="#555555">read</text>
+<text x="660" y="240" text-anchor="middle" font-size="10" fill="#555555">write</text>
+<rect x="40" y="450" width="740" height="58" rx="4" fill="#1F3A5F"/>
+<text x="410" y="475" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Single operational state. No reconciliation tax. No integration layer.</text>
+<text x="410" y="494" text-anchor="middle" font-size="11" fill="#B8C2CC">Bi-directional orchestration: shape demand alongside supply execution under one control plane.</text>
+</svg>

@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" font-family="Arial, Helvetica, sans-serif">
+  <rect width="820" height="500" fill="#FFFFFF"/>
+  <text x="410" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#1F3A5F">Three convergent signals, one regime change</text>
+  <text x="410" y="58" text-anchor="middle" font-size="13" fill="#555555">Each independently significant. Together they describe a single phenomenon.</text>
+  <rect x="40" y="100" width="220" height="110" rx="8" fill="#E8EDF5" stroke="#4A7AB8" stroke-width="1.5"/>
+  <text x="150" y="128" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F3A5F">Serving economics crisis</text>
+  <text x="150" y="155" text-anchor="middle" font-size="11" fill="#1A1A1A">Compute grew 80x.</text>
+  <text x="150" y="170" text-anchor="middle" font-size="11" fill="#1A1A1A">Memory bandwidth grew 17x.</text>
+  <text x="150" y="188" text-anchor="middle" font-size="11" fill="#1A1A1A">Inference is now 2/3 of all AI</text>
+  <text x="150" y="202" text-anchor="middle" font-size="11" fill="#1A1A1A">compute and memory-bound.</text>
+  <rect x="560" y="100" width="220" height="110" rx="8" fill="#E8EDF5" stroke="#4A7AB8" stroke-width="1.5"/>
+  <text x="670" y="128" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F3A5F">Cognitive architecture</text>
+  <text x="670" y="155" text-anchor="middle" font-size="11" fill="#1A1A1A">Don't predict raw data.</text>
+  <text x="670" y="170" text-anchor="middle" font-size="11" fill="#1A1A1A">Predict in compact latent space.</text>
+  <text x="670" y="188" text-anchor="middle" font-size="11" fill="#1A1A1A">V-JEPA 2 plans on Franka arms</text>
+  <text x="670" y="202" text-anchor="middle" font-size="11" fill="#1A1A1A">zero-shot. LeWorldModel: 15M.</text>
+  <rect x="300" y="380" width="220" height="100" rx="8" fill="#E8EDF5" stroke="#4A7AB8" stroke-width="1.5"/>
+  <text x="410" y="408" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F3A5F">Recursive reasoning</text>
+  <text x="410" y="435" text-anchor="middle" font-size="11" fill="#1A1A1A">7M-parameter TRM beats</text>
+  <text x="410" y="450" text-anchor="middle" font-size="11" fill="#1A1A1A">DeepSeek-R1, o3-mini, Gemini 2.5</text>
+  <text x="410" y="465" text-anchor="middle" font-size="11" fill="#1A1A1A">on ARC-AGI, at &lt;0.01% the params.</text>
+  <polygon points="410,240 540,310 410,380 280,310" fill="#1F3A5F"/>
+  <text x="410" y="295" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">Architectural intelligence</text>
+  <text x="410" y="315" text-anchor="middle" font-size="13" font-weight="bold" fill="#FFFFFF">beats undirected scale</text>
+  <text x="410" y="345" text-anchor="middle" font-size="11" fill="#B8C2CC">Composition is the moat</text>
+  <line x1="200" y1="210" x2="320" y2="290" stroke="#4A7AB8" stroke-width="2"/>
+  <line x1="620" y1="210" x2="500" y2="290" stroke="#4A7AB8" stroke-width="2"/>
+  <line x1="410" y1="380" x2="410" y2="385" stroke="#4A7AB8" stroke-width="2"/>
+</svg>

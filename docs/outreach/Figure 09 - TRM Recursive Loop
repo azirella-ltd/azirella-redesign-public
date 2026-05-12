@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 480" font-family="Arial, Helvetica, sans-serif">
+<rect width="820" height="480" fill="#FFFFFF"/>
+<text x="410" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#1F3A5F">Recursive reasoning: refine the answer and the latent thought, together</text>
+<text x="410" y="58" text-anchor="middle" font-size="13" fill="#555555">7 million parameters, 2 layers, recursive depth doing the work that scale used to do.</text>
+<rect x="60" y="180" width="120" height="40" rx="4" fill="#E8EDF5" stroke="#4A7AB8" stroke-width="1.5"/>
+<text x="120" y="205" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F3A5F">Question x</text>
+<rect x="60" y="240" width="120" height="40" rx="4" fill="#E8EDF5" stroke="#4A7AB8" stroke-width="1.5"/>
+<text x="120" y="265" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F3A5F">Initial y, z</text>
+<line x1="180" y1="200" x2="280" y2="240" stroke="#1F3A5F" stroke-width="2"/>
+<line x1="180" y1="260" x2="280" y2="245" stroke="#1F3A5F" stroke-width="2"/>
+<rect x="290" y="200" width="180" height="100" rx="8" fill="#1F3A5F"/>
+<text x="380" y="230" text-anchor="middle" font-size="14" font-weight="bold" fill="#FFFFFF">Tiny network f</text>
+<text x="380" y="252" text-anchor="middle" font-size="11" fill="#B8C2CC">2 layers, 7M params</text>
+<text x="380" y="270" text-anchor="middle" font-size="11" fill="#B8C2CC">f(x, y, z) → (y', z')</text>
+<text x="380" y="288" text-anchor="middle" font-size="10" fill="#B8C2CC">No teacher, no stop-gradient, no EMA</text>
+<rect x="600" y="200" width="160" height="100" rx="8" fill="#E8F5EF" stroke="#2E8B6B" stroke-width="1.5"/>
+<text x="680" y="230" text-anchor="middle" font-size="14" font-weight="bold" fill="#2E8B6B">Final y</text>
+<text x="680" y="254" text-anchor="middle" font-size="11" fill="#1A1A1A">Returned when</text>
+<text x="680" y="270" text-anchor="middle" font-size="11" fill="#1A1A1A">recursion converges</text>
+<text x="680" y="288" text-anchor="middle" font-size="10" font-style="italic" fill="#555555">or budget exhausted</text>
+<line x1="470" y1="250" x2="600" y2="250" stroke="#1F3A5F" stroke-width="2"/>
+<path d="M 380 200 L 380 130 Q 380 110 400 110 L 480 110 Q 500 110 500 130 L 500 200" stroke="#C24D45" stroke-width="2.5" fill="none"/>
+<text x="440" y="100" text-anchor="middle" font-size="12" font-weight="bold" fill="#C24D45">Recurse: feed updated (y, z) back as input</text>
+<rect x="60" y="350" width="700" height="80" rx="4" fill="#FAFBFD" stroke="#4A7AB8" stroke-width="1"/>
+<text x="410" y="376" text-anchor="middle" font-size="13" font-weight="bold" fill="#1F3A5F">Why this matters for supply-chain decisions</text>
+<text x="80" y="398" font-size="11" fill="#1A1A1A">Allocation, substitution, lifecycle pricing, and exception triage are structured-judgement problems with</text>
+<text x="80" y="414" font-size="11" fill="#1A1A1A">inputs, constraints, and a candidate answer that benefits from iterative refinement, not autoregressive generation.</text>
+<text x="60" y="455" font-size="11" fill="#555555">Source: Jolicoeur-Martineau, Less is More: Recursive Reasoning with Tiny Networks (arXiv:2510.04871, 2025).</text>
+</svg>

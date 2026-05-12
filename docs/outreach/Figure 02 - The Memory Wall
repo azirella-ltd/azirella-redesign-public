@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 820 500" font-family="Arial, Helvetica, sans-serif">
+  <rect width="820" height="500" fill="#FFFFFF"/>
+  <text x="410" y="36" text-anchor="middle" font-size="18" font-weight="bold" fill="#1F3A5F">The memory wall: compute outran bandwidth, 2012, 2022</text>
+  <text x="410" y="58" text-anchor="middle" font-size="13" fill="#555555">Adding FLOPs cannot move the inference floor. The bus is saturated.</text>
+  <line x1="100" y1="420" x2="740" y2="420" stroke="#1A1A1A" stroke-width="1.5"/>
+  <line x1="100" y1="420" x2="100" y2="100" stroke="#1A1A1A" stroke-width="1.5"/>
+  <text x="40" y="260" text-anchor="middle" font-size="12" fill="#555555" transform="rotate(-90 40 260)">Relative growth (multiples vs. 2012 baseline)</text>
+  <text x="92" y="424" text-anchor="end" font-size="11" fill="#555555">1x</text>
+  <line x1="98" y1="380" x2="102" y2="380" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="92" y="384" text-anchor="end" font-size="11" fill="#555555">10x</text>
+  <line x1="98" y1="300" x2="102" y2="300" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="92" y="304" text-anchor="end" font-size="11" fill="#555555">30x</text>
+  <line x1="98" y1="220" x2="102" y2="220" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="92" y="224" text-anchor="end" font-size="11" fill="#555555">60x</text>
+  <line x1="98" y1="140" x2="102" y2="140" stroke="#1A1A1A" stroke-width="1"/>
+  <text x="92" y="144" text-anchor="end" font-size="11" fill="#555555">90x</text>
+  <text x="100" y="442" text-anchor="middle" font-size="11" fill="#555555">2012</text>
+  <text x="420" y="442" text-anchor="middle" font-size="11" fill="#555555">2017</text>
+  <text x="740" y="442" text-anchor="middle" font-size="11" fill="#555555">2022</text>
+  <polyline points="100,420 200,400 300,360 400,300 500,250 600,200 700,160 740,150" fill="none" stroke="#C24D45" stroke-width="3"/>
+  <circle cx="740" cy="150" r="5" fill="#C24D45"/>
+  <text x="755" y="148" font-size="12" font-weight="bold" fill="#C24D45">~80x</text>
+  <text x="755" y="164" font-size="11" fill="#C24D45">GPU compute (FLOPS)</text>
+  <polyline points="100,420 200,415 300,408 400,397 500,385 600,372 700,358 740,353" fill="none" stroke="#4A7AB8" stroke-width="3"/>
+  <circle cx="740" cy="353" r="5" fill="#4A7AB8"/>
+  <text x="755" y="351" font-size="12" font-weight="bold" fill="#4A7AB8">~17x</text>
+  <text x="755" y="367" font-size="11" fill="#4A7AB8">Memory bandwidth</text>
+  <line x1="600" y1="200" x2="600" y2="372" stroke="#555555" stroke-width="1" stroke-dasharray="4,3"/>
+  <text x="608" y="290" font-size="11" fill="#555555">The widening gap</text>
+  <text x="608" y="304" font-size="11" font-weight="bold" fill="#1F3A5F">= the memory wall</text>
+  <text x="100" y="478" font-size="11" fill="#555555">Source: Patterson and Ma, Challenges and Research Directions for LLM Inference Hardware (arXiv:2601.05047, 2026).</text>
+</svg>
