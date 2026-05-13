@@ -5,7 +5,7 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="How Agents Learn"
-  description="Agents arrive trained. TRMs come warm-started from a generic corpus; tier agents are trained on your supply chain DAG using discrete event simulation before go-live, then calibrated on live operations."
+  description="Agents arrive trained. execution agents come warm-started from a generic corpus; tier agents are trained on your supply chain DAG using discrete event simulation before go-live, then calibrated on live operations."
 >
   <!-- Hero -->
   <section class="relative overflow-hidden bg-white">
@@ -18,9 +18,9 @@ import CTA from '../../components/sections/CTA.astro';
         <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Learning lifecycle</p>
         <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">How Agents Learn</h1>
         <p class="mt-4 text-lg text-ink-700">
-          Autonomy agents arrive trained. The narrow per-decision models (TRMs) are pre-trained
+          Autonomy agents arrive trained. The narrow per-decision execution agents are pre-trained
           on a synthetic generic corpus that the platform generates itself &mdash; no customer
-          data is involved. The graph-based tier agents (GraphSAGE, tGNN, Site Coordinator) are
+          data is involved. The graph-based tier agents (Strategic L4, Tactical L3, Operational L2) are
           trained on <em>your</em> supply chain DAG before go-live, using a discrete event
           simulator that exposes them to many plausible realities of how your network behaves.
           The training data comes from deterministic engines modelled on ERP logic, acting as
@@ -69,7 +69,7 @@ import CTA from '../../components/sections/CTA.astro';
         <div class="mt-8 grid gap-6 md:grid-cols-2">
           <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
             <div class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Track A</div>
-            <h3 class="mt-2 text-xl font-semibold text-ink-900">TRMs &mdash; Pre-trained on a generic corpus</h3>
+            <h3 class="mt-2 text-xl font-semibold text-ink-900">Execution agents &mdash; pre-trained on a generic corpus</h3>
             <p class="mt-3 text-sm leading-relaxed text-ink-700">
               The narrow per-decision models (Inventory Buffer, PO Creation, ATP, Forecast Baseline,
               Demand Sensing, Order Tracking, Rebalancing, and more) are trained once on a
@@ -78,7 +78,7 @@ import CTA from '../../components/sections/CTA.astro';
               checkpoint is drawn from the registry and warm-started for that site.
             </p>
             <p class="mt-3 text-sm leading-relaxed text-ink-700">
-              From there each TRM walks a three-phase curriculum that adapts to the customer's
+              From there each execution agent walks a three-phase curriculum that adapts to the customer's
               specifics. The generic corpus gives the model its decision <em>shape</em>; the local
               data teaches it the customer's context.
             </p>
@@ -88,8 +88,7 @@ import CTA from '../../components/sections/CTA.astro';
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-700">Track B</div>
             <h3 class="mt-2 text-xl font-semibold text-ink-900">Tier agents &mdash; Trained on YOUR DAG</h3>
             <p class="mt-3 text-sm leading-relaxed text-ink-700">
-              The graph agents (Strategic S&amp;OP GraphSAGE, Tactical domain tGNNs, Operational
-              Site Coordinator) cannot be warm-started generically. The whole point is that they
+              The graph agents (Strategic (L4) Policy Optimisation model, Tactical (L3) Domain-Model Reconciliation models, Operational Node Coordinator) cannot be warm-started generically. The whole point is that they
               learn the topology, lead-times, capacities, and substitution behaviour of
               <em>your</em> network. They are trained per-customer.
             </p>
@@ -229,7 +228,7 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="140" y="194" text-anchor="middle" fill="#334155" font-size="11">peak / ramp / trough / ramp</text>
 
             <rect x="50" y="208" width="180" height="20" rx="6" fill="#bbf7d0" stroke="#15803d" stroke-width="0.75"/>
-            <text x="140" y="222" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">tGNN, GraphSAGE, Site agent</text>
+            <text x="140" y="222" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">L4, L3, L2 agents</text>
             <text x="140" y="238" text-anchor="middle" fill="#334155" font-size="11" font-style="italic">Decision Support</text>
 
             <!-- Arrow 1 → 2 -->
@@ -241,11 +240,11 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="425" y="64" text-anchor="middle" fill="#b45309" font-size="14" font-weight="700">Calibration</text>
             <text x="425" y="80" text-anchor="middle" fill="#b45309" font-size="11">On-the-job adaptation</text>
 
-            <text x="425" y="104" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">TRM three-phase curriculum:</text>
+            <text x="425" y="104" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">execution agent three-phase curriculum:</text>
             <text x="425" y="118" text-anchor="middle" fill="#334155" font-size="11">1. Behavioural cloning (engines)</text>
             <text x="425" y="131" text-anchor="middle" fill="#334155" font-size="11">2. Context learning (overrides)</text>
             <text x="425" y="144" text-anchor="middle" fill="#334155" font-size="11">3. Outcome optimisation (BSC reward)</text>
-            <text x="425" y="164" text-anchor="middle" fill="#334155" font-size="11">tGNNs retrain daily on real ops</text>
+            <text x="425" y="164" text-anchor="middle" fill="#334155" font-size="11">L3 Domain-Model Reconciliation models retrain daily on real ops</text>
             <text x="425" y="178" text-anchor="middle" fill="#334155" font-size="11">Override classifier routes signals</text>
             <text x="425" y="192" text-anchor="middle" fill="#334155" font-size="11">Context Engine feeds external signals</text>
 
@@ -263,8 +262,8 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="685" y="80" text-anchor="middle" fill="#6d28d9" font-size="11">CDC-driven retraining</text>
 
             <text x="685" y="104" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Cadence:</text>
-            <text x="685" y="117" text-anchor="middle" fill="#334155" font-size="11">TRM &amp; tGNN daily</text>
-            <text x="685" y="130" text-anchor="middle" fill="#334155" font-size="11">S&amp;OP GraphSAGE weekly</text>
+            <text x="685" y="117" text-anchor="middle" fill="#334155" font-size="11">execution agents &amp; L3 models daily</text>
+            <text x="685" y="130" text-anchor="middle" fill="#334155" font-size="11">L4 Policy Optimisation model weekly</text>
             <text x="685" y="150" text-anchor="middle" fill="#334155" font-size="11">CDC drift accelerates</text>
             <text x="685" y="163" text-anchor="middle" fill="#334155" font-size="11">Regression guard gates deploys</text>
             <text x="685" y="183" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Conformal P10/P50/P90</text>
@@ -290,7 +289,7 @@ import CTA from '../../components/sections/CTA.astro';
             <text x="295" y="368" text-anchor="middle" fill="#334155" font-size="11">Lead-time &middot; allocation rules</text>
 
             <rect x="400" y="320" width="170" height="60" rx="8" fill="#f1f5f9" stroke="#64748b" stroke-width="1"/>
-            <text x="485" y="338" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Generic TRM corpus</text>
+            <text x="485" y="338" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Generic execution agent corpus</text>
             <text x="485" y="354" text-anchor="middle" fill="#334155" font-size="11">Pre-trained checkpoints</text>
             <text x="485" y="368" text-anchor="middle" fill="#334155" font-size="11">Synthetic, no customer data</text>
 
@@ -325,7 +324,7 @@ import CTA from '../../components/sections/CTA.astro';
           learn from.
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
-          The TRMs do not need this customer-specific phase. They arrive warm-started from a
+          The execution agents do not need this customer-specific phase. They arrive warm-started from a
           generic corpus and walk their three-phase curriculum once live data is available.
         </p>
 
@@ -407,9 +406,9 @@ import CTA from '../../components/sections/CTA.astro';
           continued learning.
         </p>
 
-        <h3 class="mt-6 text-xl font-semibold text-ink-900">The TRM three-phase curriculum</h3>
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">The execution agent three-phase curriculum</h3>
         <p class="text-base text-ink-700 leading-relaxed">
-          Each TRM walks the same three-phase progression at its own site, in order. Earlier
+          Each execution agent walks the same three-phase progression at its own site, in order. Earlier
           phases never stop being usable; later phases add capability when their data threshold
           is reached.
         </p>
@@ -435,17 +434,17 @@ import CTA from '../../components/sections/CTA.astro';
         <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier agents retrain daily</h3>
         <p class="text-base text-ink-700 leading-relaxed">
           The graph agents that were warm-trained in the twin now also see real operational data.
-          The tactical tGNNs retrain daily on the previous day's transactions; the strategic
-          S&amp;OP GraphSAGE retrains weekly on the rolled-up consensus. The Site Coordinator,
-          which modulates cross-TRM urgency at each site, updates hourly.
+          The tactical (L3) Domain-Model Reconciliation models retrain daily on the previous day's transactions; the strategic
+          L4 Policy Optimisation model retrains weekly on the rolled-up consensus. The Node Coordinator,
+          which modulates cross-agent urgency at each site, updates hourly.
         </p>
 
         <h3 class="mt-6 text-xl font-semibold text-ink-900">Override classifier, not direct training</h3>
         <p class="text-base text-ink-700 leading-relaxed">
           Planner overrides do not retrain the model directly. An override classifier routes each
-          override to the right destination: a context-learning label for the TRM, a feature
-          signal for the Site Coordinator, or an escalation for the tactical tGNN if the
-          override pattern indicates a structural change. A separate Bayesian posterior tracks
+          override to the right destination: a context-learning label for the execution agent, a feature
+          signal for the Node Coordinator, or an escalation for the tactical (L3) Domain-Model Reconciliation model if the
+          override pattern indicates a structural change. A separate override-effectiveness model tracks
           per-planner override effectiveness for governance dashboards; it does not feed the
           training loop.
         </p>
@@ -529,26 +528,26 @@ import CTA from '../../components/sections/CTA.astro';
 
         <div class="grid gap-3 sm:grid-cols-2">
           <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
-            <span class="text-xs font-medium text-primary-700">TRMs</span>
+            <span class="text-xs font-medium text-primary-700">execution agents</span>
             <span class="ml-2 text-xs text-ink-500">Daily (24h)</span>
           </div>
           <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
-            <span class="text-xs font-medium text-primary-700">Tactical tGNNs</span>
+            <span class="text-xs font-medium text-primary-700">Tactical L3 Domain-Model Reconciliation models</span>
             <span class="ml-2 text-xs text-ink-500">Daily (24h)</span>
           </div>
           <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
-            <span class="text-xs font-medium text-primary-700">Site Coordinator</span>
+            <span class="text-xs font-medium text-primary-700">Node Coordinator</span>
             <span class="ml-2 text-xs text-ink-500">Hourly</span>
           </div>
           <div class="rounded-lg bg-surface-50 px-4 py-2 ring-1 ring-gray-200">
-            <span class="text-xs font-medium text-primary-700">S&amp;OP GraphSAGE</span>
+            <span class="text-xs font-medium text-primary-700">L4 Policy Optimisation model</span>
             <span class="ml-2 text-xs text-ink-500">Weekly (168h)</span>
           </div>
         </div>
 
         <p class="text-base text-ink-700 leading-relaxed">
           These are defaults. Every tenant has its own training-cadence configuration, so a
-          distributor with high-velocity demand can pull TRM and tGNN retraining in to 6-hourly;
+          distributor with high-velocity demand can pull execution-agent and L3-model retraining in to 6-hourly;
           a pharma manufacturer with stable, regulated planning can push S&amp;OP out further.
           The cadence knob is per-agent-type and per-tenant, not a platform constant.
         </p>
@@ -575,8 +574,8 @@ import CTA from '../../components/sections/CTA.astro';
         <p class="text-base text-ink-700 leading-relaxed">
           If retraining at one tier cannot close the drift &mdash; a structural change like a
           supplier permanently doubling lead times &mdash; the failure escalates upward. The
-          execution-level TRM cannot fix policy; the tactical tGNN re-optimises buffer levels;
-          the strategic GraphSAGE re-evaluates network design. The escalation chain runs
+          L1 execution agent cannot fix policy; the tactical (L3) Domain-Model Reconciliation model re-optimises buffer levels;
+          the strategic (L4) Policy Optimisation model re-evaluates network design. The escalation chain runs
           automatically.
         </p>
       </div>
@@ -616,7 +615,7 @@ import CTA from '../../components/sections/CTA.astro';
             <ol class="mt-3 space-y-2 text-sm text-ink-700">
               <li class="flex items-start gap-2">
                 <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-100 text-[10px] font-bold text-accent-700">4</span>
-                <span>Train S&amp;OP GraphSAGE on aggregated weekly consensus</span>
+                <span>Train L4 Policy Optimisation model on aggregated weekly consensus</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-accent-100 text-[10px] font-bold text-accent-700">5</span>
@@ -635,15 +634,15 @@ import CTA from '../../components/sections/CTA.astro';
             <ol class="mt-3 space-y-2 text-sm text-ink-700">
               <li class="flex items-start gap-2">
                 <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">7</span>
-                <span>Train domain tGNNs on DES rollouts (curriculum + seasonal regimes)</span>
+                <span>Train tactical (L3) Domain-Model Reconciliation models on DES rollouts (curriculum + seasonal regimes)</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">8</span>
-                <span>Train Site Coordinator (GATv2 + GRU) for cross-TRM urgency modulation</span>
+                <span>Train Node Coordinator for cross-agent urgency modulation</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">9</span>
-                <span>Warm-start TRMs from generic corpus registry; bind to sites</span>
+                <span>Warm-start execution agents from generic corpus registry; bind to sites</span>
               </li>
               <li class="flex items-start gap-2">
                 <span class="mt-0.5 flex h-5 w-5 shrink-0 items-center justify-center rounded-full bg-blue-100 text-[10px] font-bold text-blue-700">10</span>
@@ -693,11 +692,11 @@ import CTA from '../../components/sections/CTA.astro';
           layer built from your planners' overrides and the outcomes that followed.
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
-          A competitor adopting the same platform would arrive at Phase 1: their TRMs warm-started
+          A competitor adopting the same platform would arrive at Phase 1: their execution agents warm-started
           from the same generic corpus, their tier agents trained on their DAG and seasons.
           Their agents would be competent on day one, just as yours were. But they would not have
-          your years of seasonal cycles in their tGNN weights, and they would not have your
-          planners' decade of override patterns shaping their TRMs. The platform is the same;
+          your years of seasonal cycles in their L3 model weights, and they would not have your
+          planners' decade of override patterns shaping their execution agents. The platform is the same;
           the trained-on-your-business specificity is not.
         </p>
 

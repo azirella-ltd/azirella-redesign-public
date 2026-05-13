@@ -314,7 +314,7 @@ import CTA from '../../components/sections/CTA.astro';
               <li>Tier 1 direct attribution for every decision with a clean event-level outcome (PO, TO, shipment, ATP).</li>
               <li>The digital twin runs in PLAN_PRODUCTION (deterministic) and TRAINING (stochastic) modes with the structural-causal-model invariants enforced at runtime.</li>
               <li>Naive single-decision counterfactual for overridden decisions: the agent's action is substituted into the observed environment and re-scored (the <code class="text-xs text-ink-900">agent_counterfactual_reward</code> field). Twin replay is not yet wired in.</li>
-              <li>Bayesian posterior over per-user override effectiveness fed by the naive counterfactual, used for governance dashboards and TRM training-weight calibration.</li>
+              <li>Override-effectiveness model per user, fed by the naive counterfactual, used for governance dashboards and execution-agent training-weight calibration.</li>
               <li>Conformal P10 / P50 / P90 bands around plans so impact is measured against probabilistic ground truth, not point forecasts.</li>
             </ul>
           </div>

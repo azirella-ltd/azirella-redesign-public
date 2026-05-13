@@ -832,14 +832,15 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
   <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
-        <h2 class="text-3xl font-semibold text-ink-900 text-center sm:text-4xl">Sequential Decision Framework</h2>
+        <h2 class="text-3xl font-semibold text-ink-900 text-center sm:text-4xl">Four-Tier Decision Framework</h2>
         <p class="mt-4 text-center text-ink-800 max-w-2xl mx-auto">
-          Autonomy's four-tier agent stack instantiates Warren Powell's Sequential Decision Analytics (SDAM) framework.
-          Each tier uses the policy class that fits its horizon and scope. The Digital Twin is the training environment
-          that pre-trains these agents &mdash; it does not generate plans.
+          Autonomy is built as a hierarchical management of context, guardrails, and targets across agents operating at the
+          strategic, tactical, operational, and execution levels. Each tier reasons at its own horizon and scope; context flows down,
+          escalation and feedback flow up. The Digital Twin is the training environment that pre-trains these agents; it does not
+          generate plans.
         </p>
 
-        <!-- Four Powell-Mapped Tiers Diagram -->
+        <!-- Four-Tier Diagram -->
         <div class="mt-12">
           <svg viewBox="0 0 800 430" fill="none" xmlns="http://www.w3.org/2000/svg" class="w-full">
             <!-- Row 1: STRATEGIC -->
@@ -847,8 +848,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
             <rect x="110" y="18" width="8" height="59" rx="4" fill="#7c3aed"/>
             <text x="140" y="34" fill="#7c3aed" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="1.5">STRATEGIC</text>
             <text x="140" y="34" dx="90" fill="#334155" font-size="11" font-family="system-ui">weekly &#183; whole network</text>
-            <text x="140" y="52" fill="#0F172A" font-size="13" font-weight="700" font-family="system-ui">S&amp;OP &#183; policy &#952; &#183; KPI targets &#183; guardrail envelope</text>
-            <text x="140" y="70" fill="#6d28d9" font-size="11" font-weight="600" font-family="system-ui">CFA &mdash; Cost Function Approximation</text>
+            <text x="140" y="52" fill="#0F172A" font-size="13" font-weight="700" font-family="system-ui">Policy Optimisation &#183; network-wide policy, KPI targets, guardrail envelope</text>
             <!-- Icon -->
             <g transform="translate(660, 30)">
               <circle cx="15" cy="15" r="14" fill="rgba(168,85,247,0.15)" stroke="rgba(124,58,237,0.55)" stroke-width="1.5"/>
@@ -869,8 +869,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
             <rect x="110" y="118" width="8" height="59" rx="4" fill="#ae7f2e"/>
             <text x="140" y="134" fill="#92691e" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="1.5">TACTICAL</text>
             <text x="140" y="134" dx="75" fill="#334155" font-size="11" font-family="system-ui">daily &#183; cross-entity</text>
-            <text x="140" y="152" fill="#0F172A" font-size="13" font-weight="700" font-family="system-ui">Demand / Supply / Inventory / Capacity &#183; 4-way lateral convergence</text>
-            <text x="140" y="170" fill="#92691e" font-size="11" font-weight="600" font-family="system-ui">CFA / VFA blend</text>
+            <text x="140" y="152" fill="#0F172A" font-size="13" font-weight="700" font-family="system-ui">Domain-Model Reconciliation &#183; Demand / Supply / Inventory / Capacity 4-way convergence</text>
             <!-- Icon -->
             <g transform="translate(660, 130)">
               <circle cx="15" cy="15" r="14" fill="rgba(212,160,23,0.15)" stroke="rgba(174,127,46,0.65)" stroke-width="1.5"/>
@@ -893,8 +892,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
             <rect x="110" y="218" width="8" height="59" rx="4" fill="#1d4ed8"/>
             <text x="140" y="234" fill="#1d4ed8" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="1.5">OPERATIONAL</text>
             <text x="140" y="234" dx="95" fill="#334155" font-size="11" font-family="system-ui">hourly &#183; one node</text>
-            <text x="140" y="252" fill="#0F172A" font-size="13" font-weight="700" font-family="system-ui">Node Coordination &#183; urgency modulation &#183; MO disaggregation &#183; always-on</text>
-            <text x="140" y="270" fill="#1d4ed8" font-size="11" font-weight="600" font-family="system-ui">VFA &mdash; Value Function Approximation (tenant-adapted)</text>
+            <text x="140" y="252" fill="#0F172A" font-size="13" font-weight="700" font-family="system-ui">Node Coordination &#183; intra-site urgency modulation, MO disaggregation, always-on</text>
             <!-- Icon -->
             <g transform="translate(660, 230)">
               <circle cx="15" cy="15" r="14" fill="rgba(29,78,216,0.12)" stroke="rgba(29,78,216,0.5)" stroke-width="1.2"/>
@@ -917,8 +915,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
             <rect x="110" y="318" width="8" height="59" rx="4" fill="#047857"/>
             <text x="140" y="334" fill="#047857" font-size="11" font-weight="600" font-family="system-ui" letter-spacing="1.5">EXECUTION</text>
             <text x="140" y="334" dx="85" fill="#334155" font-size="11" font-family="system-ui">&lt;10 ms &#183; one decision</text>
-            <text x="140" y="352" fill="#0F172A" font-size="13" font-weight="700" font-family="system-ui">11+ Execution Agent Hive &#183; conformal-bounded decisions</text>
-            <text x="140" y="370" fill="#047857" font-size="11" font-weight="600" font-family="system-ui">VFA &mdash; Value Function Approximation (generic, frozen)</text>
+            <text x="140" y="352" fill="#0F172A" font-size="13" font-weight="700" font-family="system-ui">Atomic Decisions &#183; 11+ Execution Agent Hive, conformal-bounded</text>
             <!-- Icon -->
             <g transform="translate(660, 330)">
               <circle cx="15" cy="15" r="14" fill="rgba(4,120,87,0.12)" stroke="rgba(4,120,87,0.5)" stroke-width="1.2"/>
