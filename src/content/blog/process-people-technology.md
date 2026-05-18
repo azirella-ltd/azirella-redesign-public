@@ -1,6 +1,6 @@
 ---
-title: 'Agentic AI Restructures Work. Accept That First.'
-description: "Every general-purpose technology since the printing press has restructured work. The firms that accepted the restructuring early captured the productivity gain. Firms that adopted the new technology in the form factor of the old one, trying to do the old work faster, did not. Agentic AI is running the same play. The sooner an organisation accepts that work is being restructured and starts the redesign, the sooner the productivity arrives."
+title: "Agentic AI Restructures Work. Don't Be the Un-electrified Factory."
+description: "Every general-purpose technology since the printing press has restructured work. The firms that accepted the restructuring early captured the productivity gain. The firms that adopted the new technology in the form factor of the old one became the case studies the next generation reads. Agentic AI is running the same play right now."
 pubDate: 2026-05-19
 author: 'Trevor Miles'
 tags: ['industry']
@@ -317,6 +317,11 @@ The pattern is consistent enough to be useful as a forecasting tool. The technol
 
 The most recent observation tightens the trend. The PC lag was about fifteen years, faster than electricity or the automobile. Internet adoption was faster still. Mobile faster again. The lag is shrinking with each successive general-purpose technology, because organisations have become slightly better at recognising the pattern. But the lag is not zero, and the firms that read the historical pattern correctly are the ones that gain the most.
 
+<div class="my-10 rounded-2xl bg-primary-50 p-6 ring-1 ring-primary-200 shadow-soft-sm">
+<p class="text-xl font-semibold leading-relaxed text-ink-900 text-center">Every generation has its un-electrified factory.</p>
+<p class="mt-3 text-base leading-relaxed text-ink-700 text-center">The pattern is older than electricity, and it has never spared the firms that ignored it.</p>
+</div>
+
 ## Where agentic AI is, right now
 
 By the historical analogy, agentic AI is currently in the *form-factor-of-the-previous-technology* phase. The dominant deployment shape is a chat panel bolted onto a planning UI, with a frontier LLM summarising the screen back to the user in fluent English. This is the agentic-AI equivalent of a 1900s factory with one large electric motor driving the same overhead shaft. It works. It does not deliver the productivity gain that the technology actually makes possible.
@@ -445,7 +450,7 @@ Every general-purpose technology since the printing press has had the same shape
 
 The role transformation Huang describes, from doer to manager of decisions, is the human-side expression of the restructuring. The process redesign is the operational expression. The technology is the consequence, not the cause. Acceptance is the precondition that lets any of it happen on a useful timescale.
 
-The action this post asked of you at the top stands, in three steps. **One: accept that agentic AI is a restructuring of work, not a faster way of doing the existing work.** **Two: begin the redesign, of the process the work runs on and of the role the people running it actually play.** **Three: specify the technology that supports the redesign, last.** The sooner you do step one, the sooner steps two and three pay off, and the further ahead you are of every competitor still negotiating with their own resistance to the change. New tools with old rules do not work. Old tools with new rules do not work. The firms that change both, in the right order, are the ones the historical record rewards.
+The action this post asked of you at the top stands, in three steps. **One: accept that agentic AI is a restructuring of work, not a faster way of doing the existing work.** **Two: begin the redesign, of the process the work runs on and of the role the people running it actually play.** **Three: specify the technology that supports the redesign, last.** The sooner you do step one, the sooner steps two and three pay off, and the further ahead you are of every competitor still negotiating with their own resistance to the change. New tools with old rules do not work. Old tools with new rules do not work. The firms that change both, in the right order, are the ones the historical record rewards. The firms that don't become the case studies the next generation reads.
 
 The post most worth your time next is [The Decision Flow Problem](/blog/decision-flow-problem), where the Stalk parallel is set out formally with the BCG numbers and the underlying economics. The platform that expresses the argument in product form is at [azirella.com](/), the [Waiting](/#decision-stream) section applies Stalk's 0.05-to-5 percent rule directly to decisions, the [Planner's Day, Transformed](/) walkthrough shows what the redesign looks like when it lands, and the *Velocity Creates Value* thread that runs through the whole site is the working assumption behind every architectural decision in the product. The path to the conversation we are built for sits at the foot of this page.
 
