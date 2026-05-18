@@ -9,7 +9,13 @@ draft: false
 
 **The action this post is asking you to take.** Accept that agentic AI is a restructuring of work, not a faster way of doing the existing work. Begin the restructuring before you specify the technology. **New tools with old rules do not work. Old tools with new rules do not work.** The productivity surge belongs to the firms that change both, in the right order, the sooner the better.
 
-The shape of the change is captured most precisely by Jensen Huang's task-versus-purpose distinction, which he has been making in nearly every recent appearance. In his Carnegie Mellon commencement address in May 2026, he gave it concrete form: a radiologist's task is reading scans; her purpose is caring for the patient. AI automates the task. It elevates the purpose. Tasks get automated; humans still own outcomes. Workers whose value lies in tasks are exposed by AI; workers whose value lies in purpose become more powerful. Or, in Huang's bluntest formulation, from a *Fortune* interview a month earlier:
+The shape of the change is captured most precisely by Jensen Huang's task-versus-purpose distinction, which he has been making in nearly every recent appearance. In his Carnegie Mellon commencement address in May 2026, he gave it concrete form: a radiologist's task is reading scans; her purpose is caring for the patient. AI automates the task. It elevates the purpose. Tasks get automated; humans still own outcomes. The concrete operational expression of that elevation is what Huang said at NVIDIA's GTC announcement earlier this year:
+
+> *"Employees will be supercharged by teams of frontier, specialized, and custom-built agents they deploy and manage."*
+>
+> , Jensen Huang, NVIDIA · [GTC, March 2026](https://nvidianews.nvidia.com/news/ai-agents).
+
+The role change is not the planner-with-an-AI-tool. It is the planner *as the manager of a team of agents.* The work shifts from doing the work to deploying, governing, and overriding the agents that do the work. And the economic stake of getting that transition right is the line Huang gave *Fortune* a month later:
 
 > *"You won't lose your job to AI. You'll lose it to your coworker who uses it."*
 >
