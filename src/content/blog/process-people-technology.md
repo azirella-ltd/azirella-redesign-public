@@ -239,10 +239,7 @@ The pattern is consistent enough to be useful as a forecasting tool. The technol
   <rect width="700" height="380" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">THE LAG IS NEVER IN THE TECHNOLOGY</text>
   <text x="350" y="46" text-anchor="middle" fill="#334155" font-size="11">From the arrival of a general-purpose technology to the productivity surge it eventually delivers.</text>
-
   <!-- Bars: each row shows tech arrival (light) → adoption gap (slate) → surge (color) -->
-  <!-- Row positions y=70,110,150,190,230,270,310 -->
-
   <!-- Printing press: 1440 → 1517 (Reformation), ~77 yrs -->
   <text x="20" y="80" fill="#334155" font-size="11" font-weight="600">Printing press</text>
   <rect x="170" y="68" width="385" height="14" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
@@ -251,7 +248,6 @@ The pattern is consistent enough to be useful as a forecasting tool. The technol
   <text x="178" y="79" fill="#334155" font-size="11">1440</text>
   <text x="510" y="79" fill="#334155" font-size="11">~1517</text>
   <text x="565" y="79" fill="#334155" font-size="11">~77 yrs</text>
-
   <!-- Steam / factory: ~1769 → ~1830s, ~60 yrs -->
   <text x="20" y="115" fill="#334155" font-size="11" font-weight="600">Steam, factory system</text>
   <rect x="170" y="103" width="300" height="14" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
@@ -260,7 +256,6 @@ The pattern is consistent enough to be useful as a forecasting tool. The technol
   <text x="178" y="114" fill="#334155" font-size="11">1769</text>
   <text x="425" y="114" fill="#334155" font-size="11">~1830</text>
   <text x="480" y="114" fill="#334155" font-size="11">~60 yrs</text>
-
   <!-- Railroads: 1830 → ~1870, ~40 yrs -->
   <text x="20" y="150" fill="#334155" font-size="11" font-weight="600">Railroads, M-form</text>
   <rect x="170" y="138" width="200" height="14" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
@@ -269,7 +264,6 @@ The pattern is consistent enough to be useful as a forecasting tool. The technol
   <text x="178" y="149" fill="#334155" font-size="11">1830</text>
   <text x="325" y="149" fill="#334155" font-size="11">~1870</text>
   <text x="380" y="149" fill="#334155" font-size="11">~40 yrs</text>
-
   <!-- Electricity: 1890s → 1920s, ~30 yrs -->
   <text x="20" y="185" fill="#334155" font-size="11" font-weight="600">Electricity (factory)</text>
   <rect x="170" y="173" width="150" height="14" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
@@ -278,7 +272,6 @@ The pattern is consistent enough to be useful as a forecasting tool. The technol
   <text x="178" y="184" fill="#334155" font-size="11">~1890</text>
   <text x="275" y="184" fill="#334155" font-size="11">~1920</text>
   <text x="330" y="184" fill="#334155" font-size="11">~30 yrs</text>
-
   <!-- Telephone: 1876 → ~1920, ~45 yrs -->
   <text x="20" y="220" fill="#334155" font-size="11" font-weight="600">Telephone</text>
   <rect x="170" y="208" width="225" height="14" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
@@ -287,7 +280,6 @@ The pattern is consistent enough to be useful as a forecasting tool. The technol
   <text x="178" y="219" fill="#334155" font-size="11">1876</text>
   <text x="350" y="219" fill="#334155" font-size="11">~1920</text>
   <text x="405" y="219" fill="#334155" font-size="11">~45 yrs</text>
-
   <!-- Automobile: 1908 → ~1955, ~45 yrs -->
   <text x="20" y="255" fill="#334155" font-size="11" font-weight="600">Automobile (mass)</text>
   <rect x="170" y="243" width="225" height="14" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
@@ -296,7 +288,6 @@ The pattern is consistent enough to be useful as a forecasting tool. The technol
   <text x="178" y="254" fill="#334155" font-size="11">1908</text>
   <text x="350" y="254" fill="#334155" font-size="11">~1955</text>
   <text x="405" y="254" fill="#334155" font-size="11">~45 yrs</text>
-
   <!-- Powered flight: 1903 → ~1958 (FAA), ~55 yrs -->
   <text x="20" y="290" fill="#334155" font-size="11" font-weight="600">Powered flight</text>
   <rect x="170" y="278" width="275" height="14" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
@@ -305,7 +296,6 @@ The pattern is consistent enough to be useful as a forecasting tool. The technol
   <text x="178" y="289" fill="#334155" font-size="11">1903</text>
   <text x="400" y="289" fill="#334155" font-size="11">~1958</text>
   <text x="455" y="289" fill="#334155" font-size="11">~55 yrs</text>
-
   <!-- PC: 1981 → ~1996, ~15 yrs -->
   <text x="20" y="325" fill="#334155" font-size="11" font-weight="600">Personal computer</text>
   <rect x="170" y="313" width="75" height="14" rx="3" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
@@ -314,7 +304,6 @@ The pattern is consistent enough to be useful as a forecasting tool. The technol
   <text x="178" y="324" fill="#334155" font-size="11">1981</text>
   <text x="200" y="324" fill="#334155" font-size="11">~1996</text>
   <text x="255" y="324" fill="#334155" font-size="11">~15 yrs</text>
-
   <!-- Legend -->
   <rect x="20" y="350" width="14" height="14" rx="2" fill="#7c3aed"/>
   <text x="40" y="361" fill="#334155" font-size="11">Technology arrives</text>
