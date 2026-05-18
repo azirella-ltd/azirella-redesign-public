@@ -9,9 +9,11 @@ draft: false
 
 **The action this post is asking you to take.** Accept that agentic AI is a restructuring of work, not a faster way of doing the existing work. Begin the restructuring before you specify the technology. **New tools with old rules do not work. Old tools with new rules do not work.** The productivity surge belongs to the firms that change both, in the right order, the sooner the better.
 
-The shape of the change is captured precisely by a sentence Jensen Huang has been repeating, and that we have quoted at length on [the home page](/):
+The shape of the change is captured most precisely by Jensen Huang's task-versus-purpose distinction, which he has been making in nearly every recent appearance. In his Carnegie Mellon commencement address in May 2026, he gave it concrete form: a radiologist's task is reading scans; her purpose is caring for the patient. AI automates the task. It elevates the purpose. Tasks get automated; humans still own outcomes. Workers whose value lies in tasks are exposed by AI; workers whose value lies in purpose become more powerful. Or, in Huang's bluntest formulation, from a *Fortune* interview a month earlier:
 
-> *AI automates tasks, not purpose. Tasks get automated, but humans still own outcomes. If your job is tasks, AI threatens it. If it's purpose, AI makes you more powerful.*
+> *"You won't lose your job to AI. You'll lose it to your coworker who uses it."*
+>
+> , Jensen Huang, NVIDIA · [*Fortune*, April 2026](https://fortune.com/2026/04/22/jensen-huang-nvidia-ai-replace-workers-not-jobs/).
 
 In a supply chain, the planner's work is moving from doing tasks to managing decisions. From processing 847 weekly exceptions to governing the agents that process them. From accumulating institutional knowledge in their head, to depositing judgement into a substrate that holds it. From firefighting on Monday morning, to inspecting the fourteen decisions where their judgement is most likely to improve the outcome. None of that role change happens, none of the productivity gain that follows it arrives, if leadership has not yet accepted that the work itself is being restructured.
 

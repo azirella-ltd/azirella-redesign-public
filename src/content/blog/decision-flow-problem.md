@@ -406,11 +406,12 @@ entire system more resilient, more accurate, and more valuable.
 
 ## Humans Ain't Going Nowhere
 
+Jensen Huang has been making a task-versus-purpose distinction in nearly every recent appearance, and it lands cleanly here. In his Carnegie Mellon commencement address in May 2026, he gave it concrete form: a radiologist's task is reading scans; her purpose is caring for the patient. AI automates the task. It elevates the purpose. Tasks get automated; humans still own outcomes. Or, in his bluntest formulation, from *Fortune* a month earlier:
+
 <blockquote>
-  <p>"AI automates tasks, not purpose. Tasks get automated, but humans still own outcomes.
-  If your job is tasks, AI threatens it. If it's purpose, AI makes you more powerful."</p>
+  <p>"You won't lose your job to AI. You'll lose it to your coworker who uses it."</p>
   <footer class="mt-2 text-sm not-italic text-ink-500">
-   , Jensen Huang, CEO, NVIDIA
+   , Jensen Huang, NVIDIA &middot; <a href="https://fortune.com/2026/04/22/jensen-huang-nvidia-ai-replace-workers-not-jobs/" target="_blank" rel="noopener">Fortune, April 2026</a>.
   </footer>
 </blockquote>
 
