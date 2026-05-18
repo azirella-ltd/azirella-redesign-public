@@ -1,5 +1,5 @@
 ---
-title: "Agentic AI Restructures Work. Don't Be the Un-electrified Factory."
+title: "Agentic AI Is Restructuring Work. Don't Be the Un-electrified Factory."
 description: "Every general-purpose technology since the printing press has restructured work. The firms that accepted the restructuring early captured the productivity gain. The firms that adopted the new technology in the form factor of the old one became the case studies the next generation reads. Agentic AI is running the same play right now."
 pubDate: 2026-05-19
 author: 'Trevor Miles'
