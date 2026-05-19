@@ -27,7 +27,7 @@ The pattern is old enough to be useful. Every general-purpose technology that ha
 
 George Stalk's 1987 BCG paper *Time, the Next Source of Competitive Advantage* and the 1990 book *Competing Against Time* are the deeper argument for *why* the restructuring is worth doing. Stalk showed that a unit of physical product spends between 95 and 99.95 percent of its time in a corporate system waiting, and that firms compressing the wait compounded advantage on cost, quality, service, and capital intensity simultaneously. The argument transposes cleanly to decisions, which is the variable that defines competitive position in the next decade. The most direct treatment is in [The Decision Flow Problem](/blog/decision-flow-problem). The platform that expresses it is at [azirella.com](/). The path to the conversation we are built for sits at the foot of this page.
 
-If you already agree with the action and want to skip the case, stop here. The rest of the post is the historical and operational record of the correct ordering for adopting a disruptive technology — *accept it is a restructuring, then understand what the technology makes possible, then redesign the process and the role, and only then specify the tools that support the redesign* — and why no other ordering has ever delivered the productivity surge a new general-purpose technology promises.
+If you already agree with the action and want to skip the case, stop here. The rest of the post is the historical and operational record of the correct ordering for adopting a disruptive technology — **Understand the change → Adapt the process → Train the people → Select the technology** — and why no other ordering has ever delivered the productivity surge a new general-purpose technology promises.
 
 ---
 
@@ -59,11 +59,17 @@ With one important caveat, it is also the order that history has been quietly in
 
 A disruptive technology breaks this ordering, because the technology itself is what redefines the process. You cannot redesign the planner's role until you understand that agents can act on every decision within guardrails, twenty-four hours a day, with a near-zero marginal cost per decision. You cannot compress decision flow until you have absorbed that compression is now mechanically possible at a volume no team of human planners could ever have produced. You cannot move the planner from *doer* to *manager of agents* until you understand what an agent actually is, what managing one looks like, and what the override workflow does and does not capture.
 
-So with a disruptive technology, an *Understanding* step gets inserted at the front of the sequence. The full ordering becomes:
+So with a disruptive technology, an *Understanding* step gets inserted at the front of the sequence, and each subsequent step takes on a specific verb that makes its job explicit. The full ordering becomes:
 
-**Understand → Process → People → Technology.**
+**Understand (the change) → Adapt (the process) → Train (the people) → Select (the technology).**
 
-The Understanding step is not about specifying the technology. It is about absorbing what the technology now makes possible that wasn't possible before, and what it now makes impossible that used to define how the work was done. The Process step happens against that absorbed understanding. The People step happens against the redesigned process. The Technology step, the actual procurement and configuration, falls out at the end — because by then you know what the process needs and the technology is just a question of which implementation supports it.
+*Understand the change.* Absorb what the technology now makes possible that wasn't possible before, and what it now makes impossible that used to define how the work was done. This is not technology specification; it is technology comprehension. The leadership team has to do this work itself; it cannot be delegated to procurement.
+
+*Adapt the process.* Redesign the work around the new possibility — not around an idealised version of the old work, faster. The autonomous tram running on the same rails is the process that wasn't adapted. The factory floor reorganised around individual electric drives at each machine is the process that was.
+
+*Train the people.* Identify the new skills the adapted process actually requires. Override quality, governance of the agents, strategic variation against the convergence trap, the work that humans do when the agents are doing the doing.
+
+*Select the technology.* Procurement, configuration, deployment. The step every steady-state playbook starts with, and the only step that should come last when the technology is disruptive. By the time you are here, you know what the process needs and the technology is a question of which implementation supports it.
 
 The most common failure mode of disruptive-technology adoption is skipping the Understanding step entirely and trying to run a steady-state Process-People-Technology playbook on a technology whose implications the team has not yet absorbed. You get the autonomous tram on the same rails. The electric motor driving the same overhead shaft. The PC on the desk running the same paper-form-replicated workflow. The historical record is full of the firms that did this, and the firms that didn't.
 
@@ -115,7 +121,7 @@ It is the order that history has been quietly insisting on for five hundred year
   <text x="574" y="274" text-anchor="middle" fill="#334155" font-size="11">Specified to support the</text>
   <text x="574" y="288" text-anchor="middle" fill="#334155" font-size="11">process the people now run.</text>
 </svg>
-<p class="text-center text-sm italic text-gray-500 mt-2">The same three letters in two orders. The order is the whole argument.</p>
+<p class="text-center text-sm italic text-gray-500 mt-2">The same three letters in two orders. The order is the whole argument, when the technology is a known quantity. For a disruptive technology, an Understanding step gets inserted at the front, see below.</p>
 </div>
 
 The same point can be put on a different axis, which is the one most operators find more memorable.
@@ -466,7 +472,7 @@ Every general-purpose technology since the printing press has had the same shape
 
 The role transformation Huang describes, from doer to manager of decisions, is the human-side expression of the restructuring. The process redesign is the operational expression. The technology is the consequence, not the cause. Acceptance is the precondition that lets any of it happen on a useful timescale.
 
-The action this post asked of you at the top stands, in four steps. **One: accept that agentic AI is a restructuring of work, not a faster way of doing the existing work.** **Two: understand what the technology now makes possible that wasn't possible before — agents acting continuously within guardrails, decision flow compressed by orders of magnitude, the planner moving from doer to manager of agents.** **Three: redesign the process the work runs on, and the role the people running it actually play, against that understanding.** **Four: specify the technology that supports the redesign, last.** The sooner you do step one, the sooner steps two through four pay off, and the further ahead you are of every competitor still running a steady-state procurement playbook on a disruptive technology. New tools with old rules do not work. Old tools with new rules do not work. The firms that change both, in the right order, are the ones the historical record rewards. The firms that don't become the case studies the next generation reads.
+The action this post asked of you at the top stands, in four steps with four explicit verbs. **One: Understand the change** — what agentic AI now makes possible that wasn't possible before. Agents acting continuously within guardrails. Decision flow compressed by orders of magnitude. The planner moving from doer to manager of agents. **Two: Adapt the process** — redesign the work around the new possibility, not around an idealised version of the old work, faster. **Three: Train the people** — for the override quality, governance, and strategic-variation work that the adapted process actually demands. **Four: Select the technology** that supports the adapted process, last. The sooner you do step one, the sooner steps two through four pay off, and the further ahead you are of every competitor still running a steady-state procurement playbook on a disruptive technology. New tools with old rules do not work. Old tools with new rules do not work. The firms that change both, in the right order, are the ones the historical record rewards. The firms that don't become the case studies the next generation reads.
 
 The post most worth your time next is [The Decision Flow Problem](/blog/decision-flow-problem), where the Stalk parallel is set out formally with the BCG numbers and the underlying economics. The platform that expresses the argument in product form is at [azirella.com](/), the [Waiting](/#decision-stream) section applies Stalk's 0.05-to-5 percent rule directly to decisions, the [Planner's Day, Transformed](/) walkthrough shows what the redesign looks like when it lands, and the *Velocity Creates Value* thread that runs through the whole site is the working assumption behind every architectural decision in the product. The path to the conversation we are built for sits at the foot of this page.
 
