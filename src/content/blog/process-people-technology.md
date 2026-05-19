@@ -7,7 +7,7 @@ tags: ['industry']
 draft: false
 ---
 
-**The action this post is asking you to take.** Accept that agentic AI is a restructuring of work, not a faster way of doing the existing work. Begin the restructuring before you specify the technology. **New tools with old rules do not work. Old tools with new rules do not work.** The productivity surge belongs to the firms that change both, in the right order, the sooner the better.
+**The action this post is asking you to take.** Accept that agentic AI is a restructuring of work, not a faster way of doing the existing work. **New tools with old rules do not work. Old tools with new rules do not work.** The productivity surge belongs to the firms that change both, in the right order, the sooner the better.
 
 The shape of the change is captured most precisely by Jensen Huang's task-versus-purpose distinction, which he has been making in nearly every recent appearance. In his Carnegie Mellon commencement address in May 2026, he gave it concrete form: a radiologist's task is reading scans; her purpose is caring for the patient. AI automates the task. It elevates the purpose. Tasks get automated; humans still own outcomes. The concrete operational expression of that elevation is what Huang said at NVIDIA's GTC announcement earlier this year:
 
@@ -27,7 +27,7 @@ The pattern is old enough to be useful. Every general-purpose technology that ha
 
 George Stalk's 1987 BCG paper *Time, the Next Source of Competitive Advantage* and the 1990 book *Competing Against Time* are the deeper argument for *why* the restructuring is worth doing. Stalk showed that a unit of physical product spends between 95 and 99.95 percent of its time in a corporate system waiting, and that firms compressing the wait compounded advantage on cost, quality, service, and capital intensity simultaneously. The argument transposes cleanly to decisions, which is the variable that defines competitive position in the next decade. The most direct treatment is in [The Decision Flow Problem](/blog/decision-flow-problem). The platform that expresses it is at [azirella.com](/). The path to the conversation we are built for sits at the foot of this page.
 
-If you already agree with the action and want to skip the case, stop here. The rest of the post is the historical and operational record of why *acceptance first, restructuring second, technology third* is the only ordering that has ever delivered the productivity surge a new general-purpose technology promises.
+If you already agree with the action and want to skip the case, stop here. The rest of the post is the historical and operational record of the correct ordering for adopting a disruptive technology — *accept it is a restructuring, then understand what the technology makes possible, then redesign the process and the role, and only then specify the tools that support the redesign* — and why no other ordering has ever delivered the productivity surge a new general-purpose technology promises.
 
 ---
 
@@ -51,7 +51,23 @@ The reasoning is precise. You redesign the process first, because until you know
 
 It is the order most consultancies wish they had the discipline to follow and most procurement departments wish they had the patience to allow.
 
-It is also, I think, the order that history has been quietly insisting on for five hundred years.
+With one important caveat, it is also the order that history has been quietly insisting on for five hundred years.
+
+### The caveat: steady state versus disruptive
+
+*Process. Then People. Then Technology.* is the right ordering when the technology is a known quantity. You can write the requirements, specify the implementation, slot the new tool into the redesigned process you already know how to design. That is the steady-state case, and it is the case most enterprise technology decisions actually are. SAP to SAP. APS upgrade. ERP migration. The technology's shape is well-understood; what changes is the process you wrap around it.
+
+A disruptive technology breaks this ordering, because the technology itself is what redefines the process. You cannot redesign the planner's role until you understand that agents can act on every decision within guardrails, twenty-four hours a day, with a near-zero marginal cost per decision. You cannot compress decision flow until you have absorbed that compression is now mechanically possible at a volume no team of human planners could ever have produced. You cannot move the planner from *doer* to *manager of agents* until you understand what an agent actually is, what managing one looks like, and what the override workflow does and does not capture.
+
+So with a disruptive technology, an *Understanding* step gets inserted at the front of the sequence. The full ordering becomes:
+
+**Understand → Process → People → Technology.**
+
+The Understanding step is not about specifying the technology. It is about absorbing what the technology now makes possible that wasn't possible before, and what it now makes impossible that used to define how the work was done. The Process step happens against that absorbed understanding. The People step happens against the redesigned process. The Technology step, the actual procurement and configuration, falls out at the end — because by then you know what the process needs and the technology is just a question of which implementation supports it.
+
+The most common failure mode of disruptive-technology adoption is skipping the Understanding step entirely and trying to run a steady-state Process-People-Technology playbook on a technology whose implications the team has not yet absorbed. You get the autonomous tram on the same rails. The electric motor driving the same overhead shaft. The PC on the desk running the same paper-form-replicated workflow. The historical record is full of the firms that did this, and the firms that didn't.
+
+It is the order that history has been quietly insisting on for five hundred years.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 310" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
@@ -450,7 +466,7 @@ Every general-purpose technology since the printing press has had the same shape
 
 The role transformation Huang describes, from doer to manager of decisions, is the human-side expression of the restructuring. The process redesign is the operational expression. The technology is the consequence, not the cause. Acceptance is the precondition that lets any of it happen on a useful timescale.
 
-The action this post asked of you at the top stands, in three steps. **One: accept that agentic AI is a restructuring of work, not a faster way of doing the existing work.** **Two: begin the redesign, of the process the work runs on and of the role the people running it actually play.** **Three: specify the technology that supports the redesign, last.** The sooner you do step one, the sooner steps two and three pay off, and the further ahead you are of every competitor still negotiating with their own resistance to the change. New tools with old rules do not work. Old tools with new rules do not work. The firms that change both, in the right order, are the ones the historical record rewards. The firms that don't become the case studies the next generation reads.
+The action this post asked of you at the top stands, in four steps. **One: accept that agentic AI is a restructuring of work, not a faster way of doing the existing work.** **Two: understand what the technology now makes possible that wasn't possible before — agents acting continuously within guardrails, decision flow compressed by orders of magnitude, the planner moving from doer to manager of agents.** **Three: redesign the process the work runs on, and the role the people running it actually play, against that understanding.** **Four: specify the technology that supports the redesign, last.** The sooner you do step one, the sooner steps two through four pay off, and the further ahead you are of every competitor still running a steady-state procurement playbook on a disruptive technology. New tools with old rules do not work. Old tools with new rules do not work. The firms that change both, in the right order, are the ones the historical record rewards. The firms that don't become the case studies the next generation reads.
 
 The post most worth your time next is [The Decision Flow Problem](/blog/decision-flow-problem), where the Stalk parallel is set out formally with the BCG numbers and the underlying economics. The platform that expresses the argument in product form is at [azirella.com](/), the [Waiting](/#decision-stream) section applies Stalk's 0.05-to-5 percent rule directly to decisions, the [Planner's Day, Transformed](/) walkthrough shows what the redesign looks like when it lands, and the *Velocity Creates Value* thread that runs through the whole site is the working assumption behind every architectural decision in the product. The path to the conversation we are built for sits at the foot of this page.
 
