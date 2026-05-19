@@ -46,7 +46,7 @@ Both pieces are saying the same thing in different vocabulary. The hard part of 
 
 ## A conversation with a former Gartner analyst
 
-A few weeks ago I had a long conversation with someone I have known for years, a former senior analyst at Gartner. The analyst spent most of a career watching enterprises adopt and discard every major wave of supply-chain software since the early ERPs. The pattern is muscle memory by now.
+A few weeks ago I had a long conversation with someone I have known for years, a former senior analyst at Gartner. Over many years the analyst saw enterprises adopt and discard every major wave of supply-chain software since the early ERPs. The pattern is muscle memory by now.
 
 The analyst's ordering of People, Process, and Technology was *Process. Then People. Then Technology.*
 
