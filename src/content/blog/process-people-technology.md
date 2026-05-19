@@ -76,6 +76,8 @@ So with a disruptive technology, an *Understanding* step gets inserted at the fr
 
 The most common failure mode of disruptive-technology adoption is skipping the Understanding step entirely and trying to run a steady-state Process-People-Technology playbook on a technology whose implications the team has not yet absorbed. You get the autonomous tram on the same rails. The electric motor driving the same overhead shaft. The PC on the desk running the same paper-form-replicated workflow. The historical record is full of the firms that did this, and the firms that didn't.
 
+To make the failure mode legible without a hundred years of hindsight, the cleanest analogy is one a friend offered me recently. Without understanding what the technology enables, you may decide to cross the Atlantic in a row boat. The steady-state ordering applied to that decision is reassuring. Choose the right row boat. Select rowers with endurance and muscle. Adapt the cadence to the wave conditions. All three are necessary, and all three are entirely beside the point. The question was never which row boat to choose. It was whether the row boat is the right technology at all. The Understanding step is what surfaces that question. The other three steps answer it.
+
 It is the order that history has been quietly insisting on for five hundred years.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
