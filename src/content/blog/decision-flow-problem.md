@@ -180,7 +180,7 @@ use more of it. When electricity made lighting cheap, factories didn't just repl
 lamps, they redesigned buildings, extended operating hours, and invented the assembly
 line.
 
-So what happens when you make supply chain decisions cheap? Not cheaper in quality —
+So what happens when you make supply chain decisions cheap? Not cheaper in quality,
 cheaper in *cycle time*. What if the elapsed time from "demand signal changes"
 to "corrective action taken" dropped from days to seconds?
 
@@ -191,7 +191,7 @@ will arrive at similar conclusions. The atomic decision quality is comparable.
 
 **The difference is everything that surrounds the decision.**
 
-The agent doesn't spend forty-five minutes gathering context. It already has context —
+The agent doesn't spend forty-five minutes gathering context. It already has context,
 it's continuously monitoring inventory positions, demand signals, supplier status, and
 capacity constraints across every site in the network, simultaneously. It doesn't wait
 for the weekly planning meeting to surface an exception. It detects the exception the
@@ -344,7 +344,7 @@ retail sites. A two-day delay at a port that affects four inbound shipments. A
 quality hold on one production batch. Each of these, detected and addressed in hours,
 is a minor adjustment. Left unattended for days or weeks, because the planning
 organization only reviews exceptions on Tuesdays, or because the analyst responsible
-was on vacation, or because the signal was buried on page four of a forty-page report —
+was on vacation, or because the signal was buried on page four of a forty-page report,
 they compound into stockouts, expediting costs, and missed service levels.
 
 Agents don't sleep. They don't take vacation. They don't have forty-five-minute

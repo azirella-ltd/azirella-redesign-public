@@ -238,13 +238,13 @@ const statusClass: Record<string, string> = {
             <h3 class="text-lg font-semibold text-ink-900">Lagrangian dual prices</h3>
             <p class="mt-2 text-sm text-ink-700">
               Instead of hard constraints, upstream passes <em>prices</em> that shape the
-              downstream cost function. Supply Planning doesn't dictate "build exactly this" —
+              downstream cost function. Supply Planning doesn't dictate "build exactly this",
               it passes a marginal cost of capacity and a shadow price on inventory, and
               Production runs its own solve against those prices.
             </p>
             <p class="mt-3 rounded-lg border-l-4 border-primary-500 bg-primary-50/60 px-4 py-3 text-sm text-ink-800">
               <strong class="text-ink-900">The key property:</strong> when reality diverges from
-              expectation, the downstream plane substitutes within its own flexibility envelope —
+              expectation, the downstream plane substitutes within its own flexibility envelope,
               without violating upstream intent. This is why the architecture bends without breaking.
             </p>
           </div>
@@ -388,7 +388,7 @@ const statusClass: Record<string, string> = {
           How we add planes
         </h2>
         <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
-          We sequence by how much new state we have to model, not by perceived customer demand —
+          We sequence by how much new state we have to model, not by perceived customer demand,
           because the state model is what compounds.
         </p>
 

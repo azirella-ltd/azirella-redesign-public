@@ -39,7 +39,7 @@ import CTA from '../../components/sections/CTA.astro';
     <div class="container-wide">
       <div class="mx-auto max-w-3xl grid gap-6 md:grid-cols-2">
         <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
-          <p class="text-base italic text-ink-700">"You cannot answer causal questions with statistical methods alone. To claim that an action caused an outcome, you need a causal model &mdash; not just data."</p>
+          <p class="text-base italic text-ink-700">"You cannot answer causal questions with statistical methods alone. To claim that an action caused an outcome, you need a causal model, not just data."</p>
           <footer class="mt-3 text-sm text-ink-500">
             <span class="font-medium text-ink-900">Judea Pearl</span>, Professor, UCLA; Turing Award winner
             <span class="ml-2 text-xs text-ink-500">(<em>The Book of Why</em>, Basic Books, 2018)</span>
@@ -76,9 +76,9 @@ import CTA from '../../components/sections/CTA.astro';
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
           In supply chain that question is harder than it looks. Some outcomes are clean events
-          with a single decision behind them &mdash; a PO arrives, a shipment lands on time, a
+          with a single decision behind them, a PO arrives, a shipment lands on time, a
           line fills. Other outcomes emerge from the interaction of many decisions over many
-          weeks &mdash; an inventory level on a given day, a resource's utilisation over a
+          weeks, an inventory level on a given day, a resource's utilisation over a
           quarter, end-customer service across a region. The same attribution machinery cannot
           credibly answer both.
         </p>
@@ -96,7 +96,7 @@ import CTA from '../../components/sections/CTA.astro';
           <a href="/platform/world-model" class="text-primary-700 hover:text-primary-600">PLAN_PRODUCTION</a>
           mode encodes the physics of how supply chain decisions propagate to outcomes. Lead
           times, capacity constraints, BOM explosions, allocation rules, inventory dynamics
-          &mdash; all of it. When the twin is well-calibrated, it is precisely what Judea Pearl
+         , all of it. When the twin is well-calibrated, it is precisely what Judea Pearl
           calls a structural causal model: a system that lets you answer <em>do-questions</em>
           (&ldquo;what happens if I intervene to do X?&rdquo;) instead of just observational
           questions (&ldquo;what tends to happen when X is observed?&rdquo;).
@@ -185,7 +185,7 @@ import CTA from '../../components/sections/CTA.astro';
       <div class="mx-auto max-w-3xl space-y-5">
         <h2 class="text-3xl font-semibold text-ink-900">Each tier in detail</h2>
 
-        <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier 1 &mdash; Direct observation</h3>
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier 1, Direct observation</h3>
         <p class="text-base text-ink-700 leading-relaxed">
           Some outcomes are clean events with one decision behind them. The agent commits to a
           PO with an expected receipt date and quantity. The receipt event eventually fires
@@ -197,25 +197,25 @@ import CTA from '../../components/sections/CTA.astro';
           The right outcome metrics for Tier 1 are line-level: on-time delivery, line fill,
           ATP commitment honoured, individual PO accuracy. These are observable in the ERP
           change-data-capture stream the moment the underlying event happens. No twin replay,
-          no statistical inference, no roadmap dependency &mdash; this tier is live today and
+          no statistical inference, no roadmap dependency, this tier is live today and
           drives the per-decision BSC reward signal that feeds into agent training.
         </p>
 
-        <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier 2 &mdash; Twin-based counterfactual replay</h3>
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier 2, Twin-based counterfactual replay</h3>
         <p class="text-base text-ink-700 leading-relaxed">
           Other outcomes are aggregate state at a future point: inventory level at a site on
           day 30, capacity utilisation on a constrained resource over a shift, fill-rate
           across a customer segment over a quarter. These outcomes can't be measured against
           any single decision because <em>many</em> decisions interact to produce them. The
           agent's order quantity, the carrier's lane choice, the production planner's
-          sequencing, the finance team's expedite approval &mdash; all contribute.
+          sequencing, the finance team's expedite approval, all contribute.
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
           The right attribution method is twin-based counterfactual replay. Take the actual
           decision history. Swap the agent's decision under test for the heuristic baseline
           (or the planner's override). Replay the twin forward from the swap point to the
           same future time. Diff the aggregate state. The difference, by construction, is the
-          causal impact of that decision &mdash; this is Pearl's <em>do</em>-operator executed
+          causal impact of that decision, this is Pearl's <em>do</em>-operator executed
           on the structural causal model the twin represents.
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
@@ -224,21 +224,21 @@ import CTA from '../../components/sections/CTA.astro';
           computes a <em>naive</em> counterfactual for overridden decisions: the agent's
           recommended action is substituted into the actually-observed environment and
           re-scored. That gives a useful per-decision delta for override-effectiveness
-          calibration, but it is not a structural counterfactual &mdash; the twin is not
+          calibration, but it is not a structural counterfactual, the twin is not
           re-simulated, so downstream effects of the swap are not propagated.
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
           A first structural counterfactual is live in narrow scope: inventory-buffer
           overrides in the SCP plane are now replayed forward through the digital twin with
           the agent's recommended buffer installed at the swap point. The naive path remains
-          the default everywhere else &mdash; extending twin replay to ATP promises,
+          the default everywhere else, extending twin replay to ATP promises,
           PO-timing decisions, and the TMS / DP planes is the immediate next step, after
           which the multi-decision and multi-step extensions (a coherent policy change
           attributed as a single unit rather than as the sum of its individual swaps)
           become tractable.
         </p>
 
-        <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier 3 &mdash; Statistical causal estimators on observational data</h3>
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier 3, Statistical causal estimators on observational data</h3>
         <p class="text-base text-ink-700 leading-relaxed">
           Some outcomes are out of reach for the twin. The twin doesn't natively model customer
           churn dynamics, the cash conversion cycle, working-capital tax timing, or
@@ -363,7 +363,7 @@ import CTA from '../../components/sections/CTA.astro';
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
           Causal AI is what keeps autonomy honest. It is the mechanism by which we can claim
-          that an agent is improving and mean it &mdash; that the agent is making decisions
+          that an agent is improving and mean it, that the agent is making decisions
           that <em>cause</em> better outcomes, not decisions that happen to coincide with them.
           Without it, you have automation that scales its own biases. With it, you have a
           system that can be trusted to take more responsibility over time.

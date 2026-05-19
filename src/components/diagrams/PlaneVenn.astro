@@ -1,6 +1,6 @@
 ---
 /**
- * Plane-overlap Venn — DP × SCP × TMS.
+ * Plane-overlap Venn, DP × SCP × TMS.
  *
  * Three peer decision planes with overlapping ownership of canonical state.
  * Visual at the top; richer per-zone content in a legend below for accessibility.
@@ -22,7 +22,7 @@ const zones: Zone[] = [
       'Forecast generation (P10 / P50 / P90)',
       'Demand sensing & lift attribution',
       'Cannibalization matrices, elasticity surfaces',
-      'DemandEnvelope contract — the hand-off downstream',
+      'DemandEnvelope contract, the hand-off downstream',
     ],
   },
   {
@@ -62,7 +62,7 @@ const zones: Zone[] = [
     label: 'SCP ∩ TMS',
     audience: 'SCP∩TMS',
     bullets: [
-      'Transfer orders — SCP commits, TMS executes',
+      'Transfer orders, SCP commits, TMS executes',
       'Lane capacity feasibility feeding back into SCP solver',
       'Transportation plan reconciled against supply plan',
     ],
@@ -85,7 +85,7 @@ const zones: Zone[] = [
       'The full demand-to-delivery commitment loop',
       'Promo and launch: DP volume → SCP pre-position → TMS booking',
       'Disruption response cascade across all three planes',
-      'The commitment ledger — every promise every plane has made',
+      'The commitment ledger, every promise every plane has made',
     ],
   },
 ];
@@ -117,13 +117,13 @@ const audienceClass: Record<string, string> = {
         ownership across them.
       </desc>
 
-      <!-- DP circle (top) — purple #7c3aed -->
+      <!-- DP circle (top), purple #7c3aed -->
       <circle cx="400" cy="220" r="190" fill="#7c3aed" fill-opacity="0.22" stroke="#6d28d9" stroke-width="1.5" />
 
-      <!-- SCP circle (bottom left) — gold #d4a017 -->
+      <!-- SCP circle (bottom left), gold #d4a017 -->
       <circle cx="290" cy="380" r="190" fill="#d4a017" fill-opacity="0.22" stroke="#92691e" stroke-width="1.5" />
 
-      <!-- TMS circle (bottom right) — teal #0d9488 -->
+      <!-- TMS circle (bottom right), teal #0d9488 -->
       <circle cx="510" cy="380" r="190" fill="#0d9488" fill-opacity="0.22" stroke="#0f766e" stroke-width="1.5" />
 
       <!-- Plane name labels (in the unique zone of each circle) -->
@@ -137,31 +137,31 @@ const audienceClass: Record<string, string> = {
       <text x="640" y="492" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0f766e" opacity="0.85">Transportation Mgmt</text>
 
       <!-- Zone keyword labels -->
-      <!-- DP only — top of DP circle -->
+      <!-- DP only, top of DP circle -->
       <text x="400" y="180" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600">Forecast envelope</text>
       <text x="400" y="200" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Lift &amp; cannibalization</text>
 
-      <!-- SCP only — bottom-left -->
+      <!-- SCP only, bottom-left -->
       <text x="220" y="430" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600">MPS / MRP</text>
       <text x="220" y="450" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Inventory policy</text>
 
-      <!-- TMS only — bottom-right -->
+      <!-- TMS only, bottom-right -->
       <text x="580" y="430" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="12" fill="#0F172A" font-weight="600">Carrier &amp; dock</text>
       <text x="580" y="450" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#334155">Tender / visibility</text>
 
-      <!-- DP ∩ SCP — left middle -->
+      <!-- DP ∩ SCP, left middle -->
       <text x="290" y="290" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">Pre-build /</text>
       <text x="290" y="305" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">pre-position</text>
 
-      <!-- DP ∩ TMS — right middle -->
+      <!-- DP ∩ TMS, right middle -->
       <text x="510" y="290" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">Launch-window</text>
       <text x="510" y="305" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">carrier reserve</text>
 
-      <!-- SCP ∩ TMS — bottom middle -->
+      <!-- SCP ∩ TMS, bottom middle -->
       <text x="400" y="475" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">Transfer orders</text>
       <text x="400" y="490" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="600">Lane feasibility</text>
 
-      <!-- Triple ∩ — centre -->
+      <!-- Triple ∩, centre -->
       <text x="400" y="365" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="700">Commitment</text>
       <text x="400" y="380" text-anchor="middle" font-family="Helvetica Neue, Helvetica, Arial, sans-serif" font-size="11" fill="#0F172A" font-weight="700">ledger</text>
     </svg>

@@ -29,10 +29,10 @@ interface Component {
 
 const components: Component[] = [
   { name: 'Rule extractors', description: 'Threshold and pattern rules over canonical state. singleSourcedFor when supplier count = 1; concentrationExceeds when share > 80%; commitmentExceedsCapacity when sum > capacity.', status: 'beta' },
-  { name: 'Graph-algorithm extractors', description: 'NetworkX-backed algorithm wrappers over five canonical graph views — bom_dag, lane_graph, supplier_product, integrated, time-expanded. Twelve algorithms producing controlled-vocabulary risk predicates.', status: 'beta' },
+  { name: 'Graph-algorithm extractors', description: 'NetworkX-backed algorithm wrappers over five canonical graph views, bom_dag, lane_graph, supplier_product, integrated, time-expanded. Twelve algorithms producing controlled-vocabulary risk predicates.', status: 'beta' },
   { name: 'NN extractors', description: 'Neural Net on the integrated DAG, trained on historical disruption outcomes. Captures correlated failure patterns no individual algorithm flags.', status: 'roadmap' },
   { name: 'LLM canonical-linker', description: 'Resolves Context Engine signals from coarse tags ("auto-parts", "southeast-US") to canonical entity IDs. Emits candidate risk edges with verbatim evidence quotes; never asserts a fact not present in the source signal.', status: 'roadmap' },
-  { name: 'Audience-tiered narration', description: 'Same risk edge, four narrations: executive (one sentence, dollar-anchored), planner (action-anchored), analyst (structural), auditor (full provenance). Bounded paraphrase only — every fact must appear in the structured record.', status: 'beta' },
+  { name: 'Audience-tiered narration', description: 'Same risk edge, four narrations: executive (one sentence, dollar-anchored), planner (action-anchored), analyst (structural), auditor (full provenance). Bounded paraphrase only, every fact must appear in the structured record.', status: 'beta' },
   { name: 'Value scoring', description: 'Orthogonal to confidence. Combines confidence × source authority × business impact × reuse × freshness × specificity. The Decision Stream sorts by value, not by confidence.', status: 'beta' },
   { name: 'PROV-O provenance', description: 'Every risk edge carries enough lineage to answer six questions: which source, when, by what method, verified by whom, what evidence, has the source changed.', status: 'beta' },
 ];
@@ -52,7 +52,7 @@ const statusLabel: Record<string, string> = {
 
 <PageLayout
   title="Risk Engine, We already have the graph"
-  description="Risk relationships are derived edges over canonical supply-chain state — produced by deterministic algorithms first, learned models second, with LLMs used only to narrate. The downstream half of the Context Engine."
+  description="Risk relationships are derived edges over canonical supply-chain state, produced by deterministic algorithms first, learned models second, with LLMs used only to narrate. The downstream half of the Context Engine."
 >
   <!-- Hero -->
   <section class="relative overflow-hidden bg-white">
@@ -74,8 +74,8 @@ const statusLabel: Record<string, string> = {
         <p class="mx-auto mt-6 max-w-3xl text-base text-ink-600">
           Most risk-intelligence platforms build a graph of suppliers, products, and
           geographies <em>from a corpus of news and documents</em>. Autonomy starts from the
-          other direction. The canonical supply-chain DAG — sites, lanes, BOMs, suppliers,
-          commitments, capacities — already exists as the system of record. Risk extraction is
+          other direction. The canonical supply-chain DAG, sites, lanes, BOMs, suppliers,
+          commitments, capacities, already exists as the system of record. Risk extraction is
           the inverse of the typical problem: we already have the graph; we need to derive
           which relationships in it are dangerous.
         </p>
@@ -98,7 +98,7 @@ const statusLabel: Record<string, string> = {
             Three corollaries follow. The technique stack inverts relative to third-party
             risk-intelligence platforms. Classical graph algorithms come first because they are
             deterministic, explainable, and training-free. And graph-algorithm outputs are
-            humanly opaque, which is why narration exists — and why the structured risk edge,
+            humanly opaque, which is why narration exists, and why the structured risk edge,
             not the prose, is always the source of truth.
           </p>
         </div>
@@ -131,12 +131,12 @@ const statusLabel: Record<string, string> = {
           <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Layer 3</div>
             <h3 class="mt-2 text-lg font-semibold text-ink-900">NN (learned)</h3>
-            <p class="mt-2 text-sm text-ink-700">Neural Net on the integrated DAG, trained on historical disruption outcomes. Captures correlations classical algorithms miss — combinations of stresses that no individual algorithm flags.</p>
+            <p class="mt-2 text-sm text-ink-700">Neural Net on the integrated DAG, trained on historical disruption outcomes. Captures correlations classical algorithms miss, combinations of stresses that no individual algorithm flags.</p>
           </div>
           <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Layer 4</div>
             <h3 class="mt-2 text-lg font-semibold text-ink-900">LLM canonical-linker</h3>
-            <p class="mt-2 text-sm text-ink-700">Resolves Context Engine signals from coarse tags to canonical entity IDs. The LLM does entity resolution, not text mining — every fact already exists in the upstream signal.</p>
+            <p class="mt-2 text-sm text-ink-700">Resolves Context Engine signals from coarse tags to canonical entity IDs. The LLM does entity resolution, not text mining, every fact already exists in the upstream signal.</p>
           </div>
         </div>
 
@@ -219,7 +219,7 @@ const statusLabel: Record<string, string> = {
               <strong class="text-ink-900">Input:</strong> a structured risk-edge record produced by any of the four extractor layers.
             </p>
             <p class="mt-2 text-sm text-ink-700">
-              <strong class="text-ink-900">Output:</strong> human-readable explanation tiered by audience — executive, planner, analyst, auditor.
+              <strong class="text-ink-900">Output:</strong> human-readable explanation tiered by audience, executive, planner, analyst, auditor.
             </p>
             <p class="mt-3 rounded-lg border-l-4 border-accent-500 bg-white px-4 py-3 text-sm text-ink-800">
               <strong class="text-ink-900">The trust boundary:</strong> every entity, number, and date in the narration must appear in the structured record. Post-hoc validation enforces this. The structured record is always the source of truth.
@@ -238,7 +238,7 @@ const statusLabel: Record<string, string> = {
           One risk, four narrations
         </h2>
         <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
-          Same structured record. Different framings for different readers. The narration chooses which facts to surface and how to phrase them — never which facts exist.
+          Same structured record. Different framings for different readers. The narration chooses which facts to surface and how to phrase them, never which facts exist.
         </p>
 
         <div class="mt-10 space-y-4">
@@ -258,7 +258,7 @@ const statusLabel: Record<string, string> = {
               <span class="text-xs text-ink-500">Two-to-three sentences, action-anchored</span>
             </div>
             <p class="mt-3 text-base text-ink-800">
-              "Lane LAN-447 is your most fragile lane this week. If it goes down, 14 customer commitments worth $4.2M would reroute through paths averaging 2.3 days longer than today's lead time — long enough to breach 6 of those commitments. You have one alternate carrier on file, contracted for 40% of the volume."
+              "Lane LAN-447 is your most fragile lane this week. If it goes down, 14 customer commitments worth $4.2M would reroute through paths averaging 2.3 days longer than today's lead time, long enough to breach 6 of those commitments. You have one alternate carrier on file, contracted for 40% of the volume."
             </p>
           </div>
 
@@ -316,7 +316,7 @@ const statusLabel: Record<string, string> = {
         </div>
 
         <p class="mx-auto mt-10 max-w-3xl text-center text-sm italic text-ink-500">
-          The framework is designed; the rules / graph / scoring / narration / provenance layers are in beta. The NN and LLM linker layers wait on the Context Engine's event-awareness P0 — events as first-class entities, structured FK arrays, geometry, source tier — without which the linker would over-fetch and the NN would train on noisy entity tags.
+          The framework is designed; the rules / graph / scoring / narration / provenance layers are in beta. The NN and LLM linker layers wait on the Context Engine's event-awareness P0, events as first-class entities, structured FK arrays, geometry, source tier, without which the linker would over-fetch and the NN would train on noisy entity tags.
         </p>
       </div>
     </div>
@@ -334,7 +334,7 @@ const statusLabel: Record<string, string> = {
           <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
             <h3 class="font-semibold text-ink-900">Inverted technique stack</h3>
             <p class="mt-2 text-sm text-ink-700">
-              Most risk-intelligence platforms build a graph from text. Autonomy starts from canonical state — the platform is already the system of record for sites, lanes, BOMs, suppliers, commitments, capacities — and overlays external evidence on top. That inversion changes the technique stack from "extract entities from documents" to "rank relationships in a known graph."
+              Most risk-intelligence platforms build a graph from text. Autonomy starts from canonical state, the platform is already the system of record for sites, lanes, BOMs, suppliers, commitments, capacities, and overlays external evidence on top. That inversion changes the technique stack from "extract entities from documents" to "rank relationships in a known graph."
             </p>
           </div>
           <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">

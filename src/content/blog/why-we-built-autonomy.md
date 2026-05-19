@@ -89,7 +89,7 @@ Autonomy doesn't replace planners. It restructures what they spend their time on
   </div>
   <div class="grid grid-cols-[100px_1fr] gap-4 rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
     <span class="text-sm font-bold text-accent-700">Inspect</span>
-    <span class="text-sm text-ink-700">The agent has acted. The planner can examine any decision &mdash; reasoning, alternatives considered, calibrated confidence &mdash; at any time. The agent surfaces the ones most likely to need attention (high urgency, low confidence) at the top of the queue.</span>
+    <span class="text-sm text-ink-700">The agent has acted. The planner can examine any decision, reasoning, alternatives considered, calibrated confidence, at any time. The agent surfaces the ones most likely to need attention (high urgency, low confidence) at the top of the queue.</span>
   </div>
   <div class="grid grid-cols-[100px_1fr] gap-4 rounded-xl bg-white p-4 ring-1 ring-gray-200 shadow-soft-sm">
     <span class="text-sm font-bold text-accent-700">Override</span>

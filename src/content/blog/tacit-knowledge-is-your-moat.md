@@ -1,6 +1,6 @@
 ---
 title: "Tacit Knowledge Is Your Moat. Here's How We Fill It."
-description: "Why Berkeley's \"next competitive moat\" isn't a metaphor — and what it takes to actually fill it."
+description: "Why Berkeley's \"next competitive moat\" isn't a metaphor, and what it takes to actually fill it."
 pubDate: 2026-05-01
 author: 'Trevor Miles'
 tags: ['strategy']
@@ -9,15 +9,15 @@ draft: false
 
 ## A short prior post first
 
-Two months ago, *[Your ERP Knows the Structure. It Doesn't Know the Planner.](/blog/your-erp-knows-the-structure)* made the case that supply chain planners have spent thirty years quietly being the system's missing semantic layer — what Knut Alicke calls the experiential ontology and what Pieter van Schalkwyk's three-layer stack calls the socio-technical dynamics layer. The diagnosis: every override is a senior planner encoding tacit knowledge into a number, and every system in the industry throws that knowledge away the moment the new number is saved.
+Two months ago, *[Your ERP Knows the Structure. It Doesn't Know the Planner.](/blog/your-erp-knows-the-structure)* made the case that supply chain planners have spent thirty years quietly being the system's missing semantic layer, what Knut Alicke calls the experiential ontology and what Pieter van Schalkwyk's three-layer stack calls the socio-technical dynamics layer. The diagnosis: every override is a senior planner encoding tacit knowledge into a number, and every system in the industry throws that knowledge away the moment the new number is saved.
 
-This post takes the next step. **If overrides are the visible tip of tacit knowledge — the part that surfaces when a planner disagrees with the system — what about the much larger part that never produces an override?** And how do we know, formally, that capturing this stuff actually compounds into a durable advantage rather than evaporating into another knowledge-management binder?
+This post takes the next step. **If overrides are the visible tip of tacit knowledge, the part that surfaces when a planner disagrees with the system, what about the much larger part that never produces an override?** And how do we know, formally, that capturing this stuff actually compounds into a durable advantage rather than evaporating into another knowledge-management binder?
 
 The answer comes from forty-year-old mathematics, by way of a Berkeley business journal article published in March.
 
 ## The moat thesis, made formal
 
-Berkeley's California Management Review published *[Tacit Knowledge Is Your Next Competitive Moat](https://cmr.berkeley.edu/2026/03/tacit-knowledge-is-your-next-competitive-moat/)* this March. The argument is sharp: in a world where every public model has read the same internet, the durable difference between two operations teams is the experience that lives in the people who run them — and, increasingly, in the systems that have learned alongside those people.
+Berkeley's California Management Review published *[Tacit Knowledge Is Your Next Competitive Moat](https://cmr.berkeley.edu/2026/03/tacit-knowledge-is-your-next-competitive-moat/)* this March. The argument is sharp: in a world where every public model has read the same internet, the durable difference between two operations teams is the experience that lives in the people who run them, and, increasingly, in the systems that have learned alongside those people.
 
 This is not a metaphor. There is forty-year-old reinforcement-learning mathematics that says exactly when tacit knowledge constitutes a moat and when it is just folklore. The operative concept is the **value function**.
 
@@ -47,7 +47,7 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
   <rect x="40" y="164" width="280" height="48" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
   <text x="180" y="182" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Senior planner overrides system</text>
   <text x="180" y="196" text-anchor="middle" fill="#334155" font-size="11">Override saved as new number</text>
-  <text x="180" y="207" text-anchor="middle" fill="#334155" font-size="11">— reasoning discarded</text>
+  <text x="180" y="207" text-anchor="middle" fill="#334155" font-size="11">,  reasoning discarded</text>
   <rect x="380" y="164" width="280" height="48" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="0.75"/>
   <text x="520" y="182" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Override captured + reasoned</text>
   <text x="520" y="196" text-anchor="middle" fill="#334155" font-size="11">Training signal logged into</text>
@@ -70,12 +70,12 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
   <text x="20" y="316" fill="#334155" font-size="11" font-weight="600">t = 18mo</text>
   <rect x="40" y="300" width="280" height="60" rx="6" fill="#fee2e2" stroke="#ef4444" stroke-width="0.75"/>
   <text x="180" y="318" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="600">Agent has the same skill as day 1</text>
-  <text x="180" y="333" text-anchor="middle" fill="#334155" font-size="11">Disruption hits — system has</text>
+  <text x="180" y="333" text-anchor="middle" fill="#334155" font-size="11">Disruption hits, system has</text>
   <text x="180" y="344" text-anchor="middle" fill="#334155" font-size="11">no prior.</text>
   <text x="180" y="355" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="600">Costly recovery.</text>
   <rect x="380" y="300" width="280" height="60" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <text x="520" y="318" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Agent has internalized 30y of judgment</text>
-  <text x="520" y="333" text-anchor="middle" fill="#334155" font-size="11">Disruption hits — system has</text>
+  <text x="520" y="333" text-anchor="middle" fill="#334155" font-size="11">Disruption hits, system has</text>
   <text x="520" y="344" text-anchor="middle" fill="#334155" font-size="11">prior.</text>
   <text x="520" y="355" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Quick recovery.</text>
   <!-- Centre callout -->
@@ -88,7 +88,7 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
 
 Imagine two manufacturers running the same ERP, the same APS, the same planning cadence. Tomorrow, both fire up the same off-the-shelf AI planning agent.
 
-Company A treats every planner override as friction — a number on a dashboard to drive down. Tacit knowledge walks out the door at retirement.
+Company A treats every planner override as friction, a number on a dashboard to drive down. Tacit knowledge walks out the door at retirement.
 
 Company B treats every override, every interview, every counterfactual walkthrough as training data for an operating substrate. Tacit knowledge gets externalized into the system that acts on it.
 
@@ -98,7 +98,7 @@ This is what CMR means. The moat is not the AI. The moat is *the experience the 
 
 ## Why the moat has historically leaked
 
-Management theory has had a blueprint for tacit-to-explicit knowledge conversion for thirty years. Ikujirō Nonaka's [SECI model](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02730/full) — built on Michael Polanyi's foundational insight that *we know more than we can tell* — describes four modes of conversion:
+Management theory has had a blueprint for tacit-to-explicit knowledge conversion for thirty years. Ikujirō Nonaka's [SECI model](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02730/full), built on Michael Polanyi's foundational insight that *we know more than we can tell*, describes four modes of conversion:
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
@@ -158,13 +158,13 @@ Management theory has had a blueprint for tacit-to-explicit knowledge conversion
   <!-- Bottom annotation -->
   <rect x="70" y="468" width="595" height="42" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
   <text x="367" y="486" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">The bottleneck has never been Nonaka's theory.</text>
-  <text x="367" y="500" text-anchor="middle" fill="#334155" font-size="11">The bottleneck has been where the explicit knowledge lives — a binder nobody opens, or a substrate that acts on it.</text>
+  <text x="367" y="500" text-anchor="middle" fill="#334155" font-size="11">The bottleneck has been where the explicit knowledge lives, a binder nobody opens, or a substrate that acts on it.</text>
 </svg>
 <p class="text-center text-sm italic text-gray-500 mt-2">SECI framework: Nonaka &amp; Takeuchi (1995). Operationalization per <a href="https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02730/full">Frontiers in Psychology (2019), <em>Managing Knowledge in Organizations: A Nonaka's SECI Model Operationalization</em></a>.</p>
 </div>
 
 - **Socialization** (tacit → tacit): two people work side by side; one absorbs the other's judgment without it ever being written down.
-- **Externalization** (tacit → explicit): expertise is articulated into something a system can hold — words, schemas, rules, weights.
+- **Externalization** (tacit → explicit): expertise is articulated into something a system can hold, words, schemas, rules, weights.
 - **Combination** (explicit → explicit): articulated knowledge is recombined into higher-order structures.
 - **Internalization** (explicit → tacit): explicit knowledge is acted on enough times that it becomes intuitive again.
 
@@ -174,7 +174,7 @@ What is new in 2026 is that the substrate finally exists. Externalized knowledge
 
 ## What's actually inside Autonomy
 
-Strip away the marketing layer of any modern operations AI and you find the same formal object: a **Markov Decision Process**. A state space (the world), an action space (what the system can do), a transition rule (what happens next), and a reward (how good the outcome was). The system's job is to learn a *value function* — for each possible state, the expected long-run reward of being there if you keep acting well. From the value function, the right action falls out almost for free. This is what *value iteration* does. The canonical treatment is Chapter 4 of [Sutton & Barto's *Reinforcement Learning: An Introduction*](http://incompleteideas.net/book/the-book-2nd.html); [Berkeley's CS188 §4.3](https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html) covers the same material in gentler form, with interactive visualizations.
+Strip away the marketing layer of any modern operations AI and you find the same formal object: a **Markov Decision Process**. A state space (the world), an action space (what the system can do), a transition rule (what happens next), and a reward (how good the outcome was). The system's job is to learn a *value function*, for each possible state, the expected long-run reward of being there if you keep acting well. From the value function, the right action falls out almost for free. This is what *value iteration* does. The canonical treatment is Chapter 4 of [Sutton & Barto's *Reinforcement Learning: An Introduction*](http://incompleteideas.net/book/the-book-2nd.html); [Berkeley's CS188 §4.3](https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html) covers the same material in gentler form, with interactive visualizations.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 540" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
@@ -223,35 +223,35 @@ Strip away the marketing layer of any modern operations AI and you find the same
   <text x="383" y="362" fill="#334155" font-size="11">• Working capital</text>
   <text x="383" y="380" fill="#334155" font-size="11">• Sustainability  •  Resilience</text>
   <rect x="383" y="396" width="259" height="36" rx="6" fill="#f8fafc" stroke="#22c55e" stroke-width="0.5"/>
-  <text x="512" y="413" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Weighted to each tenant's strategy —</text>
+  <text x="512" y="413" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Weighted to each tenant's strategy , </text>
   <text x="512" y="425" text-anchor="middle" fill="#334155" font-size="11">not a global, hard-coded objective.</text>
   <!-- Experiential Knowledge banner (below the 2x2, no overlap) -->
   <rect x="40" y="458" width="620" height="32" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
-  <text x="350" y="478" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Across millions of episodes — synthetic and real — a value function V(s) is learned. <tspan fill="#6d28d9" font-style="italic">We call it Experiential Knowledge.</tspan></text>
+  <text x="350" y="478" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Across millions of episodes, synthetic and real, a value function V(s) is learned. <tspan fill="#6d28d9" font-style="italic">We call it Experiential Knowledge.</tspan></text>
   <!-- Reference banner -->
   <rect x="40" y="498" width="620" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
   <text x="350" y="514" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Value iteration: the canonical algorithm for solving this object.</text>
-  <text x="350" y="526" text-anchor="middle" fill="#334155" font-size="11">See Sutton &amp; Barto, <tspan font-style="italic">Reinforcement Learning: An Introduction</tspan>, Ch. 4 — or Berkeley CS188 §4.3 for a gentler walkthrough.</text>
+  <text x="350" y="526" text-anchor="middle" fill="#334155" font-size="11">See Sutton &amp; Barto, <tspan font-style="italic">Reinforcement Learning: An Introduction</tspan>, Ch. 4, or Berkeley CS188 §4.3 for a gentler walkthrough.</text>
 </svg>
-<p class="text-center text-sm italic text-gray-500 mt-2">References: <a href="http://incompleteideas.net/book/the-book-2nd.html">Sutton &amp; Barto, <em>Reinforcement Learning: An Introduction</em></a>, Chapter 4. <a href="https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html">UC Berkeley CS188 §4.3 — Value Iteration</a>.</p>
+<p class="text-center text-sm italic text-gray-500 mt-2">References: <a href="http://incompleteideas.net/book/the-book-2nd.html">Sutton &amp; Barto, <em>Reinforcement Learning: An Introduction</em></a>, Chapter 4. <a href="https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html">UC Berkeley CS188 §4.3, Value Iteration</a>.</p>
 </div>
 
 Now consider what a senior planner has accumulated over thirty-one years. She has been observing states (your inventory positions, demand signals, supplier behaviour), taking actions (overrides, escalations, expedites), and getting feedback (what happened next). Each event has been a gradient update on a value function in her head. She does not think of it that way. But that is what it is. Her judgment *is* a value function. That is why it is hard to articulate. That is why a checklist of her practices does not reproduce her competence.
 
-The Autonomy platform is built, at substrate level, as the same kind of object — operating over the same supply chain she has been operating over:
+The Autonomy platform is built, at substrate level, as the same kind of object, operating over the same supply chain she has been operating over:
 
-- **State** is the canonical state of the supply chain — sites, products, lanes, inventory, capacity, commitments — refreshed continuously from the ERP.
-- **Actions** are the decisions the platform emits — buffer levels, lane assignments, urgency adjustments.
+- **State** is the canonical state of the supply chain, sites, products, lanes, inventory, capacity, commitments, refreshed continuously from the ERP.
+- **Actions** are the decisions the platform emits, buffer levels, lane assignments, urgency adjustments.
 - **Transitions** are simulated by a digital twin, with honest uncertainty bands wrapped around every forecast instead of false single-point precision.
-- **Reward** is the Balanced Scorecard — service, cost, working capital, sustainability, resilience — weighted to each tenant's strategy.
+- **Reward** is the Balanced Scorecard, service, cost, working capital, sustainability, resilience, weighted to each tenant's strategy.
 
-What emerges across millions of episodes — synthetic and real — is a value function we call **Experiential Knowledge**: the platform's accumulated, structured record of having lived through the supply chain it is asked to run.
+What emerges across millions of episodes, synthetic and real, is a value function we call **Experiential Knowledge**: the platform's accumulated, structured record of having lived through the supply chain it is asked to run.
 
-This is the deeper claim CMR is making, restated formally: *experience is not a soft asset.* It is a mathematical object. Once you treat it that way, you can store it, version it, retrain on it — and, critically, you can extract it from a human and write it into the same store.
+This is the deeper claim CMR is making, restated formally: *experience is not a soft asset.* It is a mathematical object. Once you treat it that way, you can store it, version it, retrain on it, and, critically, you can extract it from a human and write it into the same store.
 
 ## Four channels into the substrate
 
-If the platform's competence is a value function built from trajectories, then the senior planner's competence is a value function built from her trajectories. Transferring her knowledge is not a matter of writing a procedure manual she will never finish. It is a matter of getting her trajectories — and her judgment about them — into the substrate the agents already learn from.
+If the platform's competence is a value function built from trajectories, then the senior planner's competence is a value function built from her trajectories. Transferring her knowledge is not a matter of writing a procedure manual she will never finish. It is a matter of getting her trajectories, and her judgment about them, into the substrate the agents already learn from.
 
 Map the four SECI conversion modes to four concrete channels:
 
@@ -276,7 +276,7 @@ Map the four SECI conversion modes to four concrete channels:
   <text x="100" y="120" fill="#6d28d9" font-size="11" font-weight="700">Override-with-reasoning</text>
   <text x="100" y="138" fill="#334155" font-size="11" font-style="italic">(covered in prior post)</text>
   <text x="100" y="160" fill="#334155" font-size="11">Agent acts. Planner overrides + reasons.</text>
-  <text x="100" y="174" fill="#334155" font-size="11">Reasoning text becomes training signal — routed by an</text>
+  <text x="100" y="174" fill="#334155" font-size="11">Reasoning text becomes training signal, routed by an</text>
   <text x="100" y="188" fill="#334155" font-size="11">override classifier into the retraining loop.</text>
   <text x="467" y="151" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="600">Externalization</text>
   <text x="610" y="151" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="600">Agent retraining</text>
@@ -286,7 +286,7 @@ Map the four SECI conversion modes to four concrete channels:
   <text x="57" y="276" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">2</text>
   <text x="100" y="240" fill="#1d4ed8" font-size="11" font-weight="700">Trajectory shadowing</text>
   <text x="100" y="258" fill="#334155" font-size="11" font-style="italic">(socialization, mechanized)</text>
-  <text x="100" y="280" fill="#334155" font-size="11">Recording planner decisions across months — including</text>
+  <text x="100" y="280" fill="#334155" font-size="11">Recording planner decisions across months, including</text>
   <text x="100" y="294" fill="#334155" font-size="11">non-interventions ("watched, agreed, did nothing").</text>
   <text x="100" y="308" fill="#334155" font-size="11">Apprentice-shadows-master, with perfect recall.</text>
   <text x="467" y="266" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">Socialization</text>
@@ -328,11 +328,11 @@ Map the four SECI conversion modes to four concrete channels:
 
 **1. Override-with-reasoning** *(externalization).* Covered in detail in the prior post. Every override carries a free-text reason; an override classifier routes the highest-signal corrections back into the retraining loop.
 
-**2. Trajectory shadowing** *(socialization, mechanized).* Recording the planner's decisions during the months before retirement — including the times she watches the agent act and chooses *not* to intervene. That non-intervention is signal too. The agent learns to act like she did, in the situations she handled — the same way a junior planner learns by watching a senior one, just with perfect recall and no shifts off.
+**2. Trajectory shadowing** *(socialization, mechanized).* Recording the planner's decisions during the months before retirement, including the times she watches the agent act and chooses *not* to intervene. That non-intervention is signal too. The agent learns to act like she did, in the situations she handled, the same way a junior planner learns by watching a senior one, just with perfect recall and no shifts off.
 
-**3. Structured EK interviews** *(externalization, deliberate).* A long-context language model running locally, on the customer's tenant, sits with a retiring planner for a few hours. *Here is a scenario. What would you do? Why? What would change your mind? What are you watching for that the system isn't?* Transcripts are paraphrased, structured, and converted into priors on Balanced Scorecard weights and guardrail directives. The planner does not write — she talks, the way she would to a junior who is shadowing her.
+**3. Structured EK interviews** *(externalization, deliberate).* A long-context language model running locally, on the customer's tenant, sits with a retiring planner for a few hours. *Here is a scenario. What would you do? Why? What would change your mind? What are you watching for that the system isn't?* Transcripts are paraphrased, structured, and converted into priors on Balanced Scorecard weights and guardrail directives. The planner does not write, she talks, the way she would to a junior who is shadowing her.
 
-**4. Counterfactual scenario walkthroughs** *(externalization + internalization in one loop).* The digital twin replays a historical disruption, or invents a plausible new one. The planner makes the calls. Her decisions become labelled training examples — particularly for the kinds of compound disruptions where her judgment is most valuable and a fresh agent is most lost.
+**4. Counterfactual scenario walkthroughs** *(externalization + internalization in one loop).* The digital twin replays a historical disruption, or invents a plausible new one. The planner makes the calls. Her decisions become labelled training examples, particularly for the kinds of compound disruptions where her judgment is most valuable and a fresh agent is most lost.
 
 Note what each channel does in Nonaka's terms. Channel 1 captures the tacit at the moment it surfaces against an agent's recommendation. Channel 2 mechanizes the apprentice-shadowing-master pattern that has been the dominant tacit-knowledge transfer mode in industry for centuries. Channel 3 is structured externalization, a job a long-context language model is unusually well-suited to. Channel 4 closes the loop: the planner externalizes by deciding; the agent internalizes by training on what she decided.
 
@@ -340,13 +340,13 @@ The combination is the operational version of SECI's spiral. Each rotation depos
 
 ## The window
 
-CMR's framing is not just rhetoric. The Bureau of Labor Statistics projects 26,400 logistics openings annually through 2034, and the experienced cohort is retiring faster than organisations can backfill. Every quarter without a systematic capture mechanism is institutional knowledge lost permanently — not because there is not a market for it, but because the people who hold it are no longer in the building.
+CMR's framing is not just rhetoric. The Bureau of Labor Statistics projects 26,400 logistics openings annually through 2034, and the experienced cohort is retiring faster than organisations can backfill. Every quarter without a systematic capture mechanism is institutional knowledge lost permanently, not because there is not a market for it, but because the people who hold it are no longer in the building.
 
-The optimistic version of the future is not that AI replaces those planners. It is that the math of value iteration finally gives us a way to *keep* them — not as a Slack channel of war stories, but as an operating prior, weighted into every decision the platform makes, indistinguishable in effect from their continued presence on the team.
+The optimistic version of the future is not that AI replaces those planners. It is that the math of value iteration finally gives us a way to *keep* them, not as a Slack channel of war stories, but as an operating prior, weighted into every decision the platform makes, indistinguishable in effect from their continued presence on the team.
 
 That is what Experiential Knowledge means inside Autonomy. It is the formal claim that experience is something you can hold onto.
 
-If your best planner is retiring this year, the question is not whether you can afford to capture her judgment. It is whether you can afford the eighteen months after, when the system she trained — by overriding it, by complaining about it, by occasionally being right about Dallas in August — is the one running without her.
+If your best planner is retiring this year, the question is not whether you can afford to capture her judgment. It is whether you can afford the eighteen months after, when the system she trained, by overriding it, by complaining about it, by occasionally being right about Dallas in August, is the one running without her.
 
 ---
 
@@ -354,29 +354,29 @@ If your best planner is retiring this year, the question is not whether you can 
 
 **References:**
 - California Management Review (Berkeley), *Tacit Knowledge Is Your Next Competitive Moat* (March 2026), [cmr.berkeley.edu](https://cmr.berkeley.edu/2026/03/tacit-knowledge-is-your-next-competitive-moat/)
-- Sutton, R. & Barto, A., *Reinforcement Learning: An Introduction* (2nd ed.), Chapter 4 — Dynamic Programming, [incompleteideas.net/book/the-book-2nd.html](http://incompleteideas.net/book/the-book-2nd.html)
+- Sutton, R. & Barto, A., *Reinforcement Learning: An Introduction* (2nd ed.), Chapter 4, Dynamic Programming, [incompleteideas.net/book/the-book-2nd.html](http://incompleteideas.net/book/the-book-2nd.html)
 - UC Berkeley CS188, §4.3 *Value Iteration*, [inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html](https://inst.eecs.berkeley.edu/~cs188/textbook/mdp/value-iteration.html)
-- Nonaka & Takeuchi SECI model — *Managing Knowledge in Organizations: A Nonaka's SECI Model Operationalization*, Frontiers in Psychology (2019), [frontiersin.org](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02730/full)
+- Nonaka & Takeuchi SECI model, *Managing Knowledge in Organizations: A Nonaka's SECI Model Operationalization*, Frontiers in Psychology (2019), [frontiersin.org](https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2019.02730/full)
 - Bureau of Labor Statistics, *Occupational Outlook: Logisticians 2024-2034*
 - Prior post: *[Your ERP Knows the Structure. It Doesn't Know the Planner.](/blog/your-erp-knows-the-structure)* (March 2026)
 
 <!-- ═══════════════════════════════════════════════════════════
-     DRAFT METADATA — does not render. Strip or move before publishing.
+     DRAFT METADATA, does not render. Strip or move before publishing.
      ═══════════════════════════════════════════════════════════
 
 **Suggested graphics (4 total):**
-1. Hero — Two Companies, One ERP, Divergent Futures (timeline diagram)
+1. Hero, Two Companies, One ERP, Divergent Futures (timeline diagram)
 2. Nonaka's SECI Spiral, with Autonomy Channels (2×2 framework)
 3. Autonomy as a Markov Decision Process (substrate translation)
 4. Four Channels into the Substrate (channel × SECI mode × what each feeds)
 
 **LinkedIn excerpt (suggested ~150 words):**
 
-> Berkeley's California Management Review called tacit knowledge the next competitive moat. They're right — and there is forty-year-old reinforcement-learning math that says exactly *why*.
+> Berkeley's California Management Review called tacit knowledge the next competitive moat. They're right, and there is forty-year-old reinforcement-learning math that says exactly *why*.
 >
-> A senior planner with thirty years of judgment has built, in her head, a value function over your supply chain. Inside Autonomy, that's not a metaphor — the platform is literally a Markov Decision Process operating over the same canonical state she's been deciding against. Her value function and the platform's are the same kind of object.
+> A senior planner with thirty years of judgment has built, in her head, a value function over your supply chain. Inside Autonomy, that's not a metaphor, the platform is literally a Markov Decision Process operating over the same canonical state she's been deciding against. Her value function and the platform's are the same kind of object.
 >
-> Which means the math says you can keep her — by writing her externalized expertise into the same substrate the agents already learn from. Four channels, mapped directly to Nonaka's SECI conversion modes. Three of them go beyond the override capture I wrote about in March.
+> Which means the math says you can keep her, by writing her externalized expertise into the same substrate the agents already learn from. Four channels, mapped directly to Nonaka's SECI conversion modes. Three of them go beyond the override capture I wrote about in March.
 >
 > New post on Azirella.com.
 

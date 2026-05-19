@@ -19,12 +19,12 @@ import CTA from '../../components/sections/CTA.astro';
         <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">How Agents Learn</h1>
         <p class="mt-4 text-lg text-ink-700">
           Autonomy agents arrive trained. The narrow per-decision execution agents are pre-trained
-          on a synthetic generic corpus that the platform generates itself &mdash; no customer
+          on a synthetic generic corpus that the platform generates itself, no customer
           data is involved. The graph-based tier agents (Strategic L4, Tactical L3, Operational L2) are
           trained on <em>your</em> supply chain DAG before go-live, using a discrete event
           simulator that exposes them to many plausible realities of how your network behaves.
           The training data comes from deterministic engines modelled on ERP logic, acting as
-          the Phase-1 teacher &mdash; but the agents are never given the heuristics' rules. They
+          the Phase-1 teacher, but the agents are never given the heuristics' rules. They
           learn by watching the teacher play, the way a modern chess engine learns by watching
           games rather than by reading a rule book.
         </p>
@@ -69,7 +69,7 @@ import CTA from '../../components/sections/CTA.astro';
         <div class="mt-8 grid gap-6 md:grid-cols-2">
           <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
             <div class="text-xs font-semibold uppercase tracking-wider text-emerald-700">Track A</div>
-            <h3 class="mt-2 text-xl font-semibold text-ink-900">Execution agents &mdash; pre-trained on a generic corpus</h3>
+            <h3 class="mt-2 text-xl font-semibold text-ink-900">Execution agents, pre-trained on a generic corpus</h3>
             <p class="mt-3 text-sm leading-relaxed text-ink-700">
               The narrow per-decision models (Inventory Buffer, PO Creation, ATP, Forecast Baseline,
               Demand Sensing, Order Tracking, Rebalancing, and more) are trained once on a
@@ -86,7 +86,7 @@ import CTA from '../../components/sections/CTA.astro';
 
           <div class="rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-700">Track B</div>
-            <h3 class="mt-2 text-xl font-semibold text-ink-900">Tier agents &mdash; Trained on YOUR DAG</h3>
+            <h3 class="mt-2 text-xl font-semibold text-ink-900">Tier agents, Trained on YOUR DAG</h3>
             <p class="mt-3 text-sm leading-relaxed text-ink-700">
               The graph agents (Strategic (L4) Policy Optimisation model, Tactical (L3) Domain-Model Reconciliation models, Operational Node Coordinator) cannot be warm-started generically. The whole point is that they
               learn the topology, lead-times, capacities, and substitution behaviour of
@@ -123,7 +123,7 @@ import CTA from '../../components/sections/CTA.astro';
 
         <p class="text-base text-ink-700 leading-relaxed">
           That distinction is everything. An agent that internalised the heuristic's rule could
-          never beat the heuristic &mdash; at best, it would reproduce it. Because Autonomy's
+          never beat the heuristic, at best, it would reproduce it. Because Autonomy's
           agents learn by watching outcomes across many scenarios, they discover interactions
           the rule cannot encode: between lead-time, demand shape, supplier reliability and
           seasonal regime. The teacher sets the floor. Phase&nbsp;3 outcome optimisation lifts
@@ -157,14 +157,14 @@ import CTA from '../../components/sections/CTA.astro';
 
           <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200">
             <div class="text-xs font-semibold uppercase tracking-wider text-amber-700">Self-driving</div>
-            <h4 class="mt-1 text-base font-semibold text-ink-900">Wayve &mdash; embodied AI for driving</h4>
+            <h4 class="mt-1 text-base font-semibold text-ink-900">Wayve, embodied AI for driving</h4>
             <p class="mt-2 text-sm text-ink-700">Wayve's autonomous-driving foundation models are not given the rules of the road as policy. They learn end-to-end from camera input by watching human drivers and simulator rollouts, generalising across vehicle types and cities without rewriting the policy stack. The same learn-by-watching pattern underpinned Tesla's 2024 rewrite of FSD as an end-to-end network and Waymo's later-generation models.</p>
           </div>
 
           <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-700">Plasma control</div>
             <h4 class="mt-1 text-base font-semibold text-ink-900">DeepMind &times; EPFL Tokamak &middot; 2022</h4>
-            <p class="mt-2 text-sm text-ink-700">A fusion-reactor controller for the TCV tokamak at EPFL Lausanne. Not a hand-coded control law &mdash; an RL agent that watched a plasma simulator respond to control actions, then was deployed onto a real reactor. Published in <em>Nature</em>; the same pattern Autonomy uses for tactical agents on the SC twin.</p>
+            <p class="mt-2 text-sm text-ink-700">A fusion-reactor controller for the TCV tokamak at EPFL Lausanne. Not a hand-coded control law, an RL agent that watched a plasma simulator respond to control actions, then was deployed onto a real reactor. Published in <em>Nature</em>; the same pattern Autonomy uses for tactical agents on the SC twin.</p>
           </div>
 
           <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200">
@@ -355,17 +355,17 @@ import CTA from '../../components/sections/CTA.astro';
           The curriculum shifts the mix over training, weighting heavier on baseline early
           (so the agent learns the dominant dynamics first) and tilting toward single-event and
           compound disruption later (so it learns to recover). Scenarios are stratified across
-          four seasonal regimes &mdash; peak, ramp-down, trough, ramp-up &mdash; so the agent
+          four seasonal regimes, peak, ramp-down, trough, ramp-up, so the agent
           sees every season your business actually goes through.
         </p>
 
         <h3 class="mt-6 text-xl font-semibold text-ink-900">Heuristics teach, they don't dictate</h3>
         <p class="text-base text-ink-700 leading-relaxed">
           The deterministic engines that supervise Phase-1 training encode the same kind of rules
-          your ERP already runs &mdash; base-stock-like ordering, lead-time-aware lot sizing,
+          your ERP already runs, base-stock-like ordering, lead-time-aware lot sizing,
           safety-stock allocation by percentage of on-hand, supplier-reliability-weighted
           re-order. But the agent never sees the rule. It sees the rule's <em>output</em>
-          &mdash; what the heuristic chose to do in each scenario &mdash; and learns the
+         , what the heuristic chose to do in each scenario, and learns the
           underlying decision shape by example. This is the chess-engine pattern applied to
           inventory and supply: the rule sets the floor; the learned policy rises above it.
         </p>
@@ -380,7 +380,7 @@ import CTA from '../../components/sections/CTA.astro';
         <p class="text-base text-ink-700 leading-relaxed">
           By the time go-live happens, the tier agents have observed
           <strong class="text-ink-900">hundreds of thousands of simulated decision points
-          across thousands of scenarios</strong> &mdash; not on a generic dataset, not on Monte
+          across thousands of scenarios</strong>, not on a generic dataset, not on Monte
           Carlo enumeration, but on simulated rollouts of <em>your</em> network under
           disruptions calibrated to your history. Day-one performance matches or exceeds the
           heuristic baseline that runs in your ERP today.
@@ -402,7 +402,7 @@ import CTA from '../../components/sections/CTA.astro';
           begins here. Agents make decisions inside guardrails; planners shift from making every
           decision to
           <a href="/aiio" class="text-primary-700 hover:text-primary-600">Inspecting and Overriding</a>
-          agent outputs. Both signals &mdash; overrides and measured outcomes &mdash; route into
+          agent outputs. Both signals, overrides and measured outcomes, route into
           continued learning.
         </p>
 
@@ -451,18 +451,18 @@ import CTA from '../../components/sections/CTA.astro';
 
         <h3 class="mt-6 text-xl font-semibold text-ink-900">Reward comes from the BSC, not from matching humans</h3>
         <p class="text-base text-ink-700 leading-relaxed">
-          The reward signal in Phase 3 is BSC utility on <em>actual business outcomes</em> &mdash;
-          cost, service level, inventory efficiency, supply smoothness &mdash; minus penalties
+          The reward signal in Phase 3 is BSC utility on <em>actual business outcomes</em>,
+          cost, service level, inventory efficiency, supply smoothness, minus penalties
           for capacity or SLA violations. Agents are not rewarded for matching what a human
           would have done; they are rewarded for outcomes the business cares about.
         </p>
 
         <h3 class="mt-6 text-xl font-semibold text-ink-900">Impact measurement, from direct to causal</h3>
         <p class="text-base text-ink-700 leading-relaxed">
-          For outcomes with clean event-level evidence &mdash; a PO arrives, a shipment is
-          on-time, a line is filled &mdash; impact is measured directly against the agent's
-          promise. For outcomes that emerge from many interacting decisions &mdash; network
-          inventory levels, capacity utilisation, end-customer service &mdash; direct
+          For outcomes with clean event-level evidence, a PO arrives, a shipment is
+          on-time, a line is filled, impact is measured directly against the agent's
+          promise. For outcomes that emerge from many interacting decisions, network
+          inventory levels, capacity utilisation, end-customer service, direct
           measurement is not enough, because a single decision's contribution is confounded
           with everything else happening on the network.
         </p>
@@ -471,13 +471,13 @@ import CTA from '../../components/sections/CTA.astro';
           when a planner overrides an agent, the agent's recommended action is substituted
           into the observed environment and re-scored (the
           <code class="text-sm text-ink-900">agent_counterfactual_reward</code> channel).
-          A first structural counterfactual is live in narrow scope &mdash; inventory-buffer
+          A first structural counterfactual is live in narrow scope, inventory-buffer
           overrides in the SCP plane are replayed forward through the digital twin with the
           agent's recommended buffer installed at the swap point, and the resulting service-
           level / inventory trajectory is what the override is scored against. Extending this
-          to all overrides &mdash; full
+          to all overrides, full
           <a href="/autonomy/causal-ai" class="text-primary-700 hover:text-primary-600">Causal AI</a>,
-          with longitudinal causal estimators where the twin is too coarse &mdash; is on the
+          with longitudinal causal estimators where the twin is too coarse, is on the
           near-term roadmap and is one of Autonomy's Four Pillars.
         </p>
 
@@ -563,7 +563,7 @@ import CTA from '../../components/sections/CTA.astro';
         <p class="text-base text-ink-700 leading-relaxed">
           Uncertainty around any plan is quantified by conformal P10/P50/P90 bands at
           inference time. The digital twin is never re-run under noise to "Monte Carlo a plan".
-          This is enforced as an invariant in the platform &mdash; the twin's PLAN_PRODUCTION
+          This is enforced as an invariant in the platform, the twin's PLAN_PRODUCTION
           mode raises an error if any stochasticity knob is left on. Drift detection then
           watches the empirical coverage of those bands: if the predictor promised 90% coverage
           and the observed coverage falls materially below it, the bands are recalibrated and
@@ -572,8 +572,8 @@ import CTA from '../../components/sections/CTA.astro';
 
         <h3 class="mt-6 text-xl font-semibold text-ink-900">Escalation</h3>
         <p class="text-base text-ink-700 leading-relaxed">
-          If retraining at one tier cannot close the drift &mdash; a structural change like a
-          supplier permanently doubling lead times &mdash; the failure escalates upward. The
+          If retraining at one tier cannot close the drift, a structural change like a
+          supplier permanently doubling lead times, the failure escalates upward. The
           L1 execution agent cannot fix policy; the tactical (L3) Domain-Model Reconciliation model re-optimises buffer levels;
           the strategic (L4) Policy Optimisation model re-evaluates network design. The escalation chain runs
           automatically.
@@ -685,7 +685,7 @@ import CTA from '../../components/sections/CTA.astro';
         <h2 class="text-3xl font-semibold text-ink-900">The compounding advantage</h2>
         <p class="text-base text-ink-700 leading-relaxed">
           Two things compound as a customer runs longer on Autonomy. The first is the tier
-          agents' familiarity with <em>your</em> DAG &mdash; every season they see, every
+          agents' familiarity with <em>your</em> DAG, every season they see, every
           disruption they recover from, every supplier behaviour they internalise makes the
           next decision better. The second is the
           <a href="/autonomy/experiential-knowledge" class="text-primary-700 hover:text-primary-600">Experiential Knowledge</a>

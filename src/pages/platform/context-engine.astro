@@ -31,7 +31,7 @@ const upgradeItems = [
   {
     name: 'Structured entity FKs',
     p: 'P0',
-    description: 'Today, affected_product_tags and affected_region_tags are coarse strings ("auto-parts", "southeast-US"). Adding affected_site_ids / affected_lane_ids / affected_supplier_ids / affected_product_ids — populated by a deterministic resolver — narrows risk edges to specific entities instead of whole product families.',
+    description: 'Today, affected_product_tags and affected_region_tags are coarse strings ("auto-parts", "southeast-US"). Adding affected_site_ids / affected_lane_ids / affected_supplier_ids / affected_product_ids, populated by a deterministic resolver, narrows risk edges to specific entities instead of whole product families.',
     status: 'roadmap',
   },
   {
@@ -87,7 +87,7 @@ const statusLabel: Record<string, string> = {
 
 <PageLayout
   title="Context Engine, How external signals reach the agents"
-  description="The substrate that ingests, scores, and routes external signals — economic, weather, regulatory, sentiment, transport — into the agent layer. The upstream half of the Risk Engine."
+  description="The substrate that ingests, scores, and routes external signals, economic, weather, regulatory, sentiment, transport, into the agent layer. The upstream half of the Risk Engine."
 >
   <!-- Hero -->
   <section class="relative overflow-hidden bg-white">
@@ -104,7 +104,7 @@ const statusLabel: Record<string, string> = {
           One ingestion substrate. Eight signal categories. Every plane reads the same world.
         </p>
         <p class="mx-auto mt-6 max-w-3xl text-base text-ink-600">
-          Most planning systems treat external signals as someone else's problem — a dashboard
+          Most planning systems treat external signals as someone else's problem, a dashboard
           to look at, an alert to acknowledge. Autonomy ingests them as first-class state. The
           Context Engine is the substrate that fetches, scores, and routes external evidence
           to the agents that need to act on it, with tenant-scoped relevance filtering and a
@@ -185,7 +185,7 @@ const statusLabel: Record<string, string> = {
           </div>
           <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 shadow-soft-sm">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Impact tags</div>
-            <p class="mt-2 text-sm text-ink-700">affected_product_tags · affected_region_tags · affected_trm_types — the coarse routing primitives, with structured FK upgrades in flight.</p>
+            <p class="mt-2 text-sm text-ink-700">affected_product_tags · affected_region_tags · affected_trm_types, the coarse routing primitives, with structured FK upgrades in flight.</p>
           </div>
           <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200 shadow-soft-sm">
             <div class="text-xs font-semibold uppercase tracking-wider text-primary-600">Lifecycle</div>
@@ -254,7 +254,7 @@ const statusLabel: Record<string, string> = {
           Event-awareness upgrade, in flight
         </h2>
         <p class="mt-4 text-center text-lg text-ink-600">
-          Today the engine is signal-shaped — each record is "a thing we ingested." The upgrade reframes it as event-shaped — "a thing happening in the world that could hurt us." Every concrete change below is a consequence of that reframe.
+          Today the engine is signal-shaped, each record is "a thing we ingested." The upgrade reframes it as event-shaped, "a thing happening in the world that could hurt us." Every concrete change below is a consequence of that reframe.
         </p>
 
         <div class="mt-10 space-y-3">
@@ -305,7 +305,7 @@ const statusLabel: Record<string, string> = {
           <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
             <h3 class="font-semibold text-ink-900">Sources are pluggable</h3>
             <p class="mt-2 text-sm text-ink-700">
-              A new source — federal API, paid commercial feed, partner integration — lands as a registry entry that conforms to the standard fetcher contract. No bespoke pipeline per vendor.
+              A new source, federal API, paid commercial feed, partner integration, lands as a registry entry that conforms to the standard fetcher contract. No bespoke pipeline per vendor.
             </p>
           </div>
           <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">

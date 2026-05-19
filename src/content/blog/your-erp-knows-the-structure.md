@@ -1,6 +1,6 @@
 ---
 title: "Your ERP Knows the Structure. It Doesn't Know the Planner."
-description: 'Why the most critical layer of supply chain knowledge has never been captured — and what changes now.'
+description: 'Why the most critical layer of supply chain knowledge has never been captured, and what changes now.'
 pubDate: 2026-03-01
 author: 'Trevor Miles'
 tags: ['technical']
@@ -9,21 +9,21 @@ draft: false
 
 ## Two Conversations That Should Be One
 
-Pieter van Schalkwyk recently published a compelling piece — *"Your World Model Knows the Physics. It Doesn't Know the Plant"* — arguing that industrial AI needs a 3-layer world model: physical dynamics, operational/KPI dynamics, and socio-technical/organisational dynamics. His thesis: the physics layer is necessary but insufficient. Without the operational and organisational layers, AI systems produce recommendations that are technically correct and practically useless.
+Pieter van Schalkwyk recently published a compelling piece, *"Your World Model Knows the Physics. It Doesn't Know the Plant"*, arguing that industrial AI needs a 3-layer world model: physical dynamics, operational/KPI dynamics, and socio-technical/organisational dynamics. His thesis: the physics layer is necessary but insufficient. Without the operational and organisational layers, AI systems produce recommendations that are technically correct and practically useless.
 
-His argument resonates because supply chain planning has the exact same problem — and has had it for thirty years.
+His argument resonates because supply chain planning has the exact same problem, and has had it for thirty years.
 
 Replace "physics" with "structure" and "plant" with "planner," and you have the supply chain version:
 
 > **Your ERP knows the structure. It doesn't know the planner.**
 
-Every planning system ever built — MRP, APS, IBP, the latest AI-native platforms — captures structural knowledge: BOMs, lead times, safety stocks, reorder points, capacity constraints. This is van Schalkwyk's Layer 1. It's necessary. It's not remotely sufficient.
+Every planning system ever built, MRP, APS, IBP, the latest AI-native platforms, captures structural knowledge: BOMs, lead times, safety stocks, reorder points, capacity constraints. This is van Schalkwyk's Layer 1. It's necessary. It's not remotely sufficient.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="480" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">VAN SCHALKWYK'S 3-LAYER STACK, MAPPED TO SUPPLY CHAIN PLANNING</text>
-  <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Same structure, same gap — for thirty years the top layer was a person, not a system.</text>
+  <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Same structure, same gap, for thirty years the top layer was a person, not a system.</text>
   <!-- Column headers -->
   <rect x="40" y="60" width="295" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
   <text x="187" y="80" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">INDUSTRIAL OPERATIONS</text>
@@ -31,12 +31,12 @@ Every planning system ever built — MRP, APS, IBP, the latest AI-native platfor
   <text x="512" y="80" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">SUPPLY CHAIN PLANNING</text>
   <!-- Layer 3 -->
   <rect x="40" y="104" width="295" height="120" rx="8" fill="#fee2e2" stroke="#ef4444" stroke-width="1"/>
-  <text x="187" y="124" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="700">LAYER 3 — Socio-Technical /</text>
+  <text x="187" y="124" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="700">LAYER 3, Socio-Technical /</text>
   <text x="187" y="138" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="700">Organisational Dynamics</text>
   <text x="58" y="160" fill="#334155" font-size="11" font-style="italic">"Even if KPIs improve, will this cause</text>
   <text x="58" y="174" fill="#334155" font-size="11" font-style="italic">unacceptable human, safety, or</text>
   <text x="58" y="188" fill="#334155" font-size="11" font-style="italic">business side-effects?"</text>
-  <text x="58" y="210" fill="#334155" font-size="11">— van Schalkwyk &amp; Green</text>
+  <text x="58" y="210" fill="#334155" font-size="11">,  van Schalkwyk &amp; Green</text>
   <rect x="365" y="104" width="295" height="120" rx="8" fill="#fee2e2" stroke="#ef4444" stroke-width="1"/>
   <text x="512" y="124" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="700">EXPERIENTIAL KNOWLEDGE</text>
   <text x="383" y="146" fill="#334155" font-size="11">Why planners override. Behavioral</text>
@@ -49,11 +49,11 @@ Every planning system ever built — MRP, APS, IBP, the latest AI-native platfor
   <polygon points="365,164 358,160 358,168" fill="#cbd5e1"/>
   <!-- Layer 2 -->
   <rect x="40" y="236" width="295" height="100" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
-  <text x="187" y="256" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">LAYER 2 — Operational /</text>
+  <text x="187" y="256" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">LAYER 2, Operational /</text>
   <text x="187" y="270" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">KPI Dynamics</text>
   <text x="58" y="294" fill="#334155" font-size="11" font-style="italic">"What happens to throughput,</text>
   <text x="58" y="308" fill="#334155" font-size="11" font-style="italic">grade, recovery, energy?"</text>
-  <text x="58" y="324" fill="#334155" font-size="11">— van Schalkwyk &amp; Green</text>
+  <text x="58" y="324" fill="#334155" font-size="11">,  van Schalkwyk &amp; Green</text>
   <rect x="365" y="236" width="295" height="100" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
   <text x="512" y="256" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">PLANNING LOGIC</text>
   <text x="383" y="278" fill="#334155" font-size="11">MRP netting, safety stock calculations,</text>
@@ -63,10 +63,10 @@ Every planning system ever built — MRP, APS, IBP, the latest AI-native platfor
   <polygon points="365,286 358,282 358,290" fill="#cbd5e1"/>
   <!-- Layer 1 -->
   <rect x="40" y="348" width="295" height="100" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
-  <text x="187" y="368" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">LAYER 1 — Physical /</text>
+  <text x="187" y="368" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">LAYER 1, Physical /</text>
   <text x="187" y="382" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">World Dynamics</text>
   <text x="58" y="406" fill="#334155" font-size="11" font-style="italic">"What happens next physically?"</text>
-  <text x="58" y="436" fill="#334155" font-size="11">— van Schalkwyk &amp; Green</text>
+  <text x="58" y="436" fill="#334155" font-size="11">,  van Schalkwyk &amp; Green</text>
   <rect x="365" y="348" width="295" height="100" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
   <text x="512" y="368" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">STRUCTURAL KNOWLEDGE</text>
   <text x="383" y="390" fill="#334155" font-size="11">BOMs, routings, lead times, capacity</text>
@@ -83,16 +83,16 @@ Every planning system ever built — MRP, APS, IBP, the latest AI-native platfor
 
 Knut Alicke, McKinsey Partner Emeritus and professor at KIT Karlsruhe, identified this missing layer in his essay *"The Planner Was the System"*:
 
-> "Planning systems have never had a complete knowledge model of the supply chain they were supposed to plan. The planner was the missing ontological layer — semantic intelligence turning data into understanding."
+> "Planning systems have never had a complete knowledge model of the supply chain they were supposed to plan. The planner was the missing ontological layer, semantic intelligence turning data into understanding."
 
-Alicke calls this the **experiential ontology** — the behavioral knowledge about how supply chains actually work in practice. Not what the BOM says. Not what the ERP stores. What experienced planners *know*:
+Alicke calls this the **experiential ontology**, the behavioral knowledge about how supply chains actually work in practice. Not what the BOM says. Not what the ERP stores. What experienced planners *know*:
 
 - That Supplier X always delivers late in Q4 because their shift pattern changes
 - That the forecast model systematically over-predicts for Product Category Y after promotions
 - That DC North always needs extra buffer during peak because of a loading dock bottleneck that doesn't appear in any capacity model
 - That when Customer Z places a rush order, three downstream disruptions follow within 48 hours
 
-This is van Schalkwyk's Layer 3 — the socio-technical and organisational dynamics that determine whether a technically optimal plan actually works in practice. As he puts it:
+This is van Schalkwyk's Layer 3, the socio-technical and organisational dynamics that determine whether a technically optimal plan actually works in practice. As he puts it:
 
 > "Persistent operator overrides are data. They indicate unmodelled constraints that no physics model captures."
 
@@ -159,13 +159,13 @@ Here is the part that should alarm every supply chain leader:
   <rect x="390" y="328" width="260" height="96" rx="6" fill="#bbf7d0" stroke="#22c55e" stroke-width="0.75"/>
   <text x="520" y="350" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">The override is the data.</text>
   <text x="520" y="368" text-anchor="middle" fill="#334155" font-size="11">Recommendation, choice, reasoning,</text>
-  <text x="520" y="382" text-anchor="middle" fill="#334155" font-size="11">context, and outcome — all preserved,</text>
+  <text x="520" y="382" text-anchor="middle" fill="#334155" font-size="11">context, and outcome, all preserved,</text>
   <text x="520" y="396" text-anchor="middle" fill="#334155" font-size="11">all routed to the agents that learn.</text>
   <text x="520" y="416" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Knowledge persists past the planner.</text>
 </svg>
 </div>
 
-Think about that. A planner logs into SAP, overrides the safety stock from 500 to 750 for a specific material at a specific plant. The system stores 750. The old value — 500 — is gone. There is no record of:
+Think about that. A planner logs into SAP, overrides the safety stock from 500 to 750 for a specific material at a specific plant. The system stores 750. The old value, 500, is gone. There is no record of:
 
 - What the system recommended
 - What the planner changed it to
@@ -173,9 +173,9 @@ Think about that. A planner logs into SAP, overrides the safety stock from 500 t
 - What happened as a result
 - Whether the change improved outcomes
 
-This happens thousands of times per week across every large manufacturing and distribution operation. Every override represents a planner applying experiential knowledge — making a judgment call based on behavioral patterns they've accumulated over years or decades. And every one of those decisions vanishes into the new number.
+This happens thousands of times per week across every large manufacturing and distribution operation. Every override represents a planner applying experiential knowledge, making a judgment call based on behavioral patterns they've accumulated over years or decades. And every one of those decisions vanishes into the new number.
 
-When that planner retires — and the demographic cliff is real, with the Bureau of Labor Statistics projecting 26,400 logistics job openings annually through 2034 and experienced planners leaving faster than organisations can replace them — their knowledge doesn't transfer. It doesn't exist in any system. It was never captured. It was never even *observed*.
+When that planner retires, and the demographic cliff is real, with the Bureau of Labor Statistics projecting 26,400 logistics job openings annually through 2034 and experienced planners leaving faster than organisations can replace them, their knowledge doesn't transfer. It doesn't exist in any system. It was never captured. It was never even *observed*.
 
 Alicke's diagnosis is precise: for thirty years, the planner has been the system's missing semantic layer, silently compensating for what the technology couldn't model. We didn't notice because the system appeared to work. It worked because *they* made it work.
 
@@ -185,9 +185,9 @@ Van Schalkwyk's framework gives us a vocabulary for what needs to change. His 3-
 
 | Van Schalkwyk | Supply Chain Equivalent |
 |---|---|
-| **Layer 1: Physical Dynamics** | Structural knowledge — BOMs, routings, lead times, capacity. What every ERP captures. |
-| **Layer 2: Operational/KPI Dynamics** | Planning logic — MRP netting, safety stock calculations, ATP allocation. What APS systems add. |
-| **Layer 3: Socio-Technical/Organisational Dynamics** | Experiential knowledge — why planners override, what patterns they've learned, what the system doesn't model. What **no system has ever captured**. |
+| **Layer 1: Physical Dynamics** | Structural knowledge, BOMs, routings, lead times, capacity. What every ERP captures. |
+| **Layer 2: Operational/KPI Dynamics** | Planning logic, MRP netting, safety stock calculations, ATP allocation. What APS systems add. |
+| **Layer 3: Socio-Technical/Organisational Dynamics** | Experiential knowledge, why planners override, what patterns they've learned, what the system doesn't model. What **no system has ever captured**. |
 
 The breakthrough is not building a documentation system for planner knowledge. Interview-based knowledge capture has been tried. It doesn't scale, it doesn't stay current, and it doesn't connect to the systems that need it.
 
@@ -250,15 +250,15 @@ The breakthrough is capturing experiential knowledge **as a byproduct of normal 
   <rect x="200" y="262" width="300" height="56" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <text x="350" y="284" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">Agent gets smarter with every cycle.</text>
   <text x="350" y="302" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Knowledge persists permanently.</text>
-  <text x="350" y="342" text-anchor="middle" fill="#334155" font-size="11">Override → pattern → label → training signal — captured as a byproduct of normal work.</text>
+  <text x="350" y="342" text-anchor="middle" fill="#334155" font-size="11">Override → pattern → label → training signal, captured as a byproduct of normal work.</text>
 </svg>
 </div>
 
 When an AI agent makes a decision and a planner overrides it, you now have:
 - What the agent recommended (the system's best answer)
 - What the planner chose instead (the human's judgment)
-- The full context — inventory positions, demand signals, supplier status, upstream decisions
-- The outcome — what actually happened
+- The full context, inventory positions, demand signals, supplier status, upstream decisions
+- The outcome, what actually happened
 
 Do this systematically across every override, every coaching signal, every directive, and you build what Alicke describes: a structured knowledge layer that captures the behavioral reality of your supply chain. Not as documentation. As training data.
 
@@ -318,17 +318,17 @@ Alicke draws a critical distinction that van Schalkwyk's framework also implies.
 </svg>
 </div>
 
-**GENUINE knowledge** reflects real behavioral patterns that remain true regardless of data quality. "This supplier's lead time follows a lognormal distribution with a heavy right tail in winter." This is van Schalkwyk's Layer 3 — organisational and environmental dynamics that first-principles models cannot capture.
+**GENUINE knowledge** reflects real behavioral patterns that remain true regardless of data quality. "This supplier's lead time follows a lognormal distribution with a heavy right tail in winter." This is van Schalkwyk's Layer 3, organisational and environmental dynamics that first-principles models cannot capture.
 
 **COMPENSATING knowledge** is a workaround for known system deficiencies. "The forecast model is terrible for this category, so I always add 20%." This looks like experiential knowledge but is actually a symptom of a Layer 2 failure. When you fix the forecast model, the compensating override should disappear.
 
-The distinction matters because genuine knowledge should be learned by agents permanently — it represents the reality of your supply chain. Compensating knowledge should trigger system improvement — fix the root cause, and the workaround becomes unnecessary.
+The distinction matters because genuine knowledge should be learned by agents permanently, it represents the reality of your supply chain. Compensating knowledge should trigger system improvement, fix the root cause, and the workaround becomes unnecessary.
 
 Causal AI can make this distinction automatically by tracking override outcomes over time. Overrides that consistently improve outcomes in the presence of specific contextual conditions are genuine. Overrides that correlate with known data quality issues are compensating.
 
 ## Progressive Autonomy
 
-Van Schalkwyk describes a progression from Shadow Mode to Collaborative Autonomous — each phase generating the calibration data the next phase requires. This maps precisely to the agentic inversion that Jordi Visser describes:
+Van Schalkwyk describes a progression from Shadow Mode to Collaborative Autonomous, each phase generating the calibration data the next phase requires. This maps precisely to the agentic inversion that Jordi Visser describes:
 
 1. **Decision Support** *(Copilot Mode)*: AI recommends, human decides. Every human decision is recorded. This is the training signal.
 2. **Augmentation** *(Supervised Autonomous)*: AI decides within guardrails, human inspects. Guardrails tighten as confidence grows. Override patterns reveal where human judgment adds value.
@@ -340,20 +340,20 @@ The critical insight is that **overrides during the Decision Support phase are n
 
 ## The Window Is Closing
 
-The planners who carry this knowledge are retiring. The knowledge exists only in their heads. No system has ever captured it — not because the technology wasn't available, but because no system was designed to observe it.
+The planners who carry this knowledge are retiring. The knowledge exists only in their heads. No system has ever captured it, not because the technology wasn't available, but because no system was designed to observe it.
 
 The combination of cognitive AI agents and structured experiential knowledge capture changes this. For the first time, we have systems that can:
 
-1. **Observe** planner behavior in context — not through interviews, but through normal work
+1. **Observe** planner behavior in context, not through interviews, but through normal work
 2. **Pattern-match** across thousands of overrides to detect recurring behavioral knowledge
 3. **Classify** whether knowledge is genuine or compensating
 4. **Operationalize** that knowledge by feeding it directly into agent training via reinforcement learning
 
-The result is not a knowledge management system. It's a system that gets measurably smarter every time a planner exercises judgment — and retains that judgment permanently, even after the planner leaves.
+The result is not a knowledge management system. It's a system that gets measurably smarter every time a planner exercises judgment, and retains that judgment permanently, even after the planner leaves.
 
 Van Schalkwyk is right: you need all three layers for a deployable system. The physics (or structure) is necessary but not sufficient. The operations (or planning logic) adds value but misses the human layer. The socio-technical dynamics (or experiential knowledge) is what makes the difference between a system that produces recommendations and a system that makes trustworthy decisions.
 
-For thirty years, the planner was the system. It's time to capture what they know — before it walks out the door.
+For thirty years, the planner was the system. It's time to capture what they know, before it walks out the door.
 
 ---
 
@@ -368,7 +368,7 @@ For thirty years, the planner was the system. It's time to capture what they kno
 - [*The Aging Supply Chains: Demographics Reshaping Global Logistics*](https://medium.com/@dixitjigar/the-aging-supply-chain-demographics-reshaping-global-logistics-ca594781fe46)
 
 <!-- ═══════════════════════════════════════════════════════════
-     DRAFT METADATA — does not render. Strip or move before publishing.
+     DRAFT METADATA, does not render. Strip or move before publishing.
      ═══════════════════════════════════════════════════════════
 
 **Suggested graphics (7 total):**

@@ -25,7 +25,7 @@ In February 2026, Jordi Visser published "The Agentic Inversion": a thesis on ho
 <svg viewBox="0 0 700 480" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="480" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">THE AGENTIC INVERSION</text>
-  <text x="350" y="46" text-anchor="middle" fill="#334155" font-size="11">Who performs the economic work — before and after.</text>
+  <text x="350" y="46" text-anchor="middle" fill="#334155" font-size="11">Who performs the economic work, before and after.</text>
   <!-- Top panel: Pre-inversion -->
   <rect x="30" y="64" width="640" height="150" rx="12" fill="#ffffff" stroke="#cbd5e1" stroke-width="1"/>
   <rect x="30" y="64" width="640" height="28" rx="12" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
@@ -233,7 +233,7 @@ Each user's override quality is tracked per decision type:
 <svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <rect width="700" height="360" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">THE OVERLAP MOMENT</text>
-  <text x="350" y="46" text-anchor="middle" fill="#334155" font-size="11">A finite window where institutional knowledge is captured — or lost forever.</text>
+  <text x="350" y="46" text-anchor="middle" fill="#334155" font-size="11">A finite window where institutional knowledge is captured, or lost forever.</text>
   <!-- Center-of-economic-activity gradient arrow above timeline -->
   <defs>
     <linearGradient id="centerGrad" x1="0%" y1="0%" x2="100%" y2="0%">
@@ -249,14 +249,14 @@ Each user's override quality is tracked per decision type:
   <!-- Pre-inversion -->
   <rect x="40" y="106" width="186" height="120" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
   <text x="133" y="128" text-anchor="middle" fill="#334155" font-size="12" font-weight="700">Pre-inversion</text>
-  <text x="133" y="144" text-anchor="middle" fill="#334155" font-size="11" font-style="italic">1990s — 2024</text>
+  <text x="133" y="144" text-anchor="middle" fill="#334155" font-size="11" font-style="italic">1990s, 2024</text>
   <text x="133" y="170" text-anchor="middle" fill="#334155" font-size="11">Human-dominant.</text>
   <text x="133" y="186" text-anchor="middle" fill="#334155" font-size="11">Labor is the primary</text>
   <text x="133" y="202" text-anchor="middle" fill="#334155" font-size="11">economic unit.</text>
   <!-- Overlap (highlighted) -->
   <rect x="226" y="100" width="248" height="132" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="2.5"/>
   <text x="350" y="124" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">THE OVERLAP MOMENT</text>
-  <text x="350" y="140" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic">2025 — 2030</text>
+  <text x="350" y="140" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic">2025, 2030</text>
   <text x="350" y="166" text-anchor="middle" fill="#334155" font-size="11">Unstable. Humans and</text>
   <text x="350" y="182" text-anchor="middle" fill="#334155" font-size="11">agents coexist.</text>
   <text x="350" y="204" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">Institutional knowledge</text>

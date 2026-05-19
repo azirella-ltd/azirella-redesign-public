@@ -1,6 +1,6 @@
 ---
 title: 'We Already Have the Graph'
-description: 'Most AI-native risk products are solving the wrong problem — extracting a supply-chain graph from text. Autonomy starts from the other direction. The technique stack inverts.'
+description: 'Most AI-native risk products are solving the wrong problem, extracting a supply-chain graph from text. Autonomy starts from the other direction. The technique stack inverts.'
 pubDate: 2026-04-01
 author: 'Trevor Miles'
 tags: ['technical']
@@ -9,7 +9,7 @@ draft: false
 
 ## The standard story
 
-A risk-intelligence platform — pick any of the well-known names — does something hard, and does it well. It crawls news, regulatory filings, court records, customs data, financial disclosures, and a list of paid feeds. From that corpus it *extracts* a graph: nodes for suppliers, products, geographies, customers; edges for "supplies to," "located in," "subsidiary of," "exposed to."
+A risk-intelligence platform, pick any of the well-known names, does something hard, and does it well. It crawls news, regulatory filings, court records, customs data, financial disclosures, and a list of paid feeds. From that corpus it *extracts* a graph: nodes for suppliers, products, geographies, customers; edges for "supplies to," "located in," "subsidiary of," "exposed to."
 
 Then it overlays risk on that graph. A factory fire in Shenzhen lights up the supplier node. A typhoon track lights up a region. A sanctions update lights up a corporate hierarchy. Customers subscribe and watch the dashboard.
 
@@ -23,7 +23,7 @@ This is the right thing to do **if you are a third-party intelligence provider w
 
 ## The Autonomy story
 
-Autonomy starts from the other direction. The canonical supply-chain DAG — sites, lanes, BOMs, suppliers, commitments, capacities — **already exists** as the system of record inside the platform. Every customer's tenant carries it. It's not extracted from documents; it's the operational truth that drives planning.
+Autonomy starts from the other direction. The canonical supply-chain DAG, sites, lanes, BOMs, suppliers, commitments, capacities, **already exists** as the system of record inside the platform. Every customer's tenant carries it. It's not extracted from documents; it's the operational truth that drives planning.
 
 So the problem inverts. We don't need to *build* the graph. We need to *derive which relationships in it are dangerous*.
 
@@ -127,7 +127,7 @@ So the problem inverts. We don't need to *build* the graph. We need to *derive w
 
 Building a graph from text means leaning on LLMs and named-entity recognition for the extraction itself. Errors there are *fact errors*: a wrong supplier name, a missed subsidiary relationship, a hallucinated edge. The architecture has to compensate downstream.
 
-Starting from canonical state means classical graph algorithms — shortest path, betweenness, min-cut, k-edge-connectivity, topological cascade order, time-respecting paths — are the right *first* extractor. They're deterministic, explainable, training-free. They produce typed risk predicates over a graph whose entities you already know exist.
+Starting from canonical state means classical graph algorithms, shortest path, betweenness, min-cut, k-edge-connectivity, topological cascade order, time-respecting paths, are the right *first* extractor. They're deterministic, explainable, training-free. They produce typed risk predicates over a graph whose entities you already know exist.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
@@ -175,17 +175,17 @@ Starting from canonical state means classical graph algorithms — shortest path
 
 <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
   <p class="text-base italic text-ink-700">
-    When the graph is given, "edge betweenness 0.42 on lane LAN-447" is a precise statement about a specific edge in a specific snapshot — not a probabilistic guess from a language model.
+    When the graph is given, "edge betweenness 0.42 on lane LAN-447" is a precise statement about a specific edge in a specific snapshot, not a probabilistic guess from a language model.
   </p>
 </blockquote>
 
-NNs supplement algorithms at the tactical tier — capturing correlated failure patterns no individual algorithm flags. They don't replace algorithms. LLMs play exactly two narrow, structured roles: **linker** (mapping coarse external-signal tags to canonical entity IDs) and **narrator** (turning structured records into prose for human consumption). They never assert facts.
+NNs supplement algorithms at the tactical tier, capturing correlated failure patterns no individual algorithm flags. They don't replace algorithms. LLMs play exactly two narrow, structured roles: **linker** (mapping coarse external-signal tags to canonical entity IDs) and **narrator** (turning structured records into prose for human consumption). They never assert facts.
 
 ### The trust story is verifiable
 
 When an LLM extracts "Supplier X depends on raw material Y from region Z" from a news article, you have a fact-shaped claim with no in-system grounding. The fact lives or dies on the LLM's output. There's no record to point to.
 
-When the Risk Engine emits a structured edge — `criticalLaneFor(LAN-447, [customer-set])` with provenance, value score, evidence quote, and a versioned algorithm reference — and a narrator turns it into "Lane LAN-447 is your most fragile lane this week" — you have something verifiable. Every entity, number, and date in the prose must appear in the structured record. Post-hoc validation enforces this. Mismatch → narration regenerated.
+When the Risk Engine emits a structured edge, `criticalLaneFor(LAN-447, [customer-set])` with provenance, value score, evidence quote, and a versioned algorithm reference, and a narrator turns it into "Lane LAN-447 is your most fragile lane this week", you have something verifiable. Every entity, number, and date in the prose must appear in the structured record. Post-hoc validation enforces this. Mismatch → narration regenerated.
 
 <div class="mt-6 grid gap-4 sm:grid-cols-2 not-prose">
   <div class="rounded-xl border-l-4 border-red-500 bg-surface-50 p-5 ring-1 ring-gray-200">
@@ -209,7 +209,7 @@ Every Risk Engine edge carries enough provenance to answer six questions:
 5. What evidence supports it?
 6. Has the source changed since?
 
-Implementation is JSONB on the risk-edge row, not a separate triple store, but the field shape is PROV-O-aligned so we can export RDF when consumers ask. This is what lets a regulated customer treat the engine as evidence in a SOC II audit, and it's what a third-party platform structurally cannot offer at the same fidelity — because it doesn't own the underlying graph.
+Implementation is JSONB on the risk-edge row, not a separate triple store, but the field shape is PROV-O-aligned so we can export RDF when consumers ask. This is what lets a regulated customer treat the engine as evidence in a SOC II audit, and it's what a third-party platform structurally cannot offer at the same fidelity, because it doesn't own the underlying graph.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 320" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
@@ -279,11 +279,11 @@ Implementation is JSONB on the risk-edge row, not a separate triple store, but t
 
 The architectural posture is simple: **the structured record is always the source of truth**. Algorithms produce records. Rules produce records. The NN produces records. The LLM linker produces *candidate* records that go through validation, scoring, and human review before they reach the Decision Stream. The narrator produces prose *from* records.
 
-At no point is the LLM's output the unbacked source of a fact a planner sees. That separation is what makes the system inspectable, debuggable, and — when the inevitable model-version change comes — measurably better or worse against a fixed benchmark.
+At no point is the LLM's output the unbacked source of a fact a planner sees. That separation is what makes the system inspectable, debuggable, and, when the inevitable model-version change comes, measurably better or worse against a fixed benchmark.
 
 ## What this means for buyers
 
-If you already have a third-party risk-intelligence subscription, this is not an either/or. The Risk Engine consumes structured risk feeds — your existing intelligence vendor becomes a high-authority source flowing through the [Context Engine](/platform/context-engine) into the value-scoring formula. Their work is amplified, not replaced.
+If you already have a third-party risk-intelligence subscription, this is not an either/or. The Risk Engine consumes structured risk feeds, your existing intelligence vendor becomes a high-authority source flowing through the [Context Engine](/platform/context-engine) into the value-scoring formula. Their work is amplified, not replaced.
 
 What changes is the *action* side. Instead of a dashboard your planners watch, you get:
 
