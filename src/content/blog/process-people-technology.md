@@ -7,7 +7,10 @@ tags: ['industry']
 draft: false
 ---
 
-**The action this post is asking you to take.** Accept that agentic AI is a restructuring of work, not a faster way of doing the existing work. **New tools with old rules do not work. Old tools with new rules do not work.** The productivity surge belongs to the firms that change both, in the right order, the sooner the better.
+**The action this post is asking you to take:**  
+Accept that agentic AI is a restructuring of work, not a faster way of doing the existing work.  
+**New tools with old rules do not work. Old tools with new rules do not work.**  
+The productivity surge belongs to the firms that change both, in the right order, the sooner the better.
 
 The shape of the change is captured most precisely by Jensen Huang's task-versus-purpose distinction, which he has been making in nearly every recent appearance. In his Carnegie Mellon commencement address in May 2026, he gave it concrete form: a radiologist's task is reading scans; her purpose is caring for the patient. AI automates the task. It elevates the purpose. Tasks get automated; humans still own outcomes. The concrete operational expression of that elevation is what Huang said at NVIDIA's GTC announcement earlier this year:
 
@@ -27,7 +30,7 @@ The pattern is old enough to be useful. Every general-purpose technology that ha
 
 George Stalk's 1987 BCG paper *Time, the Next Source of Competitive Advantage* and the 1990 book *Competing Against Time* are the deeper argument for *why* the restructuring is worth doing. Stalk showed that a unit of physical product spends between 95 and 99.95 percent of its time in a corporate system waiting, and that firms compressing the wait compounded advantage on cost, quality, service, and capital intensity simultaneously. The argument transposes cleanly to decisions, which is the variable that defines competitive position in the next decade. The most direct treatment is in [The Decision Flow Problem](/blog/decision-flow-problem). The platform that expresses it is at [azirella.com](/). The path to the conversation we are built for sits at the foot of this page.
 
-If you already agree with the action and want to skip the case, stop here. The rest of the post is the historical and operational record of the correct ordering for adopting a disruptive technology — **Understand the change → Adapt the process → Train the people → Select the technology** — and why no other ordering has ever delivered the productivity surge a new general-purpose technology promises.
+If you already agree with the action and want to skip the case, stop here. The rest of the post is the historical and operational record of the correct ordering for adopting a disruptive technology: **Understand the change → Adapt the process → Train the people → Select the technology**, and why no other ordering has ever delivered the productivity surge a new general-purpose technology promises.
 
 ---
 
@@ -47,7 +50,7 @@ A few weeks ago I had a long conversation with someone I have known for years. S
 
 Her ordering of People, Process, and Technology was *Process. Then People. Then Technology.*
 
-The reasoning is precise. You redesign the process first, because until you know which decisions get made, by whom, when, and based on what, you do not know what you are automating. You think about the people second, because once the process is redesigned you can identify which skills the people running it need. You specify the technology last, because the technology only makes sense once you know what process it is supposed to support.
+The reasoning is precise. You redesign the process first, because until you know which decisions get made, by whom, when, and based on what, you do not know what you are automating. You think about the people second, because once the process is redesigned you can identify which skills the people running it need. You select the technology last, because the technology only makes sense once you know what process it is supposed to support.
 
 It is the order most consultancies wish they had the discipline to follow and most procurement departments wish they had the patience to allow.
 
@@ -55,7 +58,7 @@ With one important caveat, it is also the order that history has been quietly in
 
 ### The caveat: steady state versus disruptive
 
-*Process. Then People. Then Technology.* is the right ordering when the technology is a known quantity. You can write the requirements, specify the implementation, slot the new tool into the redesigned process you already know how to design. That is the steady-state case, and it is the case most enterprise technology decisions actually are. SAP to SAP. APS upgrade. ERP migration. The technology's shape is well-understood; what changes is the process you wrap around it.
+*Process. Then People. Then Technology.* is the right ordering when the technology is a known quantity. You can write the requirements, select the implementation, slot the new tool into the redesigned process you already know how to design. That is the steady-state case, and it is the case most enterprise technology decisions actually are. SAP to SAP. APS upgrade. ERP migration. The technology's shape is well-understood; what changes is the process you wrap around it.
 
 A disruptive technology breaks this ordering, because the technology itself is what redefines the process. You cannot redesign the planner's role until you understand that agents can act on every decision within guardrails, twenty-four hours a day, with a near-zero marginal cost per decision. You cannot compress decision flow until you have absorbed that compression is now mechanically possible at a volume no team of human planners could ever have produced. You cannot move the planner from *doer* to *manager of agents* until you understand what an agent actually is, what managing one looks like, and what the override workflow does and does not capture.
 
@@ -63,9 +66,9 @@ So with a disruptive technology, an *Understanding* step gets inserted at the fr
 
 **Understand (the change) → Adapt (the process) → Train (the people) → Select (the technology).**
 
-*Understand the change.* Absorb what the technology now makes possible that wasn't possible before, and what it now makes impossible that used to define how the work was done. This is not technology specification; it is technology comprehension. The leadership team has to do this work itself; it cannot be delegated to procurement.
+*Understand the change.* Absorb what the technology now makes possible that wasn't possible before, and what it now makes impossible that used to define how the work was done. This is not technology selection; it is technology comprehension. The leadership team has to do this work itself; it cannot be delegated to procurement.
 
-*Adapt the process.* Redesign the work around the new possibility — not around an idealised version of the old work, faster. The autonomous tram running on the same rails is the process that wasn't adapted. The factory floor reorganised around individual electric drives at each machine is the process that was.
+*Adapt the process.* Redesign the work around the new possibility, not around an idealised version of the old work, faster. The autonomous tram running on the same rails is the process that wasn't adapted. The factory floor reorganised around individual electric drives at each machine is the process that was.
 
 *Train the people.* Identify the new skills the adapted process actually requires. Override quality, governance of the agents, strategic variation against the convergence trap, the work that humans do when the agents are doing the doing.
 
@@ -118,7 +121,7 @@ It is the order that history has been quietly insisting on for five hundred year
   <path d="M 474 260 L 482 264 L 474 268" stroke="#334155" stroke-width="1.5" fill="none"/>
   <rect x="484" y="234" width="180" height="60" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
   <text x="574" y="256" text-anchor="middle" fill="#6d28d9" font-size="12" font-weight="700">3. TECHNOLOGY</text>
-  <text x="574" y="274" text-anchor="middle" fill="#334155" font-size="11">Specified to support the</text>
+  <text x="574" y="274" text-anchor="middle" fill="#334155" font-size="11">Selected to support the</text>
   <text x="574" y="288" text-anchor="middle" fill="#334155" font-size="11">process the people now run.</text>
 </svg>
 <p class="text-center text-sm italic text-gray-500 mt-2">The same three letters in two orders. The order is the whole argument, when the technology is a known quantity. For a disruptive technology, an Understanding step gets inserted at the front, see below.</p>
@@ -232,7 +235,7 @@ A few specific cases, drawn from the standard economic-history literature.
 
 **Steam and the factory system.** James Watt's improved engine was patented in 1769. The productivity surge associated with the factory system, the division of labour, urban migration, and the new managerial roles that ran the factories did not become the modal manufacturing form until well into the nineteenth century. Steam, like the press, needed an organisational form to express its productivity.
 
-**Railroads.** Alfred Chandler's *The Visible Hand* (1977) is the canonical argument that the railroad created the modern professional management hierarchy. Standardised time zones, telegraph-based dispatch, interchangeable parts, the divisional structure with a head office, the M-form corporation — all of these were inventions of process and organisation that the railroad's technical capability demanded but did not directly provide. The railway took roughly forty years from the Liverpool & Manchester (1830) to mature managerial practice.
+**Railroads.** Alfred Chandler's *The Visible Hand* (1977) is the canonical argument that the railroad created the modern professional management hierarchy. Standardised time zones, telegraph-based dispatch, interchangeable parts, the divisional structure with a head office, the M-form corporation - all of these were inventions of process and organisation that the railroad's technical capability demanded but did not directly provide. The railway took roughly forty years from the Liverpool & Manchester (1830) to mature managerial practice.
 
 **Electricity.** Paul David's 1990 paper *The Dynamo and the Computer* documents the case in detail. By the 1890s, electric motors were widely available, and factories began installing them. They installed them as drop-in replacements for steam-driven central shafts and belt systems, with a single large electric motor driving the same overhead line shaft. Productivity barely moved. Two decades later, the productivity surge arrived, and it came from a redesign: factories were rebuilt around individual electric drives at each machine, with the factory floor reorganised by workflow rather than by proximity to the central shaft. The productivity gain was in the redesign of the factory, not in the electrification of the same factory. From the availability of electric motors to the productivity surge took roughly thirty years.
 
@@ -352,7 +355,7 @@ The agentic convergence trap from the HBR piece is the form of disappointment we
 
 False alignment is the form of failure at the leadership level. The team agrees that agentic AI is important, then disagrees implicitly about whether the project is supposed to cut costs, increase service level, capture institutional knowledge, replace planners, free planners up, or some combination. Each interpretation produces a different process redesign. None of them get done.
 
-The way through is the same way through every previous technology transition. Redesign the process. Then identify the people skills the process needs. Then specify the technology.
+The way through is the same way through every previous technology transition. Redesign the process. Then identify the people skills the process needs. Then select the technology.
 
 The clearest present-day analogue, in transit rather than supply chain, is the autonomous tram. Siemens deployed one in Potsdam, Germany, in 2018, a Combino tram retrofitted with cameras, lidar, radar, and on-board reasoning sufficient to detect pedestrians, read traffic signals, and execute braking and acceleration decisions in real time. By every technical measure the autonomous tram is genuinely autonomous. The AI on board works.
 
@@ -458,11 +461,11 @@ This is what van Esch, Cui, and Black mean when they say the convergence trap is
 
 ## And only then the technology
 
-The technology specification falls out of the process and the people, not the other way around.
+The technology selection falls out of the process and the people, not the other way around.
 
 A platform supporting the redesigned process needs to do specific things. It needs to take decisions in real time without queueing on human approval, so the agent acts on every decision within guardrails. It needs to rank surfaced decisions by how likely the human's judgement is to improve them, so the planner's inspection time is spent where it matters. It needs to capture overrides with reasoning, classify them, and route them into the right place in the learning loop. It needs to graduate decision classes through deployment stages governed by measured override-effectiveness. It needs a single canonical representation of operational reality that all the agents reason against, so they can be coordinated rather than competing. It needs to be auditable, so a regulated buyer can treat the platform's outputs as evidence rather than as oracle pronouncements.
 
-These are not features. They are the technology consequences of the process redesign and the role transformation. The platform we are building at Azirella is the technology consequence of taking this sequence seriously. The order matters: the [AIIO operating model](/aiio) is the process redesign. The [four channels of Experiential Knowledge capture](/autonomy/experiential-knowledge) are the people-skills artefact, the place where the new override-quality, governance, and strategic-variation skills are converted into training signal. The [Decision Stream](/blog/decision-flow-problem) and the [eleven specialised agents](/autonomy/ai-agents) are the technology. The technology was specified last.
+These are not features. They are the technology consequences of the process redesign and the role transformation. The platform we are building at Azirella is the technology consequence of taking this sequence seriously. The order matters: the [AIIO operating model](/aiio) is the process redesign. The [four channels of Experiential Knowledge capture](/autonomy/experiential-knowledge) are the people-skills artefact, the place where the new override-quality, governance, and strategic-variation skills are converted into training signal. The [Decision Stream](/blog/decision-flow-problem) and the [eleven specialised agents](/autonomy/ai-agents) are the technology. The technology was selected last.
 
 That is also why we are unenthusiastic about deployments that try to start in the opposite order. A chat panel bolted onto an existing planning UI does not redesign the process. It re-labels it. The convergence trap follows.
 
@@ -472,7 +475,17 @@ Every general-purpose technology since the printing press has had the same shape
 
 The role transformation Huang describes, from doer to manager of decisions, is the human-side expression of the restructuring. The process redesign is the operational expression. The technology is the consequence, not the cause. Acceptance is the precondition that lets any of it happen on a useful timescale.
 
-The action this post asked of you at the top stands, in four steps with four explicit verbs. **One: Understand the change** — what agentic AI now makes possible that wasn't possible before. Agents acting continuously within guardrails. Decision flow compressed by orders of magnitude. The planner moving from doer to manager of agents. **Two: Adapt the process** — redesign the work around the new possibility, not around an idealised version of the old work, faster. **Three: Train the people** — for the override quality, governance, and strategic-variation work that the adapted process actually demands. **Four: Select the technology** that supports the adapted process, last. The sooner you do step one, the sooner steps two through four pay off, and the further ahead you are of every competitor still running a steady-state procurement playbook on a disruptive technology. New tools with old rules do not work. Old tools with new rules do not work. The firms that change both, in the right order, are the ones the historical record rewards. The firms that don't become the case studies the next generation reads.
+The action this post asked of you at the top stands, in four steps with four explicit verbs.
+
+**One: Understand the change** - what agentic AI now makes possible that wasn't possible before. Agents acting continuously within guardrails. Decision flow compressed by orders of magnitude. The planner moving from doer to manager of agents.
+
+**Two: Adapt the process** - redesign the work around the new possibility, not around an idealised version of the old work, faster.
+
+**Three: Train the people** - for the override quality, governance, and strategic-variation work that the adapted process actually demands.
+
+**Four: Select the technology** that supports the adapted process.
+
+The sooner you do step one, the sooner steps two through four pay off, and the further ahead you are of every competitor still running a steady-state procurement playbook on a disruptive technology. New tools with old rules do not work. Old tools with new rules do not work. The firms that change both, in the right order, are the ones the historical record rewards. The firms that don't become the case studies the next generation reads.
 
 The post most worth your time next is [The Decision Flow Problem](/blog/decision-flow-problem), where the Stalk parallel is set out formally with the BCG numbers and the underlying economics. The platform that expresses the argument in product form is at [azirella.com](/), the [Waiting](/#decision-stream) section applies Stalk's 0.05-to-5 percent rule directly to decisions, the [Planner's Day, Transformed](/) walkthrough shows what the redesign looks like when it lands, and the *Velocity Creates Value* thread that runs through the whole site is the working assumption behind every architectural decision in the product. The path to the conversation we are built for sits at the foot of this page.
 
