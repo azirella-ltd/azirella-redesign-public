@@ -46,9 +46,9 @@ Both pieces are saying the same thing in different vocabulary. The hard part of 
 
 ## A conversation with a former Gartner analyst
 
-A few weeks ago I had a long conversation with someone I have known for years. She spent most of her career as a senior analyst at Gartner, watching enterprises adopt and discard every major wave of supply-chain software since the early ERPs. She has the pattern down to muscle memory by now.
+A few weeks ago I had a long conversation with someone I have known for years, a former senior analyst at Gartner. The analyst spent most of a career watching enterprises adopt and discard every major wave of supply-chain software since the early ERPs. The pattern is muscle memory by now.
 
-Her ordering of People, Process, and Technology was *Process. Then People. Then Technology.*
+The analyst's ordering of People, Process, and Technology was *Process. Then People. Then Technology.*
 
 The reasoning is precise. You redesign the process first, because until you know which decisions get made, by whom, when, and based on what, you do not know what you are automating. You think about the people second, because once the process is redesigned you can identify which skills the people running it need. You select the technology last, because the technology only makes sense once you know what process it is supposed to support.
 
