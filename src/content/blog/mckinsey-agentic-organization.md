@@ -96,51 +96,60 @@ Azirella's [AIIO operating model](/aiio) operationalises the governance layer th
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 700 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+  <defs>
+    <marker id="aiio-flow-arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#6d28d9"/>
+    </marker>
+  </defs>
   <rect width="700" height="380" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="26" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">AIIO, THE FIRST FOUR LETTERS</text>
-  <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Who acts (agent vs human) crossed with what they contribute (knowledge vs action).</text>
+  <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Agent versus human, action versus knowledge. The sequence flows clockwise: A → I → I → O.</text>
 
   <text x="40" y="120" fill="#334155" font-size="11" font-weight="700" letter-spacing="1.2">WHO</text>
   <text x="350" y="362" text-anchor="middle" fill="#334155" font-size="11" font-weight="700" letter-spacing="1.2">WHAT</text>
 
-  <text x="275" y="78" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">KNOWLEDGE</text>
-  <text x="510" y="78" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">ACTION</text>
+  <text x="275" y="78" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">ACTION</text>
+  <text x="510" y="78" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">KNOWLEDGE</text>
   <text x="115" y="160" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">AGENT</text>
   <text x="115" y="290" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">HUMAN</text>
 
-  <rect x="165" y="90" width="220" height="120" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
-  <text x="275" y="112" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">INFORM</text>
-  <text x="275" y="132" text-anchor="middle" fill="#334155" font-size="11">Agent has already acted. Tells the</text>
-  <text x="275" y="146" text-anchor="middle" fill="#334155" font-size="11">human when calibrated confidence is</text>
-  <text x="275" y="160" text-anchor="middle" fill="#334155" font-size="11">low and stakes are high.</text>
-  <text x="275" y="184" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Not a request for approval.</text>
-  <text x="275" y="198" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Execution does not pause.</text>
+  <rect x="165" y="90" width="215" height="115" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="272" y="112" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">1. AUTOMATE</text>
+  <text x="272" y="132" text-anchor="middle" fill="#334155" font-size="11">Agent decides and acts.</text>
+  <text x="272" y="146" text-anchor="middle" fill="#334155" font-size="11">Calibrated confidence high.</text>
+  <text x="272" y="160" text-anchor="middle" fill="#334155" font-size="11">Decision within policy scope.</text>
+  <text x="272" y="182" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">No human touchpoint</text>
+  <text x="272" y="196" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">by default.</text>
 
-  <rect x="400" y="90" width="220" height="120" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
-  <text x="510" y="112" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">AUTOMATE</text>
-  <text x="510" y="132" text-anchor="middle" fill="#334155" font-size="11">Agent decides and acts.</text>
-  <text x="510" y="146" text-anchor="middle" fill="#334155" font-size="11">Calibrated confidence high.</text>
-  <text x="510" y="160" text-anchor="middle" fill="#334155" font-size="11">Decision within policy scope.</text>
-  <text x="510" y="184" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">No human touchpoint</text>
-  <text x="510" y="198" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">by default.</text>
+  <rect x="405" y="90" width="215" height="115" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="512" y="112" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">2. INFORM</text>
+  <text x="512" y="132" text-anchor="middle" fill="#334155" font-size="11">Agent has already acted. Tells the</text>
+  <text x="512" y="146" text-anchor="middle" fill="#334155" font-size="11">human when calibrated confidence is</text>
+  <text x="512" y="160" text-anchor="middle" fill="#334155" font-size="11">low and stakes are high.</text>
+  <text x="512" y="182" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Not a request for approval.</text>
+  <text x="512" y="196" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Execution does not pause.</text>
 
-  <rect x="165" y="220" width="220" height="120" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
-  <text x="275" y="242" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">INSPECT</text>
-  <text x="275" y="262" text-anchor="middle" fill="#334155" font-size="11">Human reviews the agent's</text>
-  <text x="275" y="276" text-anchor="middle" fill="#334155" font-size="11">reasoning, data, counterfactual,</text>
-  <text x="275" y="290" text-anchor="middle" fill="#334155" font-size="11">and calibrated confidence.</text>
-  <text x="275" y="314" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">The oversight function</text>
-  <text x="275" y="328" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">McKinsey calls premium.</text>
+  <rect x="165" y="225" width="215" height="115" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="272" y="247" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">4. OVERRIDE</text>
+  <text x="272" y="267" text-anchor="middle" fill="#334155" font-size="11">Human issues a new, superseding</text>
+  <text x="272" y="281" text-anchor="middle" fill="#334155" font-size="11">decision. Not an undo, not a</text>
+  <text x="272" y="295" text-anchor="middle" fill="#334155" font-size="11">correction. A new decision.</text>
+  <text x="272" y="317" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">Captured with reasoning.</text>
+  <text x="272" y="331" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">Becomes training signal.</text>
 
-  <rect x="400" y="220" width="220" height="120" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
-  <text x="510" y="242" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">OVERRIDE</text>
-  <text x="510" y="262" text-anchor="middle" fill="#334155" font-size="11">Human issues a new, superseding</text>
-  <text x="510" y="276" text-anchor="middle" fill="#334155" font-size="11">decision. Not an undo, not a</text>
-  <text x="510" y="290" text-anchor="middle" fill="#334155" font-size="11">correction. A new decision.</text>
-  <text x="510" y="314" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">Captured with reasoning.</text>
-  <text x="510" y="328" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">Becomes training signal.</text>
+  <rect x="405" y="225" width="215" height="115" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="512" y="247" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">3. INSPECT</text>
+  <text x="512" y="267" text-anchor="middle" fill="#334155" font-size="11">Human reviews the agent's</text>
+  <text x="512" y="281" text-anchor="middle" fill="#334155" font-size="11">reasoning, data, counterfactual,</text>
+  <text x="512" y="295" text-anchor="middle" fill="#334155" font-size="11">and calibrated confidence.</text>
+  <text x="512" y="317" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">The oversight function</text>
+  <text x="512" y="331" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">McKinsey calls premium.</text>
+
+  <line x1="384" y1="147" x2="401" y2="147" stroke="#6d28d9" stroke-width="2" marker-end="url(#aiio-flow-arrow)"/>
+  <line x1="512" y1="207" x2="512" y2="221" stroke="#6d28d9" stroke-width="2" marker-end="url(#aiio-flow-arrow)"/>
+  <line x1="401" y1="283" x2="384" y2="283" stroke="#6d28d9" stroke-width="2" marker-end="url(#aiio-flow-arrow)"/>
 </svg>
-<p class="text-center text-sm italic text-gray-500 mt-2">The 2x2 captures who acts and who knows. The full operating model adds two system-level letters - Measure (every outcome scored against the counterfactual) and Learn (every override flows back as training signal that tightens calibration). Without those last two, the first four are theatre.</p>
+<p class="text-center text-sm italic text-gray-500 mt-2">The arrows show the forward sequence A → I → I → O. The full operating model adds two system-level letters - Measure (every outcome scored against the counterfactual) and Learn (every override flows back as training signal that tightens calibration) - which close the loop back to a tighter, more confident Automate. Without those last two letters, the first four are theatre.</p>
 </div>
 
 The structure is not arbitrary. Automate and Inform are agent roles. Inspect and Override are human roles. The action verbs sit on one diagonal; the knowledge verbs sit on the other. The symmetry reflects the mirrored accountability of agent and human in a well-designed agentic system: the agent decides by default and informs when uncertain; the human inspects to understand and overrides only when they know more.
