@@ -7,7 +7,7 @@ tags: ['industry']
 draft: false
 ---
 
-McKinsey's recent podcast and companion article on the *agentic organisation* is worth reading. Alexis Krivkovich and her colleagues are pointing at something real: most companies have invested heavily in AI and are not seeing bottom-line impact, agentic systems raise the stakes, and the organisational response required goes far deeper than adding a chatbot to a workflow.
+McKinsey's [recent podcast and companion article](https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/ai-is-everywhere-the-agentic-organization-isnt-yet) on the *agentic organisation* is worth reading. Alexis Krivkovich and her colleagues are pointing at something real: most companies have invested heavily in AI and are not seeing bottom-line impact, agentic systems raise the stakes, and the organisational response required goes far deeper than adding a chatbot to a workflow.
 
 The piece gets a lot right. The distinction between humans *in* the loop versus humans *above* the loop is precisely the right framing. The emphasis on end-to-end workflow reimagination over point solutions is correct. The observation that judgement, oversight, and systems thinking will be the premium human skills in an agentic world is well-grounded.
 
@@ -182,6 +182,10 @@ SDAM provides the theory. AIIO provides the governance model. The agentic organi
 ---
 
 **Further reading.**
+
+*The McKinsey piece this post responds to.*
+
+- McKinsey & Company (April 2026). *AI is everywhere. The agentic organization isn't yet.* Companion article and podcast featuring Alexis Krivkovich, McKinsey People & Organizational Performance: [mckinsey.com](https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/ai-is-everywhere-the-agentic-organization-isnt-yet).
 
 *The SDAM canon.*
 
