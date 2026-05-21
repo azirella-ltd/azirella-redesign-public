@@ -158,6 +158,16 @@ Automate is the system's **default posture, not a fixed setting**. AIIO threshol
 
 What the 2x2 leaves out is what closes the loop. The full [AIIOML model](/aiio) adds two system-level letters: *Measure* and *Learn*. Every decision and every override is scored against its counterfactual outcome. Every (decision, outcome, override) triple flows back as training signal that tightens calibration. Without Measure and Learn, the first four letters are a static diagram. With them, the system gets sharper every cycle, and decisions migrate safely from Inform into Automate as their calibrated confidence earns the right.
 
+## Why context belongs in the substrate, not the override
+
+Matt Whetton, CTO at Acquired.com, [described an instructive moment from outside supply chain](https://medium.com/@mattwhetton/code-got-cheap-judgement-did-not-91dad13c9ddc) this week. His team was architecting a payment-authorisation service with AI in the loop, and the AI proposed Redis as the caching and coordination layer. A plausible answer that would have shipped and looked fine in review. The team overrode it back to the existing database, not because Redis was wrong in principle but because *"the AI was reasoning about the problem in front of it. We were reasoning about the problem in front of it plus the company around it."*
+
+That phrase is exactly right, and it also points to a structural answer rather than just a governance one. Leaving the *company around it* context to leak in through human override every time is the human-in-the-loop trap McKinsey is trying to escape: you have built an architecture that depends on a human catching every contextual mismatch.
+
+Autonomy's answer is the [Context Engine](/platform/context-engine). It is a substrate that ingests regulatory windows, customer commitments, contractual constraints, strategic intent, market signals, and supplier risk events, and feeds them into the agent's reasoning as guardrails, targets, and context **before** the agent decides. The "we have a fine database, we don't need Redis" piece of context is exactly the kind of thing the Context Engine carries. The agent's recommendation is no longer reasoning about only the problem in front of it; it is already reasoning about the company around it.
+
+Override is still needed, but for a smaller and more important set of cases: novel situations the Context Engine cannot have anticipated, strategic variation against the convergence trap, and the residual tacit knowledge of the business that has not yet been deposited into the substrate. The structural goal is to push as much of the company-around-it context into the substrate as possible, so the override workload converges on the high-value cases rather than the long tail of *the AI didn't know X*.
+
 ## The federated policy problem
 
 McKinsey's article briefly raises what it calls the *systems thinking* required to unlock agentic value at scale: multiple agents, multiple functions, reusable components, cross-functional coordination. It identifies this as the frontier of the problem without going further.
@@ -186,6 +196,10 @@ SDAM provides the theory. AIIO provides the governance model. The agentic organi
 *The McKinsey piece this post responds to.*
 
 - McKinsey & Company (April 2026). *AI is everywhere. The agentic organization isn't yet.* Companion article and podcast featuring Alexis Krivkovich, McKinsey People & Organizational Performance: [mckinsey.com](https://www.mckinsey.com/capabilities/people-and-organizational-performance/our-insights/ai-is-everywhere-the-agentic-organization-isnt-yet).
+
+*Adjacent thinking on the judgement layer.*
+
+- Whetton, M. (May 2026). *[Code got cheap. Judgement did not.](https://medium.com/@mattwhetton/code-got-cheap-judgement-did-not-91dad13c9ddc)* Medium. The same inversion playing out in engineering: implementation cost has compressed, the judgement layer above it has not, and the structural goal is to make the judgement layer first-class rather than hope a human catches it on every commit.
 
 *The SDAM canon.*
 
