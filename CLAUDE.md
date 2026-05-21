@@ -104,6 +104,18 @@ Inline SVG diagrams across the site (blog posts, learn pages, platform pages) fo
 grep -rIE 'font-size="([0-9]|10)(\.[0-9]+)?"|fill="#475569"' src/ | head
 ```
 
+**Blank-line-in-SVG guard** (catches the empty-white-box bug class at commit time):
+
+A canonical pre-commit hook at [scripts/git-hooks/pre-commit](scripts/git-hooks/pre-commit) runs [scripts/check-svg-blank-lines.mjs](scripts/check-svg-blank-lines.mjs) against any staged `.md` / `.mdx` and fails the commit if it finds a blank line inside a `<div class="my-... rounded-2xl ...">` figure wrapper that contains an `<svg>`. Manual check: `npm run lint:svg`.
+
+On a fresh clone, install the hook locally (`.git/hooks/` is not version-controlled):
+
+```bash
+cp scripts/git-hooks/pre-commit .git/hooks/pre-commit && chmod +x $_
+```
+
+The hook is local-only. CI does not currently run this check; if the hook is bypassed the build still succeeds but the published page renders the figure as an empty white box.
+
 ## Development Commands
 
 ```bash

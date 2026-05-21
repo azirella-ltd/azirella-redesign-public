@@ -7,6 +7,7 @@
     "build": "astro build",
     "preview": "astro preview",
     "astro": "astro",
+    "lint:svg": "node scripts/check-svg-blank-lines.mjs",
     "pdfs": "node scripts/render-blog-pdfs.mjs",
     "pdfs:install": "playwright install --with-deps chromium"
   },

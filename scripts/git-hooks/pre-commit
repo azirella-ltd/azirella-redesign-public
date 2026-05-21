@@ -1,0 +1,26 @@
+#!/usr/bin/env bash
+# Local pre-commit hook for azirella.com.
+#
+# Catches the empty-white-box bug class: blank lines inside inline-SVG figure
+# wrappers in blog posts. See CLAUDE.md, Diagram Standards.
+#
+# This file is local-only (.git/hooks/ is not version-controlled). To reinstall
+# on a fresh clone:
+#   cp scripts/git-hooks/pre-commit .git/hooks/pre-commit && chmod +x $_
+#
+# (Or just keep the canonical copy at scripts/git-hooks/pre-commit and copy it
+# in by hand.)
+
+set -eu
+
+repo_root=$(git rev-parse --show-toplevel)
+cd "$repo_root"
+
+staged_md=$(git diff --cached --name-only --diff-filter=ACM | grep -E '\.(md|mdx)$' || true)
+
+if [ -z "$staged_md" ]; then
+  exit 0
+fi
+
+# shellcheck disable=SC2086
+node scripts/check-svg-blank-lines.mjs $staged_md
