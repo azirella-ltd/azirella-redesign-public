@@ -35,49 +35,37 @@ Warren Powell's *Sequential Decision Analytics and Modeling* (SDAM) framework of
   <rect width="700" height="360" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="26" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">SDAM: FIVE COMPONENTS, FOUR POLICY CLASSES</text>
   <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Powell's sequential-decision framework. Specify the five. Pick from the four.</text>
-
   <text x="40" y="78" fill="#1d4ed8" font-size="11" font-weight="700" letter-spacing="1.2">FIVE COMPONENTS</text>
-
   <rect x="40" y="90" width="280" height="40" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
   <text x="55" y="108" fill="#1d4ed8" font-size="11" font-weight="700">STATE VARIABLES</text>
   <text x="55" y="122" fill="#334155" font-size="11">Everything the system needs to remember.</text>
-
   <rect x="40" y="138" width="280" height="40" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
   <text x="55" y="156" fill="#1d4ed8" font-size="11" font-weight="700">DECISION VARIABLES</text>
   <text x="55" y="170" fill="#334155" font-size="11">The choices available at each step.</text>
-
   <rect x="40" y="186" width="280" height="40" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
   <text x="55" y="204" fill="#1d4ed8" font-size="11" font-weight="700">EXOGENOUS INFORMATION</text>
   <text x="55" y="218" fill="#334155" font-size="11">What arrives from outside between decisions.</text>
-
   <rect x="40" y="234" width="280" height="40" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
   <text x="55" y="252" fill="#1d4ed8" font-size="11" font-weight="700">TRANSITION FUNCTION</text>
   <text x="55" y="266" fill="#334155" font-size="11">How state evolves from one step to the next.</text>
-
   <rect x="40" y="282" width="280" height="40" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
   <text x="55" y="300" fill="#1d4ed8" font-size="11" font-weight="700">OBJECTIVE FUNCTION</text>
   <text x="55" y="314" fill="#334155" font-size="11">What the system is trying to maximise.</text>
-
   <path d="M 330 200 L 364 200" stroke="#334155" stroke-width="1.5"/>
   <path d="M 360 196 L 368 200 L 360 204" stroke="#334155" stroke-width="1.5" fill="none"/>
-
   <text x="380" y="78" fill="#6d28d9" font-size="11" font-weight="700" letter-spacing="1.2">FOUR POLICY CLASSES</text>
-
   <rect x="380" y="90" width="280" height="55" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
   <text x="395" y="108" fill="#6d28d9" font-size="11" font-weight="700">PFA · POLICY FUNCTION APPROXIMATION</text>
   <text x="395" y="124" fill="#334155" font-size="11">State to action, learned directly.</text>
   <text x="395" y="138" fill="#334155" font-size="11">Lookups, rules, RL policies.</text>
-
   <rect x="380" y="155" width="280" height="55" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
   <text x="395" y="173" fill="#6d28d9" font-size="11" font-weight="700">CFA · COST FUNCTION APPROXIMATION</text>
   <text x="395" y="189" fill="#334155" font-size="11">Parametric optimisation with a cost</text>
   <text x="395" y="203" fill="#334155" font-size="11">approximation. Robust planning under noise.</text>
-
   <rect x="380" y="220" width="280" height="55" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
   <text x="395" y="238" fill="#6d28d9" font-size="11" font-weight="700">VFA · VALUE FUNCTION APPROXIMATION</text>
   <text x="395" y="254" fill="#334155" font-size="11">Estimate long-run value of each state.</text>
   <text x="395" y="268" fill="#334155" font-size="11">Bellman, ADP, learned value heads.</text>
-
   <rect x="380" y="285" width="280" height="55" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
   <text x="395" y="303" fill="#6d28d9" font-size="11" font-weight="700">DLA · DIRECT LOOKAHEAD</text>
   <text x="395" y="319" fill="#334155" font-size="11">Solve an approximate model of the future</text>
@@ -104,15 +92,12 @@ Azirella's [AIIO operating model](/aiio) operationalises the governance layer th
   <rect width="700" height="380" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="26" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">AIIO, THE FIRST FOUR LETTERS</text>
   <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Agent versus human, action versus knowledge. The sequence flows clockwise: A → I → I → O.</text>
-
   <text x="40" y="120" fill="#334155" font-size="11" font-weight="700" letter-spacing="1.2">WHO</text>
   <text x="350" y="362" text-anchor="middle" fill="#334155" font-size="11" font-weight="700" letter-spacing="1.2">WHAT</text>
-
   <text x="275" y="78" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">ACTION</text>
   <text x="510" y="78" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">KNOWLEDGE</text>
   <text x="115" y="160" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">AGENT</text>
   <text x="115" y="290" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">HUMAN</text>
-
   <rect x="165" y="90" width="215" height="115" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
   <text x="272" y="112" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">1. AUTOMATE</text>
   <text x="272" y="132" text-anchor="middle" fill="#334155" font-size="11">Agent decides and acts.</text>
@@ -120,7 +105,6 @@ Azirella's [AIIO operating model](/aiio) operationalises the governance layer th
   <text x="272" y="160" text-anchor="middle" fill="#334155" font-size="11">Decision within policy scope.</text>
   <text x="272" y="182" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Default posture.</text>
   <text x="272" y="196" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Configurable per class.</text>
-
   <rect x="405" y="90" width="215" height="115" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
   <text x="512" y="112" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">2. INFORM</text>
   <text x="512" y="132" text-anchor="middle" fill="#334155" font-size="11">Agent has already acted. Tells the</text>
@@ -128,7 +112,6 @@ Azirella's [AIIO operating model](/aiio) operationalises the governance layer th
   <text x="512" y="160" text-anchor="middle" fill="#334155" font-size="11">low and stakes are high.</text>
   <text x="512" y="182" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Not a request for approval.</text>
   <text x="512" y="196" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Execution does not pause.</text>
-
   <rect x="165" y="225" width="215" height="115" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
   <text x="272" y="247" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">4. OVERRIDE</text>
   <text x="272" y="267" text-anchor="middle" fill="#334155" font-size="11">Human issues a new, superseding</text>
@@ -136,7 +119,6 @@ Azirella's [AIIO operating model](/aiio) operationalises the governance layer th
   <text x="272" y="295" text-anchor="middle" fill="#334155" font-size="11">correction. A new decision.</text>
   <text x="272" y="317" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">Captured with reasoning.</text>
   <text x="272" y="331" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">Becomes training signal.</text>
-
   <rect x="405" y="225" width="215" height="115" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
   <text x="512" y="247" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">3. INSPECT</text>
   <text x="512" y="267" text-anchor="middle" fill="#334155" font-size="11">Human reviews the agent's</text>
@@ -144,7 +126,6 @@ Azirella's [AIIO operating model](/aiio) operationalises the governance layer th
   <text x="512" y="295" text-anchor="middle" fill="#334155" font-size="11">and calibrated confidence.</text>
   <text x="512" y="317" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">The oversight function</text>
   <text x="512" y="331" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">McKinsey calls premium.</text>
-
   <line x1="384" y1="147" x2="401" y2="147" stroke="#6d28d9" stroke-width="2" marker-end="url(#aiio-flow-arrow)"/>
   <line x1="512" y1="207" x2="512" y2="221" stroke="#6d28d9" stroke-width="2" marker-end="url(#aiio-flow-arrow)"/>
   <line x1="401" y1="283" x2="384" y2="283" stroke="#6d28d9" stroke-width="2" marker-end="url(#aiio-flow-arrow)"/>
