@@ -1,0 +1,189 @@
+---
+title: "McKinsey Sees the Agentic Organisation. SDAM Shows You How to Build One."
+description: "A new McKinsey piece maps the contours of agentic enterprise transformation with genuine insight. But the destination it describes requires a mathematical foundation the consulting narrative does not provide."
+pubDate: 2026-05-21
+author: 'Trevor Miles'
+tags: ['industry']
+draft: false
+---
+
+McKinsey's recent podcast and companion article on the *agentic organisation* is worth reading. Alexis Krivkovich and her colleagues are pointing at something real: most companies have invested heavily in AI and are not seeing bottom-line impact, agentic systems raise the stakes, and the organisational response required goes far deeper than adding a chatbot to a workflow.
+
+The piece gets a lot right. The distinction between humans *in* the loop versus humans *above* the loop is precisely the right framing. The emphasis on end-to-end workflow reimagination over point solutions is correct. The observation that judgement, oversight, and systems thinking will be the premium human skills in an agentic world is well-grounded.
+
+What the article cannot offer, because consulting narratives are not designed to offer it, is a rigorous account of how any of this actually works. And that gap matters more than it might seem.
+
+## The vocabulary problem
+
+Throughout the piece, the word *judgement* does enormous work. Humans will exercise judgement above the loop. Senior leaders will provide judgement on agent outputs. Judgement is the thing AI cannot replace.
+
+This is true. But it is also underspecified to the point of being operationally useless. What does it mean, precisely, for a human to exercise judgement over an agent's decision? Is it approval? Correction? A new instruction? Does the intervention pause execution or supersede it? Does it become part of the system's learning? Does it trigger re-planning across dependent decisions?
+
+These are not philosophical questions. They are engineering requirements. And without answers, the *human above the loop* remains a reassuring concept rather than a designed capability.
+
+<div class="my-10 rounded-2xl bg-primary-50 p-6 ring-1 ring-primary-200 shadow-soft-sm">
+<p class="text-xl font-semibold leading-relaxed text-ink-900 text-center">The agentic organisation McKinsey describes is not primarily a cultural or structural challenge.</p>
+<p class="mt-3 text-base leading-relaxed text-ink-700 text-center">It is a decision-architecture challenge. The cultural and structural changes are downstream.</p>
+</div>
+
+## What SDAM provides
+
+Warren Powell's *Sequential Decision Analytics and Modeling* (SDAM) framework offers the mathematical substrate that agentic enterprise systems require. It decomposes any decision problem into five components: state variables, decision variables, exogenous information, a transition function, and an objective function. It then classifies the policies that can govern decisions into four families: policy function approximations (PFAs), cost function approximations (CFAs), value function approximations (VFAs), and direct lookahead policies (DLAs).
+
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<svg viewBox="0 0 700 360" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+  <rect width="700" height="360" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="350" y="26" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">SDAM: FIVE COMPONENTS, FOUR POLICY CLASSES</text>
+  <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Powell's sequential-decision framework. Specify the five. Pick from the four.</text>
+
+  <text x="40" y="78" fill="#1d4ed8" font-size="11" font-weight="700" letter-spacing="1.2">FIVE COMPONENTS</text>
+
+  <rect x="40" y="90" width="280" height="40" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="55" y="108" fill="#1d4ed8" font-size="11" font-weight="700">STATE VARIABLES</text>
+  <text x="55" y="122" fill="#334155" font-size="11">Everything the system needs to remember.</text>
+
+  <rect x="40" y="138" width="280" height="40" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="55" y="156" fill="#1d4ed8" font-size="11" font-weight="700">DECISION VARIABLES</text>
+  <text x="55" y="170" fill="#334155" font-size="11">The choices available at each step.</text>
+
+  <rect x="40" y="186" width="280" height="40" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="55" y="204" fill="#1d4ed8" font-size="11" font-weight="700">EXOGENOUS INFORMATION</text>
+  <text x="55" y="218" fill="#334155" font-size="11">What arrives from outside between decisions.</text>
+
+  <rect x="40" y="234" width="280" height="40" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="55" y="252" fill="#1d4ed8" font-size="11" font-weight="700">TRANSITION FUNCTION</text>
+  <text x="55" y="266" fill="#334155" font-size="11">How state evolves from one step to the next.</text>
+
+  <rect x="40" y="282" width="280" height="40" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="55" y="300" fill="#1d4ed8" font-size="11" font-weight="700">OBJECTIVE FUNCTION</text>
+  <text x="55" y="314" fill="#334155" font-size="11">What the system is trying to maximise.</text>
+
+  <path d="M 330 200 L 364 200" stroke="#334155" stroke-width="1.5"/>
+  <path d="M 360 196 L 368 200 L 360 204" stroke="#334155" stroke-width="1.5" fill="none"/>
+
+  <text x="380" y="78" fill="#6d28d9" font-size="11" font-weight="700" letter-spacing="1.2">FOUR POLICY CLASSES</text>
+
+  <rect x="380" y="90" width="280" height="55" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="395" y="108" fill="#6d28d9" font-size="11" font-weight="700">PFA · POLICY FUNCTION APPROXIMATION</text>
+  <text x="395" y="124" fill="#334155" font-size="11">State to action, learned directly.</text>
+  <text x="395" y="138" fill="#334155" font-size="11">Lookups, rules, RL policies.</text>
+
+  <rect x="380" y="155" width="280" height="55" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="395" y="173" fill="#6d28d9" font-size="11" font-weight="700">CFA · COST FUNCTION APPROXIMATION</text>
+  <text x="395" y="189" fill="#334155" font-size="11">Parametric optimisation with a cost</text>
+  <text x="395" y="203" fill="#334155" font-size="11">approximation. Robust planning under noise.</text>
+
+  <rect x="380" y="220" width="280" height="55" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="395" y="238" fill="#6d28d9" font-size="11" font-weight="700">VFA · VALUE FUNCTION APPROXIMATION</text>
+  <text x="395" y="254" fill="#334155" font-size="11">Estimate long-run value of each state.</text>
+  <text x="395" y="268" fill="#334155" font-size="11">Bellman, ADP, learned value heads.</text>
+
+  <rect x="380" y="285" width="280" height="55" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.5"/>
+  <text x="395" y="303" fill="#6d28d9" font-size="11" font-weight="700">DLA · DIRECT LOOKAHEAD</text>
+  <text x="395" y="319" fill="#334155" font-size="11">Solve an approximate model of the future</text>
+  <text x="395" y="333" fill="#334155" font-size="11">to choose now. MPC, scenario optimisation.</text>
+</svg>
+<p class="text-center text-sm italic text-gray-500 mt-2">The choice of policy class is an engineering decision driven by the structure of the problem, not by the technology fashion of the season. Real systems hybridise: a CFA wrapping a DLA, a PFA warm-started by a VFA, and so on.</p>
+</div>
+
+This is not academic overhead. It is the difference between a system that can reason about its decisions and one that merely executes them. When McKinsey describes agents *reviewing case files, assembling timelines, and arriving at a summary decision*, what they are describing, in SDAM terms, is a direct lookahead policy operating over a state space that includes the case record, prior outcomes, and contractual terms. The human review layer is not supervision in a vague sense. It is an *Override*: a new superseding decision that becomes training data for the transition function.
+
+The distinction is consequential. A system designed around SDAM can learn from human overrides. It can quantify its own uncertainty. It can surface decisions for human review based on calibrated confidence rather than arbitrary rules. A system designed around the consulting narrative cannot, because the consulting narrative has no mechanism for any of this.
+
+## The AIIO governance model
+
+Azirella's [AIIO operating model](/aiio) operationalises the governance layer that McKinsey gestures toward. The first four letters, the ones that map directly to McKinsey's *human above the loop* framing, split cleanly along two axes: agent versus human, and knowledge versus action.
+
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<svg viewBox="0 0 700 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+  <rect width="700" height="380" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="350" y="26" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">AIIO, THE FIRST FOUR LETTERS</text>
+  <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Who acts (agent vs human) crossed with what they contribute (knowledge vs action).</text>
+
+  <text x="40" y="120" fill="#334155" font-size="11" font-weight="700" letter-spacing="1.2">WHO</text>
+  <text x="350" y="362" text-anchor="middle" fill="#334155" font-size="11" font-weight="700" letter-spacing="1.2">WHAT</text>
+
+  <text x="275" y="78" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">KNOWLEDGE</text>
+  <text x="510" y="78" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">ACTION</text>
+  <text x="115" y="160" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">AGENT</text>
+  <text x="115" y="290" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">HUMAN</text>
+
+  <rect x="165" y="90" width="220" height="120" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="275" y="112" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">INFORM</text>
+  <text x="275" y="132" text-anchor="middle" fill="#334155" font-size="11">Agent has already acted. Tells the</text>
+  <text x="275" y="146" text-anchor="middle" fill="#334155" font-size="11">human when calibrated confidence is</text>
+  <text x="275" y="160" text-anchor="middle" fill="#334155" font-size="11">low and stakes are high.</text>
+  <text x="275" y="184" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Not a request for approval.</text>
+  <text x="275" y="198" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Execution does not pause.</text>
+
+  <rect x="400" y="90" width="220" height="120" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
+  <text x="510" y="112" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">AUTOMATE</text>
+  <text x="510" y="132" text-anchor="middle" fill="#334155" font-size="11">Agent decides and acts.</text>
+  <text x="510" y="146" text-anchor="middle" fill="#334155" font-size="11">Calibrated confidence high.</text>
+  <text x="510" y="160" text-anchor="middle" fill="#334155" font-size="11">Decision within policy scope.</text>
+  <text x="510" y="184" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">No human touchpoint</text>
+  <text x="510" y="198" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">by default.</text>
+
+  <rect x="165" y="220" width="220" height="120" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="275" y="242" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">INSPECT</text>
+  <text x="275" y="262" text-anchor="middle" fill="#334155" font-size="11">Human reviews the agent's</text>
+  <text x="275" y="276" text-anchor="middle" fill="#334155" font-size="11">reasoning, data, counterfactual,</text>
+  <text x="275" y="290" text-anchor="middle" fill="#334155" font-size="11">and calibrated confidence.</text>
+  <text x="275" y="314" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">The oversight function</text>
+  <text x="275" y="328" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">McKinsey calls premium.</text>
+
+  <rect x="400" y="220" width="220" height="120" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
+  <text x="510" y="242" text-anchor="middle" fill="#b45309" font-size="11" font-weight="700">OVERRIDE</text>
+  <text x="510" y="262" text-anchor="middle" fill="#334155" font-size="11">Human issues a new, superseding</text>
+  <text x="510" y="276" text-anchor="middle" fill="#334155" font-size="11">decision. Not an undo, not a</text>
+  <text x="510" y="290" text-anchor="middle" fill="#334155" font-size="11">correction. A new decision.</text>
+  <text x="510" y="314" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">Captured with reasoning.</text>
+  <text x="510" y="328" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">Becomes training signal.</text>
+</svg>
+<p class="text-center text-sm italic text-gray-500 mt-2">The 2x2 captures who acts and who knows. The full operating model adds two system-level letters - Measure (every outcome scored against the counterfactual) and Learn (every override flows back as training signal that tightens calibration). Without those last two, the first four are theatre.</p>
+</div>
+
+The structure is not arbitrary. Automate and Inform are agent roles. Inspect and Override are human roles. The action verbs sit on one diagonal; the knowledge verbs sit on the other. The symmetry reflects the mirrored accountability of agent and human in a well-designed agentic system: the agent decides by default and informs when uncertain; the human inspects to understand and overrides only when they know more.
+
+What the 2x2 leaves out is what closes the loop. The full [AIIOML model](/aiio) adds two system-level letters: *Measure* and *Learn*. Every decision and every override is scored against its counterfactual outcome. Every (decision, outcome, override) triple flows back as training signal that tightens calibration. Without Measure and Learn, the first four letters are a static diagram. With them, the system gets sharper every cycle, and decisions migrate safely from Inform into Automate as their calibrated confidence earns the right.
+
+## The federated policy problem
+
+McKinsey's article briefly raises what it calls the *systems thinking* required to unlock agentic value at scale: multiple agents, multiple functions, reusable components, cross-functional coordination. It identifies this as the frontier of the problem without going further.
+
+In SDAM terms, what enterprise agentic systems require is [a shared world model and transition function](/platform/world-model), with federated policy layers operating at different cadences and planning horizons. Supply planning, demand shaping, financial planning, product lifecycle, and sales planning are not independent problems. They share state. Their decisions create exogenous information for one another. Optimising each in isolation produces locally rational and globally incoherent outcomes.
+
+This is why the *whole workflow* framing McKinsey advocates is directionally right but architecturally incomplete. The workflow is not the unit of design. The decision architecture is. And that architecture has to be coherent across functions, not just end-to-end within one of them. The [five-tier decision hierarchy](/autonomy/decision-architecture) we publish (Context Engine on top, then Strategic, Tactical, Operational, and Execution below) is the concrete expression of what *federated policy layers over a shared world model* actually looks like. Each tier runs its own policy class at its native cadence; context and guardrails cascade down; outcomes and overrides cascade up.
+
+<div class="my-10 rounded-2xl bg-accent-50 p-6 ring-1 ring-accent-200 shadow-soft-sm">
+<p class="text-base leading-relaxed text-ink-900">When cross-functional conflicts arise - between a demand plan that expects volume growth and a supply plan that has reduced buffer stock - the system needs a mechanism to surface that conflict explicitly rather than silently propagate one plan's assumptions into another.</p>
+<p class="mt-3 text-base leading-relaxed text-ink-700">We call this the <a href="/blog/decision-flow-problem" class="text-accent-700 hover:text-accent-800 font-medium">Decision Stream</a>: the place where competing policies are rendered visible and resolvable, with the human's override captured as a first-class signal rather than as friction to drive down.</p>
+</div>
+
+## What the McKinsey piece is actually describing
+
+Read carefully, the McKinsey article is not primarily about AI. It is about the organisational response to a new decision architecture. The five pillars it proposes (business model, team structures, workflows, leadership, culture) are all downstream consequences of one underlying shift: decisions that were previously made by humans, through processes that were slow, expensive, and fragmented, can now be made by agents, through processes that are fast, cheap, and integrated.
+
+That shift is real and the organisational response it requires is genuinely deep. But the response has to be grounded in a coherent theory of how decisions get made, by whom, under what conditions, with what human oversight, and with what feedback mechanisms. Without that theory, the five pillars are a framework for managing change rather than a blueprint for building capability.
+
+SDAM provides the theory. AIIO provides the governance model. The agentic organisation McKinsey describes is buildable. But it has to be built on a foundation that the consulting narrative, by design, does not lay.
+
+---
+
+**Further reading.**
+
+*The SDAM canon.*
+
+- Powell, W.B. (2022). *Reinforcement Learning and Stochastic Optimization: A Unified Framework for Sequential Decisions.* Wiley. The book-length treatment of the five-components / four-policy-classes framework. Free PDF available from the author's Princeton site.
+- Powell, W.B. (2022). *Sequential Decision Analytics and Modeling: Modeling with Python.* Now Publishers. The teach-by-example monograph with the Python modules that accompany each chapter.
+- [Sequential Decision Analytics and Modeling (CASTLE Lab, Princeton)](https://castle.princeton.edu/sdamodeling/): the official tutorial site, with lecture notes, examples, and the universal-framework articulation that this post leans on.
+- Powell, W.B. (2023). *A Universal Framework for Sequential Decision Problems.* [ORMS Today](https://pubsonline.informs.org/do/10.1287/orms.2023.01.02/full/). The short-form version of the argument for a general audience.
+
+*Azirella's expression of the framework.*
+
+- [The Decision Flow Problem](/blog/decision-flow-problem): the velocity argument that motivates the whole design, with Stalk's 0.05-to-5 percent rule transposed from product flow to decision flow.
+- [The world model](/platform/world-model): the shared state and transition function that every plane reads from and writes to, rather than each module building its own.
+- [Decision architecture](/autonomy/decision-architecture): the five-tier federated policy hierarchy, with context cascading down and outcomes cascading up through the Decision Stream.
+- [How agents learn](/autonomy/how-agents-learn): pre-deployment training, live-operations calibration, and continuous improvement, with every override routed back as training signal.
+- [Experiential Knowledge](/autonomy/experiential-knowledge): the four channels through which human judgement deposits into the substrate the agents reason against.
+- [AIIO](/aiio): the full six-letter operating model (Automate, Inform, Inspect, Override, Measure, Learn) that closes the loop the 2x2 above only sketches.
