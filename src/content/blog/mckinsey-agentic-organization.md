@@ -118,8 +118,8 @@ Azirella's [AIIO operating model](/aiio) operationalises the governance layer th
   <text x="272" y="132" text-anchor="middle" fill="#334155" font-size="11">Agent decides and acts.</text>
   <text x="272" y="146" text-anchor="middle" fill="#334155" font-size="11">Calibrated confidence high.</text>
   <text x="272" y="160" text-anchor="middle" fill="#334155" font-size="11">Decision within policy scope.</text>
-  <text x="272" y="182" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">No human touchpoint</text>
-  <text x="272" y="196" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">by default.</text>
+  <text x="272" y="182" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Default posture.</text>
+  <text x="272" y="196" text-anchor="middle" fill="#1d4ed8" font-size="11" font-style="italic" font-weight="600">Configurable per class.</text>
 
   <rect x="405" y="90" width="215" height="115" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/>
   <text x="512" y="112" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">2. INFORM</text>
@@ -153,6 +153,8 @@ Azirella's [AIIO operating model](/aiio) operationalises the governance layer th
 </div>
 
 The structure is not arbitrary. Automate and Inform are agent roles. Inspect and Override are human roles. The action verbs sit on one diagonal; the knowledge verbs sit on the other. The symmetry reflects the mirrored accountability of agent and human in a well-designed agentic system: the agent decides by default and informs when uncertain; the human inspects to understand and overrides only when they know more.
+
+Automate is the system's **default posture, not a fixed setting**. AIIO thresholds are learned, but every decision class also accepts a tenant policy: a tenant new to autonomous operations can require Inspect-and-approval before any action commits, effectively pushing every decision through the Inform pathway until calibrated confidence and operational trust accumulate. As classes earn the right, they graduate to Automate per the [Decision Support → Augmentation → Automation](/autonomy/how-agents-learn) deployment stages. The steady-state shape is AIIO; the policy posture sets the pace at which a tenant gets there.
 
 What the 2x2 leaves out is what closes the loop. The full [AIIOML model](/aiio) adds two system-level letters: *Measure* and *Learn*. Every decision and every override is scored against its counterfactual outcome. Every (decision, outcome, override) triple flows back as training signal that tightens calibration. Without Measure and Learn, the first four letters are a static diagram. With them, the system gets sharper every cycle, and decisions migrate safely from Inform into Automate as their calibrated confidence earns the right.
 
