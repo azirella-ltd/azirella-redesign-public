@@ -247,7 +247,7 @@ const sections = [
           Autonomy's agents follow a structurally similar cycle. Each agent observes
           canonical state, evaluates that state against its trained policy and the conformal
           calibration layer, plans an action within its envelope, and acts. The cycle is
-          tight and fast: a TRM forward pass takes milliseconds, the policy and the
+          tight and fast: an NN forward pass takes milliseconds, the policy and the
           calibration are pre-trained and loaded, the action emits a Decision Trace row and
           writes canonical state. The cognitive cycle is structurally identical to ORPA.
         </p>
@@ -535,7 +535,7 @@ const sections = [
 
         <p class="text-base text-ink-700 leading-relaxed">
           Autonomy's substrate-level rule on the LLM is short. The LLM is never on the
-          decision axis: GNN and TRM agents make decisions; the LLM produces text over
+          decision axis: NN agents make decisions; the LLM produces text over
           decisions agents already made. An LLM output never becomes an actionable scalar,
           never an order quantity, never a lane assignment, never a calibrated threshold,
           never a policy update.
@@ -682,7 +682,7 @@ const sections = [
 
         <p class="text-base text-ink-700 leading-relaxed">
           Three digests run on cadence per tenant: a daily digest at 04:00 (after the daily
-          causal matching at 02:40 and the GNN orchestration at 03:00 have completed), a
+          causal matching at 02:40 and the NN orchestration at 03:00 have completed), a
           weekly digest on Monday 05:00 (after the S&amp;OP cycle), and a monthly digest on
           the first of the month at 05:30. Each digest is idempotent: re-running for the
           same period upserts the narrative on the existing row, preserves the original

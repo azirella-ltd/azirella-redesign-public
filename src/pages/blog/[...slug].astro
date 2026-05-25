@@ -26,6 +26,15 @@ const formattedDate = entry.data.pubDate.toLocaleDateString('en-US', {
   month: 'long',
   year: 'numeric',
 });
+
+// Multi-line title/description support: a frontmatter title or description
+// written as a YAML literal scalar (block style with the `|` indicator)
+// preserves embedded newlines. When present, we centre the heading +
+// subheading and render the newlines as <br>. Single-line entries render
+// left-aligned and unchanged, so other posts are unaffected.
+const titleLines = entry.data.title.split('\n').filter((l) => l.length > 0);
+const descriptionLines = entry.data.description.split('\n').filter((l) => l.length > 0);
+const multiLine = titleLines.length > 1 || descriptionLines.length > 1;
 ---
 
 <PageLayout title={entry.data.title} description={entry.data.description}>
@@ -40,8 +49,25 @@ const formattedDate = entry.data.pubDate.toLocaleDateString('en-US', {
           )}
           <span class="text-sm text-ink-500">{formattedDate}</span>
         </div>
-        <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">{entry.data.title}</h1>
-        <p class="mt-4 text-lg text-ink-700">{entry.data.description}</p>
+        {multiLine ? (
+          <>
+            <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl text-center">
+              {titleLines.map((line, i) => (
+                <>{i > 0 && <br />}{line}</>
+              ))}
+            </h1>
+            <p class="mt-4 text-lg text-ink-700 text-center font-bold">
+              {descriptionLines.map((line, i) => (
+                <>{i > 0 && <br />}{line}</>
+              ))}
+            </p>
+          </>
+        ) : (
+          <>
+            <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">{entry.data.title}</h1>
+            <p class="mt-4 text-lg text-ink-700">{entry.data.description}</p>
+          </>
+        )}
       </div>
     </div>
   </section>

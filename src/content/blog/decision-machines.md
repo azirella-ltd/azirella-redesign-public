@@ -1,6 +1,10 @@
 ---
-title: "Generative AI Is Still Just a Prediction Machine. Industrial Supply Chains Need Decision Machines."
-description: "Agrawal, Gans, and Goldfarb keep drawing the same boundary. Their framework is correct as far as it goes, and industrial supply chain is where the next step has to happen. Cheap prediction was the last decade. Cheap decisions is this one."
+title: |
+  From Prediction Machine
+  to Decision Machine
+description: |
+  LLMs are still just Prediction Machines.
+  Supply Chain Planning needs Decision Machines.
 pubDate: 2026-05-25
 author: 'Trevor Miles'
 tags: ['strategy', 'architecture']
@@ -87,7 +91,7 @@ Not predictions over decisions. Not recommendations dressed up as decisions. **C
 
 That is not a vendor claim. It is what the four pillars of a working industrial AI substrate compose into when you put them next to one another:
 
-- A **trained decision policy** (GNN or TRM or solver) that maps state to action without an LLM in the path. Engineered, not generated.
+- A **trained decision policy** (NN or solver) that maps state to action without an LLM in the path. Engineered, not generated.
 - A **conformal layer** that puts a calibrated likelihood on every prediction the policy reads from, so the decision the policy emits carries a calibrated likelihood too.
 - A **digital twin** that the policy was trained against, under RL on a Balanced Scorecard reward, before it ever touched canonical state.
 - A **causal layer** that scores realised overrides against the substrate's own recommendations, attributes outcome to decision, and feeds the next training pass.
@@ -101,7 +105,7 @@ Put those four together and the decision is no longer a high-cost artefact requi
     <text x="350" y="44" text-anchor="middle" fill="#64748b" font-size="11">The four pillars + their composition is what makes a decision cheap, calibrated, and auditable</text>
     <rect x="30" y="68" width="150" height="92" rx="8" fill="#dcfce7" stroke="#15803d" stroke-width="1"/>
     <text x="105" y="86" text-anchor="middle" fill="#15803d" font-size="10" font-weight="700">TRAINED DECISION POLICY</text>
-    <text x="105" y="104" text-anchor="middle" fill="#334155" font-size="10">GNN / TRM / solver</text>
+    <text x="105" y="104" text-anchor="middle" fill="#334155" font-size="10">NN / solver</text>
     <text x="105" y="118" text-anchor="middle" fill="#334155" font-size="10">state &rarr; action</text>
     <text x="105" y="140" text-anchor="middle" fill="#15803d" font-size="9" font-style="italic">Engineered,</text>
     <text x="105" y="152" text-anchor="middle" fill="#15803d" font-size="9" font-style="italic">not generated</text>
