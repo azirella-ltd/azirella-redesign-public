@@ -195,5 +195,5 @@ SDAM provides the theory. AIIO provides the governance model. The agentic organi
 - [The world model](/platform/world-model): the shared state and transition function that every plane reads from and writes to, rather than each module building its own.
 - [Decision architecture](/autonomy/decision-architecture): the five-tier federated policy hierarchy, with context cascading down and outcomes cascading up through the Decision Stream.
 - [How agents learn](/autonomy/how-agents-learn): pre-deployment training, live-operations calibration, and continuous improvement, with every override routed back as training signal.
-- [Experiential Knowledge](/autonomy/experiential-knowledge): the four channels through which human judgement deposits into the substrate the agents reason against.
+- [Operating Knowledge](/autonomy/experiential-knowledge): the four channels through which human judgement deposits into the substrate the agents reason against.
 - [AIIO](/aiio): the full six-letter operating model (Automate, Inform, Inspect, Override, Measure, Learn) that closes the loop the 2x2 above only sketches.

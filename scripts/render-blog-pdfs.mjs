@@ -15,8 +15,8 @@
 //   * Requires playwright (devDependency). After cloning: `npm install`.
 
 import { chromium } from 'playwright';
-import { spawn } from 'node:child_process';
-import { mkdir } from 'node:fs/promises';
+import { spawn, spawnSync } from 'node:child_process';
+import { mkdir, rename, unlink } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
@@ -126,15 +126,65 @@ async function renderOne(browser, { slug, file }) {
   await page.emulateMedia({ media: 'screen' });
   // Give late-loading fonts/images a beat.
   await page.waitForTimeout(500);
+  // Footer template: Azirella copyright + confidentiality + page numbers.
+  // Required on every blog PDF; matches the convention from the earlier
+  // (pre-Playwright) build_pdf pipeline that produced PDFs 01-05. See
+  // CLAUDE.md "Blog PDFs" section for the requirement statement.
+  const year = new Date().getFullYear();
+  const footerTemplate = `
+    <div style="width: 100%; padding: 0 15mm; font-size: 8.5px; color: #64748b;
+                font-family: system-ui, -apple-system, sans-serif;
+                display: flex; flex-direction: column; align-items: center; gap: 2px;">
+      <div>&copy; ${year} Azirella Ltd. All rights reserved &middot; Strictly confidential and proprietary.</div>
+      <div>Page <span class="pageNumber"></span> of <span class="totalPages"></span></div>
+    </div>
+  `;
   await page.pdf({
     path: out,
     format: 'A4',
     printBackground: true,
-    margin: { top: '18mm', bottom: '18mm', left: '15mm', right: '15mm' },
-    displayHeaderFooter: false,
+    margin: { top: '18mm', bottom: '22mm', left: '15mm', right: '15mm' },
+    displayHeaderFooter: true,
+    headerTemplate: '<span></span>',
+    footerTemplate,
   });
   await ctx.close();
+  // Post-process through Ghostscript. Two reasons:
+  //   1. Chromium 147's Skia/PDF m147 output triggers a rendering bug in
+  //      PDF.js (used by Windsurf / VS Code preview, GitHub renderer, and
+  //      some other inline viewers) where the page displays rotated 90°
+  //      clockwise even though the file is structurally portrait. Rewriting
+  //      through Ghostscript produces a normalised PDF that all viewers
+  //      handle correctly.
+  //   2. Slight size reduction and a more consistent producer signature.
+  await postProcessWithGhostscript(out);
   console.log(`[pdfs]   ✓ ${file}`);
+}
+
+async function postProcessWithGhostscript(pdfPath) {
+  // Skip silently if gs isn't available — the PDF is still functionally
+  // correct for compliant viewers; this is a normalisation pass, not a
+  // correctness pass.
+  const probe = spawnSync('gs', ['--version'], { stdio: 'ignore' });
+  if (probe.status !== 0) {
+    console.warn(`[pdfs]   ! Ghostscript not found on PATH — skipping normalisation pass`);
+    return;
+  }
+  const tmpPath = pdfPath.replace(/\.pdf$/, '.gs-tmp.pdf');
+  await new Promise((resolve, reject) => {
+    const p = spawn('gs', [
+      '-sDEVICE=pdfwrite',
+      '-dCompatibilityLevel=1.4',
+      '-dNOPAUSE',
+      '-dQUIET',
+      '-dBATCH',
+      `-sOutputFile=${tmpPath}`,
+      pdfPath,
+    ], { stdio: 'inherit' });
+    p.on('exit', (code) => (code === 0 ? resolve() : reject(new Error(`gs exited ${code}`))));
+  });
+  await unlink(pdfPath);
+  await rename(tmpPath, pdfPath);
 }
 
 (async () => {

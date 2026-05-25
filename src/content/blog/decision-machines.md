@@ -110,6 +110,18 @@ That is not a vendor claim. It is what the four pillars of a working industrial 
 
 Put those four together and the decision is no longer a high-cost artefact requiring scarce human judgment for every emission. It is something the substrate produces with the same economic property prediction had in 2018: cheap, and reliable enough to redesign the workflow around.
 
+## Cheaper, faster, better, the standard test for tech adoption
+
+The Creative Destruction Lab's Prediction Machines argument rested on the standard test for whether a technology actually displaces the prior way of doing things: it has to be **cheaper**, **faster**, or **better**, and ideally all three. Cheap prediction passed the test for one slot of the workflow. Cheap decisions have to pass it for the whole workflow.
+
+Autonomy hits all three for the full decision, with one important caveat.
+
+- **Cheaper.** A decision produced by the substrate costs a fraction of a decision produced by a senior planner. The marginal cost of running one more cycle is compute, not headcount. Continuous optimisation that previously cost too much engineering time to run more than quarterly becomes a continuous default.
+- **Faster.** A decision lands in seconds, not in the planning meeting two days from now. The two operational quantities that matter most, **time to detect** (when an exception surfaces) and **time to correct** (when the substrate has acted on it), both compress from days to seconds.
+- **Better, with a caveat.** We do **not** claim that every atomic decision the substrate makes is better than what a senior planner would have made on her best day. We do claim that *on aggregate*, the combination of cheaper and faster on detection and correction makes the overall outcome materially better. The failure mode of most supply chains is not "the wrong decision on a clean signal." It is "the right decision after the signal sat in someone's inbox for three days." A substrate that detects in seconds and corrects in seconds avoids the major problems that compound while humans are scarce, and over hundreds or thousands of decisions a week, the aggregate of detect-and-correct is what moves the BSC.
+
+This is the practical sense in which cheap decisions matter. Atomic-decision quality is contested case-by-case; aggregate outcome is not. Cheaper plus faster on detection and correction is the mechanism that delivers the better.
+
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
     <rect width="700" height="420" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>

@@ -143,6 +143,28 @@ The slug → filename manifest lives at the top of [scripts/render-blog-pdfs.mjs
 
 The script runs `astro build` (if `dist/` is missing) and boots `astro preview` itself, so you don't need to start the server separately. Set `RENDER_PDF_PORT` if 4321 is in use, or pass `--no-server` to point at a preview server you've already started.
 
+### Branding requirement (non-negotiable)
+
+Every blog PDF MUST carry, on every page:
+
+- `© <YEAR> Azirella Ltd. All rights reserved · Strictly confidential and proprietary.`
+- `Page N of M` (centred under the copyright line)
+
+The [render-blog-pdfs.mjs](scripts/render-blog-pdfs.mjs) script enforces this via `displayHeaderFooter: true` + a footer template. Do not disable it. The convention was inherited from an earlier (pre-Playwright) Python pipeline and the PDFs 01-05 still carry it; the May 10 2026 Playwright rewrite initially lost the footer, and the 2026-05-25 patch restored it after a missing-branding incident on the decision-machines post.
+
+### Ghostscript normalisation pass (non-negotiable)
+
+After Playwright writes the PDF, the script post-processes it through Ghostscript:
+
+```
+gs -sDEVICE=pdfwrite -dCompatibilityLevel=1.4 -dNOPAUSE -dQUIET -dBATCH \
+   -sOutputFile=<tmp>.pdf <out>.pdf
+```
+
+This exists because Chromium 147's Skia/PDF m147 output triggers a rendering bug in PDF.js (used by Windsurf, VS Code preview, GitHub renderer, and some other inline viewers) where the page appears rotated 90° clockwise even though the file is structurally portrait. The Ghostscript pass rewrites the file with a producer signature PDF.js handles correctly. The PDF is still functionally portrait for compliant viewers (Adobe Reader, Chrome PDFium, Preview) before or after the gs pass; the rewrite is a normalisation, not a correctness fix.
+
+If Ghostscript is missing from PATH, the render script warns and continues; the PDF will still be valid but may display rotated in some inline previewers. Install with `sudo apt install ghostscript` on Debian/Ubuntu.
+
 ## Deployment Notes
 
 - The live custom domain is `azirella.com` (apex) + `www.azirella.com`

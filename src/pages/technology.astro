@@ -39,7 +39,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
         <h2 class="text-3xl font-semibold text-ink-900 text-center sm:text-4xl">Platform Architecture</h2>
         <p class="mt-4 text-center text-ink-800 max-w-2xl mx-auto">
           Four tiers of agent-driven decisions. Context Engine routes external signals into each tier by horizon.
-          Experiential Knowledge shapes agent priors forward and captures overrides for retraining back.
+          The Learning Loop sidecar pairs three substrates, Decision Trace (audit), Operating Knowledge (elicited priors), and Learned Judgment (compiled policy), each with its own producer and consumer.
           The Digital Twin trains agents, it is not a planning surface.
         </p>
 
@@ -140,14 +140,23 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
                   </div>
                 </div>
 
-                <!-- RIGHT column: Experiential Knowledge sidecar -->
+                <!-- RIGHT column: Learning Loop sidecar (three buckets) -->
                 <div class="relative rounded-xl bg-emerald-500/[0.08] ring-1 ring-emerald-500/40 p-3 flex flex-col">
-                  <div class="text-[10px] font-semibold uppercase tracking-wider text-emerald-700">Experiential Knowledge</div>
-                  <div class="text-[9px] text-ink-700">Priors forward &middot; Overrides back</div>
-                  <div class="mt-3 flex flex-col gap-1 text-[9px] text-ink-800 text-center">
-                    <div>Capture</div>
-                    <div>Classify</div>
-                    <div>Route training</div>
+                  <div class="text-[10px] font-semibold uppercase tracking-wider text-emerald-700">Learning Loop</div>
+                  <div class="text-[9px] text-ink-700">Three substrates, one loop</div>
+                  <div class="mt-3 flex flex-col gap-2 text-[9px] text-ink-800">
+                    <div class="rounded bg-white/70 ring-1 ring-emerald-500/30 p-1.5">
+                      <div class="font-semibold text-emerald-800">Decision Trace</div>
+                      <div class="text-ink-600">audit row per emission &middot; hash-chained</div>
+                    </div>
+                    <div class="rounded bg-white/70 ring-1 ring-emerald-500/30 p-1.5">
+                      <div class="font-semibold text-emerald-800">Operating Knowledge</div>
+                      <div class="text-ink-600">elicited priors &middot; lifecycle-managed</div>
+                    </div>
+                    <div class="rounded bg-white/70 ring-1 ring-emerald-500/30 p-1.5">
+                      <div class="font-semibold text-emerald-800">Learned Judgment</div>
+                      <div class="text-ink-600">compiled operating policy</div>
+                    </div>
                   </div>
                   <!-- Bidirectional arrows on left edge -->
                   <svg class="absolute inset-y-0 -left-3 w-3" viewBox="0 0 12 400" preserveAspectRatio="none" fill="none">
@@ -189,6 +198,13 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
                   </div>
                 </div>
 
+              </div>
+
+              <!-- Decision Trace ledger lane: audit row per emission, every tier writes one -->
+              <div class="mt-3 rounded-xl bg-emerald-500/[0.10] ring-1 ring-emerald-500/45 p-2">
+                <div class="text-[11px] text-emerald-800 text-center">
+                  DECISION TRACE LEDGER &middot; every L1&ndash;L4 emission writes one row &middot; hash-chained &middot; regulator-admissible
+                </div>
               </div>
 
               <!-- Substrate bar (outside the 4-col grid) -->
@@ -304,7 +320,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
         <p class="mt-4 text-center text-ink-800 max-w-2xl mx-auto">
           Four decision tiers cascade context, targets, and guardrails downward while feeding escalation and feedback upward.
           From strategic network design through tactical planning, operational coordination, and sub-second
-          execution, every layer is connected by a unified data model, experiential knowledge layer, and integration fabric.
+          execution, every layer is connected by a unified data model, the Learning Loop substrates, and an integration fabric.
         </p>
 
         <div class="mx-auto mt-12 max-w-4xl">
@@ -379,7 +395,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
               </div>
             </div>
 
-            <!-- RIGHT rail span wrapper: Context Engine top → Experiential Knowledge bottom -->
+            <!-- RIGHT rail span wrapper: Context Engine top → Learning Loop bottom -->
             <div class="relative space-y-2">
 
               <!-- RIGHT sidebar: boxes | 5px | arrow | 5px | text (spans CE → EK via top:0/bottom:0) -->
@@ -604,19 +620,51 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
               <!-- /LEFT rail span wrapper: ends at bottom of L1 Execution -->
               </div>
 
-              <!-- EXPERIENTIAL KNOWLEDGE LAYER (inside RIGHT rail span, outside LEFT rail span) -->
+              <!-- Decision Trace ledger lane: audit row per emission, every L1-L4 tier writes one -->
+              <div class="rounded-xl bg-emerald-500/[0.10] p-2 ring-1 ring-emerald-500/45">
+                <div class="text-center">
+                  <div class="text-[11px] font-semibold uppercase tracking-wider text-emerald-800">
+                    Decision Trace Ledger
+                  </div>
+                </div>
+                <div class="mt-1 text-center text-[10px] text-ink-800">
+                  Every L1&ndash;L4 emission writes one row &middot; hash-chained &middot; regulator-admissible &middot; the audit substrate the Learning Loop consumes
+                </div>
+              </div>
+
+              <!-- LEARNING LOOP LAYER: three substrates, one loop (replaces the prior EK monolith) -->
               <div class="rounded-xl bg-accent-500/[0.14] p-3 ring-1 ring-accent-500/50">
                 <div class="text-center">
-                  <div class="text-xs font-semibold uppercase tracking-wider text-accent-700">Experiential Knowledge</div>
+                  <div class="text-xs font-semibold uppercase tracking-wider text-accent-700">Learning Loop</div>
                 </div>
                 <div class="mt-2 flex items-center justify-center gap-1.5">
                   <svg class="h-3 w-3 text-accent-700/80" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2l2.4 6.4 6.6.4-5.1 4.3 1.6 6.5L12 16.3 6.5 19.6l1.6-6.5L3 8.8l6.6-.4L12 2z"/></svg>
                   <div class="flex items-baseline gap-3 text-xs font-bold text-ink-900">
-                    <span>Genuine vs Compensating Classification</span>
+                    <span>Three substrates &middot; one continuous loop</span>
                   </div>
                 </div>
-                <div class="mt-1 text-center text-[9px] text-ink-800">
-                  Override capture &middot; Pattern detection &middot; Agent training integration
+                <div class="mt-3 grid gap-2 sm:grid-cols-3">
+                  <div class="rounded-lg bg-white/80 p-2 ring-1 ring-accent-500/30">
+                    <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-700">Decision Trace</div>
+                    <div class="mt-1 text-[9px] text-ink-700"><span class="font-medium text-ink-800">Produced by:</span> every agent emission (hash-chained ledger row).</div>
+                    <div class="mt-1 text-[9px] text-ink-700"><span class="font-medium text-ink-800">Consumed by:</span> Inspect surface, Learning Digest, override classifier.</div>
+                  </div>
+                  <div class="rounded-lg bg-white/80 p-2 ring-1 ring-accent-500/30">
+                    <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-700">Operating Knowledge</div>
+                    <div class="mt-1 text-[9px] text-ink-700"><span class="font-medium text-ink-800">Produced by:</span> Interview Skill, override classifier, curator workflow (two-person rule).</div>
+                    <div class="mt-1 text-[9px] text-ink-700"><span class="font-medium text-ink-800">Consumed by:</span> agent state augmentation, reward shaping, simulation modifiers.</div>
+                  </div>
+                  <div class="rounded-lg bg-white/80 p-2 ring-1 ring-accent-500/30">
+                    <div class="text-[10px] font-semibold uppercase tracking-wider text-accent-700">Learned Judgment</div>
+                    <div class="mt-1 text-[9px] text-ink-700"><span class="font-medium text-ink-800">Produced by:</span> RL on the digital twin, conformal recalibration, causal posterior updates.</div>
+                    <div class="mt-1 text-[9px] text-ink-700"><span class="font-medium text-ink-800">Consumed by:</span> every agent's forward pass; the AIIO mode-assignment formula.</div>
+                  </div>
+                </div>
+                <div class="mt-3 rounded-lg bg-accent-500/[0.10] p-2 ring-1 ring-accent-500/40">
+                  <div class="flex items-baseline justify-center gap-2 text-[10px]">
+                    <span class="font-semibold uppercase tracking-wider text-accent-700">Learning Digest</span>
+                    <span class="text-ink-700">period rollup that aggregates the three substrates into a periodic narrative; surfaces on the Decision Stream as KNOWLEDGE_CAPTURE.</span>
+                  </div>
                 </div>
                 <div class="mt-2 flex flex-wrap justify-center gap-x-3 gap-y-1 text-[8px]">
                   <span class="rounded-full bg-accent-500/20 px-2 py-0.5 text-accent-700 ring-1 ring-accent-500/50">State Augmentation</span>
@@ -626,7 +674,7 @@ import HowItWorks from '../components/sections/HowItWorks.astro';
                 </div>
               </div>
 
-              <!-- RISK ENGINE LAYER (cross-tier, continuous; sibling of Experiential Knowledge) -->
+              <!-- RISK ENGINE LAYER (cross-tier, continuous; sibling of the Learning Loop) -->
               <div class="rounded-xl bg-rose-500/[0.10] p-3 ring-1 ring-rose-500/45">
                 <div class="text-center">
                   <div class="text-xs font-semibold uppercase tracking-wider text-rose-700">Risk Engine</div>

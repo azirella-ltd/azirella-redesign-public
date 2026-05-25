@@ -225,9 +225,9 @@ Strip away the marketing layer of any modern operations AI and you find the same
   <rect x="383" y="396" width="259" height="36" rx="6" fill="#f8fafc" stroke="#22c55e" stroke-width="0.5"/>
   <text x="512" y="413" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Weighted to each tenant's strategy , </text>
   <text x="512" y="425" text-anchor="middle" fill="#334155" font-size="11">not a global, hard-coded objective.</text>
-  <!-- Experiential Knowledge banner (below the 2x2, no overlap) -->
+  <!-- Learned Judgment banner (below the 2x2, no overlap) -->
   <rect x="40" y="458" width="620" height="32" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
-  <text x="350" y="478" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Across millions of episodes, synthetic and real, a value function V(s) is learned. <tspan fill="#6d28d9" font-style="italic">We call it Experiential Knowledge.</tspan></text>
+  <text x="350" y="478" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Across millions of episodes, synthetic and real, a value function V(s) is learned. <tspan fill="#6d28d9" font-style="italic">We call it Learned Judgment.</tspan></text>
   <!-- Reference banner -->
   <rect x="40" y="498" width="620" height="32" rx="8" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
   <text x="350" y="514" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Value iteration: the canonical algorithm for solving this object.</text>
@@ -245,7 +245,7 @@ The Autonomy platform is built, at substrate level, as the same kind of object, 
 - **Transitions** are simulated by a digital twin, with honest uncertainty bands wrapped around every forecast instead of false single-point precision.
 - **Reward** is the Balanced Scorecard, service, cost, working capital, sustainability, resilience, weighted to each tenant's strategy.
 
-What emerges across millions of episodes, synthetic and real, is a value function we call **Experiential Knowledge**: the platform's accumulated, structured record of having lived through the supply chain it is asked to run.
+What emerges across millions of episodes, synthetic and real, is a value function we call **Learned Judgment**: the platform's accumulated, structured record of having lived through the supply chain it is asked to run.
 
 This is the deeper claim CMR is making, restated formally: *experience is not a soft asset.* It is a mathematical object. Once you treat it that way, you can store it, version it, retrain on it, and, critically, you can extract it from a human and write it into the same store.
 
@@ -344,7 +344,7 @@ CMR's framing is not just rhetoric. The Bureau of Labor Statistics projects 26,4
 
 The optimistic version of the future is not that AI replaces those planners. It is that the math of value iteration finally gives us a way to *keep* them, not as a Slack channel of war stories, but as an operating prior, weighted into every decision the platform makes, indistinguishable in effect from their continued presence on the team.
 
-That is what Experiential Knowledge means inside Autonomy. It is the formal claim that experience is something you can hold onto.
+That is what Learned Judgment means inside Autonomy. It is the formal claim that experience is something you can hold onto.
 
 If your best planner is retiring this year, the question is not whether you can afford to capture her judgment. It is whether you can afford the eighteen months after, when the system she trained, by overriding it, by complaining about it, by occasionally being right about Dallas in August, is the one running without her.
 
