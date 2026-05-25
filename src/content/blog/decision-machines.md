@@ -11,9 +11,21 @@ tags: ['strategy', 'architecture']
 draft: false
 ---
 
-## The framework that has held for eighteen years
+Ajay Agrawal, Joshua Gans, and Avi Goldfarb published *Prediction Machines* in 2018. The thesis was elegant: AI makes prediction cheap, and complements to prediction — data, judgment, action — become valuable as a result. Their AI Canvas decomposes any task into seven slots: Prediction, Judgment, Action, Outcome (the top row), and Input, Training, Feedback (the bottom row). **In their framing, AI sits only in the Prediction slot.** Humans (and deterministic systems) do everything else.
 
-Ajay Agrawal, Joshua Gans, and Avi Goldfarb published *Prediction Machines* in 2018. The thesis was elegant: AI makes prediction cheap, and complements to prediction — data, judgment, action — become valuable as a result. Their AI Canvas decomposes any task into six slots: Prediction, Judgment, Action, Outcome, Input, Training, Feedback. AI sits in the Prediction slot. Humans (and deterministic systems) do everything else.
+Autonomy provides full-scope coverage of the canvas. Each slot has a substrate behind it, by design.
+
+| AI Canvas slot | Autonomy substrate |
+|---|---|
+| **Prediction** | NN forecasting agents (Forecast Baseline, Demand Sensing) wrapped in a conformal layer that emits P10 / P50 / P90 intervals on every emission. |
+| **Judgment** | Balanced Scorecard weights, governance pipeline thresholds, the Automate envelope per decision class, plus elicited Operating Knowledge priors captured from experienced planners. |
+| **Action** | A trained decision policy (NN or solver) emits an action; AIIO mode assignment routes it to Automate, Inform, or Inspect; the action writes canonical state and emits a Decision Trace row. |
+| **Outcome** | The Decision Trace ledger captures Prompt, Decision, Expected, Likelihood per emission; the realised outcome lands when measured; the BSC reward function scores it. |
+| **Input** | Canonical state via the AWS Supply Chain Data Model; the Context Engine routes external signals to the right tier; observation hooks read state on every cycle. |
+| **Training** | RL on the digital twin against a Balanced Scorecard reward, daily and weekly retraining cadences, conformal recalibration, causal posterior updates on override-effectiveness. |
+| **Feedback** | The Operating Knowledge interview pipeline elicits tacit assertions from planners; the override classifier routes overrides as training labels; the causal layer scores each override against the agent's own recommendation. |
+
+That is what makes a decision machine cheap to operate. The complements Agrawal, Gans, and Goldfarb correctly identified as the bottleneck on cheap prediction become part of the substrate when the goal is cheap decisions.
 
 In 2022 they published *Power and Prediction*, extending the framework to system-level redesign. In November 2024 they returned to HBR with [a piece titled "Generative AI Is Still Just a Prediction Machine."](https://hbr.org/2024/11/generative-ai-is-still-just-a-prediction-machine) The word *still* is doing a lot of work. Their position is that even genAI's writing, drawing, coding, and summarising are reframed prediction tasks. Judgment stays with humans. Action stays with humans (or deterministic systems). Their boundary has not moved.
 
