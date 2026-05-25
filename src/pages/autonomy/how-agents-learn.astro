@@ -188,6 +188,125 @@ import CTA from '../../components/sections/CTA.astro';
     </div>
   </section>
 
+  <!-- The cognitive cycle: OODA, ORPA, Autonomy -->
+  <section class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The cognitive cycle</p>
+        <h2 class="text-3xl font-semibold text-ink-900">OODA, ORPA, and where Autonomy puts learning</h2>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          A human operator running a facility moves through a loop on every consequential
+          decision: observe the state, orient against context, decide, act, and start again.
+          Boyd named this OODA. XMPro's MAGS architecture reformulates it for industrial AI
+          agents as ORPA, Observe, Reflect, Plan, Act. The cycles are nearly the
+          same: ORPA splits Boyd's Orient into a distinct Reflect step because in an agent
+          architecture the sense-making computation deserves its own slot.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy's agents follow the same cognitive shape. Each agent observes canonical
+          state, evaluates that state against its trained policy and the
+          <a href="/autonomy/conformal-prediction" class="text-primary-700 hover:text-primary-600">conformal</a>
+          calibration layer, plans an action within its envelope, and acts. The cycle is
+          structurally identical to ORPA. The difference is not the shape of the cycle.
+          It is where the <em>learning</em> happens.
+        </p>
+
+        <div class="mt-6 overflow-x-auto">
+          <table class="min-w-full divide-y divide-gray-200 text-sm">
+            <thead class="bg-surface-50">
+              <tr>
+                <th class="px-3 py-2 text-left font-semibold text-ink-900">Step</th>
+                <th class="px-3 py-2 text-left font-semibold text-ink-900">OODA (Boyd)</th>
+                <th class="px-3 py-2 text-left font-semibold text-ink-900">ORPA (XMPro / MAGS)</th>
+                <th class="px-3 py-2 text-left font-semibold text-ink-900">Autonomy</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 bg-white">
+              <tr>
+                <td class="px-3 py-2 font-semibold text-emerald-700">Observe</td>
+                <td class="px-3 py-2 text-ink-700">Sensors, environment</td>
+                <td class="px-3 py-2 text-ink-700">DataStream inputs (engineering signals, calculations)</td>
+                <td class="px-3 py-2 text-ink-700">Canonical state read by the agent's observation hooks</td>
+              </tr>
+              <tr>
+                <td class="px-3 py-2 font-semibold text-emerald-700">Orient / Reflect</td>
+                <td class="px-3 py-2 text-ink-700">Update internal model</td>
+                <td class="px-3 py-2 text-ink-700">LLM-mediated reflection writes into the agent's memory stream</td>
+                <td class="px-3 py-2 text-ink-700">Trained policy forward pass + conformal interval lookup</td>
+              </tr>
+              <tr>
+                <td class="px-3 py-2 font-semibold text-emerald-700">Plan / Decide</td>
+                <td class="px-3 py-2 text-ink-700">Decide</td>
+                <td class="px-3 py-2 text-ink-700">Plan generated via LLM advice within parametric guardrails</td>
+                <td class="px-3 py-2 text-ink-700">Action selected from the trained policy</td>
+              </tr>
+              <tr>
+                <td class="px-3 py-2 font-semibold text-emerald-700">Act</td>
+                <td class="px-3 py-2 text-ink-700">Act</td>
+                <td class="px-3 py-2 text-ink-700">Configured Action Agents write to the physical system</td>
+                <td class="px-3 py-2 text-ink-700">Decision Trace row emitted, canonical state written</td>
+              </tr>
+              <tr class="bg-surface-50">
+                <td class="px-3 py-2 font-semibold text-primary-700">Learn</td>
+                <td class="px-3 py-2 text-ink-700">Embedded inside Orient</td>
+                <td class="px-3 py-2 text-ink-700">Embedded inside Reflect (LLM memory-stream loop)</td>
+                <td class="px-3 py-2 font-medium text-ink-900">Out of the loop. Parametric RL retraining + conformal recalibration + causal posterior updates + LLM-augmented hypothesis pipeline, each on its own cadence.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">The cycles are nearly identical. The learning placement is not.</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          OODA and ORPA both bake learning into the inner loop. Boyd's Orient step is where
+          the observer's model gets updated; ORPA's Reflect step writes reflections into a
+          memory stream that next-cycle reads. Each cycle does decision-making and learning
+          in the same breath.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy lifts learning out of the cycle deliberately. The cognitive loop stays
+          bounded, fast, and deterministic against the trained policy. Learning happens in a
+          separate substrate: <a href="/autonomy/ai-agents" class="text-primary-700 hover:text-primary-600">RL</a>
+          retraining runs on cadence against realised outcomes; conformal intervals
+          recalibrate whenever measured coverage drifts; the
+          <a href="/autonomy/causal-ai" class="text-primary-700 hover:text-primary-600">causal</a>
+          layer updates override-effectiveness estimands as overrides accumulate; the LLM
+          proposes hypothesis-axis CANDIDATEs that route to a human curator. None of those
+          updates compete for the decision's compute budget; all of them are calibrated and
+          outcome-supervised.
+        </p>
+
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">
+            In-loop learning competes for compute with the decision itself and bakes the
+            update into whatever the model's reasoning happened to be in that moment.
+            Out-of-loop learning gets the cross-event time and aggregation it needs to be
+            calibrated.
+          </p>
+        </blockquote>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">AIIO sits around the cycle, not inside it</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          <a href="/aiio" class="text-primary-700 hover:text-primary-600">AIIO</a>, Autonomy's
+          operating model, is not a replacement for OODA or ORPA. The agent still runs its
+          own cognitive cycle on every decision. AIIO is the contract that governs the
+          <em>interaction</em> between the substrate and the operator: when the substrate
+          brings a human in (Inform), when a human can pull on the substrate (Inspect), and
+          when a human supersedes (Override). The agent's cycle is its private business;
+          AIIO is what the operator sees and acts on. The same AIIO contract also governs
+          the learning loop: parametric updates Automate when calibrated, Inform when they
+          cross meaningful thresholds, and LLM-proposed CANDIDATEs always Inspect until the
+          confidence head is calibrated.
+        </p>
+      </div>
+    </div>
+  </section>
+
   <!-- Three-Stage Lifecycle Diagram -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
@@ -483,11 +602,15 @@ import CTA from '../../components/sections/CTA.astro';
 
         <p class="text-base text-ink-700 leading-relaxed">
           The
-          <a href="/autonomy/experiential-knowledge" class="text-primary-700 hover:text-primary-600">Experiential Knowledge</a>
+          <a href="/autonomy/experiential-knowledge" class="text-primary-700 hover:text-primary-600">Operating Knowledge</a>
           layer captures the behavioural patterns that emerge from this calibration: how your
           planners interpret exceptions, which supplier signals matter, which override patterns
           consistently improve outcomes. That layer is what makes the agents specific to your
-          operation, not just generically good at supply chain.
+          operation, not just generically good at supply chain. Together with the
+          per-decision audit (Decision Trace) and the substrate's compiled operating policy
+          (Learned Judgment), Operating Knowledge is one of three buckets that the
+          <a href="/papers/how-agents-learn" class="text-primary-700 hover:text-primary-600">How Agents Learn whitepaper</a>
+          walks through end to end.
         </p>
 
         <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
@@ -699,6 +822,15 @@ import CTA from '../../components/sections/CTA.astro';
           planners' decade of override patterns shaping their execution agents. The platform is the same;
           the trained-on-your-business specificity is not.
         </p>
+
+        <div class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-sm font-semibold uppercase tracking-wider text-primary-700">Deeper read</p>
+          <p class="mt-2 text-base text-ink-700">
+            The full architecture, the OODA / ORPA / Autonomy comparison in depth, the role of
+            the LLM in the learning loop, and the per-period Learning Digest are all covered in
+            the <a href="/papers/how-agents-learn" class="text-primary-700 hover:text-primary-600 font-semibold">How Agents Learn whitepaper</a>.
+          </p>
+        </div>
 
         <div class="mt-8 space-y-3">
           <div class="flex items-center gap-3">

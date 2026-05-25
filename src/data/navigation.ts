@@ -59,10 +59,11 @@ export const mainNav: NavItem[] = [
       { label: 'Overview', href: '/technology' },
       { label: 'Integration', href: '/autonomy/integration' },
       { label: 'How Agents Learn', href: '/autonomy/how-agents-learn' },
+      { label: 'How Agents Learn (whitepaper)', href: '/papers/how-agents-learn' },
       { label: 'Decision Architecture', href: '/autonomy/decision-architecture' },
       { label: 'Agent Negotiation', href: '/autonomy/agent-negotiation' },
       { label: 'Digital Twin', href: '/autonomy/digital-twin' },
-      { label: 'Experiential Knowledge', href: '/autonomy/experiential-knowledge' },
+      { label: 'Operating Knowledge', href: '/autonomy/experiential-knowledge' },
     ],
   },
   {

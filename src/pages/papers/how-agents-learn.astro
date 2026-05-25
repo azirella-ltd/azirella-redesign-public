@@ -1,0 +1,866 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+
+const sections = [
+  { id: 'economic-frame', title: 'The economic frame: from prediction machines to decision machines' },
+  { id: 'three-buckets', title: 'Three buckets: Decision Trace, Operating Knowledge, Learned Judgment' },
+  { id: 'cognitive-cycle', title: 'The cognitive cycle: OODA, ORPA, and where Autonomy puts learning' },
+  { id: 'training-tracks', title: 'Two training tracks: execution agents and tier agents' },
+  { id: 'calibrated-learning', title: 'Calibrated learning: RL, conformal, causal' },
+  { id: 'llm-in-learning', title: 'The LLM in the learning loop: propose, never commit' },
+  { id: 'learning-digest', title: 'The Learning Digest: what we learned this period' },
+  { id: 'compounding', title: 'Compounding judgment and the economic frame revisited' },
+  { id: 'references', title: 'References' },
+];
+---
+
+<PageLayout
+  title="How Agents Learn — a whitepaper"
+  description="A deep architectural read on how Autonomy's agents learn. Decision Trace, Operating Knowledge, Learned Judgment. The OODA / ORPA / Autonomy cognitive-cycle comparison. The calibrated learning substrate. The LLM's bounded role on the learning axis."
+>
+  <!-- Hero + TOC -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
+      <div class="mx-auto max-w-3xl">
+        <a href="/autonomy/how-agents-learn" class="text-sm font-medium text-primary-700 hover:text-primary-600">&larr; Back to How Agents Learn</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Whitepaper</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">How Agents Learn</h1>
+        <p class="mt-3 text-sm text-ink-500">Azirella Ltd. &middot; May 2026 &middot; Trevor Miles, Founder &amp; CEO</p>
+        <p class="mt-6 text-lg text-ink-700">
+          A deep architectural read on how Autonomy's agents learn. The companion to the
+          <a href="/autonomy/how-agents-learn" class="text-primary-700 hover:text-primary-600">marketing overview</a>,
+          intended for engineers, architects, and the buyers who need to know what the
+          substrate is doing before they sign for autonomous decisions in their supply chain.
+        </p>
+        <p class="mt-4 text-lg text-ink-700">
+          The thesis: industrial AI does not need agents that reason like ChatGPT. It needs
+          agents that decide like operators, learn like trained policies, and audit like
+          aviation. Most of the substantive design choices in Autonomy follow from that
+          framing. This whitepaper walks the design.
+        </p>
+      </div>
+
+      <div class="mx-auto mt-10 max-w-3xl rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
+        <p class="text-sm font-semibold uppercase tracking-wider text-ink-900">Contents</p>
+        <ol class="mt-3 grid gap-2 sm:grid-cols-2 text-sm text-ink-700">
+          {sections.map((s, i) => (
+            <li>
+              <a href={`#${s.id}`} class="hover:text-primary-700">
+                <span class="font-medium text-ink-500">{String(i + 1).padStart(2, '0')}.</span>
+                {' '}{s.title}
+              </a>
+            </li>
+          ))}
+        </ol>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. Economic frame -->
+  <section id="economic-frame" class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 1</p>
+        <h2 class="text-3xl font-semibold text-ink-900">The economic frame: from prediction machines to decision machines</h2>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Ajay Agrawal, Joshua Gans, and Avi Goldfarb framed the economics of the last decade
+          of AI cleanly: AI makes <em>prediction</em> cheap. Their AI Canvas decomposes any
+          task into Prediction, Judgment, Action, Outcome (top row) and Input, Training,
+          Feedback (bottom row). The economic argument is that cheap prediction increases the
+          value of its complements, data, judgment, and the action that turns a prediction
+          into a decision.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The framing has held into 2024. Their HBR piece "Generative AI Is Still Just a
+          Prediction Machine" doubled down: even generative AI's writing, drawing, coding,
+          and summarising are reframed prediction tasks. The judgment and action stay with
+          humans. The 2022 book <em>Power and Prediction</em> extended the original argument
+          to systemic transformation, but kept the same boundary: AI predicts; humans decide.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy starts where Agrawal stops. In industrial supply chains, the substrate now
+          makes <strong class="text-ink-900">decisions</strong> cheap, not just predictions.
+          A calibrated, traceable, inspectable, certifiable decision is no longer a high-cost
+          artefact requiring scarce human judgment for every emission. It is something the
+          substrate can produce at the cadence the operation demands, with the audit surface
+          the regulator, the auditor, and the insurer require. Cheap decisions become valuable
+          when the complements to decisions become valuable: the verifiable ledger (Decision
+          Trace), the elicited heuristics that shape them (Operating Knowledge), and the
+          compounding policy that learns from running them (Learned Judgment).
+        </p>
+
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">
+            Cheap prediction made data the moat. Cheap decisions make the audit trail of
+            those decisions, and the policy compiled from them, the moat. Neither can be
+            bought; both compound only through operation.
+          </p>
+        </blockquote>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The architectural consequence is what the rest of this whitepaper covers. Building a
+          decision machine for industrial operations requires a different substrate than
+          wrapping an LLM in a governance harness. It requires a trained policy that runs
+          inside a calibrated uncertainty layer, a causal layer that estimates the
+          counterfactuals you cannot run live, an elicitation substrate for the heuristics
+          experienced operators carry, and a per-period rollup that makes the substrate's
+          learning legible.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. Three buckets -->
+  <section id="three-buckets" class="section-padding bg-surface-50">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 2</p>
+        <h2 class="text-3xl font-semibold text-ink-900">Three buckets: Decision Trace, Operating Knowledge, Learned Judgment</h2>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy's learning loop has three distinct sources of information, named for the
+          verb that produces each. Conflating them produces the kind of woolly framing where
+          a single artefact, "experiential knowledge" or "operational memory" or
+          "tacit knowledge", is asked to do work that needs three different mechanisms. The
+          substrate keeps them separate.
+        </p>
+
+        <div class="mt-6 overflow-x-auto">
+          <table class="min-w-full divide-y divide-gray-200 text-sm">
+            <thead class="bg-white">
+              <tr>
+                <th class="px-4 py-3 text-left font-semibold text-ink-900">Bucket</th>
+                <th class="px-4 py-3 text-left font-semibold text-ink-900">Verb</th>
+                <th class="px-4 py-3 text-left font-semibold text-ink-900">Term</th>
+                <th class="px-4 py-3 text-left font-semibold text-ink-900">What it is</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 bg-white">
+              <tr>
+                <td class="px-4 py-3 font-semibold text-emerald-700">A</td>
+                <td class="px-4 py-3 text-ink-700">run</td>
+                <td class="px-4 py-3 font-semibold text-ink-900">Decision Trace</td>
+                <td class="px-4 py-3 text-ink-700">Per-decision audit row. Substrate emits one for every decision: Prompt, Decision, Expected outcome, Likelihood, with provenance and a hash-chain link to its predecessor.</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-semibold text-emerald-700">B</td>
+                <td class="px-4 py-3 text-ink-700">elicit</td>
+                <td class="px-4 py-3 font-semibold text-ink-900">Operating Knowledge</td>
+                <td class="px-4 py-3 text-ink-700">Elicited tacit assertions from human experts. Captured via LLM-driven structured interview, planner override, or direct rule entry. Typed records with provenance, confidence, lifecycle, and curator workflow.</td>
+              </tr>
+              <tr class="bg-surface-50">
+                <td class="px-4 py-3 font-semibold text-primary-700">A + B → C</td>
+                <td class="px-4 py-3 text-ink-700">learn</td>
+                <td class="px-4 py-3 font-semibold text-ink-900">Learned Judgment</td>
+                <td class="px-4 py-3 text-ink-700">The substrate's compiled operating policy. Trained model weights, calibrated conformal intervals, causal estimands, active priors. What the substrate now knows from running and listening.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Why three, not one</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Decision Trace and Operating Knowledge are <em>evidence</em>; they accumulate.
+          Learned Judgment is the <em>policy</em> the substrate compiles from that evidence
+          via calibrated mechanisms (RL retraining, conformal recalibration, causal posterior
+          updates, curator-approved prior activation). The mechanism makes the difference
+          observable. When a customer asks "where does the substrate's intelligence come
+          from?" the honest answer has three components, each with its own provenance and
+          its own commit boundary.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The terminology is deliberate. "Decision Trace" is industry-emerging vocabulary;
+          aviation, pharma, and nuclear all use "trace" as the noun for an immutable
+          per-event record. "Operating Knowledge" shifts the adjective from describing the
+          person (planner, operator, expert) to describing the knowledge itself, which
+          generalises across SCP, TMS, and DP planes without down-ranking the source or
+          over-claiming status. "Learned Judgment" is mechanism-coded: it names how the
+          policy got compiled (learned from evidence) rather than rhetorically claiming the
+          substrate has earned it.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">The hash-chained ledger</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Decision Trace rows carry a per-tenant hash-chain link: each row's hash is computed
+          over the previous row's hash plus the current row's canonical content. The chain
+          is verifiable end-to-end: a manual recompute from the first row to the last
+          reproduces every stored hash, or fails on a single tampered row. This is the
+          property that turns the audit substrate into something a certification body can
+          certify and a parametric insurer can underwrite. Customers do not have to trust
+          Autonomy's word; they have a ledger their auditor can verify with public
+          cryptography.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. The cognitive cycle: OODA, ORPA, Autonomy -->
+  <section id="cognitive-cycle" class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 3</p>
+        <h2 class="text-3xl font-semibold text-ink-900">The cognitive cycle: OODA, ORPA, and where Autonomy puts learning</h2>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Industrial operators run a cognitive cycle on every consequential decision. John
+          Boyd named it OODA: Observe, Orient, Decide, Act. The cycle is the canonical
+          decomposition of operator cognition in aviation, defence, control rooms, and
+          industrial operations. Boyd's central insight was that Orient is the most important
+          step, because that is where the observer's internal model gets updated by the
+          observation. OODA is not just situational assessment; it is the loop where learning
+          and decision-making happen together.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">ORPA: Boyd's cycle, reformulated for agents</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          XMPro's MAGS architecture reformulates OODA for industrial AI agents as ORPA:
+          Observe, Reflect, Plan, Act. The reformulation splits Boyd's Orient step into a
+          dedicated Reflect slot because in an agent architecture the sense-making
+          computation deserves its own structural location. XMPro's Reflect step draws on
+          Park et al.'s 2023 Stanford paper, <em>Generative Agents: Interactive Simulacra of
+          Human Behavior</em>, where the agent's memory stream stores observations and
+          reflections, and reflections write back into the stream for next-cycle retrieval.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The two cycles are almost the same, but the architectural intent differs subtly.
+          ORPA isolates Reflect so that an LLM can be slotted in as the reflection engine,
+          producing both the next decision and an in-loop learning update. The memory stream
+          is what makes the agent feel like it has continuity: next cycle reads back what
+          last cycle wrote. The agent learns by reflecting.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Autonomy: the cycle stays, the learning leaves</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy's agents follow a structurally similar cycle. Each agent observes
+          canonical state, evaluates that state against its trained policy and the conformal
+          calibration layer, plans an action within its envelope, and acts. The cycle is
+          tight and fast: a TRM forward pass takes milliseconds, the policy and the
+          calibration are pre-trained and loaded, the action emits a Decision Trace row and
+          writes canonical state. The cognitive cycle is structurally identical to ORPA.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The architectural distinction is where the <em>learning</em> lives. OODA and ORPA
+          both bake learning into the inner loop: Boyd's Orient updates the model; ORPA's
+          Reflect writes to the memory stream. Each cycle does decision-making and learning
+          in the same breath. Autonomy deliberately lifts learning out of the cycle.
+        </p>
+
+        <div class="mt-6 overflow-x-auto">
+          <table class="min-w-full divide-y divide-gray-200 text-sm">
+            <thead class="bg-surface-50">
+              <tr>
+                <th class="px-3 py-2 text-left font-semibold text-ink-900">Step</th>
+                <th class="px-3 py-2 text-left font-semibold text-ink-900">OODA (Boyd)</th>
+                <th class="px-3 py-2 text-left font-semibold text-ink-900">ORPA (XMPro / MAGS)</th>
+                <th class="px-3 py-2 text-left font-semibold text-ink-900">Autonomy</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 bg-white">
+              <tr>
+                <td class="px-3 py-2 font-semibold text-emerald-700">Observe</td>
+                <td class="px-3 py-2 text-ink-700">Sensors, environment</td>
+                <td class="px-3 py-2 text-ink-700">DataStream inputs</td>
+                <td class="px-3 py-2 text-ink-700">Canonical state read; observation hooks</td>
+              </tr>
+              <tr>
+                <td class="px-3 py-2 font-semibold text-emerald-700">Orient / Reflect</td>
+                <td class="px-3 py-2 text-ink-700">Update internal model</td>
+                <td class="px-3 py-2 text-ink-700">LLM reflection writes into memory stream</td>
+                <td class="px-3 py-2 text-ink-700">Trained policy forward pass + conformal interval lookup</td>
+              </tr>
+              <tr>
+                <td class="px-3 py-2 font-semibold text-emerald-700">Plan / Decide</td>
+                <td class="px-3 py-2 text-ink-700">Decide</td>
+                <td class="px-3 py-2 text-ink-700">Plan via LLM advice within parametric guardrails</td>
+                <td class="px-3 py-2 text-ink-700">Action selected from trained policy</td>
+              </tr>
+              <tr>
+                <td class="px-3 py-2 font-semibold text-emerald-700">Act</td>
+                <td class="px-3 py-2 text-ink-700">Act</td>
+                <td class="px-3 py-2 text-ink-700">Configured Action Agents</td>
+                <td class="px-3 py-2 text-ink-700">Decision Trace row emitted; canonical state written</td>
+              </tr>
+              <tr class="bg-surface-50">
+                <td class="px-3 py-2 font-semibold text-primary-700">Learn</td>
+                <td class="px-3 py-2 text-ink-700">Embedded inside Orient</td>
+                <td class="px-3 py-2 text-ink-700">Embedded inside Reflect (LLM memory-stream loop)</td>
+                <td class="px-3 py-2 font-medium text-ink-900">Out of the loop. Parametric RL retraining + conformal recalibration + causal posterior updates + LLM-augmented hypothesis pipeline.</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Why out-of-loop learning</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          In-loop learning has two costs. First, the learning step competes for the decision's
+          compute and time budget. An LLM reflecting on the memory stream during a control
+          loop is doing language-model inference where engineered policy evaluation would do.
+          Second, the learning gets baked into whatever the model's reasoning happened to be
+          in that single moment, with no cross-event aggregation, no calibration against
+          realised outcomes, and no audit boundary between situations where the model was
+          right and situations where it merely sounded right.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Out-of-loop learning gets the cross-event time and aggregation it needs to be
+          calibrated. The RL trainer sees thousands of trajectories before updating policy
+          weights. The conformal recalibration layer sees enough realised outcomes to
+          compute coverage drift before adjusting intervals. The causal layer accumulates
+          paired counterfactuals before updating estimands. None of these run during the
+          decision; all of them run on their own cadence, supervised by the realised outcome
+          rather than by the model's confidence in itself.
+        </p>
+
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">
+            In-loop learning competes for compute with the decision itself and bakes the
+            update into whatever the model's reasoning happened to be in that moment.
+            Out-of-loop learning gets the cross-event time and aggregation it needs to be
+            calibrated.
+          </p>
+        </blockquote>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">AIIO sits around the cycle, not inside it</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy's operating model, AIIO (Automate, Inform, Inspect, Override), is not a
+          replacement for OODA or ORPA. The agent still runs its own cognitive cycle on
+          every decision. AIIO is the contract that governs the <em>interaction</em>
+          between the substrate and the operator: when the substrate brings a human in
+          (Inform), when a human can pull on the substrate to ask why (Inspect), and when a
+          human supersedes (Override). The agent's cycle is its private business; AIIO is
+          what the operator sees and acts on.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The same AIIO contract also governs the learning loop. Parametric learning events
+          (RL retraining, conformal recalibration, causal estimand updates) flow into the
+          same Decision Stream surface that operational decisions use, with the same row
+          template and the same Inspect contract. Most parametric updates Automate; high-
+          magnitude shifts Inform; LLM-proposed CANDIDATEs always Inspect until the
+          confidence head is calibrated. One governance model covers both decision events
+          and learning events.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Two training tracks -->
+  <section id="training-tracks" class="section-padding bg-surface-50">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 4</p>
+        <h2 class="text-3xl font-semibold text-ink-900">Two training tracks: execution agents and tier agents</h2>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy uses two distinct families of agents, and they are trained differently
+          because the work they do is different. Conflating them undersells what each track
+          is actually doing.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Execution agents: pre-trained on a generic corpus</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The narrow per-decision execution agents, Inventory Buffer, PO Creation, ATP,
+          Forecast Baseline, Demand Sensing, Order Tracking, Rebalancing, and others, are
+          pre-trained once on a representative synthetic corpus that the platform generates
+          itself. No customer data is involved. When a customer goes live, the right
+          checkpoint is drawn from the registry and warm-started for that site.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The generic corpus gives the model its decision <em>shape</em>; the local data
+          teaches it the customer's context. From go-live, each execution agent walks a
+          three-phase curriculum at its own site: behavioural cloning against the
+          deterministic ERP-logic teacher (Phase 1, always available), supervised learning
+          on planner overrides (Phase 2, activates around 500 expert decisions), and
+          conservative offline RL on observed BSC outcomes (Phase 3, activates around 1000
+          outcome records).
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Tier agents: trained on your DAG</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The graph-based tier agents, Strategic L4 Policy Optimisation, Tactical L3
+          Domain-Model Reconciliation models, Operational L2 Node Coordinator, cannot be
+          warm-started generically. Their value is exactly that they learn the topology,
+          lead-times, capacities, and substitution behaviour of <em>your</em> network. They
+          are trained per-customer before go-live, using a discrete event simulator that
+          runs scenarios against the customer's actual supply chain DAG with deterministic
+          engines modelled on ERP logic acting as the teacher.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The teacher provides the decisions; the agent provides the policy. The agent never
+          sees the teacher's rule; it sees the rule's <em>output</em> across many scenarios
+          and learns the underlying decision shape. This is the AlphaZero pattern: an agent
+          that internalised the teacher's rule could at best reproduce the teacher. An agent
+          that learns by watching outcomes discovers interactions the rule cannot encode.
+          The teacher sets the floor; Phase-3 outcome optimisation lifts the agent above it.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Why this matters for the learning loop</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The two tracks share one substrate but differ on cadence. Execution agents retrain
+          daily; L3 tier agents retrain daily on the previous day's transactions; the
+          Operational L2 Node Coordinator updates hourly; the L4 Policy Optimisation model
+          retrains weekly on rolled-up consensus. None of these retrains run inside the
+          decision cycle. The cadence is set per-agent-type and per-tenant; a distributor
+          with high-velocity demand can pull execution-agent retraining to 6-hourly, a
+          pharma manufacturer with stable regulated planning can push S&amp;OP further out.
+          The cadence knob is part of the configuration surface that the substrate exposes
+          to operators, not a platform constant.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. Calibrated learning -->
+  <section id="calibrated-learning" class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 5</p>
+        <h2 class="text-3xl font-semibold text-ink-900">Calibrated learning: RL, conformal, causal</h2>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Out-of-loop learning is only useful if the mechanism is calibrated. An uncalibrated
+          learner produces a policy that drifts in directions the substrate cannot verify
+          against realised outcomes. Three calibrated mechanisms run on independent cadences
+          and feed Learned Judgment.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">RL on the digital twin</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The reinforcement-learning trainer plays trajectories on the digital twin against
+          the BSC reward function. Conservative offline RL keeps the trained policy close to
+          the behavioural distribution of the warm-started corpus and the deterministic
+          teacher, with explicit penalties for actions outside the visited region. The
+          training is supervised by the realised BSC outcome, not by the model's own
+          confidence. Regression guard gates every candidate checkpoint: if the new model
+          regresses on BSC utility against held-out trajectories, it is discarded; only
+          checkpoints that match or improve get promoted.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Conformal calibration</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Every prediction the substrate emits carries a calibrated P10 / P50 / P90 interval.
+          The conformal layer holds out a calibration set of realised outcomes and computes
+          the empirical coverage. When the observed coverage drifts more than a configured
+          tolerance from the promised coverage (the predictor promised 90 percent intervals;
+          realised coverage measured 78 percent), the calibration set is updated and the
+          intervals are recomputed. The upstream policy is also flagged for retraining if
+          coverage drift persists. The substrate does not Monte-Carlo plans by re-running the
+          twin under noise; uncertainty is quantified by conformal intervals at inference
+          time. This is an architectural invariant: the twin's PLAN_PRODUCTION mode raises
+          an error if any stochasticity knob is left on during plan generation.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Causal posterior updates</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Override effectiveness is the cleanest causal signal the substrate produces. When a
+          planner overrides an agent's recommendation, the substrate captures the override
+          and the realised outcome. A propensity-score matching service constructs
+          counterfactual pairs, and the Bayesian posterior over override effectiveness is
+          updated daily. The posterior is what tells the substrate whether the planner's
+          override pattern consistently improves outcomes (the override-effectiveness
+          estimand is positive and tightening), whether it is neutral (the estimand is
+          centred on zero and the credible interval is wide), or whether it consistently
+          degrades outcomes (the estimand is negative). Per-planner posteriors feed governance
+          dashboards; per-decision-class posteriors feed envelope adjustments.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          A first structural counterfactual is live in narrow scope: inventory-buffer
+          overrides in the SCP plane are replayed forward through the digital twin with the
+          agent's recommended buffer installed at the swap point, and the resulting
+          service-level / inventory trajectory is what the override is scored against.
+          Extending this to all overrides, with longitudinal causal estimators where the twin
+          is too coarse, is on the near-term roadmap and is one of Autonomy's
+          <a href="/autonomy/causal-ai" class="text-primary-700 hover:text-primary-600">four pillars</a>.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Behavioural drift detector</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          A fourth mechanism watches the output distribution of each agent for distributional
+          drift independent of accuracy. A z-score for continuous outputs, a total-variation
+          distance for categorical outputs, evaluated every two hours. Severity levels
+          (ADVISORY, RECOMMENDED, CRITICAL) drive the AIIO mode assignment: ADVISORY
+          Automates as a log entry, RECOMMENDED Informs the operator, CRITICAL Inspects and
+          triggers the guardrail escalation path. The drift detector does not retrain the
+          policy; it surfaces evidence that the calibrated mechanisms above should be
+          re-run.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">The four mechanisms compose</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The four mechanisms answer different questions. RL on the twin updates the policy
+          itself. Conformal recalibration keeps the uncertainty layer honest. Causal
+          posterior updates score the human overrides against the substrate's own
+          recommendations. Behavioural drift detection surfaces the question. Together they
+          give the substrate a calibrated learning loop where every update is supervised by a
+          realised outcome and every artefact (policy weights, calibration set, estimands,
+          drift events) is versioned, inspectable, and auditable.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. LLM in the learning loop -->
+  <section id="llm-in-learning" class="section-padding bg-surface-50">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 6</p>
+        <h2 class="text-3xl font-semibold text-ink-900">The LLM in the learning loop: propose, never commit</h2>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy's substrate-level rule on the LLM is short. The LLM is never on the
+          decision axis: GNN and TRM agents make decisions; the LLM produces text over
+          decisions agents already made. An LLM output never becomes an actionable scalar,
+          never an order quantity, never a lane assignment, never a calibrated threshold,
+          never a policy update.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          On the learning loop, the rule extends. The LLM may <em>propose</em> learning
+          updates; it may not <em>commit</em> them. Three axes of LLM contribution to
+          learning, one of which is forbidden.
+        </p>
+
+        <div class="mt-6 overflow-x-auto">
+          <table class="min-w-full divide-y divide-gray-200 text-sm">
+            <thead class="bg-white">
+              <tr>
+                <th class="px-4 py-3 text-left font-semibold text-ink-900">Axis</th>
+                <th class="px-4 py-3 text-left font-semibold text-ink-900">Role</th>
+                <th class="px-4 py-3 text-left font-semibold text-ink-900">LLM permitted?</th>
+                <th class="px-4 py-3 text-left font-semibold text-ink-900">Downstream consumer</th>
+              </tr>
+            </thead>
+            <tbody class="divide-y divide-gray-200 bg-white">
+              <tr>
+                <td class="px-4 py-3 font-semibold text-emerald-700">Narration</td>
+                <td class="px-4 py-3 text-ink-700">Synthesise what changed; characterise drift; narrate counterfactuals; write the Learning Digest</td>
+                <td class="px-4 py-3 text-emerald-700 font-semibold">Yes</td>
+                <td class="px-4 py-3 text-ink-700">Humans reading the digest; executive briefing surface; Decision Stream INFORM rows</td>
+              </tr>
+              <tr>
+                <td class="px-4 py-3 font-semibold text-emerald-700">Hypothesis</td>
+                <td class="px-4 py-3 text-ink-700">Generate CANDIDATE updates: a CANDIDATE Operating-Knowledge prior, a CANDIDATE threshold adjustment, a CANDIDATE constraint suggestion</td>
+                <td class="px-4 py-3 text-emerald-700 font-semibold">Yes</td>
+                <td class="px-4 py-3 text-ink-700">Curator with two-person rule (curator distinct from submitter), or parametric validator. Never auto-commit.</td>
+              </tr>
+              <tr class="bg-surface-50">
+                <td class="px-4 py-3 font-semibold text-rose-700">Commit</td>
+                <td class="px-4 py-3 text-ink-700">Write a policy weight, recalibrate a conformal interval, set a causal estimand, activate a prior</td>
+                <td class="px-4 py-3 text-rose-700 font-semibold">No</td>
+                <td class="px-4 py-3 text-ink-700">n/a</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">The natural enforcement</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The rule does not need a separate enforcement mechanism. AIIO's mode-assignment
+          formula reads field 4 of the Inspect contract, the calibrated likelihood, and
+          routes zero-likelihood events to Inspect. LLM-proposed CANDIDATEs carry the LLM's
+          self-report confidence rather than a calibrated probability; that source is tagged
+          on the row and treated as <em>uncalibrated</em>. The formula routes every LLM
+          CANDIDATE to a human curator until the day the LLM's confidence head is itself
+          calibrated against curator accept-rate. At that point trivial CANDIDATEs can begin
+          to Automate; until then, every LLM proposal pauses for human inspection.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Why this matters architecturally</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Park et al.'s 2023 Smallville architecture, the pattern XMPro's MAGS adopts, lets
+          the LLM reflect and write back into the agent's own memory stream. The reflection
+          influences next-cycle behaviour automatically. That is a tight feedback loop the
+          LLM owns end-to-end. It is also unauditable in any way that satisfies an industrial
+          control room: an auditor asking "why did the agent change its behaviour this week"
+          gets a memory-stream string the LLM wrote to itself.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Autonomy's pattern is different. The LLM writes a typed CANDIDATE row with
+          provenance, confidence, and the evidence it drew on. A human curator inspects the
+          CANDIDATE, applies the two-person rule (curator distinct from submitter), and
+          either activates it (the prior becomes ACTIVE in the Operating Knowledge
+          substrate, with full audit) or rejects it (the rejection is recorded as evidence
+          for next-period proposals). The LLM is genuinely useful at hypothesis generation;
+          it is structurally prevented from auto-committing those hypotheses to substrate
+          state.
+        </p>
+
+        <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">
+            In MAGS, the LLM reflects and the memory stream changes. In Autonomy, the LLM
+            proposes and a curator decides. Both architectures use the LLM in the learning
+            loop; only one of them puts the LLM on the commit boundary.
+          </p>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. Learning Digest -->
+  <section id="learning-digest" class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 7</p>
+        <h2 class="text-3xl font-semibold text-ink-900">The Learning Digest: what we learned this period</h2>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Learned Judgment compounds invisibly without a periodic surface. The conformal
+          layer recalibrates intervals on every realised outcome. The causal layer updates
+          estimands daily. The drift detector flags events every two hours. The RL trainer
+          updates policy weights on cadence. Each mechanism is calibrated and audited, but
+          none of them by themselves answers the question an operator, a CFO, or an auditor
+          eventually asks: <em>what did the substrate learn this week, this month, this
+          quarter?</em>
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The Learning Digest is the period-readable form of Learned Judgment. Each digest
+          aggregates the period's learning events, characterises their magnitude and
+          direction, and produces a narrative paragraph that a non-engineer can read. The
+          structured rollup is the audit substrate; the narrative is the customer-facing
+          legibility.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">What a digest contains</h3>
+
+        <div class="grid gap-3 md:grid-cols-2">
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <h4 class="text-base font-semibold text-ink-900">Structured rollup</h4>
+            <ul class="mt-3 space-y-1.5 text-sm text-ink-700">
+              <li>&middot; Counts by kind (drift, recal, estimand update, prior activation, etc.)</li>
+              <li>&middot; Counts by producer (drift detector, conformal, causal, EK curator, LLM synthesiser)</li>
+              <li>&middot; Counts by AIIO status (Automated, Informed, Inspected)</li>
+              <li>&middot; Magnitude aggregates (max conformal shift, max causal estimand delta, max drift z)</li>
+              <li>&middot; CANDIDATE flow (open, committed this period, rejected this period)</li>
+              <li>&middot; Top events with links into the Decision Trace ledger</li>
+            </ul>
+          </div>
+          <div class="rounded-xl bg-surface-50 p-5 ring-1 ring-gray-200">
+            <h4 class="text-base font-semibold text-ink-900">Narrative</h4>
+            <p class="mt-3 text-sm text-ink-700 leading-relaxed">
+              A short paragraph synthesised by the narration LLM, read-only over the
+              structured rollup. The narrative names the most consequential shifts, the
+              cross-event patterns the calibrated mechanisms surfaced, and the open
+              CANDIDATEs awaiting curator review. It does not propose new CANDIDATEs, does
+              not commit any update, and does not infer beyond what the structured rollup
+              supports.
+            </p>
+          </div>
+        </div>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Cadence</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Three digests run on cadence per tenant: a daily digest at 04:00 (after the daily
+          causal matching at 02:40 and the GNN orchestration at 03:00 have completed), a
+          weekly digest on Monday 05:00 (after the S&amp;OP cycle), and a monthly digest on
+          the first of the month at 05:30. Each digest is idempotent: re-running for the
+          same period upserts the narrative on the existing row, preserves the original
+          structured rollup, and keeps the hash-chain position. The chain itself is per
+          tenant, per config, per period kind; verifiable end-to-end the same way the
+          Decision Trace ledger is.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">The Inspect contract for learning events</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Every learning event that lands on the Decision Stream carries the four
+          Inspect-contract fields, adapted from their decision-event meaning. <strong
+          class="text-ink-900">Prompt</strong>: what evidence triggered the event (the drift
+          signal, the override pattern, the planner interview transcript). <strong
+          class="text-ink-900">Decision</strong>: what the substrate updated (which policy
+          weight, calibration interval, estimand, prior). <strong class="text-ink-900">Expected</strong>:
+          the behaviour change the substrate predicts as a result. <strong
+          class="text-ink-900">Likelihood</strong>: the calibrated probability the predicted
+          change holds, with the source tagged (conformal probability for parametric updates,
+          LLM self-report confidence for CANDIDATEs, drift z-score normalised to [0, 1] for
+          drift events). The same Inspect surface that explains why an agent ordered three
+          thousand cases of product X explains why the substrate recalibrated the lead-time
+          interval on lane LAX → ATL.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 8. Compounding -->
+  <section id="compounding" class="section-padding bg-surface-50">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 8</p>
+        <h2 class="text-3xl font-semibold text-ink-900">Compounding judgment and the economic frame revisited</h2>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Three things compound when a customer runs on Autonomy. The first is the Decision
+          Trace ledger: every decision the substrate emits is hash-chained into a verifiable
+          record. The chain cannot be replicated by a competitor; it can only be generated
+          through operation. Three years of decision traces on your network is something
+          you cannot buy. It is the property that turns Autonomy from a software vendor into
+          something a parametric insurer can underwrite.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The second is the Operating Knowledge layer: the elicited tacit assertions from
+          your planners, captured before retirements, structured with provenance, curated
+          under the two-person rule, and surfaced to the substrate as ACTIVE priors. The
+          knowledge that took your senior planner thirty years to internalise is no longer
+          locked in their head; it is in the substrate, attributed to them, and applicable
+          across every site, every cycle, every successor planner who follows them.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The third is Learned Judgment: the compiled operating policy itself. The trained
+          model weights that have seen every season your business goes through. The
+          calibrated conformal intervals that know your lead-time and demand distributions.
+          The causal estimands that have scored every override your planners have made. None
+          of these can be transplanted to another customer; all of them improve every period
+          your operation runs. The Learning Digest makes each period's improvement legible.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Back to the economic frame</h3>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          Agrawal, Gans, and Goldfarb's economic argument said cheap prediction increases the
+          value of the complements to prediction: data, judgment, action. The Autonomy
+          extension says cheap <em>decisions</em> increase the value of the complements to
+          decisions: the verifiable ledger, the elicited heuristics, the compounding policy.
+          A competitor on the same platform starts where you started. They do not have your
+          decision traces. They do not have your operating knowledge. They do not have your
+          learned judgment. The platform is the same; the trained-on-your-business
+          specificity is not.
+        </p>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          That is the moat. It is not the model; the model is replaceable on a six-month
+          cycle. It is not the substrate; the substrate is licensable to every plane operator
+          who wants it. The moat is the three-bucket compound of your operation's decisions,
+          your planners' heuristics, and the substrate's compiled judgment. The Learning
+          Digest is what makes the moat visible to the people responsible for valuing it.
+        </p>
+
+        <blockquote class="rounded-xl bg-white p-6 ring-1 ring-gray-200 shadow-soft-sm">
+          <p class="text-base italic text-ink-700">
+            You cannot buy three years of decision traces. You cannot buy thirty years of
+            operating knowledge. You cannot buy a learned policy trained on every season
+            your network has run through. Each of these compounds only through operation,
+            and only inside a substrate built to make the compounding legible.
+          </p>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- References -->
+  <section id="references" class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 9</p>
+        <h2 class="text-3xl font-semibold text-ink-900">References</h2>
+
+        <ul class="mt-4 space-y-3 text-sm text-ink-700">
+          <li>
+            <span class="font-medium text-ink-900">Agrawal, A.; Gans, J.; Goldfarb, A.</span>
+            (2018). <em>Prediction Machines: The Simple Economics of Artificial
+            Intelligence</em>. Harvard Business Review Press.
+          </li>
+          <li>
+            <span class="font-medium text-ink-900">Agrawal, A.; Gans, J.; Goldfarb, A.</span>
+            (2022). <em>Power and Prediction: The Disruptive Economics of Artificial
+            Intelligence</em>. Harvard Business Review Press.
+          </li>
+          <li>
+            <span class="font-medium text-ink-900">Agrawal, A.; Gans, J.; Goldfarb, A.</span>
+            (2024). "Generative AI Is Still Just a Prediction Machine." <em>Harvard Business
+            Review</em>, November 18, 2024.
+          </li>
+          <li>
+            <span class="font-medium text-ink-900">Alicke, K.</span> (2026). "The Planner
+            Was the System." Substack.
+          </li>
+          <li>
+            <span class="font-medium text-ink-900">Boyd, J. R.</span> (1976). "Destruction
+            and Creation." Unpublished essay. The canonical reference for the OODA cycle.
+          </li>
+          <li>
+            <span class="font-medium text-ink-900">Brynjolfsson, E.; McAfee, A.</span>
+            (2014). <em>The Second Machine Age</em>. W. W. Norton. The "bounty" framing.
+          </li>
+          <li>
+            <span class="font-medium text-ink-900">Goodness, E.</span> (2026). Gartner. The
+            "bonded autonomy" term as a refinement of bounded autonomy.
+          </li>
+          <li>
+            <span class="font-medium text-ink-900">Park, J. S.; O'Brien, J. C.; Cai, C. J.;
+            Morris, M. R.; Liang, P.; Bernstein, M. S.</span> (2023). "Generative Agents:
+            Interactive Simulacra of Human Behavior." Stanford. The Smallville paper that
+            introduces the memory-stream-and-reflection pattern XMPro's MAGS adopts.
+          </li>
+          <li>
+            <span class="font-medium text-ink-900">Silver, D.; Hubert, T.; Schrittwieser, J.;
+            et&nbsp;al.</span> (2018). "A general reinforcement learning algorithm that
+            masters chess, shogi, and Go through self-play." <em>Science</em> 362.6419.
+          </li>
+          <li>
+            <span class="font-medium text-ink-900">van Schalkwyk, P.</span> (2026, May 19).
+            "Why Industrial AI Agents Don't Need to 'Reason' Like ChatGPT." LinkedIn / The
+            Digital Engineer. ORPA cycle, Cognitive Decision Loop.
+          </li>
+          <li>
+            <span class="font-medium text-ink-900">van Schalkwyk, P.</span> (2026, February
+            28). "The Industrial AI Moonshot Nobody Is Talking About." LinkedIn. Bonded
+            autonomy, Decision Trace, certification flywheel.
+          </li>
+        </ul>
+
+        <h3 class="mt-8 text-xl font-semibold text-ink-900">Internal architectural rules referenced</h3>
+
+        <ul class="mt-4 space-y-2 text-sm text-ink-700">
+          <li>&middot; <em>aiio-model.md</em>: the per-decision sequence (Automate, Inform, Inspect, Override), the mode-assignment formula, the extension to learning events.</li>
+          <li>&middot; <em>llm-usage-discipline.md</em>: LLM never on the decision axis; LLM may propose CANDIDATEs, never commit them; workload routing.</li>
+          <li>&middot; <em>data-lineage.md</em>: the ProvenanceMixin contract for every data-bearing entity at a producer boundary.</li>
+          <li>&middot; <em>four-pillars.md</em>: AI agents, conformal prediction, digital twin, causal AI. The 90/10 ratio of decision substrate to LLM narration.</li>
+          <li>&middot; <em>plane-module-invariant.md</em>: one plane per functional domain; no transient code copies.</li>
+          <li>&middot; <em>guardrail-escalation.md</em>: the deontic-vocabulary contract (O / P / F, with contrary-to-duty escalation targets) for substrate guardrails.</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <CTA
+    title="Read the rest of the architecture"
+    description="The whitepaper sets the frame. The architectural rules behind it are public; the substrate behind those is something a sophisticated buyer needs to walk in person."
+    primaryLabel="Talk to us"
+    primaryHref="/contact"
+    secondaryLabel="See the marketing overview"
+    secondaryHref="/autonomy/how-agents-learn"
+  />
+</PageLayout>
