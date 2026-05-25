@@ -17,13 +17,13 @@ Autonomy provides full-scope coverage of the canvas. Each slot has a substrate b
 
 | AI Canvas slot | Autonomy substrate |
 |---|---|
-| **Prediction** | NN forecasting agents (Forecast Baseline, Demand Sensing) wrapped in a conformal layer that emits P10 / P50 / P90 intervals on every emission. |
-| **Judgment** | Balanced Scorecard weights, governance pipeline thresholds, the Automate envelope per decision class, plus elicited Operating Knowledge priors captured from experienced planners. |
-| **Action** | A trained decision policy (NN or solver) emits an action; AIIO mode assignment routes it to Automate, Inform, or Inspect; the action writes canonical state and emits a Decision Trace row. |
-| **Outcome** | The Decision Trace ledger captures Prompt, Decision, Expected, Likelihood per emission; the realised outcome lands when measured; the BSC reward function scores it. |
-| **Input** | Canonical state via the AWS Supply Chain Data Model; the Context Engine routes external signals to the right tier; observation hooks read state on every cycle. |
-| **Training** | RL on the digital twin against a Balanced Scorecard reward, daily and weekly retraining cadences, conformal recalibration, causal posterior updates on override-effectiveness. |
-| **Feedback** | The Operating Knowledge interview pipeline elicits tacit assertions from planners; the override classifier routes overrides as training labels; the causal layer scores each override against the agent's own recommendation. |
+| **Prediction** | NN forecasting agents wrapped in a conformal layer that emits P10 / P50 / P90 intervals on every prediction. |
+| **Judgment** | BSC weights, governance pipeline thresholds, the Automate envelope, plus elicited Operating Knowledge priors. |
+| **Action** | A trained decision policy emits an action; AIIO routes it to Automate, Inform, or Inspect; canonical state is written. |
+| **Outcome** | The Decision Trace ledger captures Prompt, Decision, Expected, Likelihood; the BSC reward function scores realised outcomes. |
+| **Input** | Canonical state via the AWS SC Data Model; the Context Engine routes external signals to the right tier. |
+| **Training** | RL on the digital twin against a BSC reward, plus conformal recalibration and causal posterior updates on cadence. |
+| **Feedback** | Operating Knowledge interviews elicit planner priors; the override classifier and causal layer score each override. |
 
 That is what makes a decision machine cheap to operate. The complements Agrawal, Gans, and Goldfarb correctly identified as the bottleneck on cheap prediction become part of the substrate when the goal is cheap decisions.
 
@@ -121,6 +121,76 @@ Autonomy hits all three for the full decision, with one important caveat.
 - **Better, with a caveat.** We do **not** claim that every atomic decision the substrate makes is better than what a senior planner would have made on her best day. We do claim that *on aggregate*, the combination of cheaper and faster on detection and correction makes the overall outcome materially better. The failure mode of most supply chains is not "the wrong decision on a clean signal." It is "the right decision after the signal sat in someone's inbox for three days." A substrate that detects in seconds and corrects in seconds avoids the major problems that compound while humans are scarce, and over hundreds or thousands of decisions a week, the aggregate of detect-and-correct is what moves the BSC.
 
 This is the practical sense in which cheap decisions matter. Atomic-decision quality is contested case-by-case; aggregate outcome is not. Cheaper plus faster on detection and correction is the mechanism that delivers the better.
+
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+  <svg viewBox="0 0 700 640" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+    <rect width="700" height="640" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+    <defs>
+      <marker id="pm-arrow-slate" markerWidth="9" markerHeight="7" refX="8" refY="3.5" orient="auto">
+        <path d="M0,0 L9,3.5 L0,7 Z" fill="#475569"/>
+      </marker>
+      <marker id="pm-arrow-purple" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+        <path d="M0,0 L10,4 L0,8 Z" fill="#7c3aed"/>
+      </marker>
+    </defs>
+    <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">PREDICTION MACHINE → DECISION MACHINE</text>
+    <text x="350" y="46" text-anchor="middle" fill="#64748b" font-size="10">Cheap prediction (2018) → cheap decisions (2026). Same economic shape, one level up.</text>
+    <rect x="100" y="65" width="500" height="125" rx="8" fill="none" stroke="#94a3b8" stroke-width="1.25"/>
+    <text x="115" y="83" fill="#64748b" font-size="10" font-weight="700">PREDICTION MACHINE · 2018</text>
+    <ellipse cx="170" cy="135" rx="48" ry="30" fill="#f1f5f9" stroke="#94a3b8" stroke-width="1"/>
+    <text x="170" y="133" text-anchor="middle" fill="#475569" font-size="10">data ·</text>
+    <text x="170" y="146" text-anchor="middle" fill="#475569" font-size="10">features</text>
+    <line x1="218" y1="135" x2="263" y2="135" stroke="#475569" stroke-width="1.5" marker-end="url(#pm-arrow-slate)"/>
+    <rect x="265" y="110" width="140" height="50" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1.25"/>
+    <text x="335" y="130" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">ML model</text>
+    <text x="335" y="145" text-anchor="middle" fill="#475569" font-size="10">Predictor</text>
+    <line x1="405" y1="135" x2="455" y2="135" stroke="#475569" stroke-width="1.5" marker-end="url(#pm-arrow-slate)"/>
+    <text x="525" y="139" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">→ Prediction</text>
+    <text x="350" y="178" text-anchor="middle" fill="#64748b" font-size="10" font-style="italic">Agrawal · Gans · Goldfarb · AI fills 1 of 7 AI Canvas slots · Judgment + Action stay with humans</text>
+    <line x1="350" y1="200" x2="350" y2="252" stroke="#7c3aed" stroke-width="3" marker-end="url(#pm-arrow-purple)"/>
+    <text x="365" y="230" fill="#6d28d9" font-size="11" font-weight="600" font-style="italic">what AI got cheap next →</text>
+    <rect x="20" y="265" width="660" height="300" rx="10" fill="none" stroke="#7c3aed" stroke-width="1.75"/>
+    <text x="350" y="285" text-anchor="middle" fill="#6d28d9" font-size="13" font-weight="700">AUTONOMY · DECISION MACHINE · 2026</text>
+    <text x="660" y="300" text-anchor="end" fill="#7c3aed" font-size="9" font-style="italic">Judgment moves to envelope + Inspect</text>
+    <ellipse cx="80" cy="405" rx="50" ry="40" fill="#f1f5f9" stroke="#475569" stroke-width="1"/>
+    <text x="80" y="396" text-anchor="middle" fill="#475569" font-size="9">canonical state</text>
+    <text x="80" y="409" text-anchor="middle" fill="#475569" font-size="9">signals</text>
+    <text x="80" y="422" text-anchor="middle" fill="#475569" font-size="9">overrides</text>
+    <rect x="160" y="325" width="140" height="65" rx="6" fill="#dcfce7" stroke="#15803d" stroke-width="1.25"/>
+    <text x="230" y="343" text-anchor="middle" fill="#15803d" font-size="10" font-weight="700">TRAINED POLICY</text>
+    <text x="230" y="359" text-anchor="middle" fill="#334155" font-size="10">NN or solver</text>
+    <text x="230" y="374" text-anchor="middle" fill="#334155" font-size="10">state → action</text>
+    <rect x="310" y="325" width="140" height="65" rx="6" fill="#dbeafe" stroke="#1d4ed8" stroke-width="1.25"/>
+    <text x="380" y="343" text-anchor="middle" fill="#1d4ed8" font-size="10" font-weight="700">CONFORMAL LAYER</text>
+    <text x="380" y="359" text-anchor="middle" fill="#334155" font-size="10">P10 / P50 / P90</text>
+    <text x="380" y="374" text-anchor="middle" fill="#334155" font-size="10">calibrated likelihood</text>
+    <rect x="160" y="400" width="140" height="65" rx="6" fill="#fef3c7" stroke="#b45309" stroke-width="1.25"/>
+    <text x="230" y="418" text-anchor="middle" fill="#b45309" font-size="10" font-weight="700">DIGITAL TWIN</text>
+    <text x="230" y="434" text-anchor="middle" fill="#334155" font-size="10">RL on BSC reward</text>
+    <text x="230" y="449" text-anchor="middle" fill="#334155" font-size="10">on YOUR network</text>
+    <rect x="310" y="400" width="140" height="65" rx="6" fill="#ede9fe" stroke="#6d28d9" stroke-width="1.25"/>
+    <text x="380" y="418" text-anchor="middle" fill="#6d28d9" font-size="10" font-weight="700">CAUSAL LAYER</text>
+    <text x="380" y="434" text-anchor="middle" fill="#334155" font-size="10">override-effect</text>
+    <text x="380" y="449" text-anchor="middle" fill="#334155" font-size="10">outcome attribution</text>
+    <line x1="130" y1="395" x2="158" y2="355" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+    <line x1="130" y1="415" x2="158" y2="432" stroke="#475569" stroke-width="1" stroke-dasharray="2,2"/>
+    <line x1="455" y1="343" x2="555" y2="343" stroke="#7c3aed" stroke-width="2" marker-end="url(#pm-arrow-purple)"/>
+    <text x="560" y="338" fill="#6d28d9" font-size="11" font-weight="700">CHEAPER</text>
+    <text x="560" y="350" fill="#64748b" font-size="9">compute, not headcount</text>
+    <line x1="455" y1="395" x2="555" y2="395" stroke="#7c3aed" stroke-width="2" marker-end="url(#pm-arrow-purple)"/>
+    <text x="560" y="390" fill="#6d28d9" font-size="11" font-weight="700">FASTER</text>
+    <text x="560" y="402" fill="#64748b" font-size="9">detect + correct in seconds</text>
+    <line x1="455" y1="447" x2="555" y2="447" stroke="#7c3aed" stroke-width="2" marker-end="url(#pm-arrow-purple)"/>
+    <text x="560" y="442" fill="#6d28d9" font-size="11" font-weight="700">BETTER</text>
+    <text x="560" y="454" fill="#64748b" font-size="9">in aggregate</text>
+    <rect x="40" y="485" width="620" height="70" rx="8" fill="#f5f3ff" stroke="#7c3aed" stroke-width="1.25" stroke-dasharray="6,3"/>
+    <text x="350" y="505" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="700">Decision Trace · Operating Knowledge · Learned Judgment</text>
+    <text x="350" y="522" text-anchor="middle" fill="#64748b" font-size="9" font-style="italic">the three compounding complements · none can be transplanted · all three compound only through operation</text>
+    <text x="350" y="540" text-anchor="middle" fill="#475569" font-size="9">audit row per emission · elicited planner priors · compiled operating policy</text>
+    <text x="350" y="600" text-anchor="middle" fill="#334155" font-size="14" font-weight="600" font-style="italic">The model is the commodity. The substrate is the differentiator.</text>
+    <line x1="180" y1="615" x2="520" y2="615" stroke="#94a3b8" stroke-width="1"/>
+  </svg>
+</div>
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
   <svg viewBox="0 0 700 420" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">

@@ -121,6 +121,10 @@ async function renderOne(browser, { slug, file }) {
       body { background: white !important; }
       /* Avoid awkward breaks inside figures. */
       svg, blockquote, figure, .rounded-2xl { break-inside: avoid; }
+      /* Keep tables intact across page boundaries. */
+      table { break-inside: avoid; page-break-inside: avoid; }
+      tr { break-inside: avoid; page-break-inside: avoid; }
+      thead { display: table-row-group; }
     `,
   });
   await page.emulateMedia({ media: 'screen' });
