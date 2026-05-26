@@ -29,6 +29,19 @@
     @apply mx-auto max-w-6xl px-4 sm:px-6 lg:px-8;
   }
 
+  /* When a container class is paired with max-w-none on the same element
+     (the standard pattern for overriding the @tailwindcss/typography
+     prose plugin's narrow default), keep the container's intended cap.
+     Without this rule, max-w-none wins (utility class specificity beats
+     component class specificity) and the section becomes unbounded.
+     Two-class selector here gets the specificity needed to override
+     max-w-none cleanly. Cap is max-w-6xl = 72rem = 1152px, matching the
+     hard site-wide width Trevor set in the May 2026 layout audit. */
+  .container-narrow.max-w-none,
+  .container-wide.max-w-none {
+    max-width: 72rem;
+  }
+
   .section-padding {
     @apply py-16 sm:py-20 lg:py-24;
   }
