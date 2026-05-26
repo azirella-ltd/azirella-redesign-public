@@ -22,8 +22,8 @@ Berkeley's California Management Review published *[Tacit Knowledge Is Your Next
 This is not a metaphor. There is forty-year-old reinforcement-learning mathematics that says exactly when tacit knowledge constitutes a moat and when it is just folklore. The operative concept is the **value function**.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-<svg viewBox="0 0 700 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
-  <rect width="700" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<svg viewBox="-60 0 760 460" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+  <rect x="-60" y="0" width="760" height="460" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">TWO COMPANIES, ONE ERP, DIVERGENT FUTURES</text>
   <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Same stack on day one. Eighteen months later, one of them has a moat.</text>
   <!-- Column headers -->
@@ -32,7 +32,7 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
   <rect x="380" y="60" width="280" height="32" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
   <text x="520" y="80" text-anchor="middle" fill="#15803d" font-size="11" font-weight="700">COMPANY B</text>
   <!-- t=0 row -->
-  <text x="20" y="118" fill="#334155" font-size="11" font-weight="600">t = 0</text>
+  <text x="-50" y="118" fill="#334155" font-size="11" font-weight="600">t = 0</text>
   <rect x="40" y="104" width="280" height="40" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
   <text x="180" y="120" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Same ERP, APS, AI agent</text>
   <text x="180" y="134" text-anchor="middle" fill="#334155" font-size="11">Identical starting state</text>
@@ -43,7 +43,7 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
   <line x1="180" y1="148" x2="180" y2="160" stroke="#cbd5e1" stroke-width="1.5"/>
   <line x1="520" y1="148" x2="520" y2="160" stroke="#22c55e" stroke-width="1.5"/>
   <!-- t=6mo row -->
-  <text x="20" y="180" fill="#334155" font-size="11" font-weight="600">t = 6mo</text>
+  <text x="-50" y="180" fill="#334155" font-size="11" font-weight="600">t = 6mo</text>
   <rect x="40" y="164" width="280" height="48" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
   <text x="180" y="182" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Senior planner overrides system</text>
   <text x="180" y="196" text-anchor="middle" fill="#334155" font-size="11">Override saved as new number</text>
@@ -55,7 +55,7 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
   <line x1="180" y1="216" x2="180" y2="228" stroke="#cbd5e1" stroke-width="1.5"/>
   <line x1="520" y1="216" x2="520" y2="228" stroke="#22c55e" stroke-width="1.5"/>
   <!-- t=12mo row -->
-  <text x="20" y="248" fill="#334155" font-size="11" font-weight="600">t = 12mo</text>
+  <text x="-50" y="248" fill="#334155" font-size="11" font-weight="600">t = 12mo</text>
   <rect x="40" y="232" width="280" height="48" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
   <text x="180" y="250" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Planner retires</text>
   <text x="180" y="264" text-anchor="middle" fill="#334155" font-size="11">Knowledge walks out the</text>
@@ -67,7 +67,7 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
   <line x1="180" y1="284" x2="180" y2="296" stroke="#cbd5e1" stroke-width="1.5"/>
   <line x1="520" y1="284" x2="520" y2="296" stroke="#22c55e" stroke-width="1.5"/>
   <!-- t=18mo row -->
-  <text x="20" y="316" fill="#334155" font-size="11" font-weight="600">t = 18mo</text>
+  <text x="-50" y="316" fill="#334155" font-size="11" font-weight="600">t = 18mo</text>
   <rect x="40" y="300" width="280" height="60" rx="6" fill="#fee2e2" stroke="#ef4444" stroke-width="0.75"/>
   <text x="180" y="318" text-anchor="middle" fill="#b91c1c" font-size="11" font-weight="600">Agent has the same skill as day 1</text>
   <text x="180" y="333" text-anchor="middle" fill="#334155" font-size="11">Disruption hits, system has</text>
