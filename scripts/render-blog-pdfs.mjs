@@ -17,7 +17,7 @@
 import { chromium } from 'playwright';
 import { spawn, spawnSync } from 'node:child_process';
 import { mkdir, rename, unlink } from 'node:fs/promises';
-import { existsSync } from 'node:fs';
+import { existsSync, readFileSync } from 'node:fs';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 
@@ -95,7 +95,19 @@ function stopServer() {
 async function renderOne(browser, { slug, file }) {
   const url = `${BASE}/blog/${slug}/`;
   const out = path.join(repoRoot, 'public', 'pdfs', file);
+  const coverTmp = out.replace(/\.pdf$/, '.cover-tmp.pdf');
+  const bodyTmp = out.replace(/\.pdf$/, '.body-tmp.pdf');
   console.log(`[pdfs] → ${url} → public/pdfs/${file}`);
+
+  // Step 1: render the Azirella-branded cover page as its own PDF. Matches
+  // the convention from PDFs 01-05 (which had a cover page from the earlier
+  // build_pdf pipeline). Cover is rendered without the playwright
+  // header/footer so its in-content branding has the page to itself.
+  const title = readFrontmatterTitle(slug);
+  await renderCoverPdf(browser, title, coverTmp);
+
+  // Step 2: render the blog body (existing flow), but to a temp file. The
+  // final out path is built by merging cover + body via Ghostscript below.
   const ctx = await browser.newContext({
     viewport: { width: 1024, height: 1400 },
     deviceScaleFactor: 2,
@@ -144,7 +156,7 @@ async function renderOne(browser, { slug, file }) {
     </div>
   `;
   await page.pdf({
-    path: out,
+    path: bodyTmp,
     format: 'A4',
     printBackground: true,
     margin: { top: '18mm', bottom: '22mm', left: '15mm', right: '15mm' },
@@ -153,28 +165,120 @@ async function renderOne(browser, { slug, file }) {
     footerTemplate,
   });
   await ctx.close();
-  // Post-process through Ghostscript. Two reasons:
-  //   1. Chromium 147's Skia/PDF m147 output triggers a rendering bug in
-  //      PDF.js (used by Windsurf / VS Code preview, GitHub renderer, and
-  //      some other inline viewers) where the page displays rotated 90°
-  //      clockwise even though the file is structurally portrait. Rewriting
-  //      through Ghostscript produces a normalised PDF that all viewers
-  //      handle correctly.
-  //   2. Slight size reduction and a more consistent producer signature.
-  await postProcessWithGhostscript(out);
+
+  // Step 3: merge cover.pdf + body.pdf into the final file via Ghostscript.
+  // The same gs pass also normalises the output (fixes the Chromium 147
+  // Skia/PDF m147 rendering bug in PDF.js / Windsurf preview).
+  await mergeAndNormalizePdfs([coverTmp, bodyTmp], out);
+
+  // Clean up temp files.
+  try { await unlink(coverTmp); } catch {}
+  try { await unlink(bodyTmp); } catch {}
+
   console.log(`[pdfs]   ✓ ${file}`);
 }
 
-async function postProcessWithGhostscript(pdfPath) {
-  // Skip silently if gs isn't available — the PDF is still functionally
-  // correct for compliant viewers; this is a normalisation pass, not a
-  // correctness pass.
+// Read the title field from a blog post's YAML frontmatter. Supports both
+// inline ("title: ...") and block-scalar ("title: |\n  multi-line\n  ...")
+// forms. The block-scalar form is used by decision-machines.md to preserve
+// line breaks in the title.
+function readFrontmatterTitle(slug) {
+  const mdPath = path.join(repoRoot, 'src', 'content', 'blog', `${slug}.md`);
+  if (!existsSync(mdPath)) return slug;
+  const content = readFileSync(mdPath, 'utf-8');
+  const fmMatch = content.match(/^---\n([\s\S]*?)\n---\n/);
+  if (!fmMatch) return slug;
+  const lines = fmMatch[1].split('\n');
+  const titleIdx = lines.findIndex(l => /^title:\s/.test(l));
+  if (titleIdx < 0) return slug;
+  const titleLine = lines[titleIdx];
+  const inline = titleLine.replace(/^title:\s*/, '').trim();
+  if (inline === '|' || inline === '>') {
+    const blockLines = [];
+    for (let i = titleIdx + 1; i < lines.length; i++) {
+      if (lines[i].startsWith('  ')) {
+        blockLines.push(lines[i].substring(2));
+      } else if (lines[i].trim() === '' && i + 1 < lines.length && lines[i + 1].startsWith('  ')) {
+        blockLines.push('');
+      } else {
+        break;
+      }
+    }
+    return blockLines.join('\n').trim();
+  }
+  return inline.replace(/^["']|["']$/g, '');
+}
+
+// Render the Azirella-branded cover page as a single-page A4 PDF.
+async function renderCoverPdf(browser, title, outPath) {
+  const logoPath = path.join(repoRoot, 'public', 'images', 'logos', 'Azirella_logo.png');
+  const logoB64 = readFileSync(logoPath).toString('base64');
+  const logoDataUri = `data:image/png;base64,${logoB64}`;
+  const year = new Date().getFullYear();
+  const safeTitle = title
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;');
+  const html = `<!DOCTYPE html>
+<html><head><meta charset="utf-8"><style>
+  @page { size: A4; margin: 0; }
+  * { box-sizing: border-box; }
+  html, body { margin: 0; padding: 0; height: 297mm; width: 210mm; font-family: system-ui, -apple-system, 'Segoe UI', Roboto, 'Helvetica Neue', Arial, sans-serif; -webkit-print-color-adjust: exact; }
+  body { display: flex; flex-direction: column; padding: 18mm 15mm; }
+  .header { display: flex; justify-content: space-between; align-items: baseline; }
+  .header .left { color: #7c3aed; font-weight: 700; font-size: 10px; letter-spacing: 2.5px; }
+  .header .right { color: #64748b; font-weight: 400; font-style: italic; font-size: 10px; }
+  .main { flex: 1; display: flex; flex-direction: column; align-items: center; justify-content: center; text-align: center; }
+  .logo { max-width: 220px; height: auto; margin-bottom: 20px; }
+  .title { font-size: 38px; font-weight: 800; color: #7c3aed; margin: 12px 0 0; line-height: 1.2; white-space: pre-line; letter-spacing: -0.5px; }
+  .subtitle { font-size: 14px; font-style: italic; color: #64748b; margin-top: 14px; }
+  .badge { border: 2px solid #b45309; color: #b45309; padding: 10px 28px; margin: 40px 0 20px; font-size: 12px; font-weight: 700; letter-spacing: 4px; display: inline-block; }
+  .divider { width: 55%; height: 1px; margin: 18px auto; background: linear-gradient(to right, transparent, #ec4899, transparent); }
+  .copyright { font-size: 11px; color: #475569; line-height: 1.7; }
+  .copyright .strong { font-weight: 700; color: #1e293b; }
+  .copyright .warning { color: #94a3b8; font-style: italic; }
+</style></head>
+<body>
+  <div class="header">
+    <div class="left">AZIRELLA &middot; AUTONOMY</div>
+    <div class="right">Confidential &mdash; for authorised recipients only</div>
+  </div>
+  <div class="main">
+    <img class="logo" src="${logoDataUri}" alt="Azirella" />
+    <div class="title">${safeTitle}</div>
+    <div class="subtitle">Autonomy Platform &middot; Public Blog</div>
+    <div class="badge">CONFIDENTIAL</div>
+    <div class="divider"></div>
+    <div class="copyright">
+      <span class="strong">&copy; ${year} Azirella Ltd. All rights reserved worldwide.</span><br>
+      <span class="warning">Strictly confidential and proprietary &mdash; do not distribute.</span>
+    </div>
+  </div>
+</body></html>`;
+  const ctx = await browser.newContext({ viewport: { width: 794, height: 1123 } });
+  const page = await ctx.newPage();
+  await page.setContent(html, { waitUntil: 'load' });
+  await page.emulateMedia({ media: 'print' });
+  await page.pdf({
+    path: outPath,
+    format: 'A4',
+    printBackground: true,
+    margin: { top: 0, bottom: 0, left: 0, right: 0 },
+    displayHeaderFooter: false,
+  });
+  await ctx.close();
+}
+
+// Merge multiple PDFs into one and normalise via Ghostscript in a single
+// pass. Concatenates inputs in order; output Producer signature is
+// Ghostscript (fixes the Chromium 147 Skia/PDF m147 PDF.js rendering bug).
+async function mergeAndNormalizePdfs(inputPaths, outputPath) {
   const probe = spawnSync('gs', ['--version'], { stdio: 'ignore' });
   if (probe.status !== 0) {
-    console.warn(`[pdfs]   ! Ghostscript not found on PATH — skipping normalisation pass`);
+    console.warn(`[pdfs]   ! Ghostscript not found on PATH — falling back to body-only output`);
+    await rename(inputPaths[inputPaths.length - 1], outputPath);
     return;
   }
-  const tmpPath = pdfPath.replace(/\.pdf$/, '.gs-tmp.pdf');
   await new Promise((resolve, reject) => {
     const p = spawn('gs', [
       '-sDEVICE=pdfwrite',
@@ -182,13 +286,11 @@ async function postProcessWithGhostscript(pdfPath) {
       '-dNOPAUSE',
       '-dQUIET',
       '-dBATCH',
-      `-sOutputFile=${tmpPath}`,
-      pdfPath,
+      `-sOutputFile=${outputPath}`,
+      ...inputPaths,
     ], { stdio: 'inherit' });
     p.on('exit', (code) => (code === 0 ? resolve() : reject(new Error(`gs exited ${code}`))));
   });
-  await unlink(pdfPath);
-  await rename(tmpPath, pdfPath);
 }
 
 (async () => {
