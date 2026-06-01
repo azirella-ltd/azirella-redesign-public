@@ -5,7 +5,7 @@ import CTA from '../../components/sections/CTA.astro';
 
 <PageLayout
   title="Digital Twin Simulation"
-  description="The Beer Game module for training, validation, and confidence building with mixed human-AI teams."
+  description="Digital twin simulation for training, validation, and confidence building with mixed human-AI scenarios."
 >
   <!-- Hero -->
   <section class="relative overflow-hidden bg-white">
@@ -156,9 +156,9 @@ import CTA from '../../components/sections/CTA.astro';
             <p class="mt-1 text-xs text-ink-500">From competition to collaboration</p>
           </div>
           <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-            <div class="text-3xl font-bold text-accent-600">5</div>
-            <p class="mt-2 text-sm text-ink-700">Phases in the cold-start training pipeline</p>
-            <p class="mt-1 text-xs text-ink-500">From pre-training to autonomous</p>
+            <div class="text-3xl font-bold text-accent-600">7</div>
+            <p class="mt-2 text-sm text-ink-700">Steps in the deployment pipeline</p>
+            <p class="mt-1 text-xs text-ink-500">From seed config to live operational plans</p>
           </div>
         </div>
       </div>
@@ -168,26 +168,25 @@ import CTA from '../../components/sections/CTA.astro';
   <section class="section-padding bg-white">
     <div class="container-narrow">
       <div class="mx-auto max-w-3xl space-y-5">
-        <h2 class="text-3xl font-semibold text-ink-900">The Beer Game</h2>
+        <h2 class="text-3xl font-semibold text-ink-900">Multi-echelon Scenario Runner</h2>
         <p class="text-base text-ink-700 leading-relaxed">
-          The MIT Beer Game is the world's most widely used supply chain simulation.
-          It demonstrates how rational individual decisions create irrational system
-          behavior (the bullwhip effect) where demand variability amplifies as it
-          moves upstream.
+          Autonomy includes a multi-echelon supply chain scenario runner
+          (Retailer, Wholesaler, Distributor, Factory), supporting 2-8
+          participants per scenario in real time via WebSocket. The scenario
+          runner is the validation substrate behind every agent that lands
+          in production: nothing acts autonomously until it has cleared the
+          twin.
         </p>
         <p class="text-base text-ink-700 leading-relaxed">
-          Autonomy includes a full digital implementation with multi-echelon supply
-          chain simulation (Retailer, Wholesaler, Distributor, Factory), supporting
-          2-8 participants per scenario in real-time via WebSocket.
+          Scenarios surface the dynamics that make supply chains hard to
+          plan: the bullwhip effect (small downstream demand changes
+          amplifying into large upstream order swings), capacity-constrained
+          allocation trade-offs across customer segments, supplier
+          disruption cascades, and the cost of decision latency. These are
+          the regimes where rational individual decisions produce irrational
+          system behaviour, and where the four pillars (agents, conformal,
+          twin, causal) earn their composition.
         </p>
-
-        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
-          <p class="text-base italic text-ink-700">"The Beer Game has taught more people about supply chain dynamics than any textbook. The bullwhip effect isn't a theoretical curiosity, it destroys value in every supply chain, every day. Simulation is how you see it before it costs you."</p>
-          <footer class="mt-3 text-sm text-ink-500">
-           , <span class="font-medium text-ink-900">John Sterman</span>, Professor, MIT Sloan
-            <span class="ml-2 text-xs text-ink-500">(Business Dynamics, McGraw-Hill, 2000)</span>
-          </footer>
-        </blockquote>
 
         <h2 class="mt-10 text-3xl font-semibold text-ink-900">Mixed Human-AI Scenarios</h2>
         <p class="text-base text-ink-700 leading-relaxed">
@@ -195,7 +194,7 @@ import CTA from '../../components/sections/CTA.astro';
           to see the difference in real-time:
         </p>
         <ul class="list-disc list-inside space-y-2 text-base text-ink-700">
-          <li><strong class="text-ink-900">Human vs Human</strong>, Classic Beer Game for bullwhip education</li>
+          <li><strong class="text-ink-900">Human vs Human</strong>, Multi-echelon scenario for bullwhip and systems-dynamics education</li>
           <li><strong class="text-ink-900">Human vs AI</strong>, Your team competes against AI agents to see autonomous performance</li>
           <li><strong class="text-ink-900">Human + AI</strong>, Team up with AI agents in mixed roles to build collaboration skills</li>
           <li><strong class="text-ink-900">AI vs AI</strong>, Benchmark different agent strategies against each other</li>
@@ -311,18 +310,36 @@ import CTA from '../../components/sections/CTA.astro';
           </div>
         </div>
 
-        <h2 class="mt-10 text-3xl font-semibold text-ink-900">Digital Twin Training Pipeline</h2>
+        <h2 class="mt-10 text-3xl font-semibold text-ink-900">Deployment Pipeline + Continuous Relearning</h2>
         <p class="text-base text-ink-700 leading-relaxed">
-          The simulation module serves as the digital twin for the five-phase
-          cold-start pipeline:
+          The simulation substrate is wired into a 7-step deployment
+          pipeline that brings a new tenant from a seed configuration to
+          live operational plans, plus a continuous CDC relearning loop
+          that keeps the agent stack calibrated against production
+          outcomes.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The 7-step deployment pipeline:
         </p>
         <ol class="list-decimal list-inside space-y-2 text-base text-ink-700">
-          <li><strong class="text-ink-900">Individual warm-start</strong>, Pre-training from expert curricula</li>
-          <li><strong class="text-ink-900">Coordinated multi-agent traces</strong>, SimPy simulation generates training data</li>
-          <li><strong class="text-ink-900">Stochastic stress-testing</strong>, Monte Carlo scenarios validate robustness</li>
-          <li><strong class="text-ink-900">Copilot calibration</strong>, Human overrides during copilot mode refine agents</li>
-          <li><strong class="text-ink-900">Autonomous CDC relearning</strong>, Production outcomes drive continuous improvement</li>
+          <li><strong class="text-ink-900">Seed configuration</strong>, Capacities, BOMs, lanes, calendars, and tenant master data are loaded</li>
+          <li><strong class="text-ink-900">Deterministic simulation</strong>, A baseline trajectory is established without stochastic perturbation</li>
+          <li><strong class="text-ink-900">Stochastic Monte Carlo</strong>, Sampled disruptions stress-test the substrate across the curriculum</li>
+          <li><strong class="text-ink-900">Training-data conversion</strong>, Simulation outputs become training-ready trajectories for the agent stack</li>
+          <li><strong class="text-ink-900">Model training</strong>, Strategic S&amp;OP GraphSAGE, tactical tGNNs, and per-decision TRMs train to the BSC reward</li>
+          <li><strong class="text-ink-900">Day-1 plans</strong>, Initial operational CSVs are generated from the live state</li>
+          <li><strong class="text-ink-900">Day-2 plans</strong>, Continuous-evolution plans are generated as the substrate begins to act</li>
         </ol>
+        <p class="mt-4 text-base text-ink-700 leading-relaxed">
+          Continuous CDC relearning runs against production outcomes:
+          hourly TRM outcome collection feeds the override-effectiveness
+          posterior; daily causal matching attributes outcomes to agent
+          decisions and human overrides under the Pillar 4 substrate;
+          every-two-hours an Escalation Arbiter evaluates guardrail
+          breaches; weekly data-drift monitoring catches distribution
+          shifts that warrant retraining. Operator overrides in copilot
+          mode are a first-class feedback channel, not a workaround.
+        </p>
 
         <blockquote class="mt-8 rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
           <p class="text-base italic text-ink-700">"The future of supply chain training isn't classrooms, it's simulation. When planners can experience disruptions in a safe environment, they make better decisions under pressure in the real world."</p>
@@ -335,8 +352,8 @@ import CTA from '../../components/sections/CTA.astro';
   </section>
 
   <CTA
-    title="Try the Beer Game"
-    description="Run a simulation with your team and see how AI agents compare."
+    title="See Autonomy in action"
+    description="Watch the substrate route a real decision through the Decision Stream, or read how the agent stack learns from every outcome."
     primaryLabel="See the Decision Stream"
     primaryHref="/#decision-stream"
     secondaryLabel="Read how agents learn"
