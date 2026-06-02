@@ -401,7 +401,7 @@ Detection velocity, decision velocity, correction velocity, each compression mak
 entire system more resilient, more accurate, and more valuable.
 
 <p class="text-xl font-semibold text-primary-600 text-center mt-8 mb-4">
-  Velocity creates value.
+  Latency compounds costs. Velocity creates value.
 </p>
 
 ## Humans Ain't Going Nowhere
@@ -468,7 +468,8 @@ The building materials company in Stalk's paper didn't win by making better prod
 won by moving faster. The supply chain company of the future won't win by making better
 individual decisions. It will win by detecting sooner, deciding faster, and correcting
 continuously. The atomic decision quality between a skilled planner and a well-trained
-agent may be comparable. But the velocity gap is unbridgeable. And velocity creates value.
+agent may be comparable. But the latency gap is unbridgeable, and every hour of it
+compounds cost on top of cost. Latency compounds costs. Velocity creates value.
 
 <hr class="my-8 border-white/10" />
 
@@ -490,4 +491,4 @@ agent may be comparable. But the velocity gap is unbridgeable. And velocity crea
   <li>Hadfield, G. &amp; Koh, A. (2025). <em>An Economy of AI Agents</em>. Johns Hopkins / MIT. arXiv:2509.01063.</li>
 </ul>
 
-<p class="mt-6 text-center text-sm italic text-primary-600/70">Remember: Velocity creates value.</p>
+<p class="mt-6 text-center text-sm italic text-primary-600/70">Remember: Latency compounds costs. Velocity creates value.</p>
