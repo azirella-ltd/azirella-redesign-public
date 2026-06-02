@@ -358,6 +358,99 @@ const capabilities = [
     </div>
   </section>
 
+  <!-- How the four pillars compose -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-5xl">
+        <h2 class="text-center text-3xl font-semibold text-ink-900">How the four pillars compose</h2>
+        <p class="mx-auto mt-4 max-w-3xl text-center text-ink-600">
+          Any vendor can list these four pillars: AI agents, conformal prediction,
+          digital twin, causal AI. Each is well understood and replicable. The
+          substrate is the composition discipline that makes them produce one
+          decision system, not four siloed libraries.
+        </p>
+
+        <!-- Three customer-visible compositions -->
+        <div class="mt-10 grid gap-6 sm:grid-cols-3">
+          <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">Twin × Causal</p>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">Calibrated priors on day one</h3>
+            <p class="mt-3 text-sm text-ink-700">
+              The digital twin generates synthetic supply-chain scenarios. Every
+              learned component in the causal layer pre-trains against them. A new
+              decision class lands with a calibrated prior on day one instead of
+              waiting 6-18 months for real overrides to accumulate.
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">Causal × Agent</p>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">Overrides become a learning signal</h3>
+            <p class="mt-3 text-sm text-ink-700">
+              When a planner overrides an agent, the causal layer estimates the
+              treatment effect against the agent's counterfactual. The next
+              retrain cycle up-weights overrides from planners whose interventions
+              actually improve outcomes. Tacit knowledge becomes substrate
+              knowledge.
+            </p>
+          </div>
+
+          <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200 shadow-soft-sm">
+            <p class="text-xs font-semibold uppercase tracking-wider text-primary-600">Agent × Conformal</p>
+            <h3 class="mt-2 text-lg font-semibold text-ink-900">Every decision carries an honest band</h3>
+            <p class="mt-3 text-sm text-ink-700">
+              Every TRM output is a P10 / Median / P90 distribution, not a scalar.
+              The AIIO Inform threshold reads the calibrated band's width to
+              decide whether to act, surface, or hold. Operators see when the
+              agent is confident and when it is not.
+            </p>
+          </div>
+        </div>
+
+        <!-- The other compositions -->
+        <div class="mt-8 grid gap-4 sm:grid-cols-2">
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200">
+            <p class="text-xs font-semibold uppercase tracking-wider text-ink-500">Three more pairwise compositions</p>
+            <p class="mt-2 text-sm text-ink-700">
+              Twin × Agent (generic pre-training of the decision tier),
+              Conformal × Causal (valid bands on every causal claim regardless
+              of model misspecification), and Twin × Conformal (the conformal
+              coverage promise holds from day one because the twin supplied
+              the calibration set).
+            </p>
+          </div>
+          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200">
+            <p class="text-xs font-semibold uppercase tracking-wider text-ink-500">Two whole-stack compositions</p>
+            <p class="mt-2 text-sm text-ink-700">
+              <strong class="text-ink-900">Training-time:</strong> one nightly
+              digital-twin rollout fans output to all four pillars in parallel,
+              producing one calibrated stack instead of four siloed artefacts.
+              <strong class="text-ink-900 mt-1 block">Decision-time:</strong>
+              every Decision Trace row carries the four-field AIIO Inspect
+              contract, with each pillar contributing one field. Every row is
+              a four-pillar joint output, never four signals next to each other.
+            </p>
+          </div>
+        </div>
+
+        <!-- The moat framing -->
+        <div class="mt-8 mx-auto max-w-3xl rounded-xl bg-primary-50 px-6 py-5 ring-1 ring-primary-200">
+          <p class="text-sm text-ink-700 leading-relaxed">
+            <span class="font-semibold text-ink-900">The substrate is the discipline, not the pillars.</span>
+            Every learned component co-trains on the same twin rollouts.
+            Every output band conformally calibrates. Every decision row
+            populates all four Inspect-contract fields. Every outcome
+            causally attributes back to a decision. A competitor with the
+            same four pillars but no composition discipline produces a
+            stack that looks similar and behaves differently. Customers
+            experience the difference at audit time, at onboarding time,
+            and at the moment they try to add the next decision class.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
   <!-- Capabilities -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
