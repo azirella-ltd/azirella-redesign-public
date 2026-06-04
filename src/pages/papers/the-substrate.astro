@@ -1,0 +1,303 @@
+---
+import PageLayout from '../../layouts/PageLayout.astro';
+import CTA from '../../components/sections/CTA.astro';
+
+const sections = [
+  { id: 'composition-problem', title: 'The composition problem: four mental models, one substrate' },
+  { id: 'pairwise', title: 'The six pairwise compositions' },
+  { id: 'whole-stack', title: 'The two whole-stack compositions' },
+  { id: 'invariants', title: 'Six substrate-level invariants' },
+  { id: 'moat', title: 'The moat: why the compositions, not the pillars' },
+  { id: 'customers', title: 'What customers see' },
+  { id: 'references', title: 'References and further reading' },
+];
+
+const pairwise = [
+  { edge: 'Twin × Causal', title: 'Calibrated priors on day one', body: 'The twin pre-trains the causal layer, so a new decision class lands with a calibrated prior instead of a 5,000-override cold start. A competitor without it waits months for real overrides before its counterfactual estimates are trustworthy.' },
+  { edge: 'Causal × Agent', title: 'Overrides become a learning signal', body: 'The override-effectiveness loop feeds the causal estimate of each override back into agent retraining. Without it, a stack has no honest way to weigh a planner override against the agent it overrode.' },
+  { edge: 'Agent × Conformal', title: 'Calibrated decisions', body: "Every agent output carries a calibrated P10/P50/P90 band, and every agent input carries the calibrated band its decision conditions on. The AIIO Inform threshold has nothing to key on without the output side; the decision tier buffers against the wrong uncertainty without the input side." },
+  { edge: 'Conformal × Causal', title: 'Valid bands on causal claims', body: 'A conformal wrap on every CATE estimate gives a valid band regardless of model misspecification. A wrong causal model produces a wider band, not a wrong band - the confidence no longer depends on a model being exactly right.' },
+  { edge: 'Twin × Agent', title: 'Generic pre-training of the agent stack', body: 'One rollout harness trains the decision tier on simulated scenarios before a single real decision is made. This is the template every other generic-then-specific pattern in the substrate follows.' },
+  { edge: 'Twin × Conformal', title: 'Calibration substrate from synthetic scenarios', body: 'The twin supplies the calibration set, so the conformal coverage promise holds on day one of a tenant deployment rather than after months of accumulated live outcomes.' },
+];
+
+const invariants = [
+  'Every learned component pre-trains on the same twin rollouts. A component that trains on a separate data source fragments the composition.',
+  'Every output band is conformally calibrated. A raw point estimate without a band breaks the AIIO Inform threshold downstream.',
+  'Every decision row carries all four Inspect-contract fields - Prompt, Decision, Expected, Likelihood - populated at write time.',
+  'Every outcome is causally attributed back to a decision. An outcome that lands without attribution is a dropped learning signal.',
+  'The twin is the only source of synthetic data for pre-training. The exogenous-signal generators feed the twin environment rather than sitting beside it as a parallel source.',
+  'The seed-DAG library is the type-level vocabulary every estimand inherits. A bespoke per-tenant DAG with no seed parent is flagged.',
+];
+---
+
+<PageLayout
+  title="The Substrate - a whitepaper"
+  description="The four pillars are how we name the substrate. The compositions are what the substrate does. A customer-facing read on why composing conformal prediction, causal AI, the digital twin, and AI agents under one discipline - not the pillars themselves - is the moat."
+>
+  <!-- Hero + TOC -->
+  <section class="relative overflow-hidden bg-white">
+    <div class="absolute inset-0 dot-pattern opacity-60"></div>
+    <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
+
+    <div class="container-wide pt-16 pb-12 sm:pt-20 sm:pb-16 relative">
+      <div class="mx-auto max-w-3xl">
+        <a href="/autonomy" class="text-sm font-medium text-primary-700 hover:text-primary-600">&larr; Back to Autonomy</a>
+        <p class="mt-4 text-sm font-semibold uppercase tracking-wider text-primary-600">Whitepaper</p>
+        <h1 class="mt-2 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">The Substrate</h1>
+        <p class="mt-3 text-sm text-ink-500">Azirella Ltd. &middot; June 2026 &middot; Trevor Miles, Founder &amp; CEO</p>
+        <p class="mt-6 text-lg text-ink-700">
+          The per-pillar papers cover conformal prediction, causal AI, the digital twin, and
+          the agent stack one at a time. This one covers what the per-pillar papers cannot:
+          <strong class="text-ink-900">what the pillars produce when they compose</strong>.
+        </p>
+        <p class="mt-4 text-lg text-ink-700">
+          The case is narrow and specific. The pillars individually are not competitive moats.
+          Causal forests are open source; conformal prediction is a published procedure;
+          reinforcement learning on a digital twin is a standard approach. Each is replicable
+          in months by a competent team. The compositions are the moat. A vendor that ships the
+          same four pillars without the composition discipline produces four siloed artefacts
+          that look like the substrate on a slide and behave differently at audit time.
+        </p>
+
+        <div class="mt-10 rounded-2xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-sm font-semibold uppercase tracking-wider text-ink-500">On this page</p>
+          <ol class="mt-4 space-y-2">
+            {sections.map((s, i) => (
+              <li>
+                <a href={`#${s.id}`} class="text-base text-ink-700 hover:text-primary-700">
+                  <span class="font-medium text-primary-600">{i + 1}.</span> {s.title}
+                </a>
+              </li>
+            ))}
+          </ol>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 1. The composition problem -->
+  <section id="composition-problem" class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 1</p>
+        <h2 class="text-3xl font-semibold text-ink-900">The composition problem: four mental models, one substrate</h2>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          A customer who finishes the four pillar papers has four good mental models:
+          conformal prediction (calibrated bands), causal inference (counterfactual
+          reasoning), the digital twin (simulated rollouts), and AI agents (learned policies).
+          Each comes with a clean theory, an open-source baseline, and a reasonable team's
+          ability to implement.
+        </p>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The problem is that the customer now has <em>four</em> mental models, not one. They
+          walk away with a stack and are left to compose it themselves. Most enterprise buyers
+          never finish that composition, and the load-bearing claim goes invisible:
+          <strong class="text-ink-900">Autonomy is one substrate, not four loosely-coupled
+          libraries.</strong> Treating the pillars as additive obscures it.
+        </p>
+
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">
+            Three vendors might all say "we have AI agents, conformal prediction, a digital
+            twin, and causal AI." All three are saying true things. Only one ships the
+            composition discipline that makes those four pillars produce one substrate. The
+            customer cannot tell the difference from the slide deck. They tell the difference
+            at audit time, six months in, when they ask "show me the row, show me the band,
+            show me the counterfactual, show me the attribution" - and three of the four
+            answers are missing or incoherent.
+          </p>
+        </blockquote>
+
+        <p class="text-base text-ink-700 leading-relaxed">
+          The substrate is not the four pillars. It is the rules by which the four pillars
+          produce one coherent decision-making system. The pillars are how we name the
+          substrate; the compositions are what the substrate does.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 2. The six pairwise compositions -->
+  <section id="pairwise" class="section-padding bg-surface-50">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 2</p>
+        <h2 class="text-3xl font-semibold text-ink-900">The six pairwise compositions</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Four pillars produce six pairwise edges (4 choose 2). Each edge is a composition that
+          produces a capability neither pillar provides alone - and a gap for any competitor
+          who ships the two pillars without the edge between them.
+        </p>
+
+        <div class="mt-6 grid gap-4 sm:grid-cols-2">
+          {pairwise.map((c) => (
+            <div class="rounded-xl bg-white p-6 ring-1 ring-gray-200">
+              <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">{c.edge}</p>
+              <h3 class="mt-2 text-lg font-semibold text-ink-900">{c.title}</h3>
+              <p class="mt-2 text-sm text-ink-700 leading-relaxed">{c.body}</p>
+            </div>
+          ))}
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. The two whole-stack compositions -->
+  <section id="whole-stack" class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 3</p>
+        <h2 class="text-3xl font-semibold text-ink-900">The two whole-stack compositions</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Two compositions span the whole stack. They are where "the whole is greater than the
+          sum" concretely lives.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Training-time: one rollout, four pillars' worth of updates</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          One nightly job drives the rollout harness and fans its output to four consumers in
+          parallel: the agent trainer, the causal pre-trainer, the conformal refresh, and the
+          twin-parameter fit. The substrate is <em>one</em> training pipeline producing four
+          pillars' worth of outputs, so their calibration is jointly consistent by
+          construction. A pipeline that trains each pillar independently produces four siloed
+          artefacts whose calibration is not.
+        </p>
+
+        <h3 class="mt-8 text-xl font-semibold text-ink-900">Decision-time: every row is a four-pillar joint output</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Every Decision Trace row carries four fields - Prompt, Decision, Expected, Likelihood
+          - each populated by one pillar's contribution. The row is the substrate's joint
+          output for a single decision; the four pillars are four faces of one artefact. A
+          decision pipeline without the four-field contract produces rows that look like the
+          substrate's rows but cannot be audited or attributed.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 4. Invariants -->
+  <section id="invariants" class="section-padding bg-surface-50">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 4</p>
+        <h2 class="text-3xl font-semibold text-ink-900">Six substrate-level invariants</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The compositions imply invariants that hold across the substrate but that no single
+          pillar enforces in isolation. They are the auditable surface of the composition
+          claim. Relaxing any one collapses the composition back into siloed pillars.
+        </p>
+        <ol class="mt-4 space-y-3">
+          {invariants.map((inv, i) => (
+            <li class="flex gap-3">
+              <span class="mt-0.5 flex h-6 w-6 flex-none items-center justify-center rounded-full bg-primary-600/10 text-sm font-semibold text-primary-700">{i + 1}</span>
+              <span class="text-base text-ink-700 leading-relaxed">{inv}</span>
+            </li>
+          ))}
+        </ol>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The customer evaluation question follows directly: ask the vendor whether they
+          enforce equivalents of these invariants. If they do not, they ship pillars, not a
+          substrate.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 5. The moat -->
+  <section id="moat" class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 5</p>
+        <h2 class="text-3xl font-semibold text-ink-900">The moat: why the compositions, not the pillars</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The four pillars individually are not competitive moats - each is replicable by a
+          competent team in months. The moat is the composition discipline: every learned
+          component co-trains, every output band calibrates, every decision row Inspect-
+          contracts, every outcome attributes. A competitor with the same four pillars but no
+          composition discipline produces a stack that looks similar and behaves differently.
+        </p>
+        <blockquote class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
+          <p class="text-base italic text-ink-700">
+            Customers experience the difference at audit time, when they ask "show me the row,
+            show me the band, show me the counterfactual, show me the attribution" - and three
+            of the four answers are missing or incoherent. The moat is not the pillars. It is
+            the discipline that makes them one substrate.
+          </p>
+        </blockquote>
+      </div>
+    </div>
+  </section>
+
+  <!-- 6. What customers see -->
+  <section id="customers" class="section-padding bg-surface-50">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 6</p>
+        <h2 class="text-3xl font-semibold text-ink-900">What customers see</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          Three concrete consequences of the composition discipline that customers experience
+          directly, each verifiable with a concrete question.
+        </p>
+
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">Tenant onboarding speed</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          With Twin × Causal pre-training, a new decision class lands with calibrated priors on
+          day one. Without it, the same class waits six to eighteen months for real overrides
+          to accumulate before its estimates are trustworthy. The customer's data-science team
+          gets back the months they would otherwise spend on bespoke analyses to fill the gap.
+        </p>
+
+        <h3 class="mt-8 text-xl font-semibold text-ink-900">Audit defensibility</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          With the four-field Inspect contract, every decision the regulator inspects carries a
+          complete reasoning chain: what signals drove it, what was decided, what outcome was
+          predicted, and how confident the substrate was. The audit becomes a verification of
+          completeness, not a fight over what is provable.
+        </p>
+
+        <h3 class="mt-8 text-xl font-semibold text-ink-900">Composability of new decision classes</h3>
+        <p class="text-base text-ink-700 leading-relaxed">
+          With the seed-DAG vocabulary, a new decision class inherits the substrate's full
+          machinery - pre-trained estimators, conformal wrap, override-attribution loop,
+          Decision Trace rows - by registering one entry. The customer's investment compounds:
+          the next decision class is cheaper than the previous one, not more expensive.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- 7. References -->
+  <section id="references" class="section-padding bg-white">
+    <div class="container-narrow">
+      <div class="mx-auto max-w-3xl space-y-5">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Section 7</p>
+        <h2 class="text-3xl font-semibold text-ink-900">References and further reading</h2>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The substrate composition is documented across the pillar library:
+        </p>
+        <ul class="mt-4 space-y-2 text-sm text-ink-700">
+          <li>&middot; <a href="/papers/how-agents-learn" class="text-primary-700 hover:text-primary-600">How Agents Learn</a> - the three-bucket learning model the substrate runs on (Decision Trace, Operating Knowledge, Learned Judgment).</li>
+          <li>&middot; <a href="/autonomy/causal-ai" class="text-primary-700 hover:text-primary-600">Causal AI</a> - the worked example of Twin × Causal pre-training that gives calibrated priors on day one.</li>
+          <li>&middot; <a href="/autonomy" class="text-primary-700 hover:text-primary-600">The four pillars</a> - conformal prediction, causal AI, the digital twin, and the agent stack, and how they compose.</li>
+        </ul>
+        <p class="text-base text-ink-700 leading-relaxed">
+          The closing claim: the pillars are necessary, the compositions are sufficient.
+          Together they produce one substrate where each of the four faces holds its
+          calibration jointly with the other three, and the substrate is greater than the sum
+          of its pillars because the composition discipline holds.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <CTA
+    title="See the substrate in person"
+    description="The whitepaper sets the frame. The composition discipline behind it is something a sophisticated buyer needs to walk through in person, against their own decision classes."
+    primaryLabel="Talk to us"
+    primaryHref="/contact"
+    secondaryLabel="Read How Agents Learn"
+    secondaryHref="/papers/how-agents-learn"
+  />
+</PageLayout>
