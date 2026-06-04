@@ -493,8 +493,13 @@ const sections = [
           overrides in the SCP plane are replayed forward through the digital twin with the
           agent's recommended buffer installed at the swap point, and the resulting
           service-level / inventory trajectory is what the override is scored against.
-          Extending this to all overrides, with longitudinal causal estimators where the twin
-          is too coarse, is on the near-term roadmap and is one of Autonomy's
+          Most overrides do not need the twin: analytical substitution and propensity-matched
+          control pairs estimate the counterfactual directly from observed history. The
+          structural twin-replay is reserved for the heavily-confounded decision classes where
+          observational identification is weak, and even there a structural time-series
+          counterfactual does the work where a full twin re-run would be too costly. Completing
+          this observability-tiered coverage across decision classes is on the near-term roadmap
+          and is one of Autonomy's
           <a href="/autonomy/causal-ai" class="text-primary-700 hover:text-primary-600">four pillars</a>.
         </p>
 
