@@ -256,8 +256,8 @@ If the platform's competence is a value function built from trajectories, then t
 Map the four SECI conversion modes to four concrete channels:
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-<svg viewBox="0 0 700 600" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
-  <rect width="700" height="600" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<svg viewBox="0 0 700 648" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+  <rect width="700" height="648" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
   <text x="350" y="28" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">FOUR CHANNELS INTO THE SUBSTRATE</text>
   <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Each SECI conversion mode mapped to a concrete capture mechanism, and what it feeds.</text>
   <!-- Header row -->
@@ -270,61 +270,63 @@ Map the four SECI conversion modes to four concrete channels:
   <rect x="550" y="60" width="120" height="28" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
   <text x="610" y="78" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">FEEDS</text>
   <!-- Row 1: Override-with-reasoning -->
-  <rect x="30" y="96" width="640" height="110" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
-  <circle cx="57" cy="151" r="16" fill="#7c3aed"/>
-  <text x="57" y="156" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">1</text>
-  <text x="100" y="120" fill="#6d28d9" font-size="11" font-weight="700">Override-with-reasoning</text>
-  <text x="100" y="138" fill="#334155" font-size="11" font-style="italic">(covered in prior post)</text>
-  <text x="100" y="160" fill="#334155" font-size="9.5">Agent acts. Planner overrides + reasons.</text>
-  <text x="100" y="174" fill="#334155" font-size="9.5">Reasoning text becomes training signal, routed by an</text>
-  <text x="100" y="188" fill="#334155" font-size="9.5">override classifier into the retraining loop.</text>
-  <text x="467" y="151" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="600">Externalization</text>
-  <text x="610" y="151" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="600">Agent retraining</text>
+  <rect x="30" y="96" width="640" height="120" rx="8" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+  <circle cx="57" cy="156" r="16" fill="#7c3aed"/>
+  <text x="57" y="161" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">1</text>
+  <text x="100" y="118" fill="#6d28d9" font-size="11" font-weight="700">Override-with-reasoning</text>
+  <text x="100" y="135" fill="#334155" font-size="11" font-style="italic">(covered in prior post)</text>
+  <text x="100" y="154" fill="#334155" font-size="11">Agent acts. Planner overrides + reasons.</text>
+  <text x="100" y="168" fill="#334155" font-size="11">Reasoning text becomes training signal,</text>
+  <text x="100" y="182" fill="#334155" font-size="11">routed by an override classifier into the</text>
+  <text x="100" y="196" fill="#334155" font-size="11">retraining loop.</text>
+  <text x="467" y="161" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="600">Externalization</text>
+  <text x="610" y="161" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="600">Agent retraining</text>
   <!-- Row 2: Trajectory shadowing -->
-  <rect x="30" y="216" width="640" height="110" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
-  <circle cx="57" cy="271" r="16" fill="#3b82f6"/>
-  <text x="57" y="276" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">2</text>
-  <text x="100" y="240" fill="#1d4ed8" font-size="11" font-weight="700">Trajectory shadowing</text>
-  <text x="100" y="258" fill="#334155" font-size="11" font-style="italic">(socialization, mechanized)</text>
-  <text x="100" y="280" fill="#334155" font-size="9.5">Recording planner decisions across months, including</text>
-  <text x="100" y="294" fill="#334155" font-size="9.5">non-interventions ("watched, agreed, did nothing").</text>
-  <text x="100" y="308" fill="#334155" font-size="9.5">Apprentice-shadows-master, with perfect recall.</text>
-  <text x="467" y="266" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">Socialization</text>
-  <text x="467" y="280" text-anchor="middle" fill="#334155" font-size="11">(mechanized)</text>
-  <text x="610" y="266" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">Agent learns from</text>
-  <text x="610" y="280" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">demonstration</text>
+  <rect x="30" y="224" width="640" height="120" rx="8" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
+  <circle cx="57" cy="284" r="16" fill="#3b82f6"/>
+  <text x="57" y="289" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">2</text>
+  <text x="100" y="246" fill="#1d4ed8" font-size="11" font-weight="700">Trajectory shadowing</text>
+  <text x="100" y="263" fill="#334155" font-size="11" font-style="italic">(socialization, mechanized)</text>
+  <text x="100" y="282" fill="#334155" font-size="11">Recording planner decisions across months,</text>
+  <text x="100" y="296" fill="#334155" font-size="11">including non-interventions ("watched, agreed,</text>
+  <text x="100" y="310" fill="#334155" font-size="11">did nothing"). Apprentice-shadows-master,</text>
+  <text x="100" y="324" fill="#334155" font-size="11">with perfect recall.</text>
+  <text x="467" y="278" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">Socialization</text>
+  <text x="467" y="292" text-anchor="middle" fill="#334155" font-size="11">(mechanized)</text>
+  <text x="610" y="278" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">Agent learns from</text>
+  <text x="610" y="292" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">demonstration</text>
   <!-- Row 3: Structured EK interviews -->
-  <rect x="30" y="336" width="640" height="110" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
-  <circle cx="57" cy="391" r="16" fill="#f59e0b"/>
-  <text x="57" y="396" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">3</text>
-  <text x="100" y="360" fill="#b45309" font-size="11" font-weight="700">Structured EK interviews</text>
-  <text x="100" y="378" fill="#334155" font-size="11" font-style="italic">(externalization, deliberate)</text>
-  <text x="100" y="394" fill="#334155" font-size="9.5">Long-context LLM, tenant-local. Asks scenarios,</text>
-  <text x="100" y="407" fill="#334155" font-size="9.5">captures judgment, paraphrases into structured</text>
-  <text x="100" y="420" fill="#334155" font-size="9.5">priors on BSC weights and guardrail directives.</text>
-  <text x="100" y="433" fill="#334155" font-size="9.5">The planner talks; she doesn't write.</text>
-  <text x="467" y="386" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">Externalization</text>
-  <text x="467" y="400" text-anchor="middle" fill="#334155" font-size="11">(deliberate)</text>
-  <text x="610" y="386" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">Operating priors</text>
-  <text x="610" y="400" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">+ guardrails</text>
+  <rect x="30" y="352" width="640" height="120" rx="8" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+  <circle cx="57" cy="412" r="16" fill="#f59e0b"/>
+  <text x="57" y="417" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">3</text>
+  <text x="100" y="374" fill="#b45309" font-size="11" font-weight="700">Structured EK interviews</text>
+  <text x="100" y="391" fill="#334155" font-size="11" font-style="italic">(externalization, deliberate)</text>
+  <text x="100" y="410" fill="#334155" font-size="11">Long-context LLM, tenant-local. Asks scenarios,</text>
+  <text x="100" y="424" fill="#334155" font-size="11">captures judgment, paraphrases into structured</text>
+  <text x="100" y="438" fill="#334155" font-size="11">priors on BSC weights and guardrail directives.</text>
+  <text x="100" y="452" fill="#334155" font-size="11">The planner talks; she doesn't write.</text>
+  <text x="467" y="406" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">Externalization</text>
+  <text x="467" y="420" text-anchor="middle" fill="#334155" font-size="11">(deliberate)</text>
+  <text x="610" y="406" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">Operating priors</text>
+  <text x="610" y="420" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">+ guardrails</text>
   <!-- Row 4: Counterfactual walkthroughs -->
-  <rect x="30" y="456" width="640" height="110" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
-  <circle cx="57" cy="511" r="16" fill="#22c55e"/>
-  <text x="57" y="516" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">4</text>
-  <text x="100" y="480" fill="#15803d" font-size="11" font-weight="700">Counterfactual walkthroughs</text>
-  <text x="100" y="498" fill="#334155" font-size="11" font-style="italic">(externalization + internalization in one loop)</text>
-  <text x="100" y="514" fill="#334155" font-size="9.5">Twin replays a historical disruption (or invents a</text>
-  <text x="100" y="527" fill="#334155" font-size="9.5">plausible new one). Planner decides. Her decisions</text>
-  <text x="100" y="540" fill="#334155" font-size="9.5">become labelled training examples, especially for</text>
-  <text x="100" y="553" fill="#334155" font-size="9.5">the compound disruptions a fresh agent is most lost on.</text>
-  <text x="467" y="500" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Externalization</text>
-  <text x="467" y="514" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">+ Internalization</text>
-  <text x="467" y="528" text-anchor="middle" fill="#334155" font-size="11">(closes the loop)</text>
-  <text x="610" y="507" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Agent training</text>
-  <text x="610" y="521" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">curriculum</text>
+  <rect x="30" y="480" width="640" height="120" rx="8" fill="#dcfce7" stroke="#22c55e" stroke-width="1"/>
+  <circle cx="57" cy="540" r="16" fill="#22c55e"/>
+  <text x="57" y="545" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">4</text>
+  <text x="100" y="502" fill="#15803d" font-size="11" font-weight="700">Counterfactual walkthroughs</text>
+  <text x="100" y="519" fill="#334155" font-size="11" font-style="italic">(externalization + internalization in one loop)</text>
+  <text x="100" y="538" fill="#334155" font-size="11">Twin replays a historical disruption (or</text>
+  <text x="100" y="552" fill="#334155" font-size="11">invents a plausible new one). The planner</text>
+  <text x="100" y="566" fill="#334155" font-size="11">decides; her choices become labelled training</text>
+  <text x="100" y="580" fill="#334155" font-size="11">examples for the disruptions agents miss most.</text>
+  <text x="467" y="528" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Externalization</text>
+  <text x="467" y="542" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">+ Internalization</text>
+  <text x="467" y="556" text-anchor="middle" fill="#334155" font-size="11">(closes the loop)</text>
+  <text x="610" y="535" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Agent training</text>
+  <text x="610" y="549" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">curriculum</text>
   <!-- Bottom callout -->
-  <text x="350" y="580" text-anchor="middle" fill="#334155" font-size="10" font-weight="700">Each rotation through these four modes deposits more knowledge into the substrate.</text>
-  <text x="350" y="593" text-anchor="middle" fill="#334155" font-size="10" font-weight="700">The substrate compounds. The moat grows.</text>
+  <text x="350" y="622" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">Each rotation through these four modes deposits more knowledge into the substrate.</text>
+  <text x="350" y="637" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">The substrate compounds. The moat grows.</text>
 </svg>
 </div>
 
