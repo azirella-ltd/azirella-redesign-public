@@ -46,8 +46,8 @@ This is not a metaphor. There is forty-year-old reinforcement-learning mathemati
   <text x="-50" y="180" fill="#334155" font-size="11" font-weight="600">t = 6mo</text>
   <rect x="40" y="164" width="280" height="48" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="0.75"/>
   <text x="180" y="182" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Senior planner overrides system</text>
-  <text x="180" y="196" text-anchor="middle" fill="#334155" font-size="11">Override saved as new number</text>
-  <text x="180" y="207" text-anchor="middle" fill="#334155" font-size="11">,  reasoning discarded</text>
+  <text x="180" y="196" text-anchor="middle" fill="#334155" font-size="11">Override saved as new number,</text>
+  <text x="180" y="207" text-anchor="middle" fill="#334155" font-size="11">reasoning discarded</text>
   <rect x="380" y="164" width="280" height="48" rx="6" fill="#dcfce7" stroke="#22c55e" stroke-width="0.75"/>
   <text x="520" y="182" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Override captured + reasoned</text>
   <text x="520" y="196" text-anchor="middle" fill="#334155" font-size="11">Training signal logged into</text>
@@ -207,8 +207,8 @@ Strip away the marketing layer of any modern operations AI and you find the same
   <rect x="40" y="262" width="295" height="180" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
   <text x="187" y="284" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">TRANSITION  P(s' | s, a)</text>
   <text x="187" y="301" text-anchor="middle" fill="#334155" font-size="11" font-style="italic">Digital twin simulates consequences</text>
-  <text x="58" y="326" fill="#334155" font-size="11">• Honest uncertainty bands, not fake</text>
-  <text x="58" y="344" fill="#334155" font-size="11">  point precision</text>
+  <text x="58" y="326" fill="#334155" font-size="11">• Honest uncertainty bands,</text>
+  <text x="58" y="344" fill="#334155" font-size="11">  not fake point precision</text>
   <text x="58" y="362" fill="#334155" font-size="11">• Conformal prediction (P10 / P50 / P90)</text>
   <text x="58" y="380" fill="#334155" font-size="11">• Calibrated against real outcomes</text>
   <rect x="58" y="396" width="259" height="36" rx="6" fill="#f8fafc" stroke="#f59e0b" stroke-width="0.5"/>
@@ -223,7 +223,7 @@ Strip away the marketing layer of any modern operations AI and you find the same
   <text x="383" y="362" fill="#334155" font-size="11">• Working capital</text>
   <text x="383" y="380" fill="#334155" font-size="11">• Sustainability  •  Resilience</text>
   <rect x="383" y="396" width="259" height="36" rx="6" fill="#f8fafc" stroke="#22c55e" stroke-width="0.5"/>
-  <text x="512" y="413" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Weighted to each tenant's strategy , </text>
+  <text x="512" y="413" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Weighted to each tenant's strategy,</text>
   <text x="512" y="425" text-anchor="middle" fill="#334155" font-size="11">not a global, hard-coded objective.</text>
   <!-- Learned Judgment banner (below the 2x2, no overlap) -->
   <rect x="40" y="458" width="620" height="32" rx="8" fill="#ffffff" stroke="#6d28d9" stroke-width="1.5"/>
@@ -275,9 +275,9 @@ Map the four SECI conversion modes to four concrete channels:
   <text x="57" y="156" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">1</text>
   <text x="100" y="120" fill="#6d28d9" font-size="11" font-weight="700">Override-with-reasoning</text>
   <text x="100" y="138" fill="#334155" font-size="11" font-style="italic">(covered in prior post)</text>
-  <text x="100" y="160" fill="#334155" font-size="11">Agent acts. Planner overrides + reasons.</text>
-  <text x="100" y="174" fill="#334155" font-size="11">Reasoning text becomes training signal, routed by an</text>
-  <text x="100" y="188" fill="#334155" font-size="11">override classifier into the retraining loop.</text>
+  <text x="100" y="160" fill="#334155" font-size="9.5">Agent acts. Planner overrides + reasons.</text>
+  <text x="100" y="174" fill="#334155" font-size="9.5">Reasoning text becomes training signal, routed by an</text>
+  <text x="100" y="188" fill="#334155" font-size="9.5">override classifier into the retraining loop.</text>
   <text x="467" y="151" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="600">Externalization</text>
   <text x="610" y="151" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="600">Agent retraining</text>
   <!-- Row 2: Trajectory shadowing -->
@@ -286,9 +286,9 @@ Map the four SECI conversion modes to four concrete channels:
   <text x="57" y="276" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">2</text>
   <text x="100" y="240" fill="#1d4ed8" font-size="11" font-weight="700">Trajectory shadowing</text>
   <text x="100" y="258" fill="#334155" font-size="11" font-style="italic">(socialization, mechanized)</text>
-  <text x="100" y="280" fill="#334155" font-size="11">Recording planner decisions across months, including</text>
-  <text x="100" y="294" fill="#334155" font-size="11">non-interventions ("watched, agreed, did nothing").</text>
-  <text x="100" y="308" fill="#334155" font-size="11">Apprentice-shadows-master, with perfect recall.</text>
+  <text x="100" y="280" fill="#334155" font-size="9.5">Recording planner decisions across months, including</text>
+  <text x="100" y="294" fill="#334155" font-size="9.5">non-interventions ("watched, agreed, did nothing").</text>
+  <text x="100" y="308" fill="#334155" font-size="9.5">Apprentice-shadows-master, with perfect recall.</text>
   <text x="467" y="266" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">Socialization</text>
   <text x="467" y="280" text-anchor="middle" fill="#334155" font-size="11">(mechanized)</text>
   <text x="610" y="266" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">Agent learns from</text>
@@ -299,9 +299,10 @@ Map the four SECI conversion modes to four concrete channels:
   <text x="57" y="396" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">3</text>
   <text x="100" y="360" fill="#b45309" font-size="11" font-weight="700">Structured EK interviews</text>
   <text x="100" y="378" fill="#334155" font-size="11" font-style="italic">(externalization, deliberate)</text>
-  <text x="100" y="400" fill="#334155" font-size="11">Long-context LLM, tenant-local. Asks scenarios, captures</text>
-  <text x="100" y="414" fill="#334155" font-size="11">judgment, paraphrases into structured priors on BSC weights</text>
-  <text x="100" y="428" fill="#334155" font-size="11">and guardrail directives. The planner talks; she doesn't write.</text>
+  <text x="100" y="394" fill="#334155" font-size="9.5">Long-context LLM, tenant-local. Asks scenarios,</text>
+  <text x="100" y="407" fill="#334155" font-size="9.5">captures judgment, paraphrases into structured</text>
+  <text x="100" y="420" fill="#334155" font-size="9.5">priors on BSC weights and guardrail directives.</text>
+  <text x="100" y="433" fill="#334155" font-size="9.5">The planner talks; she doesn't write.</text>
   <text x="467" y="386" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">Externalization</text>
   <text x="467" y="400" text-anchor="middle" fill="#334155" font-size="11">(deliberate)</text>
   <text x="610" y="386" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">Operating priors</text>
@@ -312,17 +313,18 @@ Map the four SECI conversion modes to four concrete channels:
   <text x="57" y="516" text-anchor="middle" fill="#ffffff" font-size="14" font-weight="700">4</text>
   <text x="100" y="480" fill="#15803d" font-size="11" font-weight="700">Counterfactual walkthroughs</text>
   <text x="100" y="498" fill="#334155" font-size="11" font-style="italic">(externalization + internalization in one loop)</text>
-  <text x="100" y="520" fill="#334155" font-size="11">Twin replays a historical disruption (or invents a plausible new one).</text>
-  <text x="100" y="534" fill="#334155" font-size="11">Planner decides. Her decisions become labelled training examples,</text>
-  <text x="100" y="548" fill="#334155" font-size="11">especially for the compound disruptions a fresh agent is most lost on.</text>
+  <text x="100" y="514" fill="#334155" font-size="9.5">Twin replays a historical disruption (or invents a</text>
+  <text x="100" y="527" fill="#334155" font-size="9.5">plausible new one). Planner decides. Her decisions</text>
+  <text x="100" y="540" fill="#334155" font-size="9.5">become labelled training examples, especially for</text>
+  <text x="100" y="553" fill="#334155" font-size="9.5">the compound disruptions a fresh agent is most lost on.</text>
   <text x="467" y="500" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Externalization</text>
   <text x="467" y="514" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">+ Internalization</text>
   <text x="467" y="528" text-anchor="middle" fill="#334155" font-size="11">(closes the loop)</text>
   <text x="610" y="507" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">Agent training</text>
   <text x="610" y="521" text-anchor="middle" fill="#15803d" font-size="11" font-weight="600">curriculum</text>
   <!-- Bottom callout -->
-  <rect x="60" y="578" width="580" height="14" rx="0" fill="none"/>
-  <text x="350" y="588" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">Each rotation through these four modes deposits more knowledge into the substrate. The substrate compounds. The moat grows.</text>
+  <text x="350" y="580" text-anchor="middle" fill="#334155" font-size="10" font-weight="700">Each rotation through these four modes deposits more knowledge into the substrate.</text>
+  <text x="350" y="593" text-anchor="middle" fill="#334155" font-size="10" font-weight="700">The substrate compounds. The moat grows.</text>
 </svg>
 </div>
 

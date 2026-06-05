@@ -48,15 +48,15 @@ That third category of waiting is where things get interesting for us.
           <!-- The 3/3 Rule breakdown -->
           <text x="350" y="140" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">The 3/3 Rule: Where the Waiting Time Goes</text>
           <!-- Three equal bars -->
-          <rect x="50" y="155" width="190" height="45" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
-          <text x="145" y="175" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">⅓ Information Batching</text>
-          <text x="145" y="190" text-anchor="middle" fill="#334155" font-size="11">Waiting for enough data to accumulate</text>
-          <rect x="255" y="155" width="190" height="45" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
-          <text x="350" y="175" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="600">⅓ Decision Queue</text>
-          <text x="350" y="190" text-anchor="middle" fill="#334155" font-size="11">Waiting for other decisions ahead in line</text>
-          <rect x="460" y="155" width="190" height="45" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
-          <text x="555" y="175" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">⅓ Org Bandwidth</text>
-          <text x="555" y="190" text-anchor="middle" fill="#334155" font-size="11">Waiting for people to process it</text>
+          <rect x="50" y="153" width="190" height="52" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
+          <text x="145" y="172" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="600">⅓ Information Batching</text>
+          <text x="145" y="187" text-anchor="middle" fill="#334155" font-size="9"><tspan x="145">Waiting for enough data</tspan><tspan x="145" dy="11">to accumulate</tspan></text>
+          <rect x="255" y="153" width="190" height="52" rx="6" fill="#ede9fe" stroke="#7c3aed" stroke-width="1"/>
+          <text x="350" y="172" text-anchor="middle" fill="#6d28d9" font-size="11" font-weight="600">⅓ Decision Queue</text>
+          <text x="350" y="187" text-anchor="middle" fill="#334155" font-size="9"><tspan x="350">Waiting for other decisions</tspan><tspan x="350" dy="11">ahead in line</tspan></text>
+          <rect x="460" y="153" width="190" height="52" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1"/>
+          <text x="555" y="172" text-anchor="middle" fill="#b45309" font-size="11" font-weight="600">⅓ Org Bandwidth</text>
+          <text x="555" y="187" text-anchor="middle" fill="#334155" font-size="9"><tspan x="555">Waiting for people</tspan><tspan x="555" dy="11">to process it</tspan></text>
           <text x="350" y="230" text-anchor="middle" fill="#334155" font-size="11">Source: Stalk &amp; Hout, "Competing Against Time" (1990), adapted for decision flow</text>
           <text x="350" y="245" text-anchor="middle" fill="#334155" font-size="11">BCG Perspectives No. 317, "Rules of Response" (1987)</text>
         </svg>
