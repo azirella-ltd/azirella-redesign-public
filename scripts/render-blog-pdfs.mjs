@@ -35,6 +35,7 @@ const MANIFEST = [
   { slug: 'decision-flow-problem',        file: '04-decision-flow-problem.pdf' },
   { slug: 'tacit-knowledge-is-your-moat', file: '05-tacit-knowledge-is-your-moat.pdf' },
   { slug: 'decision-machines',            file: '06-decision-machines.pdf' },
+  { slug: 'agents-higher-standard',       file: '07-agents-higher-standard.pdf' },
 ];
 
 const PORT = Number(process.env.RENDER_PDF_PORT || 4321);
