@@ -150,7 +150,49 @@ The vertical bullwhip is the organisational one. The *horizontal* bullwhip is th
 
 That is local optimization and information distortion, Ram's second and third mechanisms, compounding across the horizontal links instead of the vertical ones. And it is exactly what the Beer Game was built to teach: the players lose because they hoard information and optimise locally, and they stop losing the moment they can see and act on the whole.
 
-Autonomy makes that winning condition structural. Every agent reads and writes *one shared canonical state*, a single world model of the network, so each echelon decides against true downstream demand and true upstream commitment rather than a guess. When one agent's decision would touch another's, the [peer-negotiation contract](/autonomy/decision-architecture) requires it to show a positive *enterprise* outcome in the digital twin before it acts. That is what we mean by *radical visibility*: not a dashboard bolted on top of the silos, but a substrate where there is only one version of the signal and every node sees it, and where the objective each node optimises is the enterprise scorecard rather than its own local cost. Senge's lesson, that the players win only when they share information and think in systems, stops being a workshop epiphany and becomes the default: the Beer Game is unlosable when the information is shared by construction and the goal is shared by design.
+Autonomy makes that winning condition structural. Every agent reads and writes *one shared canonical state*, a single world model of the network, so each echelon decides against true downstream demand and true upstream commitment rather than a guess. When one agent's decision would touch a parameter another agent owns, the [peer-negotiation contract](/autonomy/decision-architecture) makes it run the change through the digital twin first: the twin plays out the scenario and exercises the full planning cascade, producing a candidate plan. Only if that candidate plan improves the *enterprise* scorecard against the current plan does the agent put the proposal to the owning agent. That is what we mean by *radical visibility*: not a dashboard bolted on top of the silos, but a substrate where there is only one version of the signal and every node sees it, and where the objective each node optimises is the enterprise scorecard rather than its own local cost. Senge's lesson, that the players win only when they share information and think in systems, stops being a workshop epiphany and becomes the default: the Beer Game is unlosable when the information is shared by construction and the goal is shared by design.
+
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<svg viewBox="0 0 860 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+<defs>
+<marker id="rvSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/></marker>
+<marker id="rvBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="860" height="520" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="430" y="26" text-anchor="middle" fill="#334155" font-size="15" font-weight="700">RADICAL VISIBILITY ACROSS THE HORIZONTAL CHAIN</text>
+<text x="430" y="45" text-anchor="middle" fill="#334155" font-size="11">Replace neighbour-to-neighbour handoffs with one shared world model every echelon reads and writes.</text>
+<text x="30" y="80" fill="#92400e" font-size="12" font-weight="700">SILOED: each echelon sees only its neighbour&#8217;s orders</text>
+<rect x="30" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="120" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Retailer</text>
+<rect x="243" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="333" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Wholesaler</text>
+<rect x="456" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="546" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Distributor</text>
+<rect x="669" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="759" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Factory</text>
+<line x1="212" y1="124" x2="241" y2="124" stroke="#94a3b8" stroke-width="2" marker-end="url(#rvSlate)"/>
+<line x1="425" y1="124" x2="454" y2="124" stroke="#94a3b8" stroke-width="2" marker-end="url(#rvSlate)"/>
+<line x1="638" y1="124" x2="667" y2="124" stroke="#94a3b8" stroke-width="2" marker-end="url(#rvSlate)"/>
+<text x="430" y="186" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic">the signal is relayed, delayed, and distorted one hop at a time</text>
+<text x="30" y="232" fill="#1d4ed8" font-size="12" font-weight="700">RADICAL VISIBILITY: one shared world model, one signal, read and written by all</text>
+<rect x="30" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="120" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Retailer</text>
+<rect x="243" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="333" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Wholesaler</text>
+<rect x="456" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="546" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Distributor</text>
+<rect x="669" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="759" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Factory</text>
+<line x1="120" y1="316" x2="120" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
+<line x1="333" y1="316" x2="333" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
+<line x1="546" y1="316" x2="546" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
+<line x1="759" y1="316" x2="759" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
+<rect x="30" y="408" width="819" height="74" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="439" y="438" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="800">SHARED WORLD MODEL &#183; ONE CANONICAL STATE</text>
+<text x="439" y="462" text-anchor="middle" fill="#1e40af" font-size="11">true end demand &#183; commitments &#183; capacity &#183; the enterprise scorecard, seen by every echelon</text>
+<text x="430" y="506" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Not a dashboard bolted on top of the silos. One shared signal underneath them.</text>
+</svg>
+</div>
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 820 470" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
