@@ -27,56 +27,54 @@ This post is about why that is a good thing, and worth defending.
 The supply-chain reader will recognise the third mechanism, information distortion, immediately, though it is worth being precise about which bullwhip we mean. The classic bullwhip effect is *horizontal*: demand variance amplifying upstream across the echelons of a supply chain, because each link optimises locally without seeing true end demand. What Ram M describes is its *vertical* cousin: the signal softening as it climbs the management layers, until leadership sees a reassuring version of reality. Same mechanism, a different axis. The diagram below is the vertical form; I come back to the horizontal one, and what Autonomy does about it, further down. No one lies. The signal degrades anyway, and the Hidden Cost lands on whoever decides at the top.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-<svg viewBox="0 0 820 470" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
-<defs>
-<marker id="bAmber" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b45309"/></marker>
-<marker id="bBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1d4ed8"/></marker>
-</defs>
-<rect width="820" height="470" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-<text x="410" y="24" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">THE VERTICAL BULLWHIP: A SIGNAL SOFTENING UP THE MANAGEMENT LAYERS</text>
-<text x="410" y="42" text-anchor="middle" fill="#334155" font-size="11">A real signal softens at each human layer. A calibrated signal does not.</text>
-<text x="30" y="74" fill="#92400e" font-size="11" font-weight="700">THROUGH PEOPLE: each layer softens the signal to protect a relationship</text>
-<rect x="30" y="84" width="170" height="92" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
-<text x="42" y="106" fill="#92400e" font-size="12" font-weight="700">Frontline</text>
-<text x="42" y="126" fill="#334155" font-size="11" font-style="italic">&#8220;This is severe.&#8221;</text>
-<rect x="42" y="142" width="150" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
-<rect x="220" y="84" width="170" height="92" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
-<text x="232" y="106" fill="#92400e" font-size="12" font-weight="700">First-line mgr</text>
-<text x="232" y="126" fill="#334155" font-size="11" font-style="italic">&#8220;Some concern.&#8221;</text>
-<rect x="232" y="142" width="110" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
-<rect x="410" y="84" width="170" height="92" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
-<text x="422" y="106" fill="#92400e" font-size="12" font-weight="700">Mid-level</text>
-<text x="422" y="126" fill="#334155" font-size="11" font-style="italic">&#8220;A few issues.&#8221;</text>
-<rect x="422" y="142" width="70" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
-<rect x="600" y="84" width="170" height="92" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
-<text x="612" y="106" fill="#92400e" font-size="12" font-weight="700">Senior leadership</text>
-<text x="612" y="126" fill="#334155" font-size="11" font-style="italic">&#8220;Under control.&#8221;</text>
-<rect x="612" y="142" width="30" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
-<line x1="202" y1="130" x2="218" y2="130" stroke="#b45309" stroke-width="2" marker-end="url(#bAmber)"/>
-<line x1="392" y1="130" x2="408" y2="130" stroke="#b45309" stroke-width="2" marker-end="url(#bAmber)"/>
-<line x1="582" y1="130" x2="598" y2="130" stroke="#b45309" stroke-width="2" marker-end="url(#bAmber)"/>
-<text x="30" y="276" fill="#1d4ed8" font-size="11" font-weight="700">THROUGH THE AGENT STACK: structured state and a calibrated likelihood, unchanged</text>
-<rect x="30" y="294" width="170" height="92" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
-<text x="42" y="316" fill="#1d4ed8" font-size="12" font-weight="700">Execution</text>
-<text x="42" y="336" fill="#334155" font-size="11">likelihood 0.82</text>
-<rect x="42" y="352" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
-<rect x="220" y="294" width="170" height="92" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
-<text x="232" y="316" fill="#1d4ed8" font-size="12" font-weight="700">Operational</text>
-<text x="232" y="336" fill="#334155" font-size="11">likelihood 0.82</text>
-<rect x="232" y="352" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
-<rect x="410" y="294" width="170" height="92" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
-<text x="422" y="316" fill="#1d4ed8" font-size="12" font-weight="700">Tactical</text>
-<text x="422" y="336" fill="#334155" font-size="11">likelihood 0.82</text>
-<rect x="422" y="352" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
-<rect x="600" y="294" width="170" height="92" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
-<text x="612" y="316" fill="#1d4ed8" font-size="12" font-weight="700">Strategic</text>
-<text x="612" y="336" fill="#334155" font-size="11">likelihood 0.82</text>
-<rect x="612" y="352" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
-<line x1="202" y1="340" x2="218" y2="340" stroke="#1d4ed8" stroke-width="2" marker-end="url(#bBlue)"/>
-<line x1="392" y1="340" x2="408" y2="340" stroke="#1d4ed8" stroke-width="2" marker-end="url(#bBlue)"/>
-<line x1="582" y1="340" x2="598" y2="340" stroke="#1d4ed8" stroke-width="2" marker-end="url(#bBlue)"/>
-<rect x="30" y="408" width="760" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
-<text x="410" y="428" text-anchor="middle" fill="#334155" font-size="12" font-weight="600">No one lies. The signal degrades anyway. That is the accident the calibrated layer removes.</text>
+<svg viewBox="0 0 760 600" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+<defs><marker id="vbUp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker></defs>
+<rect width="760" height="600" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="380" y="26" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">THE VERTICAL BULLWHIP: A SIGNAL SOFTENING UP THE MANAGEMENT LAYERS</text>
+<text x="380" y="46" text-anchor="middle" fill="#334155" font-size="11">The same signal climbing the layers. Current state on the left; with Autonomy on the right.</text>
+<rect x="40" y="64" width="320" height="28" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/><text x="200" y="83" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">CURRENT STATE — each layer softens it</text>
+<rect x="400" y="64" width="320" height="28" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/><text x="560" y="83" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">WITH AUTONOMY — calibrated state, unchanged</text>
+<rect x="40" y="104" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="56" y="130" fill="#92400e" font-size="13" font-weight="700">Senior leadership</text>
+<text x="56" y="151" fill="#334155" font-size="11">“Under control.”</text>
+<rect x="56" y="162" width="30" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<rect x="40" y="216" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="56" y="242" fill="#92400e" font-size="13" font-weight="700">Mid-level</text>
+<text x="56" y="263" fill="#334155" font-size="11">“A few issues.”</text>
+<rect x="56" y="274" width="70" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<rect x="40" y="328" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="56" y="354" fill="#92400e" font-size="13" font-weight="700">First-line mgr</text>
+<text x="56" y="375" fill="#334155" font-size="11">“Some concern.”</text>
+<rect x="56" y="386" width="110" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<rect x="40" y="440" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="56" y="466" fill="#92400e" font-size="13" font-weight="700">Frontline</text>
+<text x="56" y="487" fill="#334155" font-size="11">“This is severe.”</text>
+<rect x="56" y="498" width="150" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<line x1="200" y1="216" x2="200" y2="192" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<line x1="200" y1="328" x2="200" y2="304" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<line x1="200" y1="440" x2="200" y2="416" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<rect x="400" y="104" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="416" y="130" fill="#1d4ed8" font-size="13" font-weight="700">Strategic</text>
+<text x="416" y="151" fill="#334155" font-size="11">likelihood 0.82</text>
+<rect x="416" y="162" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<rect x="400" y="216" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="416" y="242" fill="#1d4ed8" font-size="13" font-weight="700">Tactical</text>
+<text x="416" y="263" fill="#334155" font-size="11">likelihood 0.82</text>
+<rect x="416" y="274" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<rect x="400" y="328" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="416" y="354" fill="#1d4ed8" font-size="13" font-weight="700">Operational</text>
+<text x="416" y="375" fill="#334155" font-size="11">likelihood 0.82</text>
+<rect x="416" y="386" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<rect x="400" y="440" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="416" y="466" fill="#1d4ed8" font-size="13" font-weight="700">Execution</text>
+<text x="416" y="487" fill="#334155" font-size="11">likelihood 0.82</text>
+<rect x="416" y="498" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<line x1="560" y1="216" x2="560" y2="192" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<line x1="560" y1="328" x2="560" y2="304" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<line x1="560" y1="440" x2="560" y2="416" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<text x="200" y="548" text-anchor="middle" fill="#b45309" font-size="10" font-style="italic">true at the frontline, softened on the way up</text>
+<text x="560" y="548" text-anchor="middle" fill="#1d4ed8" font-size="10" font-style="italic">one calibrated signal at every tier</text>
+<rect x="40" y="560" width="680" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="380" y="580" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">No one lies. The signal degrades as it climbs. Autonomy passes calibrated state between tiers, unchanged.</text>
 </svg>
 </div>
 
