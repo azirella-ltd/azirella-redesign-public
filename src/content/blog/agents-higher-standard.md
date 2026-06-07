@@ -24,61 +24,7 @@ This post is about why that is a good thing, and worth defending.
 
 ## The higher bar, drift by drift
 
-The supply-chain reader will recognise the third mechanism, information distortion, immediately, though it is worth being precise about which bullwhip we mean. The classic bullwhip effect is *horizontal*: demand variance amplifying upstream across the echelons of a supply chain, because each link optimises locally without seeing true end demand. What Ram M describes is its *vertical* cousin: the signal softening as it climbs the management layers, until leadership sees a reassuring version of reality. Same mechanism, a different axis. The diagram below is the vertical form; I come back to the horizontal one, and what Autonomy does about it, further down. No one lies. The signal degrades anyway, and the Hidden Cost lands on whoever decides at the top.
-
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-<svg viewBox="0 0 760 600" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
-<defs><marker id="vbUp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker></defs>
-<rect width="760" height="600" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-<text x="380" y="26" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">THE VERTICAL BULLWHIP: A SIGNAL SOFTENING UP THE MANAGEMENT LAYERS</text>
-<text x="380" y="46" text-anchor="middle" fill="#334155" font-size="11">The same signal climbing the layers. Current state on the left; with Autonomy on the right.</text>
-<rect x="40" y="64" width="320" height="28" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/><text x="200" y="83" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">CURRENT STATE — each layer softens it</text>
-<rect x="400" y="64" width="320" height="28" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/><text x="560" y="83" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">WITH AUTONOMY — calibrated state, unchanged</text>
-<rect x="40" y="104" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
-<text x="56" y="130" fill="#92400e" font-size="13" font-weight="700">Senior leadership</text>
-<text x="56" y="151" fill="#334155" font-size="11">“Under control.”</text>
-<rect x="56" y="162" width="30" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
-<rect x="40" y="216" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
-<text x="56" y="242" fill="#92400e" font-size="13" font-weight="700">Mid-level</text>
-<text x="56" y="263" fill="#334155" font-size="11">“A few issues.”</text>
-<rect x="56" y="274" width="70" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
-<rect x="40" y="328" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
-<text x="56" y="354" fill="#92400e" font-size="13" font-weight="700">First-line mgr</text>
-<text x="56" y="375" fill="#334155" font-size="11">“Some concern.”</text>
-<rect x="56" y="386" width="110" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
-<rect x="40" y="440" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
-<text x="56" y="466" fill="#92400e" font-size="13" font-weight="700">Frontline</text>
-<text x="56" y="487" fill="#334155" font-size="11">“This is severe.”</text>
-<rect x="56" y="498" width="150" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
-<line x1="200" y1="216" x2="200" y2="192" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
-<line x1="200" y1="328" x2="200" y2="304" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
-<line x1="200" y1="440" x2="200" y2="416" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
-<rect x="400" y="104" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
-<text x="416" y="130" fill="#1d4ed8" font-size="13" font-weight="700">Strategic</text>
-<text x="416" y="151" fill="#334155" font-size="11">likelihood 0.82</text>
-<rect x="416" y="162" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
-<rect x="400" y="216" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
-<text x="416" y="242" fill="#1d4ed8" font-size="13" font-weight="700">Tactical</text>
-<text x="416" y="263" fill="#334155" font-size="11">likelihood 0.82</text>
-<rect x="416" y="274" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
-<rect x="400" y="328" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
-<text x="416" y="354" fill="#1d4ed8" font-size="13" font-weight="700">Operational</text>
-<text x="416" y="375" fill="#334155" font-size="11">likelihood 0.82</text>
-<rect x="416" y="386" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
-<rect x="400" y="440" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
-<text x="416" y="466" fill="#1d4ed8" font-size="13" font-weight="700">Execution</text>
-<text x="416" y="487" fill="#334155" font-size="11">likelihood 0.82</text>
-<rect x="416" y="498" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
-<line x1="560" y1="216" x2="560" y2="192" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
-<line x1="560" y1="328" x2="560" y2="304" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
-<line x1="560" y1="440" x2="560" y2="416" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
-<text x="200" y="548" text-anchor="middle" fill="#b45309" font-size="10" font-style="italic">true at the frontline, softened on the way up</text>
-<text x="560" y="548" text-anchor="middle" fill="#1d4ed8" font-size="10" font-style="italic">one calibrated signal at every tier</text>
-<rect x="40" y="560" width="680" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="380" y="580" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">No one lies. The signal degrades as it climbs. Autonomy passes calibrated state between tiers, unchanged.</text>
-</svg>
-</div>
-
-That is the tell for all five. They are not failures of character. They are what happens when you route decisions through people who are, quite reasonably, protecting a position, a metric, a relationship, or a reputation. So take each in turn, with no blame attached to anyone. On the left, the accidental drift and the hidden cost Ram names. On the right, the standard we hold an agent to instead.
+The five are not failures of character. They are what happens when you route decisions through people who are, quite reasonably, protecting a position, a metric, a relationship, or a reputation. The third one, information distortion, is the sharpest case: it is the bullwhip effect turned vertical, and it gets its own section below. So take each in turn, with no blame attached to anyone. On the left, the accidental drift and the hidden cost Ram names. On the right, the standard we hold an agent to instead.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 760 524" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
@@ -142,55 +88,9 @@ That is the tell for all five. They are not failures of character. They are what
 
 Note what the right column is not. It is not "agents are honest and people are not." Each standard is something we insisted on when we built the agent, and never insisted on when we built the organisation. The agent does not surface the bad news because it is virtuous. It surfaces it because it has no career to protect and no review meeting to survive, and because the [Decision Trace](/autonomy/how-agents-learn) it writes to is append-only. We engineered the absence of the pressure that makes a good person wait.
 
-## The other bullwhip, and what radical visibility does to it
+## Two bullwhips, and we only ever fixed one
 
-The vertical bullwhip is the organisational one. The *horizontal* bullwhip is the one supply-chain people have studied for sixty years, and it is the one Autonomy was built to damp. Jay Forrester identified it in 1961 and created the MIT Beer Game to teach it; Peter Senge made that game famous in *The Fifth Discipline*, turning the effect into a lesson you feel in your hands: four players, each acting rationally, each seeing only their immediate neighbour's orders, produce wild oscillations no one intended. Lee, Padmanabhan and Whang gave the effect its name in 1997. The cause is always the same: every echelon optimises locally because it cannot see true end demand, so it reacts to a distorted proxy, and the distortion amplifies upstream.
-
-That is local optimization and information distortion, Ram's second and third mechanisms, compounding across the horizontal links instead of the vertical ones. And it is exactly what the Beer Game was built to teach: the players lose because they hoard information and optimise locally, and they stop losing the moment they can see and act on the whole.
-
-Autonomy makes that winning condition structural. Every agent reads and writes *one shared canonical state*, a single world model of the network, so each echelon decides against true downstream demand and true upstream commitment rather than a guess. When one agent's decision would touch a parameter another agent owns, the [peer-negotiation contract](/autonomy/decision-architecture) makes it test the change in a parallel scenario first: a counterfactual world in which the network's DAG and the other agents play the change out, producing a candidate plan. Only if that candidate plan improves the *enterprise* scorecard against the current plan does the agent put the proposal to the owning agent. That is what we mean by *radical visibility*: not a dashboard bolted on top of the silos, but a substrate where there is only one version of the signal and every node sees it, and where the objective each node optimises is the enterprise scorecard rather than its own local cost. Senge's lesson, that the players win only when they share information and think in systems, stops being a workshop epiphany and becomes the default: the Beer Game is unlosable when the information is shared by construction and the goal is shared by design.
-
-<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-<svg viewBox="0 0 860 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
-<defs>
-<marker id="rvSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/></marker>
-<marker id="rvBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker>
-</defs>
-<rect width="860" height="520" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-<text x="430" y="26" text-anchor="middle" fill="#334155" font-size="15" font-weight="700">RADICAL VISIBILITY ACROSS THE HORIZONTAL CHAIN</text>
-<text x="430" y="45" text-anchor="middle" fill="#334155" font-size="11">Replace neighbour-to-neighbour handoffs with one shared world model every echelon reads and writes.</text>
-<text x="30" y="80" fill="#92400e" font-size="12" font-weight="700">SILOED: each echelon sees only its neighbour&#8217;s orders</text>
-<rect x="30" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
-<text x="120" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Retailer</text>
-<rect x="243" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
-<text x="333" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Wholesaler</text>
-<rect x="456" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
-<text x="546" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Distributor</text>
-<rect x="669" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
-<text x="759" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Factory</text>
-<line x1="212" y1="124" x2="241" y2="124" stroke="#94a3b8" stroke-width="2" marker-end="url(#rvSlate)"/>
-<line x1="425" y1="124" x2="454" y2="124" stroke="#94a3b8" stroke-width="2" marker-end="url(#rvSlate)"/>
-<line x1="638" y1="124" x2="667" y2="124" stroke="#94a3b8" stroke-width="2" marker-end="url(#rvSlate)"/>
-<text x="430" y="186" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic">the signal is relayed, delayed, and distorted one hop at a time</text>
-<text x="30" y="232" fill="#1d4ed8" font-size="12" font-weight="700">RADICAL VISIBILITY: one shared world model, one signal, read and written by all</text>
-<rect x="30" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
-<text x="120" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Retailer</text>
-<rect x="243" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
-<text x="333" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Wholesaler</text>
-<rect x="456" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
-<text x="546" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Distributor</text>
-<rect x="669" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
-<text x="759" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Factory</text>
-<line x1="120" y1="316" x2="120" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
-<line x1="333" y1="316" x2="333" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
-<line x1="546" y1="316" x2="546" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
-<line x1="759" y1="316" x2="759" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
-<rect x="30" y="408" width="819" height="74" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
-<text x="439" y="438" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="800">SHARED WORLD MODEL &#183; ONE CANONICAL STATE</text>
-<text x="439" y="462" text-anchor="middle" fill="#1e40af" font-size="11">true end demand &#183; commitments &#183; capacity &#183; the enterprise scorecard, seen by every echelon</text>
-<text x="430" y="506" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Not a dashboard bolted on top of the silos. One shared signal underneath them.</text>
-</svg>
-</div>
+The supply chain has known about the horizontal bullwhip since the 1960s. Jay Forrester described the dynamic in *Industrial Dynamics* in 1961, having sketched it in a 1958 *Harvard Business Review* article, and he built the MIT Beer Game to teach it. Peter Senge made that game famous in *The Fifth Discipline*; Lee, Padmanabhan and Whang gave the effect its name in 1997. Around it grew an entire discipline devoted to taming it: S&OP, collaborative planning, vendor-managed inventory, demand-driven replenishment, control towers, shared forecasts. Sixty years of reflex now fire on contact: share the signal, see the whole system, kill the local optimisation that makes variance amplify upstream.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 820 470" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
@@ -247,6 +147,105 @@ Autonomy makes that winning condition structural. Every agent reads and writes *
 </svg>
 </div>
 
+Here is what almost no one says out loud. The same dynamic runs *vertically*, up the management hierarchy, and we have done close to nothing about it. Each management layer is an echelon. Each one, acting locally and reasonably (protect a relationship, avoid sounding the alarm), softens the signal as it passes it up, and the distortion compounds exactly the way order variance compounds across a supply chain. Ram M's information distortion *is* the vertical bullwhip, and his other four mechanisms are its close cousins. But where the horizontal bullwhip got sixty years of instrumentation, the vertical one got a name in a LinkedIn post this week and very little before it. It stayed invisible, cultural, and tolerated, because it never had a diagram.
+
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<svg viewBox="0 0 760 600" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+<defs><marker id="vbUp" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M 0 0 L 10 5 L 0 10 z" fill="#64748b"/></marker></defs>
+<rect width="760" height="600" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="380" y="26" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">THE VERTICAL BULLWHIP: A SIGNAL SOFTENING UP THE MANAGEMENT LAYERS</text>
+<text x="380" y="46" text-anchor="middle" fill="#334155" font-size="11">The same signal climbing the layers. Current state on the left; with Autonomy on the right.</text>
+<rect x="40" y="64" width="320" height="28" rx="6" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/><text x="200" y="83" text-anchor="middle" fill="#92400e" font-size="11" font-weight="700">CURRENT STATE: each layer softens it</text>
+<rect x="400" y="64" width="320" height="28" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1.5"/><text x="560" y="83" text-anchor="middle" fill="#1d4ed8" font-size="11" font-weight="700">WITH AUTONOMY: calibrated state, unchanged</text>
+<rect x="40" y="104" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="56" y="130" fill="#92400e" font-size="13" font-weight="700">Senior leadership</text>
+<text x="56" y="151" fill="#334155" font-size="11">“Under control.”</text>
+<rect x="56" y="162" width="30" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<rect x="40" y="216" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="56" y="242" fill="#92400e" font-size="13" font-weight="700">Mid-level</text>
+<text x="56" y="263" fill="#334155" font-size="11">“A few issues.”</text>
+<rect x="56" y="274" width="70" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<rect x="40" y="328" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="56" y="354" fill="#92400e" font-size="13" font-weight="700">First-line mgr</text>
+<text x="56" y="375" fill="#334155" font-size="11">“Some concern.”</text>
+<rect x="56" y="386" width="110" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<rect x="40" y="440" width="320" height="86" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="56" y="466" fill="#92400e" font-size="13" font-weight="700">Frontline</text>
+<text x="56" y="487" fill="#334155" font-size="11">“This is severe.”</text>
+<rect x="56" y="498" width="150" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<line x1="200" y1="216" x2="200" y2="192" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<line x1="200" y1="328" x2="200" y2="304" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<line x1="200" y1="440" x2="200" y2="416" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<rect x="400" y="104" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="416" y="130" fill="#1d4ed8" font-size="13" font-weight="700">Strategic</text>
+<text x="416" y="151" fill="#334155" font-size="11">likelihood 0.82</text>
+<rect x="416" y="162" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<rect x="400" y="216" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="416" y="242" fill="#1d4ed8" font-size="13" font-weight="700">Tactical</text>
+<text x="416" y="263" fill="#334155" font-size="11">likelihood 0.82</text>
+<rect x="416" y="274" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<rect x="400" y="328" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="416" y="354" fill="#1d4ed8" font-size="13" font-weight="700">Operational</text>
+<text x="416" y="375" fill="#334155" font-size="11">likelihood 0.82</text>
+<rect x="416" y="386" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<rect x="400" y="440" width="320" height="86" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="416" y="466" fill="#1d4ed8" font-size="13" font-weight="700">Execution</text>
+<text x="416" y="487" fill="#334155" font-size="11">likelihood 0.82</text>
+<rect x="416" y="498" width="110" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<line x1="560" y1="216" x2="560" y2="192" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<line x1="560" y1="328" x2="560" y2="304" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<line x1="560" y1="440" x2="560" y2="416" stroke="#64748b" stroke-width="2" marker-end="url(#vbUp)"/>
+<text x="200" y="548" text-anchor="middle" fill="#b45309" font-size="10" font-style="italic">true at the frontline, softened on the way up</text>
+<text x="560" y="548" text-anchor="middle" fill="#1d4ed8" font-size="10" font-style="italic">one calibrated signal at every tier</text>
+<rect x="40" y="560" width="680" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/><text x="380" y="580" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">No one lies. The signal degrades as it climbs. Autonomy passes calibrated state between tiers, unchanged.</text>
+</svg>
+</div>
+
+The asymmetry is almost comic when you hold the two side by side. A 2x demand amplification across four supply-chain echelons triggers a cross-functional task force; the identical 2x amplification across four management layers gets a fond name, "managing up", and a shrug. We would never deploy an agent that quietly rewrote a number softer each time it passed it along: that is the fabrication failure we screen agents for before they go anywhere near production. We have tolerated exactly that behaviour in our own org charts for a century, because it wears a tie and means well.
+
+And the cure is not a mystery, because we already found it, for the other bullwhip, in 1961. Senge's lesson was simple: share the information, think in systems, and the oscillation dies. An agentic substrate applies that lesson to *both* axes by construction. Radical visibility means one shared world model and calibrated state that passes between tiers unchanged, horizontally across the echelons and vertically up the decision stack, because the agent has no relationship to protect and the trace it writes to is calibrated and audited. That shared model is also what keeps each agent honest about the whole: when one agent's decision would touch a parameter another owns, it must first play the change out in a parallel scenario (the network's DAG and the other agents simulating it) and may only propose it if the candidate plan improves the *enterprise* scorecard, not its own local cost. We spent sixty years deploying the fix horizontally. The substrate is the first thing that also runs it vertically.
+
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<svg viewBox="0 0 860 520" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+<defs>
+<marker id="rvSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#94a3b8"/></marker>
+<marker id="rvBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/></marker>
+</defs>
+<rect width="860" height="520" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="430" y="26" text-anchor="middle" fill="#334155" font-size="15" font-weight="700">RADICAL VISIBILITY ACROSS THE HORIZONTAL CHAIN</text>
+<text x="430" y="45" text-anchor="middle" fill="#334155" font-size="11">Replace neighbour-to-neighbour handoffs with one shared world model every echelon reads and writes.</text>
+<text x="30" y="80" fill="#92400e" font-size="12" font-weight="700">SILOED: each echelon sees only its neighbour&#8217;s orders</text>
+<rect x="30" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="120" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Retailer</text>
+<rect x="243" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="333" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Wholesaler</text>
+<rect x="456" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="546" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Distributor</text>
+<rect x="669" y="92" width="180" height="64" rx="8" fill="#fffbeb" stroke="#fcd34d" stroke-width="1.5"/>
+<text x="759" y="130" text-anchor="middle" fill="#92400e" font-size="13" font-weight="700">Factory</text>
+<line x1="212" y1="124" x2="241" y2="124" stroke="#94a3b8" stroke-width="2" marker-end="url(#rvSlate)"/>
+<line x1="425" y1="124" x2="454" y2="124" stroke="#94a3b8" stroke-width="2" marker-end="url(#rvSlate)"/>
+<line x1="638" y1="124" x2="667" y2="124" stroke="#94a3b8" stroke-width="2" marker-end="url(#rvSlate)"/>
+<text x="430" y="186" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic">the signal is relayed, delayed, and distorted one hop at a time</text>
+<text x="30" y="232" fill="#1d4ed8" font-size="12" font-weight="700">RADICAL VISIBILITY: one shared world model, one signal, read and written by all</text>
+<rect x="30" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="120" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Retailer</text>
+<rect x="243" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="333" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Wholesaler</text>
+<rect x="456" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="546" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Distributor</text>
+<rect x="669" y="248" width="180" height="64" rx="8" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="759" y="286" text-anchor="middle" fill="#1d4ed8" font-size="13" font-weight="700">Factory</text>
+<line x1="120" y1="316" x2="120" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
+<line x1="333" y1="316" x2="333" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
+<line x1="546" y1="316" x2="546" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
+<line x1="759" y1="316" x2="759" y2="404" stroke="#2563eb" stroke-width="2" marker-start="url(#rvBlue)" marker-end="url(#rvBlue)"/>
+<rect x="30" y="408" width="819" height="74" rx="10" fill="#dbeafe" stroke="#2563eb" stroke-width="2"/>
+<text x="439" y="438" text-anchor="middle" fill="#1e3a8a" font-size="14" font-weight="800">SHARED WORLD MODEL &#183; ONE CANONICAL STATE</text>
+<text x="439" y="462" text-anchor="middle" fill="#1e40af" font-size="11">true end demand &#183; commitments &#183; capacity &#183; the enterprise scorecard, seen by every echelon</text>
+<text x="430" y="506" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Not a dashboard bolted on top of the silos. One shared signal underneath them.</text>
+</svg>
+</div>
 
 ## Why the higher standard is a good thing
 
