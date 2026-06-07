@@ -269,11 +269,10 @@ It would be easy to read all this as a complaint: that we are unfair to agents a
 </defs>
 <rect width="880" height="500" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
 <text x="440" y="26" text-anchor="middle" fill="#334155" font-size="15" font-weight="700">AIIO &#183; ONE OPERATING MODEL, THREE COUPLETS</text>
-<text x="440" y="44" text-anchor="middle" fill="#334155" font-size="11">Each couplet is also the tech acronym that names what it does: the agent (AI), the human (IO), the system (ML).</text>
+<text x="440" y="44" text-anchor="middle" fill="#334155" font-size="11">AIIO as three couplets: the agent acts, the human engages, the system improves.</text>
 <rect x="30" y="80" width="240" height="320" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
-<text x="150" y="128" text-anchor="middle" fill="#1d4ed8" font-size="36" font-weight="800">AI</text>
-<text x="150" y="150" text-anchor="middle" fill="#1d4ed8" font-size="12" font-weight="600">Artificial Intelligence</text>
-<text x="150" y="176" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">THE AGENT ACTS</text>
+<text x="150" y="138" text-anchor="middle" fill="#1d4ed8" font-size="40" font-weight="800">AI</text>
+<text x="150" y="168" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">THE AGENT ACTS</text>
 <rect x="46" y="188" width="208" height="52" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
 <text x="58" y="208" fill="#1d4ed8" font-size="13" font-weight="700">Automate</text>
 <text x="58" y="226" fill="#334155" font-size="10">Decides and acts within bounds.</text>
@@ -282,9 +281,8 @@ It would be easy to read all this as a complaint: that we are unfair to agents a
 <text x="58" y="288" fill="#334155" font-size="10">Surfaces the decision when it matters.</text>
 <text x="150" y="332" text-anchor="middle" fill="#334155" font-size="10" font-style="italic">The agent decides by default and says so.</text>
 <rect x="320" y="80" width="240" height="320" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
-<text x="440" y="128" text-anchor="middle" fill="#6d28d9" font-size="36" font-weight="800">IO</text>
-<text x="440" y="150" text-anchor="middle" fill="#6d28d9" font-size="12" font-weight="600">Input / Output</text>
-<text x="440" y="176" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">THE HUMAN ENGAGES</text>
+<text x="440" y="138" text-anchor="middle" fill="#6d28d9" font-size="40" font-weight="800">IO</text>
+<text x="440" y="168" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">THE HUMAN ENGAGES</text>
 <rect x="336" y="188" width="208" height="52" rx="6" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
 <text x="348" y="208" fill="#6d28d9" font-size="13" font-weight="700">Inspect</text>
 <text x="348" y="226" fill="#334155" font-size="10">Reads decision, reasoning, likelihood.</text>
@@ -293,9 +291,8 @@ It would be easy to read all this as a complaint: that we are unfair to agents a
 <text x="348" y="288" fill="#334155" font-size="10">Writes a better-informed decision.</text>
 <text x="440" y="332" text-anchor="middle" fill="#334155" font-size="10" font-style="italic">The human reads in, and writes back.</text>
 <rect x="610" y="80" width="240" height="320" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
-<text x="730" y="128" text-anchor="middle" fill="#047857" font-size="36" font-weight="800">ML</text>
-<text x="730" y="150" text-anchor="middle" fill="#047857" font-size="12" font-weight="600">Machine Learning</text>
-<text x="730" y="176" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">THE SYSTEM IMPROVES</text>
+<text x="730" y="138" text-anchor="middle" fill="#047857" font-size="40" font-weight="800">ML</text>
+<text x="730" y="168" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">THE SYSTEM IMPROVES</text>
 <rect x="626" y="188" width="208" height="52" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
 <text x="638" y="208" fill="#047857" font-size="13" font-weight="700">Measure</text>
 <text x="638" y="226" fill="#334155" font-size="10">Scores each decision against outcome.</text>
@@ -306,7 +303,7 @@ It would be easy to read all this as a complaint: that we are unfair to agents a
 <line x1="272" y1="238" x2="316" y2="238" stroke="#475569" stroke-width="2" marker-end="url(#aSlate)"/>
 <line x1="562" y1="238" x2="606" y2="238" stroke="#475569" stroke-width="2" marker-end="url(#aSlate)"/>
 <line x1="730" y1="430" x2="170" y2="430" stroke="#10b981" stroke-width="2" marker-end="url(#aGreen)"/>
-<text x="440" y="452" text-anchor="middle" fill="#047857" font-size="11">the loop: every decision and override is measured, and feeds the next AI cycle</text>
+<text x="440" y="452" text-anchor="middle" fill="#047857" font-size="11">the loop: every decision and override is measured, and feeds the next cycle</text>
 </svg>
 </div>
 
