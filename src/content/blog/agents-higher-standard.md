@@ -24,7 +24,7 @@ This post is about why that is a good thing, and worth defending.
 
 ## The higher bar, drift by drift
 
-The supply-chain reader will recognise the third mechanism, information distortion, immediately. Information that softens at every layer until leadership sees a reassuring version of reality is the bullwhip effect, moved from inventory to decisions. It is a structural property of passing a signal through layers, each one smoothing a little to protect a relationship. No one lies. The signal degrades anyway, and the Hidden Cost lands on whoever decides at the top.
+The supply-chain reader will recognise the third mechanism, information distortion, immediately, though it is worth being precise about which bullwhip we mean. The classic bullwhip effect is *horizontal*: demand variance amplifying upstream across the echelons of a supply chain, because each link optimises locally without seeing true end demand. What Ram M describes is its *vertical* cousin: the signal softening as it climbs the management layers, until leadership sees a reassuring version of reality. Same mechanism, a different axis. The diagram below is the vertical form; I come back to the horizontal one, and what Autonomy does about it, further down. No one lies. The signal degrades anyway, and the Hidden Cost lands on whoever decides at the top.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
 <svg viewBox="0 0 820 470" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
@@ -33,7 +33,7 @@ The supply-chain reader will recognise the third mechanism, information distorti
 <marker id="bBlue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1d4ed8"/></marker>
 </defs>
 <rect width="820" height="470" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-<text x="410" y="24" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">INFORMATION DISTORTION: THE BULLWHIP, MOVED TO DECISIONS</text>
+<text x="410" y="24" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">THE VERTICAL BULLWHIP: A SIGNAL SOFTENING UP THE MANAGEMENT LAYERS</text>
 <text x="410" y="42" text-anchor="middle" fill="#334155" font-size="11">A real signal softens at each human layer. A calibrated signal does not.</text>
 <text x="30" y="74" fill="#92400e" font-size="11" font-weight="700">THROUGH PEOPLE: each layer softens the signal to protect a relationship</text>
 <rect x="30" y="84" width="170" height="92" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
@@ -143,6 +143,70 @@ That is the tell for all five. They are not failures of character. They are what
 </div>
 
 Note what the right column is not. It is not "agents are honest and people are not." Each standard is something we insisted on when we built the agent, and never insisted on when we built the organisation. The agent does not surface the bad news because it is virtuous. It surfaces it because it has no career to protect and no review meeting to survive, and because the [Decision Trace](/autonomy/how-agents-learn) it writes to is append-only. We engineered the absence of the pressure that makes a good person wait.
+
+## The other bullwhip, and what radical visibility does to it
+
+The vertical bullwhip is the organisational one. The *horizontal* bullwhip is the one supply-chain people have studied for sixty years, and it is the one Autonomy was built to damp. Jay Forrester identified it in 1961; the MIT Beer Game, which Peter Senge made famous in *The Fifth Discipline*, turns it into a lesson you feel in your hands: four players, each acting rationally, each seeing only their immediate neighbour's orders, produce wild oscillations no one intended. Lee, Padmanabhan and Whang gave the effect its name in 1997. The cause is always the same: every echelon optimises locally because it cannot see true end demand, so it reacts to a distorted proxy, and the distortion amplifies upstream.
+
+That is local optimization and information distortion, Ram's second and third mechanisms, compounding across the horizontal links instead of the vertical ones. And it is exactly what the Beer Game was built to teach: the players lose because they hoard information and optimise locally, and they stop losing the moment they can see and act on the whole.
+
+Autonomy makes that winning condition structural. Every agent reads and writes *one shared canonical state*, a single world model of the network, so each echelon decides against true downstream demand and true upstream commitment rather than a guess. When one agent's decision would touch another's, the [peer-negotiation contract](/autonomy/decision-architecture) requires it to show a positive *enterprise* outcome in the digital twin before it acts. That is what we mean by *radical visibility*: not a dashboard bolted on top of the silos, but a substrate where there is only one version of the signal and every node sees it, and where the objective each node optimises is the enterprise scorecard rather than its own local cost. Senge's lesson, that the players win only when they share information and think in systems, stops being a workshop epiphany and becomes the default: the Beer Game is unlosable when the information is shared by construction and the goal is shared by design.
+
+<div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+<svg viewBox="0 0 820 470" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+<defs>
+<marker id="hRt" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#b45309"/></marker>
+<marker id="hBl" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#1d4ed8"/></marker>
+</defs>
+<rect width="820" height="470" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="410" y="24" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">THE HORIZONTAL BULLWHIP: VARIANCE AMPLIFYING ACROSS ECHELONS</text>
+<text x="410" y="42" text-anchor="middle" fill="#334155" font-size="11">The classic effect. Radical visibility, one shared world model, is what damps it.</text>
+<text x="30" y="74" fill="#92400e" font-size="11" font-weight="700">WITHOUT SHARED VISIBILITY: each echelon reacts to its neighbour, blind to true demand</text>
+<rect x="30" y="84" width="170" height="92" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="42" y="106" fill="#92400e" font-size="12" font-weight="700">Retailer</text>
+<text x="42" y="126" fill="#334155" font-size="10" font-style="italic">order swing</text>
+<rect x="42" y="142" width="30" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<rect x="220" y="84" width="170" height="92" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="232" y="106" fill="#92400e" font-size="12" font-weight="700">Wholesaler</text>
+<text x="232" y="126" fill="#334155" font-size="10" font-style="italic">order swing</text>
+<rect x="232" y="142" width="70" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<rect x="410" y="84" width="170" height="92" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="422" y="106" fill="#92400e" font-size="12" font-weight="700">Distributor</text>
+<text x="422" y="126" fill="#334155" font-size="10" font-style="italic">order swing</text>
+<rect x="422" y="142" width="110" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<rect x="600" y="84" width="170" height="92" rx="6" fill="#fffbeb" stroke="#fcd34d" stroke-width="1"/>
+<text x="612" y="106" fill="#92400e" font-size="12" font-weight="700">Factory</text>
+<text x="612" y="126" fill="#334155" font-size="10" font-style="italic">order swing</text>
+<rect x="612" y="142" width="150" height="16" rx="3" fill="#fbbf24" stroke="#f59e0b" stroke-width="1"/>
+<line x1="202" y1="130" x2="218" y2="130" stroke="#b45309" stroke-width="2" marker-end="url(#hRt)"/>
+<line x1="392" y1="130" x2="408" y2="130" stroke="#b45309" stroke-width="2" marker-end="url(#hRt)"/>
+<line x1="582" y1="130" x2="598" y2="130" stroke="#b45309" stroke-width="2" marker-end="url(#hRt)"/>
+<text x="640" y="200" fill="#b45309" font-size="10" font-style="italic">amplifies upstream &#8594;</text>
+<text x="30" y="276" fill="#1d4ed8" font-size="11" font-weight="700">WITH RADICAL VISIBILITY: one shared world model, true demand seen by every echelon</text>
+<rect x="30" y="294" width="170" height="92" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="42" y="316" fill="#1d4ed8" font-size="12" font-weight="700">Retailer</text>
+<text x="42" y="336" fill="#334155" font-size="10" font-style="italic">order swing</text>
+<rect x="42" y="352" width="46" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<rect x="220" y="294" width="170" height="92" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="232" y="316" fill="#1d4ed8" font-size="12" font-weight="700">Wholesaler</text>
+<text x="232" y="336" fill="#334155" font-size="10" font-style="italic">order swing</text>
+<rect x="232" y="352" width="46" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<rect x="410" y="294" width="170" height="92" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="422" y="316" fill="#1d4ed8" font-size="12" font-weight="700">Distributor</text>
+<text x="422" y="336" fill="#334155" font-size="10" font-style="italic">order swing</text>
+<rect x="422" y="352" width="46" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<rect x="600" y="294" width="170" height="92" rx="6" fill="#eff6ff" stroke="#93c5fd" stroke-width="1"/>
+<text x="612" y="316" fill="#1d4ed8" font-size="12" font-weight="700">Factory</text>
+<text x="612" y="336" fill="#334155" font-size="10" font-style="italic">order swing</text>
+<rect x="612" y="352" width="46" height="16" rx="3" fill="#60a5fa" stroke="#3b82f6" stroke-width="1"/>
+<line x1="202" y1="340" x2="218" y2="340" stroke="#1d4ed8" stroke-width="2" marker-end="url(#hBl)"/>
+<line x1="392" y1="340" x2="408" y2="340" stroke="#1d4ed8" stroke-width="2" marker-end="url(#hBl)"/>
+<line x1="582" y1="340" x2="598" y2="340" stroke="#1d4ed8" stroke-width="2" marker-end="url(#hBl)"/>
+<rect x="30" y="408" width="760" height="30" rx="6" fill="#f1f5f9" stroke="#cbd5e1" stroke-width="1"/>
+<text x="410" y="428" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">Forrester 1961 &#183; the MIT Beer Game &#183; the win condition made structural: one shared signal.</text>
+</svg>
+</div>
+
 
 ## Why the higher standard is a good thing
 
