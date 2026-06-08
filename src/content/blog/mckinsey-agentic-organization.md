@@ -78,20 +78,23 @@ This is not academic overhead. It is the difference between a system that can re
 
 The distinction is consequential. A system designed around SDAM can learn from human overrides. It can quantify its own uncertainty. It can surface decisions for human review based on calibrated confidence rather than arbitrary rules. A system designed around the consulting narrative cannot, because the consulting narrative has no mechanism for any of this.
 
-## The AIIO governance model
+## The AI·IO·ML governance model
 
-Azirella's [AIIO operating model](/aiio) operationalises the governance layer that McKinsey gestures toward. The first four letters, the ones that map directly to McKinsey's *human above the loop* framing, split cleanly along two axes: agent versus human, and knowledge versus action.
+Azirella's [AI·IO·ML operating model](/ai-io-ml) operationalises the governance layer that McKinsey gestures toward. It is one model in three couplets: the agent acts (**AI**: Automate, Inform), the human engages (**IO**: Inspect, Override), and the system improves (**ML**: Measure, Learn). The first two couplets, AI and IO, the ones that map directly to McKinsey's *human above the loop* framing, split cleanly along two axes: agent versus human, and knowledge versus action.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-<svg viewBox="0 0 700 380" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+<svg viewBox="0 0 700 472" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
   <defs>
     <marker id="aiio-flow-arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
       <path d="M0,0 L10,4 L0,8 Z" fill="#6d28d9"/>
     </marker>
+    <marker id="aiio-loop-arrow" markerWidth="10" markerHeight="8" refX="9" refY="4" orient="auto">
+      <path d="M0,0 L10,4 L0,8 Z" fill="#10b981"/>
+    </marker>
   </defs>
-  <rect width="700" height="380" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-  <text x="350" y="26" text-anchor="middle" fill="#334155" font-size="13" font-weight="700">AIIO, THE FIRST FOUR LETTERS</text>
-  <text x="350" y="44" text-anchor="middle" fill="#334155" font-size="11">Agent versus human, action versus knowledge. The sequence flows clockwise: A → I → I → O.</text>
+  <rect width="700" height="472" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+  <text x="350" y="26" text-anchor="middle" fill="#334155" font-size="14" font-weight="700">AI &#183; IO &#183; ML, THE THREE COUPLETS</text>
+  <text x="350" y="46" text-anchor="middle" fill="#334155" font-size="12">Agent versus human, action versus knowledge, then the system measures and learns.</text>
   <text x="40" y="120" fill="#334155" font-size="11" font-weight="700" letter-spacing="1.2">WHO</text>
   <text x="350" y="362" text-anchor="middle" fill="#334155" font-size="11" font-weight="700" letter-spacing="1.2">WHAT</text>
   <text x="275" y="78" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">ACTION</text>
@@ -129,15 +132,21 @@ Azirella's [AIIO operating model](/aiio) operationalises the governance layer th
   <line x1="384" y1="147" x2="401" y2="147" stroke="#6d28d9" stroke-width="2" marker-end="url(#aiio-flow-arrow)"/>
   <line x1="512" y1="207" x2="512" y2="221" stroke="#6d28d9" stroke-width="2" marker-end="url(#aiio-flow-arrow)"/>
   <line x1="401" y1="283" x2="384" y2="283" stroke="#6d28d9" stroke-width="2" marker-end="url(#aiio-flow-arrow)"/>
+  <text x="115" y="408" text-anchor="middle" fill="#334155" font-size="11" font-weight="600">SYSTEM</text>
+  <rect x="165" y="378" width="455" height="58" rx="8" fill="#ecfdf5" stroke="#10b981" stroke-width="1.5"/>
+  <text x="392" y="402" text-anchor="middle" fill="#047857" font-size="13" font-weight="800">5. MEASURE &#183; 6. LEARN &#183; THE SYSTEM IMPROVES</text>
+  <text x="392" y="422" text-anchor="middle" fill="#334155" font-size="12">Score every outcome against its counterfactual, then feed it back as training signal.</text>
+  <path d="M 624 407 C 668 407, 668 130, 626 130" fill="none" stroke="#10b981" stroke-width="2" marker-end="url(#aiio-loop-arrow)"/>
+  <text x="660" y="268" text-anchor="middle" fill="#047857" font-size="11" transform="rotate(90 660 268)">feeds the next cycle</text>
 </svg>
-<p class="text-center text-sm italic text-gray-500 mt-2">The arrows show the forward sequence A → I → I → O. The full operating model adds two system-level letters - Measure (every outcome scored against the counterfactual) and Learn (every override flows back as training signal that tightens calibration) - which close the loop back to a tighter, more confident Automate. Without those last two letters, the first four are theatre.</p>
+<p class="text-center text-sm italic text-gray-500 mt-2">The purple arrows show the forward sequence A → I → I → O across the agent couplet (AI) and the human couplet (IO). The green band is the third couplet, ML - Measure (every outcome scored against its counterfactual) and Learn (every override fed back as training signal that tightens calibration) - and the green arrow shows it closing the loop back to a tighter, more confident Automate. Without that third couplet, the first four verbs are theatre.</p>
 </div>
 
-The structure is not arbitrary. Automate and Inform are agent roles. Inspect and Override are human roles. The action verbs sit on one diagonal; the knowledge verbs sit on the other. The symmetry reflects the mirrored accountability of agent and human in a well-designed agentic system: the agent decides by default and informs when uncertain; the human inspects to understand and overrides only when they know more.
+The structure is not arbitrary. Automate and Inform are the agent's couplet (AI); Inspect and Override are the human's couplet (IO). In the quadrant, the action verbs sit on one diagonal and the knowledge verbs sit on the other. The symmetry reflects the mirrored accountability of agent and human in a well-designed agentic system: the agent decides by default and informs when uncertain; the human inspects to understand and overrides only when they know more. Beneath the quadrant sits the third couplet, ML, the system's own role: it Measures every outcome and Learns from it, closing the loop back to a sharper Automate.
 
-Automate is the system's **default posture, not a fixed setting**. AIIO thresholds are learned, but every decision class also accepts a tenant policy: a tenant new to autonomous operations can require Inspect-and-approval before any action commits, effectively pushing every decision through the Inform pathway until calibrated confidence and operational trust accumulate. As classes earn the right, they graduate to Automate per the [Decision Support → Augmentation → Automation](/autonomy/how-agents-learn) deployment stages. The steady-state shape is AIIO; the policy posture sets the pace at which a tenant gets there.
+Automate is the system's **default posture, not a fixed setting**. AI·IO·ML thresholds are learned, but every decision class also accepts a tenant policy: a tenant new to autonomous operations can require Inspect-and-approval before any action commits, effectively pushing every decision through the Inform pathway until calibrated confidence and operational trust accumulate. As classes earn the right, they graduate to Automate per the [Decision Support → Augmentation → Automation](/autonomy/how-agents-learn) deployment stages. The steady-state shape is the full AI·IO·ML; the policy posture sets the pace at which a tenant gets there.
 
-What the 2x2 leaves out is what closes the loop. The full [AIIOML model](/aiio) adds two system-level letters: *Measure* and *Learn*. Every decision and every override is scored against its counterfactual outcome. Every (decision, outcome, override) triple flows back as training signal that tightens calibration. Without Measure and Learn, the first four letters are a static diagram. With them, the system gets sharper every cycle, and decisions migrate safely from Inform into Automate as their calibrated confidence earns the right.
+The agent and human couplets decide and engage; the third couplet is what closes the loop. That is the ML couplet of the [full AI·IO·ML model](/ai-io-ml): *Measure* and *Learn*. Every decision and every override is scored against its counterfactual outcome. Every (decision, outcome, override) triple flows back as training signal that tightens calibration. Without the ML couplet, the first four verbs are a static diagram. With it, the system gets sharper every cycle, and decisions migrate safely from Inform into Automate as their calibrated confidence earns the right.
 
 ## Why context belongs in the substrate, not the override
 
@@ -168,7 +177,7 @@ Read carefully, the McKinsey article is not primarily about AI. It is about the 
 
 That shift is real and the organisational response it requires is genuinely deep. But the response has to be grounded in a coherent theory of how decisions get made, by whom, under what conditions, with what human oversight, and with what feedback mechanisms. Without that theory, the five pillars are a framework for managing change rather than a blueprint for building capability.
 
-SDAM provides the theory. AIIO provides the governance model. The agentic organisation McKinsey describes is buildable. But it has to be built on a foundation that the consulting narrative, by design, does not lay.
+SDAM provides the theory. AI·IO·ML provides the governance model. The agentic organisation McKinsey describes is buildable. But it has to be built on a foundation that the consulting narrative, by design, does not lay.
 
 ---
 
@@ -196,4 +205,4 @@ SDAM provides the theory. AIIO provides the governance model. The agentic organi
 - [Decision architecture](/autonomy/decision-architecture): the five-tier federated policy hierarchy, with context cascading down and outcomes cascading up through the Decision Stream.
 - [How agents learn](/autonomy/how-agents-learn): pre-deployment training, live-operations calibration, and continuous improvement, with every override routed back as training signal.
 - [Operating Knowledge](/autonomy/experiential-knowledge): the four channels through which human judgement deposits into the substrate the agents reason against.
-- [AIIO](/aiio): the full six-letter operating model (Automate, Inform, Inspect, Override, Measure, Learn) that closes the loop the 2x2 above only sketches.
+- [AI·IO·ML](/ai-io-ml): the full six-verb operating model in three couplets, AI (Automate, Inform), IO (Inspect, Override), ML (Measure, Learn), that closes the loop the 2x2 above only sketches.

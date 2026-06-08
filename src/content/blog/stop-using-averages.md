@@ -197,7 +197,7 @@ This transforms the planning conversation. Instead of debating whether the plan 
 
 <p class="mt-10 text-sm text-ink-600 not-prose">
   Related reading:
-  <a href="/aiio" class="text-primary-600 hover:text-primary-700 font-medium">the AIIO operating model</a> &middot;
+  <a href="/ai-io-ml" class="text-primary-600 hover:text-primary-700 font-medium">the AI·IO·ML operating model</a> &middot;
   <a href="/platform/world-model" class="text-primary-600 hover:text-primary-700 font-medium">the shared world model</a> &middot;
   <a href="/#decision-stream" class="text-primary-600 hover:text-primary-700 font-medium">the Decision Stream</a>.
 </p>

@@ -1,12 +1,12 @@
 ---
 import PageLayout from '../layouts/PageLayout.astro';
-import AIIO from '../components/sections/AIIO.astro';
+import AiIoMl from '../components/sections/AiIoMl.astro';
 import CTA from '../components/sections/CTA.astro';
 ---
 
 <PageLayout
-  title="AIIO, How humans and agents work together"
-  description="Automate everything. Inform when necessary. Inspect to understand. Override only when you know more. The operating model for autonomous supply chain decisions."
+  title="AI·IO·ML, how humans, agents, and the system work together"
+  description="One operating model, three couplets. AI: the agent acts (Automate, Inform). IO: the human engages (Inspect, Override). ML: the system improves (Measure, Learn). The operating model for autonomous supply chain decisions."
 >
   <!-- Hero -->
   <section class="relative overflow-hidden bg-white">
@@ -17,32 +17,45 @@ import CTA from '../components/sections/CTA.astro';
       <div class="mx-auto max-w-4xl text-center">
         <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The operating model</p>
         <h1 class="mt-3 text-4xl font-semibold tracking-tight text-ink-900 sm:text-5xl">
-          AIIO
+          AI&middot;IO&middot;ML
         </h1>
         <p class="mt-4 text-lg text-ink-700 sm:text-xl">
-          Automate everything. Inform when necessary. Inspect to understand.
-          Override only when you know more.
+          One operating model, three couplets. The agent acts. The human engages.
+          The system improves.
         </p>
         <p class="mx-auto mt-6 max-w-2xl text-base text-ink-600">
-          Most enterprise AI puts the human in the loop. AIIO takes the human
-          <em>out</em> of the loop, and gives them four precisely defined ways
-          to stay in control.
+          Most enterprise AI puts the human in the loop. AI&middot;IO&middot;ML takes the human
+          <em>out</em> of the loop, gives them two precisely defined ways to stay in
+          control, and closes the loop by measuring every outcome and learning from it.
         </p>
       </div>
     </div>
   </section>
 
-  <!-- Mirrored-roles diagram -->
-  <AIIO showHeader={false} variant="compact" />
+  <!-- Three-couplet diagram + detail -->
+  <AiIoMl showHeader={false} variant="compact" />
 
-  <!-- Automate -->
+  <!-- ============ AI: the agent acts ============ -->
   <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
+        <div class="flex items-baseline gap-3">
+          <span class="text-4xl font-extrabold tracking-tight text-blue-700">AI</span>
+          <h2 class="text-2xl font-semibold text-ink-900">The agent acts</h2>
+        </div>
+        <p class="mt-2 text-lg text-ink-600">The agent decides by default and says so.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Automate -->
+  <section class="pb-12 bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
         <div class="flex items-start gap-6">
-          <span class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-xl bg-primary-600 text-white text-xl font-bold shadow-soft">A</span>
+          <span class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-xl bg-blue-600 text-white text-xl font-bold shadow-soft">A</span>
           <div>
-            <h2 class="text-3xl font-semibold text-ink-900">Automate <span class="text-primary-600 italic font-medium">(everything)</span></h2>
+            <h3 class="text-2xl font-semibold text-ink-900">Automate <span class="text-blue-700 italic font-medium">(decides and acts within bounds)</span></h3>
             <p class="mt-2 text-lg text-ink-600">The default is action.</p>
           </div>
         </div>
@@ -52,7 +65,7 @@ import CTA from '../components/sections/CTA.astro';
             No approval queues. No weekly cycles. No waiting for someone to
             open a report on Tuesday.
           </p>
-          <p class="rounded-xl border-l-4 border-primary-500 bg-primary-50 px-6 py-4 text-ink-800">
+          <p class="rounded-xl border-l-4 border-blue-500 bg-blue-50 px-6 py-4 text-ink-800">
             <strong class="text-ink-900">Waiting costs more than acting on imperfect judgment.</strong>
             Every minute a decision sits unactioned is a minute the world changes around it,
             demand shifts, inventory moves, the window closes. Agents decide at the speed of the signal.
@@ -67,9 +80,9 @@ import CTA from '../components/sections/CTA.astro';
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
         <div class="flex items-start gap-6">
-          <span class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-xl bg-primary-600/90 text-white text-xl font-bold shadow-soft">I</span>
+          <span class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-xl bg-blue-600/90 text-white text-xl font-bold shadow-soft">I</span>
           <div>
-            <h2 class="text-3xl font-semibold text-ink-900">Inform <span class="text-primary-600 italic font-medium">(when necessary)</span></h2>
+            <h3 class="text-2xl font-semibold text-ink-900">Inform <span class="text-blue-700 italic font-medium">(surfaces the decision when it matters)</span></h3>
             <p class="mt-2 text-lg text-ink-600">The agent has already acted. Inform tells you why you should look.</p>
           </div>
         </div>
@@ -96,14 +109,27 @@ import CTA from '../components/sections/CTA.astro';
     </div>
   </section>
 
-  <!-- Inspect -->
+  <!-- ============ IO: the human engages ============ -->
   <section class="section-padding bg-white">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
+        <div class="flex items-baseline gap-3">
+          <span class="text-4xl font-extrabold tracking-tight text-primary-700">IO</span>
+          <h2 class="text-2xl font-semibold text-ink-900">The human engages</h2>
+        </div>
+        <p class="mt-2 text-lg text-ink-600">The human reads in, and writes back.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Inspect -->
+  <section class="pb-12 bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
         <div class="flex items-start gap-6">
-          <span class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-xl bg-accent-600/90 text-white text-xl font-bold shadow-soft">I</span>
+          <span class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-xl bg-primary-600/90 text-white text-xl font-bold shadow-soft">I</span>
           <div>
-            <h2 class="text-3xl font-semibold text-ink-900">Inspect <span class="text-accent-700 italic font-medium">(to understand agent decision logic)</span></h2>
+            <h3 class="text-2xl font-semibold text-ink-900">Inspect <span class="text-primary-700 italic font-medium">(reads decision, reasoning, likelihood)</span></h3>
             <p class="mt-2 text-lg text-ink-600">At any point, for any decision, ask why.</p>
           </div>
         </div>
@@ -128,9 +154,9 @@ import CTA from '../components/sections/CTA.astro';
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
         <div class="flex items-start gap-6">
-          <span class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-xl bg-accent-600 text-white text-xl font-bold shadow-soft">O</span>
+          <span class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-xl bg-primary-600 text-white text-xl font-bold shadow-soft">O</span>
           <div>
-            <h2 class="text-3xl font-semibold text-ink-900">Override <span class="text-accent-700 italic font-medium">(only when you have additional knowledge)</span></h2>
+            <h3 class="text-2xl font-semibold text-ink-900">Override <span class="text-primary-700 italic font-medium">(writes a better-informed decision)</span></h3>
             <p class="mt-2 text-lg text-ink-600">Override is not undo. It's a new, better-informed decision.</p>
           </div>
         </div>
@@ -139,11 +165,81 @@ import CTA from '../components/sections/CTA.astro';
             The agent's decision has already happened. Override is a new decision
             that supersedes it, because you know something the agent didn't.
           </p>
-          <p class="rounded-xl border-l-4 border-accent-500 bg-accent-50/60 px-6 py-4 text-ink-800">
+          <p class="rounded-xl border-l-4 border-primary-500 bg-primary-50/60 px-6 py-4 text-ink-800">
             <strong class="text-ink-900">Override because you know, not because you're nervous.</strong>
             Every override becomes Operating Knowledge. The agent retrains on the
             decision-outcome pair, and the Inform threshold recalibrates for next time.
             Your judgment, captured once, improves every future decision of the same shape.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============ ML: the system improves ============ -->
+  <section class="section-padding bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <div class="flex items-baseline gap-3">
+          <span class="text-4xl font-extrabold tracking-tight text-emerald-700">ML</span>
+          <h2 class="text-2xl font-semibold text-ink-900">The system improves</h2>
+        </div>
+        <p class="mt-2 text-lg text-ink-600">Every cycle the policy gets sharper.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Measure -->
+  <section class="pb-12 bg-white">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <div class="flex items-start gap-6">
+          <span class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-xl bg-emerald-600 text-white text-xl font-bold shadow-soft">M</span>
+          <div>
+            <h3 class="text-2xl font-semibold text-ink-900">Measure <span class="text-emerald-700 italic font-medium">(scores each decision against outcome)</span></h3>
+            <p class="mt-2 text-lg text-ink-600">Because the action committed, the outcome is real.</p>
+          </div>
+        </div>
+        <div class="mt-8 space-y-4 text-base text-ink-700 leading-relaxed">
+          <p>
+            Every decision, and every override, has its outcome scored against the
+            counterfactual: what would the alternative have produced? Cost avoided,
+            revenue protected, service held, error magnitude, all observable, all attributed
+            back to the decision that caused them.
+          </p>
+          <p class="rounded-xl border-l-4 border-emerald-500 bg-emerald-50/60 px-6 py-4 text-ink-800">
+            <strong class="text-ink-900">Measurement runs on every decision, not only the contested ones.</strong>
+            That's what keeps the learning signal unbiased. A system that only measures
+            the decisions a human touched learns a distorted view of its own performance.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Learn -->
+  <section class="section-padding bg-surface-50">
+    <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <div class="flex items-start gap-6">
+          <span class="flex h-14 w-14 flex-shrink-0 items-center justify-center rounded-xl bg-emerald-600/90 text-white text-xl font-bold shadow-soft">L</span>
+          <div>
+            <h3 class="text-2xl font-semibold text-ink-900">Learn <span class="text-emerald-700 italic font-medium">(feeds it back as training signal)</span></h3>
+            <p class="mt-2 text-lg text-ink-600">The next decision is both better <em>and</em> more confident.</p>
+          </div>
+        </div>
+        <div class="mt-8 space-y-4 text-base text-ink-700 leading-relaxed">
+          <p>
+            Agents retrain on every (decision, outcome, override) triple. Calibration
+            tightens where it has earned the right to, so confidence rises only where
+            the record supports it, and more decisions safely migrate from Inform into
+            Automate. The Inform threshold itself is learned, balancing the value of
+            your attention against the probability an override catches a mistake.
+          </p>
+          <p>
+            This is the couplet most enterprise AI leaves out. Without Measure and Learn,
+            the first four verbs are a static diagram. With them, the system gets sharper
+            every cycle, which is the only honest basis for asking you to trust it with more.
           </p>
         </div>
       </div>
@@ -159,7 +255,8 @@ import CTA from '../components/sections/CTA.astro';
         </h2>
         <div class="mt-8 space-y-4 text-base text-ink-700 leading-relaxed">
           <p>
-            In AIIO, the agent and the human have <strong class="text-ink-900">mirrored roles</strong>.
+            In AI&middot;IO&middot;ML, the agent and the human have <strong class="text-ink-900">mirrored roles</strong>,
+            and the system closes the loop around both.
           </p>
           <p>
             The agent decides by default and informs when uncertain. The human inspects
@@ -167,6 +264,8 @@ import CTA from '../components/sections/CTA.astro';
             Both are accountable. The handoff is triggered by the agent's calibrated
             self-assessment of its own decision, not by rules someone wrote three
             years ago, and not by an approval workflow that exists to spread blame.
+            Then the system measures what actually happened and learns from it, so the
+            next handoff is set by sharper calibration than the last.
           </p>
           <p class="text-lg text-ink-900 font-medium">
             This is what autonomy looks like when it's designed honestly.
@@ -174,7 +273,7 @@ import CTA from '../components/sections/CTA.astro';
         </div>
 
         <div class="mt-12 grid gap-4 sm:grid-cols-2">
-          <div class="rounded-xl bg-primary-50 p-6 ring-1 ring-primary-200">
+          <div class="rounded-xl bg-blue-50 p-6 ring-1 ring-blue-200">
             <h3 class="font-semibold text-ink-900">Accountability is split cleanly</h3>
             <p class="mt-2 text-sm text-ink-700">
               The agent is accountable for the decision it made and actioned.
@@ -182,7 +281,7 @@ import CTA from '../components/sections/CTA.astro';
               inspect, override, or accept. Neither party can hide behind the other.
             </p>
           </div>
-          <div class="rounded-xl bg-accent-50 p-6 ring-1 ring-accent-200">
+          <div class="rounded-xl bg-emerald-50 p-6 ring-1 ring-emerald-200">
             <h3 class="font-semibold text-ink-900">Every path generates learning</h3>
             <p class="mt-2 text-sm text-ink-700">
               Because the action is committed, the outcome is real. Whether the human
@@ -210,23 +309,23 @@ import CTA from '../components/sections/CTA.astro';
         </div>
 
         <p class="mt-12 text-center text-lg italic text-ink-700">
-          "The agent decides. The human knows. Each invokes the other only when it matters."
+          "The agent decides. The human knows. The system learns. Each invokes the other only when it matters."
         </p>
       </div>
     </div>
   </section>
 
-  <!-- AIIO across planes -->
+  <!-- AI·IO·ML across planes -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
       <div class="mx-auto max-w-4xl">
-        <p class="text-center text-sm font-semibold uppercase tracking-wider text-primary-600">Scaling AIIO</p>
+        <p class="text-center text-sm font-semibold uppercase tracking-wider text-primary-600">Scaling AI&middot;IO&middot;ML</p>
         <h2 class="mt-3 text-center text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          How AIIO composes across planes
+          How AI&middot;IO&middot;ML composes across planes
         </h2>
         <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
-          AIIO is recursive. Every decision plane, Portfolio, Demand, Supply, Production,
-          Transport, Warehouse, runs its own AIIO loop. The <a href="/#decision-stream" class="text-primary-600 hover:text-primary-700 font-medium">Decision Stream</a>
+          AI&middot;IO&middot;ML is recursive. Every decision plane, Portfolio, Demand, Supply, Production,
+          Transport, Warehouse, runs its own loop. The <a href="/#decision-stream" class="text-primary-600 hover:text-primary-700 font-medium">Decision Stream</a>
           aggregates them all, and three behaviors emerge at the seams.
         </p>
 
@@ -270,7 +369,7 @@ import CTA from '../components/sections/CTA.astro';
 
         <p class="mx-auto mt-12 max-w-3xl text-center text-base text-ink-700">
           One operating model, six planes, learned thresholds, composite Informs, upward-cascading
-          training. That's what turns AIIO from a catchy framework into a platform-wide discipline
+          training. That's what turns AI&middot;IO&middot;ML from a catchy framework into a platform-wide discipline
           other vendors structurally cannot imitate.
         </p>
       </div>
@@ -278,7 +377,7 @@ import CTA from '../components/sections/CTA.astro';
   </section>
 
   <CTA
-    title="See AIIO in action"
+    title="See AI·IO·ML in action"
     description="Watch autonomous agents handle 600+ decisions overnight while surfacing the 14 that need your judgment."
     primaryLabel="See the Decision Stream"
     primaryHref="/#decision-stream"

@@ -72,7 +72,7 @@ We believe the transition happens through a deliberate, measured progression:
   </div>
 </div>
 
-## The Guiding Policy: [Automate-Inform-Inspect-Override](/aiio)
+## The Guiding Policy: [AI·IO·ML](/ai-io-ml)
 
 Autonomy doesn't replace planners. It restructures what they spend their time on:
 
@@ -96,6 +96,8 @@ Autonomy doesn't replace planners. It restructures what they spend their time on
     <span class="text-sm text-ink-700">Planners can always override any agent decision. The override is captured, reasoning recorded, and the system learns from the outcome.</span>
   </div>
 </div>
+
+These four verbs are the agent and human couplets, **AI** (the agent acts: Automate, Inform) and **IO** (the human engages: Inspect, Override). The third couplet, **ML**, is what the system does behind both: it *Measures* every decision and override against its outcome and *Learns* from the result, so calibration tightens and more decisions safely move into Automate every cycle.
 
 ## From 847 Exceptions to 14
 

@@ -19,7 +19,7 @@ Autonomy provides full-scope coverage of the canvas. Each slot has a substrate b
 |---|---|
 | **Prediction** | NN forecasting agents wrapped in a conformal layer that emits P10 / P50 / P90 intervals on every prediction. |
 | **Judgment** | BSC weights, governance pipeline thresholds, the Automate envelope, plus elicited Operating Knowledge priors. |
-| **Action** | A trained decision policy emits an action; AIIO routes it to Automate, Inform, or Inspect; canonical state is written. |
+| **Action** | A trained decision policy emits an action; AI·IO·ML routes it to Automate, Inform, or Inspect; canonical state is written. |
 | **Outcome** | The Decision Trace ledger captures Prompt, Decision, Expected, Likelihood; the BSC reward function scores realised outcomes. |
 | **Input** | Canonical state via the AWS SC Data Model; the Context Engine routes external signals to the right tier. |
 | **Training** | RL on the digital twin against a BSC reward, plus conformal recalibration and causal posterior updates on cadence. |

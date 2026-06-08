@@ -335,20 +335,22 @@ const sections = [
           </p>
         </blockquote>
 
-        <h3 class="mt-6 text-xl font-semibold text-ink-900">AIIO sits around the cycle, not inside it</h3>
+        <h3 class="mt-6 text-xl font-semibold text-ink-900">AI&middot;IO&middot;ML sits around the cycle, not inside it</h3>
 
         <p class="text-base text-ink-700 leading-relaxed">
-          Autonomy's operating model, AIIO (Automate, Inform, Inspect, Override), is not a
-          replacement for OODA or ORPA. The agent still runs its own cognitive cycle on
-          every decision. AIIO is the contract that governs the <em>interaction</em>
-          between the substrate and the operator: when the substrate brings a human in
-          (Inform), when a human can pull on the substrate to ask why (Inspect), and when a
-          human supersedes (Override). The agent's cycle is its private business; AIIO is
-          what the operator sees and acts on.
+          Autonomy's operating model, AI&middot;IO&middot;ML, is one model in three couplets: the agent
+          acts (Automate, Inform), the human engages (Inspect, Override), and the system improves
+          (Measure, Learn). It is not a replacement for OODA or ORPA. The agent still runs its own
+          cognitive cycle on every decision. AI&middot;IO&middot;ML is the contract that governs the
+          <em>interaction</em> between the substrate and the operator: when the substrate brings a
+          human in (Inform), when a human can pull on the substrate to ask why (Inspect), and when a
+          human supersedes (Override), with every outcome measured and fed back as training signal.
+          The agent's cognitive cycle is its private business; AI&middot;IO&middot;ML is
+          what the operator sees and acts on, and what the system learns from.
         </p>
 
         <p class="text-base text-ink-700 leading-relaxed">
-          The same AIIO contract also governs the learning loop. Parametric learning events
+          The same AI&middot;IO&middot;ML contract also governs the learning loop. Parametric learning events
           (RL retraining, conformal recalibration, causal estimand updates) flow into the
           same Decision Stream surface that operational decisions use, with the same row
           template and the same Inspect contract. Most parametric updates Automate; high-
@@ -509,7 +511,7 @@ const sections = [
           A fourth mechanism watches the output distribution of each agent for distributional
           drift independent of accuracy. A z-score for continuous outputs, a total-variation
           distance for categorical outputs, evaluated every two hours. Severity levels
-          (ADVISORY, RECOMMENDED, CRITICAL) drive the AIIO mode assignment: ADVISORY
+          (ADVISORY, RECOMMENDED, CRITICAL) drive the AI&middot;IO&middot;ML mode assignment: ADVISORY
           Automates as a log entry, RECOMMENDED Informs the operator, CRITICAL Inspects and
           triggers the guardrail escalation path. The drift detector does not retrain the
           policy; it surfaces evidence that the calibrated mechanisms above should be
@@ -588,7 +590,7 @@ const sections = [
         <h3 class="mt-6 text-xl font-semibold text-ink-900">The natural enforcement</h3>
 
         <p class="text-base text-ink-700 leading-relaxed">
-          The rule does not need a separate enforcement mechanism. AIIO's mode-assignment
+          The rule does not need a separate enforcement mechanism. AI&middot;IO&middot;ML's mode-assignment
           formula reads field 4 of the Inspect contract, the calibrated likelihood, and
           routes zero-likelihood events to Inspect. LLM-proposed CANDIDATEs carry the LLM's
           self-report confidence rather than a calibrated probability; that source is tagged
@@ -664,7 +666,7 @@ const sections = [
             <ul class="mt-3 space-y-1.5 text-sm text-ink-700">
               <li>&middot; Counts by kind (drift, recal, estimand update, prior activation, etc.)</li>
               <li>&middot; Counts by producer (drift detector, conformal, causal, EK curator, LLM synthesiser)</li>
-              <li>&middot; Counts by AIIO status (Automated, Informed, Inspected)</li>
+              <li>&middot; Counts by AI&middot;IO&middot;ML status (Automated, Informed, Inspected)</li>
               <li>&middot; Magnitude aggregates (max conformal shift, max causal estimand delta, max drift z)</li>
               <li>&middot; CANDIDATE flow (open, committed this period, rejected this period)</li>
               <li>&middot; Top events with links into the Decision Trace ledger</li>

@@ -259,51 +259,51 @@ It would be easy to read all this as a complaint: that we are unfair to agents a
 
 **3. The high bar is the first yardstick the organisation has ever had.** This is the one that matters most. The five drifts are tolerated because they are invisible. There is no reference standard to measure them against, which is exactly why the costs stay hidden. Stand an instrumented agent next to the organisation, every decision traced, every estimate carrying a [calibrated likelihood](/blog/stop-using-averages), every choice scored against the enterprise, and for the first time people can *see* what undistorted flow and enterprise-optimal actually look like. Holding agents to the high bar does not leave humans at the low bar. It hands the organisation the measuring stick it never had, and the Hidden Cost column stops being hidden.
 
-**4. It is what earns the right to free the human.** You can only take a person out of the bottleneck and hand a decision to an agent if you have held that agent to a standard worth trusting. The high bar is precisely what lets a person stop being the approval-relay and become the [Override](/aiio) authority, the one role that genuinely needs a human. The standard we demand of the agent is what buys back the human's time for judgement. Hold the agent low and you are back to a human checking every decision, which is the bottleneck Ram's whole article is about.
+**4. It is what earns the right to free the human.** You can only take a person out of the bottleneck and hand a decision to an agent if you have held that agent to a standard worth trusting. The high bar is precisely what lets a person stop being the approval-relay and become the [Override](/ai-io-ml) authority, the one role that genuinely needs a human. The standard we demand of the agent is what buys back the human's time for judgement. Hold the agent low and you are back to a human checking every decision, which is the bottleneck Ram's whole article is about.
 
 <div class="my-8 rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
-<svg viewBox="0 0 880 500" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
+<svg viewBox="0 0 760 450" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;">
 <defs>
 <marker id="aSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/></marker>
 <marker id="aGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#10b981"/></marker>
 </defs>
-<rect width="880" height="500" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
-<text x="440" y="26" text-anchor="middle" fill="#334155" font-size="15" font-weight="700">AIIO &#183; ONE OPERATING MODEL, THREE COUPLETS</text>
-<text x="440" y="44" text-anchor="middle" fill="#334155" font-size="11">AIIO as three couplets: the agent acts, the human engages, the system improves.</text>
-<rect x="30" y="80" width="240" height="320" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
-<text x="150" y="138" text-anchor="middle" fill="#1d4ed8" font-size="40" font-weight="800">AI</text>
-<text x="150" y="168" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">THE AGENT ACTS</text>
-<rect x="46" y="188" width="208" height="52" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
-<text x="58" y="208" fill="#1d4ed8" font-size="13" font-weight="700">Automate</text>
-<text x="58" y="226" fill="#334155" font-size="10">Decides and acts within bounds.</text>
-<rect x="46" y="250" width="208" height="52" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
-<text x="58" y="270" fill="#1d4ed8" font-size="13" font-weight="700">Inform</text>
-<text x="58" y="288" fill="#334155" font-size="10">Surfaces the decision when it matters.</text>
-<text x="150" y="332" text-anchor="middle" fill="#334155" font-size="10" font-style="italic">The agent decides by default and says so.</text>
-<rect x="320" y="80" width="240" height="320" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
-<text x="440" y="138" text-anchor="middle" fill="#6d28d9" font-size="40" font-weight="800">IO</text>
-<text x="440" y="168" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">THE HUMAN ENGAGES</text>
-<rect x="336" y="188" width="208" height="52" rx="6" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
-<text x="348" y="208" fill="#6d28d9" font-size="13" font-weight="700">Inspect</text>
-<text x="348" y="226" fill="#334155" font-size="10">Reads decision, reasoning, likelihood.</text>
-<rect x="336" y="250" width="208" height="52" rx="6" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
-<text x="348" y="270" fill="#6d28d9" font-size="13" font-weight="700">Override</text>
-<text x="348" y="288" fill="#334155" font-size="10">Writes a better-informed decision.</text>
-<text x="440" y="332" text-anchor="middle" fill="#334155" font-size="10" font-style="italic">The human reads in, and writes back.</text>
-<rect x="610" y="80" width="240" height="320" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
-<text x="730" y="138" text-anchor="middle" fill="#047857" font-size="40" font-weight="800">ML</text>
-<text x="730" y="168" text-anchor="middle" fill="#334155" font-size="11" font-weight="700">THE SYSTEM IMPROVES</text>
-<rect x="626" y="188" width="208" height="52" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
-<text x="638" y="208" fill="#047857" font-size="13" font-weight="700">Measure</text>
-<text x="638" y="226" fill="#334155" font-size="10">Scores each decision against outcome.</text>
-<rect x="626" y="250" width="208" height="52" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
-<text x="638" y="270" fill="#047857" font-size="13" font-weight="700">Learn</text>
-<text x="638" y="288" fill="#334155" font-size="10">Feeds it back as training signal.</text>
-<text x="730" y="332" text-anchor="middle" fill="#334155" font-size="10" font-style="italic">Every cycle the policy gets sharper.</text>
-<line x1="272" y1="238" x2="316" y2="238" stroke="#475569" stroke-width="2" marker-end="url(#aSlate)"/>
-<line x1="562" y1="238" x2="606" y2="238" stroke="#475569" stroke-width="2" marker-end="url(#aSlate)"/>
-<line x1="730" y1="430" x2="170" y2="430" stroke="#10b981" stroke-width="2" marker-end="url(#aGreen)"/>
-<text x="440" y="452" text-anchor="middle" fill="#047857" font-size="11">the loop: every decision and override is measured, and feeds the next cycle</text>
+<rect width="760" height="450" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+<text x="380" y="28" text-anchor="middle" fill="#334155" font-size="15" font-weight="700">AI &#183; IO &#183; ML &#183; ONE OPERATING MODEL, THREE COUPLETS</text>
+<text x="380" y="47" text-anchor="middle" fill="#334155" font-size="12">Three couplets: the agent acts, the human engages, the system improves.</text>
+<rect x="16" y="72" width="232" height="316" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+<text x="132" y="128" text-anchor="middle" fill="#1d4ed8" font-size="40" font-weight="800">AI</text>
+<text x="132" y="158" text-anchor="middle" fill="#334155" font-size="12" font-weight="700">THE AGENT ACTS</text>
+<rect x="30" y="178" width="204" height="56" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
+<text x="44" y="201" fill="#1d4ed8" font-size="14" font-weight="700">Automate</text>
+<text x="44" y="221" fill="#334155" font-size="12">Decides and acts in bounds.</text>
+<rect x="30" y="242" width="204" height="56" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
+<text x="44" y="265" fill="#1d4ed8" font-size="14" font-weight="700">Inform</text>
+<text x="44" y="285" fill="#334155" font-size="12">Surfaces it when it matters.</text>
+<text x="132" y="330" text-anchor="middle" fill="#334155" font-size="12" font-style="italic">Decides by default, and says so.</text>
+<rect x="264" y="72" width="232" height="316" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
+<text x="380" y="128" text-anchor="middle" fill="#6d28d9" font-size="40" font-weight="800">IO</text>
+<text x="380" y="158" text-anchor="middle" fill="#334155" font-size="12" font-weight="700">THE HUMAN ENGAGES</text>
+<rect x="278" y="178" width="204" height="56" rx="6" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
+<text x="292" y="201" fill="#6d28d9" font-size="14" font-weight="700">Inspect</text>
+<text x="292" y="221" fill="#334155" font-size="12">Reads reasoning + likelihood.</text>
+<rect x="278" y="242" width="204" height="56" rx="6" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
+<text x="292" y="265" fill="#6d28d9" font-size="14" font-weight="700">Override</text>
+<text x="292" y="285" fill="#334155" font-size="12">Writes a better decision.</text>
+<text x="380" y="330" text-anchor="middle" fill="#334155" font-size="12" font-style="italic">Reads in, and writes back.</text>
+<rect x="512" y="72" width="232" height="316" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+<text x="628" y="128" text-anchor="middle" fill="#047857" font-size="40" font-weight="800">ML</text>
+<text x="628" y="158" text-anchor="middle" fill="#334155" font-size="12" font-weight="700">THE SYSTEM IMPROVES</text>
+<rect x="526" y="178" width="204" height="56" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+<text x="540" y="201" fill="#047857" font-size="14" font-weight="700">Measure</text>
+<text x="540" y="221" fill="#334155" font-size="12">Scores the call vs. outcome.</text>
+<rect x="526" y="242" width="204" height="56" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+<text x="540" y="265" fill="#047857" font-size="14" font-weight="700">Learn</text>
+<text x="540" y="285" fill="#334155" font-size="12">Feeds it back to retrain.</text>
+<text x="628" y="330" text-anchor="middle" fill="#334155" font-size="12" font-style="italic">Sharper every cycle.</text>
+<line x1="250" y1="238" x2="262" y2="238" stroke="#475569" stroke-width="2" marker-end="url(#aSlate)"/>
+<line x1="498" y1="238" x2="510" y2="238" stroke="#475569" stroke-width="2" marker-end="url(#aSlate)"/>
+<line x1="628" y1="418" x2="132" y2="418" stroke="#10b981" stroke-width="2" marker-end="url(#aGreen)"/>
+<text x="380" y="440" text-anchor="middle" fill="#047857" font-size="12">the loop: every decision and override is measured, and feeds the next cycle</text>
 </svg>
 </div>
 
@@ -311,7 +311,7 @@ It would be easy to read all this as a complaint: that we are unfair to agents a
 
 None of this means agents are clean. They can miscalibrate. They can act outside the scope you intended. On the narration layer, a language model can say something that is simply not so. If I stopped at "agents do not have the five flaws," I would be making a boast, not an argument.
 
-The point is the opposite. We hold the agent's *own* failure modes to the same engineered standard: a [conformally calibrated](/blog/stop-using-averages) band on every estimate instead of a false point of confidence, a guardrail that holds any decision crossing a bound, a standing human [Override](/aiio), and a hard rule that the language model is never on the decision axis. Same standard, applied to the agent's accidents and the human ones alike. The difference is not honest versus dishonest. It is *instrumented versus invisible*. An agent's accident leaves a calibrated, audited trace and trips an alarm. The five human accidents are, by their nature, the ones no one sees until the Hidden Cost has compounded into a crisis.
+The point is the opposite. We hold the agent's *own* failure modes to the same engineered standard: a [conformally calibrated](/blog/stop-using-averages) band on every estimate instead of a false point of confidence, a guardrail that holds any decision crossing a bound, a standing human [Override](/ai-io-ml), and a hard rule that the language model is never on the decision axis. Same standard, applied to the agent's accidents and the human ones alike. The difference is not honest versus dishonest. It is *instrumented versus invisible*. An agent's accident leaves a calibrated, audited trace and trips an alarm. The five human accidents are, by their nature, the ones no one sees until the Hidden Cost has compounded into a crisis.
 
 ## The standard was always the right one
 
@@ -329,7 +329,7 @@ So yes, we ask more of our agents than we ask of ourselves. Keep doing it. The h
 
 *Azirella's expression of the standard.*
 
-- [AIIO](/aiio): the operating model that lets an agent act by default and keeps the human's override first-class, so neither self-protection nor approval-paralysis is the resting state.
+- [AI·IO·ML](/ai-io-ml): the operating model that lets an agent act by default, keeps the human's override first-class, and measures every outcome to learn from it, so neither self-protection nor approval-paralysis is the resting state.
 - [The Decision Flow Problem](/blog/decision-flow-problem): why decision velocity, not headcount, is the constraint, and why local optimization is the tax on it.
 - [Stop Using Averages](/blog/stop-using-averages): the conformal layer that puts a calibrated band on every estimate instead of a comfortable point.
 - [Operating Knowledge](/autonomy/experiential-knowledge): the substrate that elicits tacit expertise into a shared, lifecycle-managed store rather than leaving it in one person's head.

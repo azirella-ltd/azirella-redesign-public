@@ -15,7 +15,7 @@ const sections = [
 const pairwise = [
   { edge: 'Twin × Causal', title: 'Calibrated priors on day one', body: 'The twin pre-trains the causal layer, so a new decision class lands with a calibrated prior instead of a 5,000-override cold start. A competitor without it waits months for real overrides before its counterfactual estimates are trustworthy.' },
   { edge: 'Causal × Agent', title: 'Overrides become a learning signal', body: 'The override-effectiveness loop feeds the causal estimate of each override back into agent retraining. Without it, a stack has no honest way to weigh a planner override against the agent it overrode.' },
-  { edge: 'Agent × Conformal', title: 'Calibrated decisions', body: "Every agent output carries a calibrated P10/P50/P90 band, and every agent input carries the calibrated band its decision conditions on. The AIIO Inform threshold has nothing to key on without the output side; the decision tier buffers against the wrong uncertainty without the input side." },
+  { edge: 'Agent × Conformal', title: 'Calibrated decisions', body: "Every agent output carries a calibrated P10/P50/P90 band, and every agent input carries the calibrated band its decision conditions on. The AI·IO·ML Inform threshold has nothing to key on without the output side; the decision tier buffers against the wrong uncertainty without the input side." },
   { edge: 'Conformal × Causal', title: 'Valid bands on causal claims', body: 'A conformal wrap on every CATE estimate gives a valid band regardless of model misspecification. A wrong causal model produces a wider band, not a wrong band - the confidence no longer depends on a model being exactly right.' },
   { edge: 'Twin × Agent', title: 'Generic pre-training of the agent stack', body: 'One rollout harness trains the decision tier on simulated scenarios before a single real decision is made. This is the template every other generic-then-specific pattern in the substrate follows.' },
   { edge: 'Twin × Conformal', title: 'Calibration substrate from synthetic scenarios', body: 'The twin supplies the calibration set, so the conformal coverage promise holds on day one of a tenant deployment rather than after months of accumulated live outcomes.' },
@@ -23,7 +23,7 @@ const pairwise = [
 
 const invariants = [
   'Every learned component pre-trains on the same twin rollouts. A component that trains on a separate data source fragments the composition.',
-  'Every output band is conformally calibrated. A raw point estimate without a band breaks the AIIO Inform threshold downstream.',
+  'Every output band is conformally calibrated. A raw point estimate without a band breaks the AI·IO·ML Inform threshold downstream.',
   'Every decision row carries all four Inspect-contract fields - Prompt, Decision, Expected, Likelihood - populated at write time.',
   'Every outcome is causally attributed back to a decision. An outcome that lands without attribution is a dropped learning signal.',
   'The twin is the only source of synthetic data for pre-training. The exogenous-signal generators feed the twin environment rather than sitting beside it as a parallel source.',

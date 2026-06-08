@@ -11,7 +11,7 @@ export const mainNav: NavItem[] = [
     children: [
       { label: 'Overview', href: '/autonomy' },
       // Architecture, the named concepts that organize the platform
-      { label: 'AIIO, Operating Model', href: '/aiio' },
+      { label: 'AI·IO·ML, Operating Model', href: '/ai-io-ml' },
       { label: 'The World Model', href: '/platform/world-model' },
       { label: 'Intersections', href: '/platform/intersections' },
       { label: 'Context Engine', href: '/platform/context-engine' },
@@ -78,7 +78,7 @@ export const mainNav: NavItem[] = [
 
 export const footerNav = {
   product: [
-    { label: 'AIIO, Operating Model', href: '/aiio' },
+    { label: 'AI·IO·ML, Operating Model', href: '/ai-io-ml' },
     { label: 'The World Model', href: '/platform/world-model' },
     { label: 'Intersections', href: '/platform/intersections' },
     { label: 'Context Engine', href: '/platform/context-engine' },

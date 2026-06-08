@@ -9,3 +9,6 @@
 /product/* /autonomy/:splat 301
 /platform /autonomy 301
 /request-demo /demo 301
+
+# AIIO renamed to AI·IO·ML (2026-06-08)
+/aiio /ai-io-ml 301

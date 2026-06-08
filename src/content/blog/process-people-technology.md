@@ -442,9 +442,9 @@ This is what van Esch, Cui, and Black mean when they say the convergence trap is
   <!-- BOTTOM-LEFT vertex: Governance -->
   <rect x="20" y="280" width="240" height="78" rx="10" fill="#fef3c7" stroke="#f59e0b" stroke-width="1.5"/>
   <text x="140" y="302" text-anchor="middle" fill="#b45309" font-size="12" font-weight="700">GOVERNANCE</text>
-  <text x="140" y="320" text-anchor="middle" fill="#334155" font-size="11">Setting AIIO guardrails.</text>
+  <text x="140" y="320" text-anchor="middle" fill="#334155" font-size="11">Setting AI·IO·ML guardrails.</text>
   <text x="140" y="334" text-anchor="middle" fill="#334155" font-size="11">Graduating decision classes.</text>
-  <text x="140" y="350" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">Anchor: AIIO thresholds + graduation.</text>
+  <text x="140" y="350" text-anchor="middle" fill="#b45309" font-size="11" font-style="italic" font-weight="600">Anchor: AI·IO·ML thresholds + graduation.</text>
   <!-- BOTTOM-RIGHT vertex: Strategic Variation -->
   <rect x="440" y="280" width="240" height="78" rx="10" fill="#dcfce7" stroke="#22c55e" stroke-width="1.5"/>
   <text x="560" y="302" text-anchor="middle" fill="#15803d" font-size="12" font-weight="700">STRATEGIC VARIATION</text>
@@ -458,7 +458,7 @@ This is what van Esch, Cui, and Black mean when they say the convergence trap is
   <!-- Closing line -->
   <text x="350" y="390" text-anchor="middle" fill="#334155" font-size="11" font-style="italic">The technology supports these three skills. It does not replace them, and it does not produce them by default.</text>
 </svg>
-<p class="text-center text-sm italic text-gray-500 mt-2">Three skills, three architectural anchors. Override Quality lives in the override loop. Governance lives at AIIO thresholds and the Decision-Support / Augmentation / Automation graduation. Strategic Variation is the reason the override is captured as a first-class signal in the substrate, not as friction to drive down.</p>
+<p class="text-center text-sm italic text-gray-500 mt-2">Three skills, three architectural anchors. Override Quality lives in the override loop. Governance lives at AI·IO·ML thresholds and the Decision-Support / Augmentation / Automation graduation. Strategic Variation is the reason the override is captured as a first-class signal in the substrate, not as friction to drive down.</p>
 </div>
 
 ## And only then the technology
@@ -467,7 +467,7 @@ The technology selection falls out of the process and the people, not the other 
 
 A platform supporting the redesigned process needs to do specific things. It needs to take decisions in real time without queueing on human approval, so the agent acts on every decision within guardrails. It needs to rank surfaced decisions by how likely the human's judgement is to improve them, so the planner's inspection time is spent where it matters. It needs to capture overrides with reasoning, classify them, and route them into the right place in the learning loop. It needs to graduate decision classes through deployment stages governed by measured override-effectiveness. It needs a single canonical representation of operational reality that all the agents reason against, so they can be coordinated rather than competing. It needs to be auditable, so a regulated buyer can treat the platform's outputs as evidence rather than as oracle pronouncements.
 
-These are not features. They are the technology consequences of the process redesign and the role transformation. The platform we are building at Azirella is the technology consequence of taking this sequence seriously. The order matters: the [AIIO operating model](/aiio) is the process redesign. The [four channels of Operating Knowledge capture](/autonomy/experiential-knowledge) are the people-skills artefact, the place where the new override-quality, governance, and strategic-variation skills are converted into training signal. The [Decision Stream](/blog/decision-flow-problem) and the [eleven specialised agents](/autonomy/ai-agents) are the technology. The technology was selected last.
+These are not features. They are the technology consequences of the process redesign and the role transformation. The platform we are building at Azirella is the technology consequence of taking this sequence seriously. The order matters: the [AI·IO·ML operating model](/ai-io-ml) is the process redesign. The [four channels of Operating Knowledge capture](/autonomy/experiential-knowledge) are the people-skills artefact, the place where the new override-quality, governance, and strategic-variation skills are converted into training signal. The [Decision Stream](/blog/decision-flow-problem) and the [eleven specialised agents](/autonomy/ai-agents) are the technology. The technology was selected last.
 
 That is also why we are unenthusiastic about deployments that try to start in the opposite order. A chat panel bolted onto an existing planning UI does not redesign the process. It re-labels it. The convergence trap follows.
 

@@ -1,0 +1,213 @@
+---
+interface Props {
+  variant?: 'full' | 'compact';
+  showHeader?: boolean;
+}
+
+const { variant = 'full', showHeader = true } = Astro.props;
+
+interface Verb {
+  letter: string;
+  title: string;
+  body: string;
+}
+
+interface Couplet {
+  pair: string;          // AI · IO · ML
+  role: 'agent' | 'human' | 'system';
+  heading: string;       // THE AGENT ACTS, ...
+  tagline: string;
+  verbs: [Verb, Verb];
+}
+
+const couplets: Couplet[] = [
+  {
+    pair: 'AI',
+    role: 'agent',
+    heading: 'The agent acts',
+    tagline: 'The agent decides by default and says so.',
+    verbs: [
+      {
+        letter: 'A',
+        title: 'Automate',
+        body: 'Decides and acts continuously, within declared bounds. No approval queue, no waiting for Tuesday.',
+      },
+      {
+        letter: 'I',
+        title: 'Inform',
+        body: 'When calibrated confidence is low and the stakes are high, it surfaces the decision so you know why to look. The action is already committed.',
+      },
+    ],
+  },
+  {
+    pair: 'IO',
+    role: 'human',
+    heading: 'The human engages',
+    tagline: 'The human reads in, and writes back.',
+    verbs: [
+      {
+        letter: 'I',
+        title: 'Inspect',
+        body: 'Open any decision and read its prompt, reasoning, expected outcome, and calibrated likelihood. Inspection is how trust is built.',
+      },
+      {
+        letter: 'O',
+        title: 'Override',
+        body: "Supersede the agent with a new, better-informed decision when you know something it didn't. Not undo, a new decision, captured as Operating Knowledge.",
+      },
+    ],
+  },
+  {
+    pair: 'ML',
+    role: 'system',
+    heading: 'The system improves',
+    tagline: 'Every cycle the policy gets sharper.',
+    verbs: [
+      {
+        letter: 'M',
+        title: 'Measure',
+        body: 'Every decision and every override is scored against its counterfactual outcome. Cost avoided, revenue protected, error magnitude, all observable.',
+      },
+      {
+        letter: 'L',
+        title: 'Learn',
+        body: 'Agents retrain on every (decision, outcome, override) triple. Calibration tightens, and more decisions safely move into Automate.',
+      },
+    ],
+  },
+];
+
+const roleStyles: Record<Couplet['role'], { ring: string; bg: string; pair: string; heading: string; chip: string; chipText: string; badge: string }> = {
+  agent:  { ring: 'border-blue-200',    bg: 'bg-blue-50/60',    pair: 'text-blue-700',    heading: 'text-blue-800',    chip: 'bg-blue-100',    chipText: 'text-blue-800',    badge: 'bg-blue-600' },
+  human:  { ring: 'border-primary-200', bg: 'bg-primary-50/60', pair: 'text-primary-700', heading: 'text-primary-800', chip: 'bg-primary-100', chipText: 'text-primary-800', badge: 'bg-primary-600' },
+  system: { ring: 'border-emerald-200', bg: 'bg-emerald-50/60', pair: 'text-emerald-700', heading: 'text-emerald-800', chip: 'bg-emerald-100', chipText: 'text-emerald-800', badge: 'bg-emerald-600' },
+};
+---
+
+<section class="section-padding bg-white">
+  <div class="container-wide">
+    {showHeader && (
+      <div class="mx-auto max-w-3xl text-center">
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The operating model</p>
+        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+          AI&middot;IO&middot;ML is one operating model, three couplets
+        </h2>
+        <p class="mt-4 text-lg text-ink-600">
+          The agent acts (<strong class="text-ink-800">AI</strong>). The human engages
+          (<strong class="text-ink-800">IO</strong>). The system improves
+          (<strong class="text-ink-800">ML</strong>). The agent <em>observes</em> the world
+          through the <a href="/platform/context-engine" class="font-medium text-primary-700 hover:text-primary-800">Context Engine</a>
+          and <em>orients</em> over it via the <a href="/platform/risk-engine" class="font-medium text-primary-700 hover:text-primary-800">Risk Engine</a>,
+          then decides and acts, routed by calibrated confidence. Every decision and every
+          override is measured and feeds the next cycle, so the next decision is both better
+          <em>and</em> more confident.
+        </p>
+        <p class="mt-4 text-lg text-ink-600">
+          Most enterprise AI puts the human in the loop. AI&middot;IO&middot;ML takes the human
+          <em>out</em> of the loop, and gives them two first-class ways to stay in control:
+          Inspect and Override.
+        </p>
+      </div>
+    )}
+
+    <!-- Canonical three-couplet diagram -->
+    <div class="mx-auto mt-12 max-w-4xl rounded-2xl ring-1 ring-gray-200 bg-white p-4 shadow-soft-sm">
+      <svg viewBox="0 0 760 450" xmlns="http://www.w3.org/2000/svg" style="width:100%;height:auto;font-family:system-ui,sans-serif;" role="img" aria-label="AI·IO·ML: one operating model, three couplets. AI, the agent acts (Automate, Inform). IO, the human engages (Inspect, Override). ML, the system improves (Measure, Learn). Every decision and override is measured, and feeds the next cycle.">
+        <defs>
+          <marker id="aimlSlate" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#475569"/></marker>
+          <marker id="aimlGreen" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="6" markerHeight="6" orient="auto-start-reverse"><path d="M 0 0 L 10 5 L 0 10 z" fill="#10b981"/></marker>
+        </defs>
+        <rect width="760" height="450" rx="12" fill="#f8fafc" stroke="#cbd5e1" stroke-width="1"/>
+        <text x="380" y="28" text-anchor="middle" fill="#334155" font-size="15" font-weight="700">AI &#183; IO &#183; ML &#183; ONE OPERATING MODEL, THREE COUPLETS</text>
+        <text x="380" y="47" text-anchor="middle" fill="#334155" font-size="12">Three couplets: the agent acts, the human engages, the system improves.</text>
+
+        <rect x="16" y="72" width="232" height="316" rx="10" fill="#eff6ff" stroke="#93c5fd" stroke-width="1.5"/>
+        <text x="132" y="128" text-anchor="middle" fill="#1d4ed8" font-size="40" font-weight="800">AI</text>
+        <text x="132" y="158" text-anchor="middle" fill="#334155" font-size="12" font-weight="700">THE AGENT ACTS</text>
+        <rect x="30" y="178" width="204" height="56" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
+        <text x="44" y="201" fill="#1d4ed8" font-size="14" font-weight="700">Automate</text>
+        <text x="44" y="221" fill="#334155" font-size="12">Decides and acts in bounds.</text>
+        <rect x="30" y="242" width="204" height="56" rx="6" fill="#dbeafe" stroke="#3b82f6" stroke-width="1"/>
+        <text x="44" y="265" fill="#1d4ed8" font-size="14" font-weight="700">Inform</text>
+        <text x="44" y="285" fill="#334155" font-size="12">Surfaces it when it matters.</text>
+        <text x="132" y="330" text-anchor="middle" fill="#334155" font-size="12" font-style="italic">Decides by default, and says so.</text>
+
+        <rect x="264" y="72" width="232" height="316" rx="10" fill="#f5f3ff" stroke="#c4b5fd" stroke-width="1.5"/>
+        <text x="380" y="128" text-anchor="middle" fill="#6d28d9" font-size="40" font-weight="800">IO</text>
+        <text x="380" y="158" text-anchor="middle" fill="#334155" font-size="12" font-weight="700">THE HUMAN ENGAGES</text>
+        <rect x="278" y="178" width="204" height="56" rx="6" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
+        <text x="292" y="201" fill="#6d28d9" font-size="14" font-weight="700">Inspect</text>
+        <text x="292" y="221" fill="#334155" font-size="12">Reads reasoning + likelihood.</text>
+        <rect x="278" y="242" width="204" height="56" rx="6" fill="#ede9fe" stroke="#8b5cf6" stroke-width="1"/>
+        <text x="292" y="265" fill="#6d28d9" font-size="14" font-weight="700">Override</text>
+        <text x="292" y="285" fill="#334155" font-size="12">Writes a better decision.</text>
+        <text x="380" y="330" text-anchor="middle" fill="#334155" font-size="12" font-style="italic">Reads in, and writes back.</text>
+
+        <rect x="512" y="72" width="232" height="316" rx="10" fill="#ecfdf5" stroke="#6ee7b7" stroke-width="1.5"/>
+        <text x="628" y="128" text-anchor="middle" fill="#047857" font-size="40" font-weight="800">ML</text>
+        <text x="628" y="158" text-anchor="middle" fill="#334155" font-size="12" font-weight="700">THE SYSTEM IMPROVES</text>
+        <rect x="526" y="178" width="204" height="56" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+        <text x="540" y="201" fill="#047857" font-size="14" font-weight="700">Measure</text>
+        <text x="540" y="221" fill="#334155" font-size="12">Scores the call vs. outcome.</text>
+        <rect x="526" y="242" width="204" height="56" rx="6" fill="#d1fae5" stroke="#10b981" stroke-width="1"/>
+        <text x="540" y="265" fill="#047857" font-size="14" font-weight="700">Learn</text>
+        <text x="540" y="285" fill="#334155" font-size="12">Feeds it back to retrain.</text>
+        <text x="628" y="330" text-anchor="middle" fill="#334155" font-size="12" font-style="italic">Sharper every cycle.</text>
+
+        <line x1="250" y1="238" x2="262" y2="238" stroke="#475569" stroke-width="2" marker-end="url(#aimlSlate)"/>
+        <line x1="498" y1="238" x2="510" y2="238" stroke="#475569" stroke-width="2" marker-end="url(#aimlSlate)"/>
+        <line x1="628" y1="418" x2="132" y2="418" stroke="#10b981" stroke-width="2" marker-end="url(#aimlGreen)"/>
+        <text x="380" y="440" text-anchor="middle" fill="#047857" font-size="12">the loop: every decision and override is measured, and feeds the next cycle</text>
+      </svg>
+    </div>
+
+    <!-- Couplet detail cards -->
+    <div class="mx-auto mt-10 grid max-w-6xl gap-5 lg:grid-cols-3">
+      {couplets.map((couplet) => {
+        const s = roleStyles[couplet.role];
+        return (
+          <div class={`flex flex-col rounded-2xl border-2 ${s.ring} ${s.bg} p-6`}>
+            <div class="flex items-baseline gap-3">
+              <span class={`text-3xl font-extrabold tracking-tight ${s.pair}`}>{couplet.pair}</span>
+              <span class={`text-xs font-semibold uppercase tracking-wider ${s.heading}`}>{couplet.heading}</span>
+            </div>
+            <div class="mt-4 space-y-3">
+              {couplet.verbs.map((verb) => (
+                <div class="rounded-xl bg-white/70 p-4 ring-1 ring-gray-200">
+                  <div class="flex items-center gap-2">
+                    <span class={`inline-flex h-7 w-7 items-center justify-center rounded-lg ${s.badge} text-sm font-bold text-white`}>{verb.letter}</span>
+                    <h3 class="text-base font-semibold text-ink-900">{verb.title}</h3>
+                  </div>
+                  <p class="mt-2 text-sm text-ink-700">{verb.body}</p>
+                </div>
+              ))}
+            </div>
+            <p class={`mt-4 text-sm italic ${s.pair}`}>{couplet.tagline}</p>
+          </div>
+        );
+      })}
+    </div>
+
+    <!-- Bottom caption -->
+    <p class="mx-auto mt-10 max-w-3xl text-center text-base text-ink-700">
+      <span class="font-medium text-ink-900">The agent decides. The human knows. The system learns.</span>
+      Every cycle of the loop tightens calibration and shifts more decisions
+      safely into Automate.
+    </p>
+
+    {variant === 'full' && (
+      <div class="mx-auto mt-12 max-w-3xl rounded-2xl bg-surface-50 p-8 ring-1 ring-gray-200">
+        <p class="text-center text-lg italic text-ink-800">
+          "Waiting costs more than acting on imperfect judgment, when the
+          system measures every outcome and gets sharper with each one."
+        </p>
+        <p class="mt-3 text-center text-sm text-ink-500">
+          The principle underneath AI&middot;IO&middot;ML. Even low-confidence decisions don't
+          wait, the agent acts on its best current policy and informs.
+          Outcomes are measured. Calibration tightens. The next decision is
+          made with more confidence than the last.
+        </p>
+      </div>
+    )}
+  </div>
+</section>
