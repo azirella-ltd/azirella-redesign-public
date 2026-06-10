@@ -2,707 +2,218 @@
 import PageLayout from '../layouts/PageLayout.astro';
 import AiIoMl from '../components/sections/AiIoMl.astro';
 import Pillars from '../components/sections/Pillars.astro';
-import Features from '../components/sections/Features.astro';
-import Stats from '../components/sections/Stats.astro';
 import CTA from '../components/sections/CTA.astro';
-
-const differentiators = [
-  {
-    title: 'Intent Compiled to Action',
-    description: 'Strategy docs, OKRs, and executive directives compiled into the machine-actionable guardrails, KPI targets, and AI·IO·ML thresholds that govern every agent. The intent-engineering layer most platforms force you to write yourself.',
-    icon: '🧭',
-  },
-  {
-    title: 'Decisions as First-Class Assets',
-    description: 'Every recurring decision (stocking, ordering, allocating) is a trackable digital asset with defined inputs, logic, ownership, and measured outcomes. Not an implicit output of a planning run.',
-    icon: '🎯',
-  },
-  {
-    title: 'Full Decision Lifecycle',
-    description: 'Model, orchestrate, monitor, and govern decisions end-to-end. From decision modeling through agent execution to outcome tracking and continuous learning.',
-    icon: '🔄',
-  },
-  {
-    title: 'Measured Maturity Progression',
-    description: 'Progress from Support to Augmentation to Automation, governed by measured decision quality, not arbitrary trust thresholds. Override effectiveness is measured and tracked statistically.',
-    icon: '📈',
-  },
-  {
-    title: 'Full Explainability',
-    description: 'Every AI decision comes with reasoning grounded in specific data: this order, this inventory level, this lead time. Ask Why at any point in the decision chain.',
-    icon: '🔍',
-  },
-  {
-    title: 'Guardrail Governance',
-    description: 'Set business rules, max order value, min service level, cost ceiling. Agents decide within bounds automatically and escalate what exceeds them. Every override builds Operating Knowledge.',
-    icon: '🛡️',
-  },
-  {
-    title: 'Continuous Learning from Outcomes',
-    description: 'Every decision generates a decision-outcome pair. Agents retrain continuously on these pairs, improving their judgment with each cycle. Overrides that improve outcomes get higher training weight. The system literally gets smarter every hour.',
-    icon: '🧠',
-  },
-  {
-    title: 'Demand Shaping + Supply Execution',
-    description: 'Not just supply-side optimization. Agents actively shape demand through promotional planning, lifecycle management, and channel coordination alongside supply execution, true bi-directional orchestration.',
-    icon: '🔗',
-  },
-];
-
-const stats = [
-  { value: '11', label: 'Autonomous Agents' },
-  { value: '24/7', label: 'Continuous Operation' },
-  { value: '<10ms', label: 'Decision Latency' },
-  { value: '20-35%', label: 'Cost Reduction' },
-];
 ---
 
-<PageLayout title="One Decision Stream. Demand to delivery.">
-  <!-- Opening: grounds the page in the SCP problem before the Decision Stream mechanics -->
+<PageLayout title="Supply Chain Planning runs in cycles. The real world never stops.">
+
+  <!-- 1. HERO -->
   <section class="relative overflow-hidden bg-white">
     <div class="absolute inset-0 dot-pattern opacity-60"></div>
     <div class="absolute left-1/2 top-1/3 -translate-x-1/2 -translate-y-1/2 h-[520px] w-[520px] rounded-full bg-primary-500/10 blur-3xl"></div>
 
-    <div class="container-wide relative pt-20 pb-12 sm:pt-24 sm:pb-16">
+    <div class="container-wide relative pt-20 pb-16 sm:pt-24 sm:pb-20">
       <div class="mx-auto max-w-3xl text-center">
         <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The Disconnect</p>
-        <h1 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+        <h1 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-5xl">
           <span class="block">Supply Chain Planning runs in <span class="text-primary-600">cycles</span>.</span>
           <span class="mt-4 block sm:mt-6">The real world <span class="text-primary-600">never stops</span>.</span>
         </h1>
         <div class="mx-auto mt-8 max-w-2xl space-y-5 text-base text-ink-700 sm:text-lg">
           <p>
-            By Monday morning, the plan published Friday is already wrong. Demand shifted
-            over the weekend. A supplier slipped overnight. A quality hold landed Sunday.
-            Traditional planning systems run on a human cadence, weekly, monthly, quarterly,
-            even though the world they plan for moves continuously.
+            By Monday morning, the plan published Friday is already wrong. Demand shifted.
+            A supplier slipped. A quality hold landed Sunday, and the next planning cycle
+            is a week away.
           </p>
           <p>
-            Your strategy didn't change over the weekend. The plan that
-            operationalized it did. Intent stays stable. Plans go stale, because intent
-            doesn't compile into action fast enough to keep up.
-          </p>
-          <p>
-            <span class="font-semibold text-ink-900">Autonomy closes that gap.</span>
-            It's an autonomous supply chain platform: AI agents that turn your strategic
-            intent into decisions and actions in seconds, not weeks, across every plane of
-            the supply chain, and surface only the decisions where your judgment creates
-            real value.
+            Autonomy closes that gap. AI agents turn your strategic intent into decisions
+            in seconds, not weeks, and surface only the decisions where your judgment
+            creates real value.
           </p>
           <p class="text-ink-900 font-medium">
             Not faster software. A different operating model.
           </p>
         </div>
-      </div>
-    </div>
-  </section>
 
-  <!-- Azirella Assistant: where context, intent, and KRs meet (the "feels like" beat after the Hero) -->
-  <section class="section-padding bg-surface-50">
-    <div class="container-wide">
-
-      <div class="mx-auto max-w-3xl text-center">
-        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The Azirella Assistant</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          Where context, intent, and Key Results meet.
-        </h2>
-      </div>
-
-      <div class="mx-auto mt-10 max-w-3xl space-y-5 text-lg leading-relaxed text-ink-700">
-        <p>
-          When we built the Food Distribution demo, we wanted to know what mattered to
-          US food distributors. Asked Google. Saw the headline that the US beef herd is
-          at its lowest in seventy-five years. Made one change to the demo data:
-          introduced a Premium Wagyu Blend Burger product, launching a month ahead. Loaded the
-          next executive briefing.
-        </p>
-        <p>
-          The system had already connected the dots. The briefing surfaced the
-          shrinking-herd context, mapped it to the new product introduction, and queued
-          the buy-beef-early actions for the planner to inspect. We didn't write that
-          logic. We changed one master-data record. The retrieval, the reasoning, and
-          the actions composed themselves around the new intent.
-        </p>
-        <p>
-          We built the Assistant because we'd watched fifteen years of supply-chain
-          platforms where the executives who presented their benefits from a conference
-          stage never logged into the system themselves. When they did want to ask
-          "what if?" the answer was three days away, two analysts removed, and lost in
-          translation. Exploratory inquiry was the thing the platform claimed to support
-          and never did.
-        </p>
-      </div>
-
-      <div class="mx-auto mt-10 max-w-5xl">
-        <div class="overflow-hidden rounded-2xl bg-white ring-1 ring-gray-200 shadow-soft-xl">
-          <img
-            src="/images/screenshots/StrategyAndAssistant.png"
-            alt="Two side-by-side panels. Left: an autonomously generated Strategy Briefing titled 'Beef Supply Crisis: 75-Year Low Cattle Herd, Margin and Portfolio Impact'. Right: the Azirella Assistant responding to an executive asking what to focus on over the next three weeks for margin improvement, pointing back to the protein-portfolio rebalance the system has already started."
-            class="w-full"
-          />
+        <div class="mt-10 flex flex-col items-center justify-center gap-3 sm:flex-row">
+          <a
+            href="/demo"
+            class="inline-flex items-center justify-center rounded-lg bg-primary-600 px-6 py-3 text-base font-medium text-white shadow-soft hover:bg-primary-500 hover:shadow-soft-lg transition-all"
+          >
+            See It Live
+          </a>
+          <a
+            href="/ai-io-ml"
+            class="inline-flex items-center justify-center rounded-lg border border-gray-300 bg-white px-6 py-3 text-base font-medium text-ink-800 shadow-soft-sm hover:ring-1 hover:ring-primary-400 hover:text-primary-700 transition-all"
+          >
+            How it works →
+          </a>
         </div>
-        <p class="mx-auto mt-4 max-w-3xl text-center text-sm italic text-ink-500">
-          Left, the Strategy Briefing the system wrote on its own after we introduced
-          the Premium Wagyu Blend Burger, 75-year-low herd surfaced, margin-and-portfolio risk
-          framed, buy-early actions queued. Right, the executive asks for the 3-week
-          focus and the Assistant points back to the same protein-portfolio rebalance,
-          with the herd context as the external signal to watch.
-        </p>
       </div>
-
-      <p class="mx-auto mt-12 max-w-3xl text-center text-lg leading-relaxed text-ink-800">
-        <strong class="text-ink-900">Context</strong> is what's true now.
-        <strong class="text-ink-900">Intent</strong> is what you said you wanted.
-        <strong class="text-ink-900">Key Results</strong> are how the system tells you
-        whether the agents got there. The Assistant is where all three meet, in plain
-        English, in real time.
-      </p>
-
     </div>
   </section>
 
-  <!-- Decision Stream, compressed: triad heading, routing paragraph, screenshot -->
+  <!-- 2. THE PROOF STORY (carries the #decision-stream anchor for the nav) -->
   <section id="decision-stream" class="section-padding bg-surface-50">
     <div class="container-wide">
+      <div class="mx-auto max-w-4xl">
+        <div class="text-center">
+          <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Monday, 7:00 AM</p>
+          <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+            From <span class="text-primary-600">847</span> exceptions to <span class="text-primary-600">14</span> decisions.
+          </h2>
+          <p class="mx-auto mt-4 max-w-2xl text-lg text-ink-600">
+            A planner arrives to 847 exceptions across the network. Autonomy's agents have
+            already evaluated every one, and already acted.
+          </p>
+        </div>
 
+        <div class="mt-10 grid gap-4 sm:grid-cols-4">
+          <div class="rounded-xl bg-emerald-50 p-5 text-center ring-1 ring-emerald-200">
+            <p class="text-3xl font-bold text-emerald-700">612</p>
+            <p class="mt-1 text-sm font-semibold text-emerald-700">Auto-resolved</p>
+            <p class="mt-1 text-xs text-ink-500">High likelihood, the agent decided</p>
+            <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-primary-600">Automate</p>
+          </div>
+          <div class="rounded-xl bg-gray-100 p-5 text-center ring-1 ring-gray-200">
+            <p class="text-3xl font-bold text-ink-600">168</p>
+            <p class="mt-1 text-sm font-semibold text-ink-600">Abandoned</p>
+            <p class="mt-1 text-xs text-ink-500">Low urgency, low likelihood, noise</p>
+            <p class="mt-2 text-xs font-medium italic text-ink-500">below the Inform threshold</p>
+          </div>
+          <div class="rounded-xl bg-sky-50 p-5 text-center ring-1 ring-sky-200">
+            <p class="text-3xl font-bold text-sky-700">53</p>
+            <p class="mt-1 text-sm font-semibold text-sky-700">Informational</p>
+            <p class="mt-1 text-xs text-ink-500">Handled, flagged for awareness</p>
+            <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-primary-600">Inform</p>
+          </div>
+          <div class="rounded-xl bg-accent-50 p-5 text-center ring-1 ring-accent-200">
+            <p class="text-3xl font-bold text-accent-700">14</p>
+            <p class="mt-1 text-sm font-semibold text-accent-700">Inspect &amp; Override</p>
+            <p class="mt-1 text-xs text-ink-500">High urgency, low likelihood, her judgment matters</p>
+            <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-accent-700">Inspect → Override</p>
+          </div>
+        </div>
+
+        <p class="mx-auto mt-8 max-w-3xl text-center text-lg leading-relaxed text-ink-700">
+          She spends her morning on the 14, reads the agents' reasoning, and overrides where
+          she knows something they didn't. Every override becomes
+          <a href="/autonomy/experiential-knowledge" class="font-medium text-primary-700 hover:text-primary-800">Operating Knowledge</a>,
+          the system learns the pattern, not just the correction.
+        </p>
+        <p class="mt-3 text-center text-sm italic text-ink-500">
+          She's not processing exceptions. She's managing decisions.
+        </p>
+
+        <div class="relative mt-12 mx-auto max-w-[80%]">
+          <div class="overflow-hidden rounded-2xl ring-1 ring-gray-200 shadow-soft-xl">
+            <img
+              src="/images/screenshots/DecisionStream.png"
+              alt="Autonomy Decision Stream, agent decisions ranked by urgency and likelihood"
+              class="w-full"
+            />
+          </div>
+          <div class="absolute -inset-4 -z-10 rounded-3xl bg-primary-500/10 blur-2xl"></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- 3. THE OPERATING MODEL -->
+  <section class="section-padding bg-white pb-0">
+    <div class="container-wide">
       <div class="mx-auto max-w-3xl text-center">
-        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">The engine</p>
+        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">AI&middot;IO&middot;ML</p>
         <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
           <span class="block">You set <span class="text-primary-600">intent</span>.</span>
-          <span class="mt-4 block sm:mt-6">Agents make <span class="text-primary-600">decisions</span>.</span>
+          <span class="mt-4 block sm:mt-6">Agents <span class="text-primary-600">decide</span>.</span>
           <span class="mt-4 block sm:mt-6">You apply <span class="text-primary-600">judgment</span>.</span>
         </h2>
-        <p class="mt-4 text-lg text-ink-600">
-          AI&middot;IO&middot;ML names what the agent, the human, and the system each do. The Decision Stream is how
-          the system chooses which mode fires, every decision scored on urgency (how
-          soon it bites) and the agent's calibrated likelihood of a good outcome.
-          High likelihood routes to <strong class="text-ink-900">Automate</strong>.
-          High urgency with low likelihood routes to <strong class="text-ink-900">Inform</strong>.
-          The decisions where your judgment creates value are the only ones that reach you.
+        <p class="mt-6 text-lg text-ink-600">
+          The agent acts. The human engages. The system improves. Most enterprise AI puts
+          the human in the loop and makes them the bottleneck. AI&middot;IO&middot;ML takes the human
+          out of the loop and gives them two first-class ways to stay in control: Inspect
+          and Override.
         </p>
-      </div>
-
-      <div class="relative mt-12 mx-auto max-w-[75%]">
-        <div class="overflow-hidden rounded-2xl ring-1 ring-gray-200 shadow-soft-xl">
-          <img
-            src="/images/screenshots/DecisionStream.png"
-            alt="Autonomy Decision Stream, agent decisions ranked by urgency and likelihood"
-            class="w-full"
-          />
+        <div class="mt-8">
+          <a href="/ai-io-ml" class="inline-flex items-center gap-1 text-base font-medium text-primary-700 hover:text-primary-800">
+            Explore AI&middot;IO&middot;ML →
+          </a>
         </div>
-        <div class="absolute -inset-4 -z-10 rounded-3xl bg-primary-500/10 blur-2xl"></div>
-      </div>
-
-      <p class="mt-10 text-center text-sm italic text-ink-500">Agents do the work. You make the decisions that matter.</p>
-
-    </div>
-  </section>
-
-  <!-- Anchor 1: Intent ⇌ OKRs -->
-  <section class="section-padding bg-white">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl">
-        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Intent &harr; OKRs</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          The strategy you wrote, and the plan you got.
-        </h2>
-        <p class="mt-6 text-lg leading-relaxed text-ink-700">
-          Remember the strategy doc everyone agreed on at the offsite. The CFO was
-          talking about cash. The board wanted to defend share. The COO wanted
-          resilience. Three weeks later, the planning system was still optimising
-          for unit cost, because that's what its objective function had said for the
-          last six years and nobody had rewritten it.
-        </p>
-        <p class="mt-4 text-lg leading-relaxed text-ink-700">
-          Remember the steering committee, six months in, where someone asked
-          "is the strategy actually working?" and three different dashboards gave
-          three different answers, and the conversation moved on without resolving it.
-        </p>
-        <p class="mt-6 text-lg leading-relaxed text-ink-800">
-          <strong class="text-ink-900">An Objective is Intent in plain English.</strong>
-          A Key Result is how the system tells you whether the agents got there.
-          Autonomy compiles your strategy docs, OKRs, and executive directives into
-          the guardrails, KPI targets, and AI&middot;IO&middot;ML thresholds that govern every agent,
-          one world model, one decision plane, one ranked stream of decisions, all
-          serving the same Objective. The strategy and the plan stop drifting apart,
-          because the same Intent is on both sides of the wall.
-        </p>
       </div>
     </div>
   </section>
 
-  <!-- Anchor 2: Waiting -->
+  <AiIoMl showHeader={false} variant="compact" />
+
+  <!-- 4. THE TRUST CURVE -->
   <section class="section-padding bg-surface-50">
     <div class="container-wide">
-      <div class="mx-auto max-w-3xl">
-        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Waiting</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          The decision takes five minutes. It waits three weeks to be made.
-        </h2>
-
-        <blockquote class="mt-8 border-l-4 border-primary-500 bg-white px-6 py-5 ring-1 ring-gray-200 shadow-soft-sm">
-          <p class="text-lg italic leading-relaxed text-ink-800">
-            "Products and services receive value for only 0.05 to 5 percent of the
-            time they spend in a company's system. The rest is waiting."
+      <div class="mx-auto max-w-4xl">
+        <div class="text-center">
+          <h2 class="text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
+            Trust earned by measurement, not granted by trial.
+          </h2>
+          <p class="mx-auto mt-4 max-w-2xl text-lg text-ink-600">
+            Auto-executed decisions as a share of total volume. Every cycle tightens
+            calibration and moves more decisions safely into Automate.
           </p>
-          <footer class="mt-2 text-sm not-italic text-ink-500">
-            George Stalk Jr. &amp; Thomas M. Hout, <em>Competing Against Time</em> (1990)
-          </footer>
-        </blockquote>
+        </div>
 
-        <p class="mt-6 text-lg leading-relaxed text-ink-700">
-          Stalk was writing about physical goods on a factory floor. The same rule
-          applies to decisions. A demand-spike signal sits in a report for three days,
-          then in an exception queue for two more, then waits a week for the next
-          planning cycle. A procurement analyst takes five minutes to decide to
-          expedite a purchase order. The decision itself is fast. The time it spends
-          in the system is weeks.
-        </p>
-        <p class="mt-4 text-lg leading-relaxed text-ink-700">
-          Stalk found waiting time splits roughly into thirds: a third waiting for
-          enough information to accumulate, a third waiting for prior decisions in
-          the queue, a third waiting for organisational bandwidth to process it.
-          Remember the supplier delay you found out about Tuesday morning, finance
-          found out about Friday, and the customer found out about Monday. Three
-          days of waiting that nobody owned.
-        </p>
-        <p class="mt-6 text-lg font-medium leading-relaxed text-ink-900">
-          Autonomy doesn't make decisions better. It eliminates the wait between them.
-        </p>
-        <p class="mt-3 text-sm italic text-ink-500">
-          Adapted from <a href="/blog/decision-flow-problem" class="font-medium text-primary-600 hover:text-primary-700">The Decision Flow Problem</a>.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Anchor 3: Learning, leads into the AI·IO·ML diagram as visual proof -->
-  <section class="section-padding bg-white">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl">
-        <p class="text-sm font-semibold uppercase tracking-wider text-primary-600">Learning</p>
-        <h2 class="mt-3 text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          The next analyst starts where the last one finished.
-        </h2>
-        <p class="mt-6 text-lg leading-relaxed text-ink-700">
-          Remember the customer whose PO format never matched yours. You trained
-          three new analysts on the translation. Each one inherited a half-finished
-          cheatsheet and a Slack thread of edge cases. The fourth one hit every
-          pothole anyway, because the institutional knowledge had walked out the
-          door with the second one.
-        </p>
-        <p class="mt-4 text-lg leading-relaxed text-ink-700">
-          Remember the "lessons learned" deck from last quarter's S&amp;OP review
-          that nobody opened before the next one. The corrections went in. The
-          patterns didn't compound. By the next review, half the team had reproduced
-          last quarter's mistakes.
-        </p>
-        <p class="mt-6 text-lg leading-relaxed text-ink-800">
-          Every decision becomes a measured outcome. Every override becomes
-          <a href="/autonomy/experiential-knowledge" class="font-medium text-primary-700 hover:text-primary-800">Operating Knowledge</a>,
-          the system learns the pattern, not just the correction. The next decision
-          isn't only better, it's <em>more confident</em>, because the agent's
-          calibration tightens on every cycle. Measurement runs on every decision,
-          not only the contested ones, so the learning signal is unbiased and the
-          institution's experience compounds instead of leaking.
-        </p>
-      </div>
-    </div>
-  </section>
-
-  <!-- AI·IO·ML: visual proof of the Learning story above -->
-  <AiIoMl />
-
-  <!-- Adoption progression: evidence that the loop is actually tightening -->
-  <section class="section-padding bg-surface-50">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl">
-        <h3 class="text-center text-2xl font-semibold tracking-tight text-ink-900 sm:text-3xl">
-          The loop tightens, on a measurable curve.
-        </h3>
-        <p class="mx-auto mt-3 max-w-xl text-center text-base text-ink-600">
-          Auto-executed decisions as a share of total volume. Trust earned by
-          measurement, not granted by trial.
-        </p>
-        <div class="mt-8 grid gap-4 sm:grid-cols-3">
-          <div class="rounded-lg bg-white p-4 ring-1 ring-gray-200">
+        <div class="mt-10 grid gap-4 sm:grid-cols-3">
+          <div class="rounded-lg bg-white p-5 text-center ring-1 ring-gray-200">
             <p class="text-sm font-semibold text-primary-600">Week 1</p>
-            <p class="mt-1 text-2xl font-bold text-ink-900">~45%</p>
+            <p class="mt-1 text-3xl font-bold text-ink-900">~45%</p>
             <p class="text-sm text-ink-500">Auto-executed decisions</p>
           </div>
-          <div class="rounded-lg bg-white p-4 ring-1 ring-gray-200">
+          <div class="rounded-lg bg-white p-5 text-center ring-1 ring-gray-200">
             <p class="text-sm font-semibold text-primary-600">Week 12</p>
-            <p class="mt-1 text-2xl font-bold text-ink-900">~72%</p>
+            <p class="mt-1 text-3xl font-bold text-ink-900">~72%</p>
             <p class="text-sm text-ink-500">Auto-executed decisions</p>
           </div>
-          <div class="rounded-lg bg-white p-4 ring-1 ring-gray-200">
-            <p class="text-sm font-semibold text-primary-600">Steady State</p>
-            <p class="mt-1 text-2xl font-bold text-ink-900">~85%</p>
+          <div class="rounded-lg bg-white p-5 text-center ring-1 ring-gray-200">
+            <p class="text-sm font-semibold text-primary-600">Steady state</p>
+            <p class="mt-1 text-3xl font-bold text-ink-900">~85%</p>
             <p class="text-sm text-ink-500">Auto-executed, &lt;10% overridden</p>
           </div>
         </div>
-        <p class="mt-6 text-center text-sm italic text-primary-600/80">Latency compounds costs. Velocity creates value.</p>
-      </div>
-    </div>
-  </section>
 
-  <!-- 847 → 14 narrative, annotated with AI·IO·ML modes -->
-  <section class="section-padding bg-white">
-    <div class="container-wide">
-      <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          From <span class="text-primary-600">847</span> Exceptions to <span class="text-primary-600">14</span>
-        </h2>
-        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
-          What happens when an enterprise planner arrives Monday morning.
-        </p>
-
-        <div class="mt-12 rounded-2xl bg-surface-50 p-8 ring-1 ring-gray-200 shadow-soft-sm">
-          <p class="text-lg leading-relaxed text-ink-700">
-            A planner arrives to <strong class="text-ink-900">847 exceptions</strong> across the network.
-            Autonomy's agents have already evaluated every one, and <em>already acted</em> on each.
-            By the time she opens her dashboard:
-          </p>
-
-          <div class="mt-8 grid gap-4 sm:grid-cols-4">
-            <div class="rounded-xl bg-emerald-50 p-5 text-center ring-1 ring-emerald-200">
-              <p class="text-3xl font-bold text-emerald-700">612</p>
-              <p class="mt-1 text-sm font-semibold text-emerald-700">Auto-Resolved</p>
-              <p class="mt-1 text-xs text-ink-500">High likelihood, agent decided</p>
-              <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-primary-600">Automate</p>
-            </div>
-            <div class="rounded-xl bg-gray-100 p-5 text-center ring-1 ring-gray-200">
-              <p class="text-3xl font-bold text-ink-600">168</p>
-              <p class="mt-1 text-sm font-semibold text-ink-600">Abandoned</p>
-              <p class="mt-1 text-xs text-ink-500">Low urgency + low likelihood</p>
-              <p class="mt-2 text-xs font-medium italic text-ink-500">below the Inform threshold</p>
-            </div>
-            <div class="rounded-xl bg-sky-50 p-5 text-center ring-1 ring-sky-200">
-              <p class="text-3xl font-bold text-sky-700">53</p>
-              <p class="mt-1 text-sm font-semibold text-sky-700">Informational</p>
-              <p class="mt-1 text-xs text-ink-500">Handled, flagged for awareness</p>
-              <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-primary-600">Inform</p>
-            </div>
-            <div class="rounded-xl bg-accent-50 p-5 text-center ring-1 ring-accent-200">
-              <p class="text-3xl font-bold text-accent-700">14</p>
-              <p class="mt-1 text-sm font-semibold text-accent-700">Inspect &amp; Override</p>
-              <p class="mt-1 text-xs text-ink-500">High urgency + low likelihood</p>
-              <p class="mt-2 text-xs font-semibold uppercase tracking-wider text-accent-700">Inspect → Override</p>
-            </div>
-          </div>
-
-          <p class="mt-8 text-ink-700">
-            She spends her morning on the 14 decisions where the agent needs her most,
-            high urgency, low likelihood. The agent has already acted; her job is to decide
-            whether to <em>override</em>. She inspects each one, sees the agent's reasoning,
-            and supersedes where her judgment is better. Every override becomes
-            Operating Knowledge, the system learns the pattern, not just the correction.
-          </p>
-          <p class="mt-4 text-center text-sm italic text-ink-500">She's not processing exceptions. She's managing decisions.</p>
-          <p class="mt-4 text-ink-700">
-            While she was sleeping, the agents weren't. They don't take holidays, don't
-            break for lunch, and never call in sick. They handled the Friday evening supplier
-            delay, the Saturday demand spike, and the Sunday quality hold, all before
-            anyone opened a laptop. Agents take care of the repetitive and the mundane so
-            humans can focus on the decisions that truly matter.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
-  <!-- A Planner's Day, leads with Jensen Huang quote -->
-  <section class="section-padding bg-surface-50">
-    <div class="container-wide">
-      <div class="mx-auto max-w-4xl">
-
-        <!-- Jensen Huang framing: deploy-and-manage (GTC Mar 2026) as the headline, task/purpose framing as context, coworker line as kicker -->
-        <div class="mx-auto max-w-2xl">
-          <p class="text-center text-base leading-relaxed text-ink-700">
-            Jensen Huang's task-versus-<span class="text-primary-700 font-semibold">purpose</span> distinction
-            captures the role change. A radiologist's task is reading scans; her purpose is caring for the patient.
-            AI automates the <span class="text-primary-700 font-semibold">task</span>; it elevates the
-            <span class="text-primary-700 font-semibold">purpose</span>. The concrete operational expression
-            is what Huang said at NVIDIA's GTC earlier this year:
-          </p>
-          <blockquote class="mt-4 rounded-2xl bg-white px-6 py-5 ring-1 ring-gray-200 shadow-soft-sm">
-            <p class="text-lg italic leading-relaxed text-ink-700">
-              "Employees will be supercharged by teams of frontier, specialized, and custom-built
-              <span class="text-primary-700 font-semibold not-italic">agents they deploy and manage</span>."
-            </p>
-            <footer class="mt-3 text-sm text-ink-500">
-              <span class="font-semibold text-ink-900">Jensen Huang</span>, CEO, NVIDIA &middot;
-              <a href="https://nvidianews.nvidia.com/news/ai-agents" target="_blank" rel="noopener" class="hover:text-primary-700">GTC, March 2026</a>.
-            </footer>
-          </blockquote>
-          <p class="mt-4 text-center text-sm leading-relaxed text-ink-600">
-            And the economic stake, in Huang's bluntest formulation a month later:
-            <em>"You won't lose your job to AI. You'll lose it to your coworker who uses it."</em>
-            (<a href="https://fortune.com/2026/04/22/jensen-huang-nvidia-ai-replace-workers-not-jobs/" target="_blank" rel="noopener" class="hover:text-primary-700">Fortune, April 2026</a>.)
-          </p>
-        </div>
-
-        <h2 class="mt-12 text-center text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          A Planner's Day, <span class="text-primary-600">Transformed</span>
-        </h2>
-        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
-          Your role evolves from exception processing to strategic decision-making.
-          Autonomy doesn't replace planners, it elevates what they do.
-        </p>
-
-        <div class="mt-12 grid gap-8 md:grid-cols-2">
-          <!-- Without Autonomy -->
-          <div class="rounded-2xl bg-white p-6 ring-1 ring-red-200 shadow-soft-sm">
-            <h3 class="text-lg font-semibold text-red-700">Without Autonomy</h3>
-            <p class="mt-1 text-sm text-ink-500">Reactive firefighting</p>
-            <ul class="mt-4 space-y-3 text-sm text-ink-700">
-              <li class="flex gap-3"><span class="shrink-0 text-red-500 font-medium">7:00</span> Arrive to 847 exceptions across the network</li>
-              <li class="flex gap-3"><span class="shrink-0 text-red-500 font-medium">7:30</span> Export data to spreadsheets for analysis</li>
-              <li class="flex gap-3"><span class="shrink-0 text-red-500 font-medium">9:00</span> Triage exceptions, most are noise, some are critical</li>
-              <li class="flex gap-3"><span class="shrink-0 text-red-500 font-medium">11:00</span> Chase suppliers and ops teams for updates</li>
-              <li class="flex gap-3"><span class="shrink-0 text-red-500 font-medium">13:00</span> Manual adjustments across 3 different systems</li>
-              <li class="flex gap-3"><span class="shrink-0 text-red-500 font-medium">15:00</span> Prepare slides for tomorrow's S&amp;OP meeting</li>
-              <li class="flex gap-3"><span class="shrink-0 text-red-500 font-medium">17:00</span> Leave knowing the weekend backlog will be worse Monday</li>
-            </ul>
-            <div class="mt-4 rounded-lg bg-red-50 px-3 py-2 text-center text-sm text-red-700 ring-1 ring-red-200">
-              80% reactive &middot; 20% strategic
-            </div>
-          </div>
-
-          <!-- With Autonomy -->
-          <div class="rounded-2xl bg-white p-6 ring-1 ring-emerald-200 shadow-soft-sm">
-            <h3 class="text-lg font-semibold text-emerald-700">With Autonomy</h3>
-            <p class="mt-1 text-sm text-ink-500">Strategic governance</p>
-            <ul class="mt-4 space-y-3 text-sm text-ink-700">
-              <li class="flex gap-3"><span class="shrink-0 text-emerald-600 font-medium">7:00</span> Open Decision Stream, 14 decisions need judgment</li>
-              <li class="flex gap-3"><span class="shrink-0 text-emerald-600 font-medium">7:30</span> Review agent reasoning, override where your expertise adds value</li>
-              <li class="flex gap-3"><span class="shrink-0 text-emerald-600 font-medium">9:00</span> Check Value Dashboard, agent decisions saved $47K overnight</li>
-              <li class="flex gap-3"><span class="shrink-0 text-emerald-600 font-medium">10:00</span> Strategic session: evaluate demand shaping scenarios for Q3</li>
-              <li class="flex gap-3"><span class="shrink-0 text-emerald-600 font-medium">13:00</span> Coach junior planners on override patterns that improved outcomes</li>
-              <li class="flex gap-3"><span class="shrink-0 text-emerald-600 font-medium">15:00</span> Review agent accuracy trends, calibrate guardrails for new product launch</li>
-              <li class="flex gap-3"><span class="shrink-0 text-emerald-600 font-medium">17:00</span> Leave knowing agents continue operating through the night</li>
-            </ul>
-            <div class="mt-4 rounded-lg bg-emerald-50 px-3 py-2 text-center text-sm text-emerald-700 ring-1 ring-emerald-200">
-              20% governance &middot; 80% strategic
-            </div>
-          </div>
-        </div>
-
-        <p class="mt-8 text-center text-sm text-ink-500">
-          Every override builds <a href="/autonomy/experiential-knowledge" class="text-primary-600 hover:text-primary-700 font-medium">Operating Knowledge</a>,
-          your team's elicited expertise captured, classified, and fed into agent training. It persists across team changes, holidays, and growth.
-        </p>
-        <p class="mt-4 text-center text-sm italic text-ink-500">Agents handle the repetitive. You do the creative.</p>
-      </div>
-    </div>
-  </section>
-
-  <!-- Decision Velocity / BCG 1-4-2-20 -->
-  <section class="section-padding bg-white">
-    <div class="container-wide">
-      <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          <span class="text-accent-600">Latency</span> Compounds Costs. <span class="text-primary-600">Velocity</span> Creates Value.
-        </h2>
-        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
-          Every layer of waiting (detection, decision, correction) compounds cost on top of cost.
-          Autonomy collapses the waiting, by compressing the time between signal and action
-          until value compounds in the opposite direction.
-        </p>
-
-        <div class="mt-12 grid gap-6 sm:grid-cols-3">
-          <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200 text-center">
-            <div class="text-3xl font-bold text-accent-600">Detection</div>
-            <div class="mt-2 text-sm font-semibold text-ink-900">Signal to Awareness</div>
-            <div class="mt-3 text-sm text-ink-600">
-              A demand shift, supplier delay, or quality hold is detected the moment
-              the underlying data changes, not when someone opens a report on Tuesday.
-            </div>
-            <div class="mt-4 flex items-center justify-center gap-3 text-xs text-ink-500">
-              <span class="text-red-500 line-through">Days to weeks</span>
-              <span>&rarr;</span>
-              <span class="text-emerald-600 font-semibold">Seconds</span>
-            </div>
-          </div>
-
-          <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200 text-center">
-            <div class="text-3xl font-bold text-primary-600">Decision</div>
-            <div class="mt-2 text-sm font-semibold text-ink-900">Awareness to Action</div>
-            <div class="mt-3 text-sm text-ink-600">
-              No 45-minute context gathering. No waiting for the weekly planning cycle.
-              No handoffs between demand, supply, and allocation. One continuous pass.
-            </div>
-            <div class="mt-4 flex items-center justify-center gap-3 text-xs text-ink-500">
-              <span class="text-red-500 line-through">Hours to days</span>
-              <span>&rarr;</span>
-              <span class="text-emerald-600 font-semibold">&lt;10ms</span>
-            </div>
-          </div>
-
-          <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200 text-center">
-            <div class="text-3xl font-bold text-emerald-600">Correction</div>
-            <div class="mt-2 text-sm font-semibold text-ink-900">Action to Outcome</div>
-            <div class="mt-3 text-sm text-ink-600">
-              Continuous course correction, not periodic replanning. Small adjustments
-              every hour prevent the compounding errors that become Monday's 847 exceptions.
-            </div>
-            <div class="mt-4 flex items-center justify-center gap-3 text-xs text-ink-500">
-              <span class="text-red-500 line-through">Weekly cycles</span>
-              <span>&rarr;</span>
-              <span class="text-emerald-600 font-semibold">Continuous</span>
-            </div>
-          </div>
-        </div>
-
-        <div class="mx-auto mt-10 max-w-2xl rounded-xl bg-surface-50 px-6 py-5 ring-1 ring-gray-200">
+        <div class="mx-auto mt-10 max-w-2xl rounded-xl bg-white px-6 py-5 ring-1 ring-gray-200">
           <p class="text-center text-sm text-ink-700">
-            <span class="font-semibold text-ink-900">BCG's 1/4-2-20 Rule:</span> For every quartering
-            of decision cycle time, labor productivity doubles and costs fall by 20%. Moving from
-            weekly to continuous planning applies this rule not once, but repeatedly, compounding
-            the advantage with each compression.
+            <span class="font-semibold text-ink-900">BCG's 1/4-2-20 rule:</span> every quartering
+            of decision cycle time doubles labor productivity and cuts costs by 20%. Moving from
+            weekly to continuous planning applies that rule not once, but repeatedly.
           </p>
-          <p class="mt-2 text-center text-xs text-ink-500 italic">
+          <p class="mt-2 text-center text-xs italic text-ink-500">
             George Stalk Jr., "Rules of Response" (BCG Perspectives, 1987)
           </p>
         </div>
+
+        <p class="mt-8 text-center text-sm italic text-primary-600/80">
+          Latency compounds costs. Velocity creates value.
+        </p>
       </div>
     </div>
   </section>
 
+  <!-- 5. FOUR PILLARS -->
   <Pillars />
 
-  <Features
-    title="A Decision Intelligence Platform,<br>not just a Planning Tool"
-    subtitle="Autonomy implements Gartner's full DI lifecycle (model, orchestrate, monitor, govern) natively for supply chain."
-    features={differentiators}
-  />
-
-  <Stats stats={stats} title="Built for Enterprise Scale" />
-
-  <!-- Value Delivered -->
-  <section class="section-padding bg-surface-50">
+  <section class="section-padding bg-surface-50 pt-0">
     <div class="container-wide">
-      <div class="mx-auto max-w-4xl">
-        <h2 class="text-center text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          Measurable <span class="text-primary-600">Value</span>, Not Promises
-        </h2>
-        <p class="mx-auto mt-4 max-w-2xl text-center text-lg text-ink-600">
-          Every decision is evaluated in financial terms. Value isn't a projection, it's
-          measured continuously from actual decision outcomes.
-        </p>
-
-        <div class="mt-12 grid gap-6 sm:grid-cols-2 lg:grid-cols-4">
-          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-            <div class="text-2xl font-bold text-emerald-600">$$$</div>
-            <div class="mt-2 text-sm font-semibold text-ink-900">Decision Savings</div>
-            <div class="mt-1 text-xs text-ink-500">Every agent decision tracks cost avoided, revenue protected, and waste eliminated</div>
-          </div>
-          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-            <div class="text-2xl font-bold text-primary-600">BSC</div>
-            <div class="mt-2 text-sm font-semibold text-ink-900">Balanced Scorecard</div>
-            <div class="mt-1 text-xs text-ink-500">Financial, customer, operational, and strategic metrics with P10/P50/P90 distributions</div>
-          </div>
-          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-            <div class="text-2xl font-bold text-accent-600">Trends</div>
-            <div class="mt-2 text-sm font-semibold text-ink-900">Sparkline Tracking</div>
-            <div class="mt-1 text-xs text-ink-500">Decision quality, override effectiveness, and agent accuracy trends visible at a glance</div>
-          </div>
-          <div class="rounded-xl bg-white p-5 ring-1 ring-gray-200 shadow-soft-sm text-center">
-            <div class="text-2xl font-bold text-sky-600">ROI</div>
-            <div class="mt-2 text-sm font-semibold text-ink-900">Before vs After</div>
-            <div class="mt-1 text-xs text-ink-500">Continuous baseline comparison shows exactly what Autonomy delivers vs manual planning</div>
-          </div>
-        </div>
-
-        <p class="mt-8 text-center text-sm text-ink-500">
-          The executive dashboard is the landing page for leadership, savings trends, decision quality,
-          and agent performance at a glance. No drilling required.
-        </p>
-      </div>
+      <p class="mx-auto max-w-3xl text-center text-base text-ink-600">
+        Grounded in Gartner's Decision Intelligence framework, sequential decision analytics,
+        and peer-reviewed causal inference.
+        <a href="/technology" class="font-medium text-primary-700 hover:text-primary-800">Technology →</a>
+      </p>
     </div>
   </section>
 
-  <!-- Research & Frameworks -->
-  <section class="section-padding bg-white">
-    <div class="container-wide">
-      <div class="mx-auto max-w-3xl text-center">
-        <h2 class="text-3xl font-semibold tracking-tight text-ink-900 sm:text-4xl">
-          Grounded in Research &amp; Industry Frameworks
-        </h2>
-        <p class="mt-4 text-lg text-ink-600">
-          Autonomy's architecture draws from Gartner's Decision Intelligence framework,
-          peer-reviewed research, and proven decision science.
-        </p>
-      </div>
-
-      <div class="mx-auto mt-12 grid max-w-5xl gap-6 sm:grid-cols-2 lg:grid-cols-3">
-        <div class="rounded-xl bg-primary-50 p-6 ring-1 ring-primary-200">
-          <h3 class="font-semibold text-ink-900">Gartner Decision Intelligence</h3>
-          <p class="mt-1 text-sm font-medium text-primary-700">DIP Framework (2026)</p>
-          <p class="mt-2 text-sm text-ink-700">
-            Autonomy implements Gartner's full DI lifecycle: decision modeling,
-            orchestration, monitoring, and governance. 50% of SCM solutions
-            will use intelligent agents by 2030.
-          </p>
-        </div>
-
-        <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
-          <h3 class="font-semibold text-ink-900">Sequential Decision Framework</h3>
-          <p class="mt-1 text-sm font-medium text-primary-700">Decisions Under Uncertainty</p>
-          <p class="mt-2 text-sm text-ink-700">
-            A unified framework for decision-making under uncertainty.
-            Four policy approaches (rules, optimization, learning, and
-            simulation) structure our five-tier agent hierarchy.
-          </p>
-        </div>
-
-        <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
-          <h3 class="font-semibold text-ink-900">Decision Science</h3>
-          <p class="mt-1 text-sm font-medium text-primary-700">From Information to Action</p>
-          <p class="mt-2 text-sm text-ink-700">
-            Decision Intelligence as the discipline of turning information into
-            better actions. Analytics, statistics, and ML unified through
-            decision quality, not just prediction accuracy.
-          </p>
-        </div>
-
-        <div class="rounded-xl bg-accent-50 p-6 ring-1 ring-accent-200">
-          <h3 class="font-semibold text-ink-900">Causal AI</h3>
-          <p class="mt-1 text-sm font-medium text-accent-700">Counterfactual Decision Evaluation</p>
-          <p class="mt-2 text-sm text-ink-700">
-            The only rigorous way to know if a decision worked. Counterfactual reasoning
-            compares what happened to what would have happened, separating skill from luck
-            in every agent decision.
-          </p>
-        </div>
-
-        <div class="rounded-xl bg-emerald-50 p-6 ring-1 ring-emerald-200">
-          <h3 class="font-semibold text-ink-900">Conformal Prediction</h3>
-          <p class="mt-1 text-sm font-medium text-emerald-700">Distribution-Free Likelihood Guarantees</p>
-          <p class="mt-2 text-sm text-ink-700">
-            Every agent decision carries a calibrated likelihood score via conformal
-            prediction, a distribution-free, model-agnostic framework. Coverage
-            guarantees hold even when the model is wrong.
-          </p>
-        </div>
-
-        <div class="rounded-xl bg-surface-50 p-6 ring-1 ring-gray-200">
-          <h3 class="font-semibold text-ink-900">Stochastic Planning</h3>
-          <p class="mt-1 text-sm font-medium text-primary-700">Uncertainty as a First-Class Input</p>
-          <p class="mt-2 text-sm text-ink-700">
-            Monte Carlo simulation across 1,000+ scenarios generates training data for
-            agents and calibration sets for conformal prediction. Plan with uncertainty,
-            not despite it.
-          </p>
-        </div>
-      </div>
-    </div>
-  </section>
-
+  <!-- 6. CTA -->
   <CTA
     title="Ready to see Autonomy in action?"
-    description="See how autonomous AI agents transform supply chain planning from reactive firefighting to proactive governance."
-    secondaryLabel="Learn more about our approach"
+    description="Agents handle the repetitive. Your people do the work that matters."
+    secondaryLabel="Learn our approach →"
     secondaryHref="/learn"
   />
 </PageLayout>

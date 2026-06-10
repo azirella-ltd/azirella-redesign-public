@@ -16,6 +16,7 @@ export const mainNav: NavItem[] = [
       { label: 'Intersections', href: '/platform/intersections' },
       { label: 'Context Engine', href: '/platform/context-engine' },
       { label: 'Risk Engine', href: '/platform/risk-engine' },
+      { label: 'The Assistant', href: '/platform/assistant' },
       { label: 'Decision Stream', href: '/#decision-stream' },
       // Techniques, how the architecture is implemented
       { label: 'Decision Intelligence', href: '/autonomy/decision-intelligence' },
@@ -83,6 +84,7 @@ export const footerNav = {
     { label: 'Intersections', href: '/platform/intersections' },
     { label: 'Context Engine', href: '/platform/context-engine' },
     { label: 'Risk Engine', href: '/platform/risk-engine' },
+    { label: 'The Assistant', href: '/platform/assistant' },
     { label: 'Decision Stream', href: '/#decision-stream' },
     { label: 'Decision Intelligence', href: '/autonomy/decision-intelligence' },
     { label: 'AI Agents', href: '/autonomy/ai-agents' },
