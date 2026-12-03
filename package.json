@@ -9,7 +9,8 @@
     "astro": "astro",
     "lint:svg": "node scripts/check-svg-blank-lines.mjs",
     "pdfs": "node scripts/render-blog-pdfs.mjs",
-    "pdfs:install": "playwright install --with-deps chromium"
+    "pdfs:install": "playwright install --with-deps chromium",
+    "deploy": "bash scripts/deploy.sh"
   },
   "dependencies": {
     "@astrojs/mdx": "^5.0.4",
@@ -21,6 +22,7 @@
   },
   "devDependencies": {
     "autoprefixer": "^10.5.0",
-    "playwright": "^1.49.0"
+    "playwright": "^1.49.0",
+    "wrangler": "^4.170.0"
   }
 }

@@ -27,7 +27,7 @@ overview instead. The marketing site must never leak implementation detail.
 - **Styling**: Tailwind 3.4 + `@tailwindcss/typography`
 - **Images**: Sharp (automatic Astro image pipeline)
 - **Hosting**: Cloudflare Pages (project `azirella-com`, custom domain `azirella.com`)
-- **Deploy**: `npx wrangler pages deploy dist --project-name azirella-com`
+- **Deploy**: `npm run deploy` ([scripts/deploy.sh](scripts/deploy.sh)): builds, then Direct Uploads `dist/` with Wrangler
 
 ## Content Conventions
 
@@ -123,7 +123,11 @@ npm run dev        # Astro dev server (http://localhost:4321)
 npm run build      # Production build to dist/
 npm run preview    # Preview built site locally
 
-npx wrangler pages deploy dist --project-name azirella-com   # Deploy
+npm run deploy                         # Build + deploy to production (must be on main, clean tree)
+npm run deploy -- --preview            # Preview deploy, alias = current branch
+npm run deploy -- --preview=NAME       # Preview deploy with a chosen alias
+npm run deploy -- --dry-run            # Checks + build only, no upload
+npm run deploy -- --help               # All options (--skip-build, --allow-dirty)
 ```
 
 ## Blog PDFs (`public/pdfs/`)
@@ -169,8 +173,9 @@ If Ghostscript is missing from PATH, the render script warns and continues; the 
 
 - The live custom domain is `azirella.com` (apex) + `www.azirella.com`
 - Cloudflare zone ID: `7063348376580c0c648fde5b2dbedeed`
-- **Never** commit a Cloudflare API token to the repo. Use `wrangler login`
-  locally or a scoped env var in CI.
+- **Never** commit a Cloudflare API token to the repo. Use `npx wrangler login`
+  locally, or set `CLOUDFLARE_API_TOKEN` (Pages:Edit scope) + `CLOUDFLARE_ACCOUNT_ID`
+  in CI. A CI workflow only needs to run `npm ci && npm run deploy`.
 - `dist/` and `node_modules/` are .gitignored — do not commit them
 
 ## What to check before a production deploy
